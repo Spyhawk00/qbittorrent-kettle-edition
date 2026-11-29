@@ -19,10 +19,6 @@
         <translation>Έναρξη torrent</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Παράλειψη ελέγχου hash</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Λειτουργία Διαχείρισης Torrent:</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>Λήψη σε διαδοχική σειρά</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">Μέγεθος:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>Αποθήκευση σε</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Ρυθμίσεις torrent</translation>
+        <translation type="vanished">Ρυθμίσεις torrent</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -188,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Αρχεία</translation>
+        <translation type="vanished">Αρχεία</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>Περιορισμός ρυθμού λήψης</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (Ελεύθερος χώρος στον δίσκο: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -213,19 +201,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Να μη δημιουργηθεί υποφάκελος</translation>
+        <translation type="vanished">Λήψη</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -243,64 +219,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>Ο ρόλος σας αποθηκεύει τα torrents στους προεπιλεγμένους φακέλους.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>Γενικά</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Δίκτυο</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Αποθήκευση</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Peers και trackers</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Συμπεριφορά προγράμματος</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>Εμφάνιση και ειδοποιήσεις</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Σύνδεση δικτύου</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Ασφάλεια και απόρρητο</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Ρύθμιση σύνδεσης</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Αποθήκευση και αρχεία torrent</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Δίσκος και μνήμη</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Trackers</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Peers και seeding</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT και I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -500,7 +437,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>Διαχείριση Αποθήκευσης</translation>
+        <translation type="vanished">Διαχείριση Αποθήκευσης</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -564,7 +501,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Απομνημόνευση επιλογής</translation>
+        <translation type="vanished">Απομνημόνευση επιλογής</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -710,6 +647,10 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Signed in as</source>
         <translation>Συνδεδεμένος ως</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -782,20 +723,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Όχι</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Γενικό Όριο Ταχύτητας Αποστολής</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Γενικό Όριο Ταχύτητας Λήψης</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>Είστε σίγουροι ότι θέλετε να κλείσετε το qBittorrent?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>Εναλλακτικά όρια ταχύτητας</translation>
+        <translation type="vanished">Εναλλακτικά όρια ταχύτητας</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -983,11 +916,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remove torrent and content</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Αφαίρεση torrent και περιεχομένου</translation>
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation>Αφαίρεση torrent</translation>
+        <translation type="vanished">Αφαίρεση torrent</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -995,38 +928,22 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Συνέχιση συνεδρίας</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[ΣΕ ΠΑΥΣΗ]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>Γενικά Όρια Ταχύτητας</translation>
     </message>
     <message>
-        <source>Pause Session</source>
+        <source>Pause session</source>
         <translation>Παύση συνεδρίας</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>Παύση συνεδρίας</translation>
     </message>
     <message>
@@ -1034,16 +951,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Συνέχιση συνεδρίας</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Συνέχιση συνεδρίας</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>Ο λογαριασμός σας δεν μπορεί να προσθέσει torrents.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[ΣΕ ΠΑΥΣΗ]</translation>
     </message>
 </context>
 <context>
@@ -1111,18 +1020,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>Ενημέρωση του δυναμικού ονόματος τομέα μου</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Διατήρηση μη ολοκληρωμένων torrents σε:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Αντιγραφή αρχείων .torrent σε:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">Αντιγραφή αρχείων .torrent για ολοκληρωμένες λήψεις σε:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1416,7 +1313,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>Διαγραφή αρχείων .torrent μετά</translation>
+        <translation type="vanished">Διαγραφή αρχείων .torrent μετά</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1468,7 +1365,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>Όταν αλλάξει η Προεπιλεγμένη Διαδρομή Αποθήκευσης:</translation>
+        <translation type="vanished">Όταν αλλάξει η Προεπιλεγμένη Διαδρομή Αποθήκευσης:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1660,7 +1557,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>Μεσοδιάστημα αποθήκευσης δεδομένων συνέχισης:</translation>
+        <translation type="vanished">Μεσοδιάστημα αποθήκευσης δεδομένων συνέχισης:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1764,7 +1661,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>Επικύρωση του HTTPS πιστοποιητικού του tracker:</translation>
+        <translation type="vanished">Επικύρωση του HTTPS πιστοποιητικού του tracker:</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1844,7 +1741,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Max active checking torrents:</source>
-        <translation>Μέγιστος έλεγχος ενεργών torrents:</translation>
+        <translation type="vanished">Μέγιστος έλεγχος ενεργών torrents:</translation>
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -1908,7 +1805,7 @@ In order to defend against DNS rebinding attack,
 you should put in domain names used by WebUI server.
 
 Use ';' to split multiple entries. Can use wildcard '*'.</source>
-        <translation>Allowlist για φιλτράρισμα τιμών κεφαλίδας HTTP Host.
+        <translation>Allowlist για φίλτρο τιμών κεφαλίδας HTTP Host.
 Για να αμυνθείτε από επιθέσεις επαναδέσμευσης DNS,
 θα πρέπει να βάλετε ονόματα τομέα που χρησιμοποιούνται από τον διακομιστή του WebUI.
 
@@ -2136,7 +2033,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>I2P (Experimental)</source>
-        <translation>I2P (πειραματικό)</translation>
+        <translation type="vanished">I2P (πειραματικό)</translation>
     </message>
     <message>
         <source>Disk IO type (requires restart):</source>
@@ -2259,10 +2156,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Ενέργεια στο διπλό κλικ</translation>
     </message>
     <message>
-        <source>Save statistics interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
         <translation>Εμφανίζει ένα παράθυρο διαλόγου επιβεβαίωσης κατά τη διαγραφή torrent</translation>
     </message>
@@ -2300,10 +2193,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Port reported to trackers (requires restart) [0: listening port]:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>User interface language:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2388,7 +2277,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>User</source>
-        <translation type="unfinished" />
+        <translation>Χρήστης</translation>
     </message>
     <message>
         <source>Reset filter selection</source>
@@ -2483,10 +2372,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Localization</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>(best choice if supported)</source>
         <translation type="unfinished" />
     </message>
@@ -2496,10 +2381,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Status bar</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2519,10 +2400,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Sessions count limit:</source>
         <translation type="unfinished" />
     </message>
@@ -2532,7 +2409,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Λίστα Μεταφοράς</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2544,7 +2421,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Αποθήκευση καρτελών αναζήτησης</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2556,7 +2433,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>Εμφάνιση περιεχομένου torrent και μερικών επιλογών</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
@@ -2567,12 +2444,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Αναζήτηση</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2580,7 +2453,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Παράδειγμα:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2596,7 +2469,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Αποθήκευση και των αποτελεσμάτων αναζήτησης</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2608,7 +2481,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Remove backup when removing torrent</source>
-        <translation type="unfinished" />
+        <translation>Αφαίρεση αντιγράφων ασφαλείας κατά την αφαίρεση torrent</translation>
     </message>
     <message>
         <source>When torrent finished move backup to:</source>
@@ -2643,8 +2516,16 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Να επιτρέπεται αυτή η σύνδεση όταν υπάρχουν λογαριασμοί χρηστών</translation>
     </message>
     <message>
-        <source>Also save search results</source>
-        <translation>Αποθήκευση και των αποτελεσμάτων αναζήτησης</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <source>Also when addition is cancelled</source>
@@ -2659,24 +2540,12 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Οι αλλαγές σε χρήστες, ρόλους και συνδέσεις εφαρμόζονται αμέσως.</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Να μη δημιουργηθεί υποφάκελος</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Παράδειγμα:</translation>
-    </message>
-    <message>
         <source>I2P (experimental)</source>
         <translation>I2P (πειραματικό)</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
         <translation>Διατήρηση αρχείου δραστηριότητας WebUI για:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>Διατήρηση των μη επιλεγμένων αρχείων στον φάκελο «.unwanted».</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2715,10 +2584,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Προτεραιότητα μνήμης διεργασίας:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Αποθήκευση καρτελών αναζήτησης</translation>
-    </message>
-    <message>
         <source>Search UI</source>
         <translation>Διεπαφή αναζήτησης</translation>
     </message>
@@ -2739,10 +2604,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Εμφάνιση του παραθύρου κατά την προσθήκη torrent</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>Καθορίστε αντίστροφες proxy IPs (ή subnets, π.χ. 0.0.0.0/24) για να χρησιμοποιήσετε τη προωθημένη διεύθυνση του client (X-Forwarded-For header). Χρησιμοποιήστε το &apos;;&apos; για να διαχωρίσετε πολλές εγγραφές.</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>Γραμμή κατάστασης και αρχείο καταγραφής</translation>
     </message>
@@ -2755,20 +2616,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Οι ρυθμίσεις παρακάτω εφαρμόζονται με OK ή Εφαρμογή.</translation>
     </message>
     <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Συμβουλή: Περικλείστε την παράμετρο με αγγλικά εισαγωγικά για να αποφύγετε την αποκοπή του κειμένου στα κενά (π.χ. &quot;%Ν&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Λίστα Μεταφοράς</translation>
-    </message>
-    <message>
         <source>Until the first user account is created, this login always works.</source>
         <translation>Μέχρι να δημιουργηθεί ο πρώτος λογαριασμός χρήστη, αυτή η σύνδεση λειτουργεί πάντα.</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>Χρήστης</translation>
     </message>
     <message>
         <source>User Accounts</source>
@@ -2791,24 +2640,68 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Οταν αλλάξει η Προεπιλεγμένη Αποθήκευση/Ημιτελής διαδρομή:</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>Allowlist για φίλτρο τιμών κεφαλίδας HTTP Host.
-Για να αμυνθείτε από επιθέσεις επαναδέσμευσης DNS,
-θα πρέπει να βάλετε ονόματα τομέα που χρησιμοποιούνται από τον διακομιστή του WebUI.
-
-Χρησιμοποιήστε «;» για να χωρίσετε πολλαπλές καταχωρήσεις. Μπορείτε να χρησιμοποιήσετε και wildcard «*».</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>Αλλάξατε τη διεύθυνση, τη θύρα ή τη ρύθμιση HTTPS του WebUI. Η αποθήκευση μετακινεί το WebUI, οπότε οι Επιλογές θα αποθηκεύσουν, θα κλείσουν και θα φορτώσουν ξανά τη σελίδα, όπως με το OK. Αν η σελίδα δεν επανέλθει, ανοίξτε το WebUI στη νέα διεύθυνση.\n\nΑποθήκευση ούτως ή άλλως;</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>κλείδωμα για:</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">Επίσης διαγραφή αρχείων .torrent των οποίων η προσθήκη ακυρώθηκε</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>Χρήση άλλης διαδρομής για ημιτελή torrents:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3232,7 +3125,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Λήψη</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3277,15 +3170,15 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Στατιστικά χρήστη</translation>
+        <translation type="vanished">Στατιστικά χρήστη</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Στατιστικά cache</translation>
+        <translation type="vanished">Στατιστικά cache</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Συμβάντα cache ανάγνωσης:</translation>
+        <translation type="vanished">Συμβάντα cache ανάγνωσης:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3297,19 +3190,19 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>Συνολική αναλογία διαμοιρασμού:</translation>
+        <translation type="vanished">Συνολική αναλογία διαμοιρασμού:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>Συνολικά ληφθέντα:</translation>
+        <translation type="vanished">Συνολικά ληφθέντα:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>Σπατάλη συνεδρίας:</translation>
+        <translation type="vanished">Σπατάλη συνεδρίας:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>Συνολικά απεσταλμένα:</translation>
+        <translation type="vanished">Συνολικά απεσταλμένα:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3317,7 +3210,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Στατιστικά επιδόσεων</translation>
+        <translation type="vanished">Στατιστικά επιδόσεων</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3325,19 +3218,15 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Υπερφόρτωση cache εγγραφής:</translation>
+        <translation type="vanished">Υπερφόρτωση cache εγγραφής:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Υπερφόρτωση cache ανάγνωσης:</translation>
+        <translation type="vanished">Υπερφόρτωση cache ανάγνωσης:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
         <translation>Συνολικό μέγεθος σε ουρά:</translation>
-    </message>
-    <message>
-        <source>Tracker statistics</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3345,7 +3234,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Καθυστέρηση αιτήματος:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3432,10 +3321,6 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
         <translation>Περίοδος</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>Καθυστέρηση αιτήματος:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>Σε λειτουργία για:</translation>
     </message>
@@ -3486,6 +3371,34 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>Λήψεις που προστέθηκαν μέσω WebUI, αυτόν τον μήνα</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4271,7 +4184,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Content Path</source>
-        <translation type="unfinished" />
+        <translation>Διαδρομή περιεχομένου</translation>
     </message>
     <message>
         <source>Remove all tags from selected torrents?</source>
@@ -4330,6 +4243,22 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Action when the limit is reached</source>
+        <translation>Ενέργεια όταν συμπληρωθεί το όριο</translation>
+    </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
         <translation type="unfinished" />
     </message>
 </context>
@@ -4500,7 +4429,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Filter</source>
-        <translation>Φίλτρο</translation>
+        <translation type="vanished">Φίλτρο</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4512,7 +4441,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>out of</source>
-        <translation>από</translation>
+        <translation type="vanished">από</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4520,11 +4449,11 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Warning</source>
-        <translation>Προειδοποίηση</translation>
+        <translation type="vanished">Προειδοποίηση</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>Αυξήστε το πλάτος του παραθύρου για να εμφανίσετε επιπλέον φίλτρα</translation>
+        <translation type="vanished">Αυξήστε το πλάτος του παραθύρου για να εμφανίσετε επιπλέον φίλτρα</translation>
     </message>
     <message>
         <source>to</source>
@@ -4532,15 +4461,15 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Results</source>
-        <translation>Αποτελέσματα</translation>
+        <translation type="vanished">Αποτελέσματα</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>εμφανίζονται</translation>
+        <translation type="vanished">εμφανίζονται</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>Κάντε κλικ στο κουμπί «Αναζήτηση προσθηκών...» στην κάτω δεξιά γωνία του παραθύρου για να εγκαταστήσετε μερικές.</translation>
+        <translation type="vanished">Κάντε κλικ στο κουμπί «Αναζήτηση προσθηκών...» στην κάτω δεξιά γωνία του παραθύρου για να εγκαταστήσετε μερικές.</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4556,7 +4485,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Start a search above.</source>
-        <translation>Ξεκινήστε μια αναζήτηση παραπάνω.</translation>
+        <translation type="vanished">Ξεκινήστε μια αναζήτηση παραπάνω.</translation>
     </message>
     <message>
         <source>Max size prefix</source>
@@ -4593,6 +4522,18 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Πληκτρολογήστε μια αναζήτηση παραπάνω και πατήστε Enter.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4632,10 +4573,6 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Search plugins</source>
         <translation>Προσθήκες αναζήτησης</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Προειδοποίηση: Βεβαιωθείτε ότι συμμορφώνεστε με τους νόμους περί πνευματικής ιδιοκτησίας της χώρας σας κατά τη λήψη torrents από οποιαδήποτε από αυτές τις μηχανές αναζήτησης.</translation>
     </message>
 </context>
 <context>
@@ -4785,7 +4722,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Φόρουμ:</translation>
+        <translation type="vanished">Φόρουμ:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4829,7 +4766,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>Το qBittorrent φτιάχτηκε με τις ακόλουθες βιβλιοθήκες:</translation>
+        <translation type="vanished">Το qBittorrent φτιάχτηκε με τις ακόλουθες βιβλιοθήκες:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4883,6 +4820,14 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
         <source>qBittorrent project:</source>
         <translation>Έργο qBittorrent:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4935,7 +4880,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Close tab</source>
-        <translation>Κλείσιμο καρτέλας</translation>
+        <translation type="vanished">Κλείσιμο καρτέλας</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4947,11 +4892,11 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>Κλείσιμο όλων των καρτελών</translation>
+        <translation type="vanished">Κλείσιμο όλων των καρτελών</translation>
     </message>
     <message>
         <source>Refresh tab</source>
-        <translation>Ανανέωση καρτέλας</translation>
+        <translation type="vanished">Ανανέωση καρτέλας</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5024,6 +4969,10 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Searching: %1</source>
         <translation>Αναζήτηση: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5166,6 +5115,18 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Details</source>
         <translation>Λεπτομέρειες</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5442,11 +5403,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Να μη δημιουργηθεί υποφάκελος</translation>
+        <translation>Εισαγωγή</translation>
     </message>
 </context>
 <context>
@@ -5657,6 +5614,10 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <source>WebUI Activity</source>
         <translation>Δραστηριότητα WebUI</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5721,10 +5682,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Category does not exist</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Torrent share limits</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -5797,7 +5754,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>Κλείσιμο καρτέλας</translation>
+        <translation type="vanished">Κλείσιμο καρτέλας</translation>
     </message>
 </context>
 <context>
@@ -5860,12 +5817,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Unable to create torrent.</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Private
-                torrent (Won't distribute on DHT network)</source>
-        <translation type="vanished">Ιδιωτικό
-                 torrent (δε θα διανεμηθεί σε δίκτυο DHT)</translation>
     </message>
     <message>
         <source>Unable to export torrent file</source>
@@ -6021,7 +5972,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Ναι</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -6029,11 +5980,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
+        <translation>Ευθυγράμμιση στα όρια κομματιού για αρχεία μεγαλύτερα από:</translation>
     </message>
     <message>
         <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
+        <translation>Ιδιωτικό torrent (δε θα διανεμηθεί σε δίκτυο DHT)</translation>
     </message>
     <message>
         <source>Ignore Dotfiles</source>
@@ -6041,43 +5992,23 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation>Ευθυγράμμιση στα όρια κομματιού για αρχεία μεγαλύτερα από:</translation>
+        <translation>Εκκίνηση seeding αμέσως</translation>
     </message>
     <message>
         <source>Optimize alignment</source>
         <translation>Βελτιστοποίηση ευθυγράμμισης</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Ιδιωτικό torrent (δε θα διανεμηθεί σε δίκτυο DHT)</translation>
+        <source>No</source>
+        <translation>Όχι</translation>
     </message>
     <message>
-        <source>Start seeding immediately</source>
-        <translation>Εκκίνηση seeding αμέσως</translation>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Λήψη</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Σύνδεσμος Magnet</translation>
@@ -6151,7 +6082,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Speed limits</source>
-        <translation type="unfinished" />
+        <translation>Όρια ταχύτητας</translation>
     </message>
     <message>
         <source>Alternative download speed</source>
@@ -6163,27 +6094,23 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>Εφαρμογή</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>Αποστολή:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation type="unfinished" />
+        <translation>Εναλλακτικά όρια ταχύτητας</translation>
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>Λήψη:</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation>Όρια ταχύτητας</translation>
     </message>
 </context>
 <context>
@@ -6255,19 +6182,19 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>λεπτά</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Προεπιλογή</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
+        <translation>Ενεργοποίηση super seeding για το torrent</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
-        <translation type="unfinished" />
+        <translation>Χρόνος που δεν γίνεται seeding</translation>
     </message>
     <message>
         <source>Match all the limits</source>
@@ -6275,7 +6202,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Ratio:</source>
-        <translation type="unfinished" />
+        <translation>Αναλογία:</translation>
     </message>
     <message>
         <source>Match any limit</source>
@@ -6283,7 +6210,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
+        <translation>Αφαίρεση torrent και του περιεχομένου του</translation>
     </message>
     <message>
         <source>Share limit values cannot be empty or invalid.</source>
@@ -6291,7 +6218,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Action when the limit is reached:</source>
-        <translation type="unfinished" />
+        <translation>Ενέργεια όταν συμπληρωθεί το όριο:</translation>
     </message>
     <message>
         <source>From category (%1)</source>
@@ -6299,7 +6226,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Set to</source>
-        <translation type="unfinished" />
+        <translation>Ορισμός σε</translation>
     </message>
     <message>
         <source>From category</source>
@@ -6311,15 +6238,15 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Seeding time:</source>
-        <translation type="unfinished" />
+        <translation>Χρόνος seeding:</translation>
     </message>
     <message>
         <source>Unlimited</source>
-        <translation type="unfinished" />
+        <translation>Απεριόριστο</translation>
     </message>
     <message>
         <source>Stop torrent</source>
-        <translation type="unfinished" />
+        <translation>Διακοπή torrent</translation>
     </message>
     <message>
         <source>Mode:</source>
@@ -6327,31 +6254,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation>Ενέργεια όταν συμπληρωθεί το όριο:</translation>
-    </message>
-    <message>
-        <source>Inactive seeding time:</source>
-        <translation>Χρόνος που δεν γίνεται seeding</translation>
-    </message>
-    <message>
-        <source>Ratio:</source>
-        <translation>Αναλογία:</translation>
-    </message>
-    <message>
-        <source>Seeding time:</source>
-        <translation>Χρόνος seeding:</translation>
-    </message>
-    <message>
-        <source>Set to</source>
-        <translation>Ορισμός σε</translation>
-    </message>
-    <message>
-        <source>Unlimited</source>
-        <translation>Απεριόριστο</translation>
+        <translation>Αφαίρεση torrent</translation>
     </message>
 </context>
 <context>
@@ -6363,6 +6266,65 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>Γενικά</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Δίκτυο</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Αποθήκευση</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Peers και trackers</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Συμπεριφορά προγράμματος</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Εμφάνιση και ειδοποιήσεις</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Σύνδεση δικτύου</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Ασφάλεια και απόρρητο</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Ρύθμιση σύνδεσης</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Αποθήκευση και αρχεία torrent</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Δίσκος και μνήμη</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Trackers</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Peers και seeding</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT και I2P</translation>
     </message>
 </context>
 <context>
@@ -6392,11 +6354,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Προσθήκη χρήστη...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the role '%1'?</source>
         <translation>Θέλετε σίγουρα να αφαιρέσετε τον ρόλο «%1»;</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the user '%1'?</source>
         <translation>Θέλετε σίγουρα να αφαιρέσετε τον χρήστη «%1»;</translation>
     </message>
     <message>
@@ -6536,7 +6498,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Ο κωδικός πρέπει να έχει τουλάχιστον %1 χαρακτήρες.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>Οι κωδικοί δεν ταιριάζουν.</translation>
     </message>
     <message>
@@ -6550,6 +6512,54 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>Ο κωδικός σας άλλαξε. Άλλα προγράμματα περιήγησης και συσκευές όπου ήσασταν συνδεδεμένοι αποσυνδέθηκαν.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6573,6 +6583,14 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>User</source>
         <translation>Χρήστης</translation>
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

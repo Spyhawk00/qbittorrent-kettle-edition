@@ -19,10 +19,6 @@
         <translation>Start torrent</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Preskoči provjeru heša</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Način upravljanja torrenta:</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>Preuzmi sekvencijalnim redoslijedom</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">Veličina:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>Sačuvaj na</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Torrent postavke</translation>
+        <translation type="vanished">Torrent postavke</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -137,10 +129,6 @@
     <message>
         <source>Filter files...</source>
         <translation>Filtriraj datoteke...</translation>
-    </message>
-    <message>
-        <source>Add Torrent</source>
-        <translation type="vanished">Dodajte Torrent</translation>
     </message>
     <message>
         <source>Use another path for incomplete torrent</source>
@@ -192,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Datoteke</translation>
+        <translation type="vanished">Datoteke</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>Ograniči brzinu preuzimanja</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (Slobodan prostor na disku: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -209,27 +193,24 @@
     <message>
         <source>If set, qBittorrent will assume that all files are present for this torrent and that they all match the hashes in the torrent file. The use case for this mode is if a torrent is created and seeded, or if the user already knows that all the files are complete, this is a way to perform only basic file checks and skip initial hash checks.
 The piece hash will be checked when it is requested for the first time by a peer. If a hash check fails, all files in this torrent will be rechecked.</source>
-        <translation type="unfinished" />
+        <translation>Ako je ova opcija postavljena, qBittorrent će pretpostaviti da su sve datoteke za ovaj torrent dostupne i da odgovaraju hash vrijednostima iz torrent datoteke. Ovaj način rada namijenjen je slučajevima kada je torrent kreiran i već se dijeli ili kada korisnik već zna da su sve datoteke kompletne. Na ovaj način mogu se izvršiti samo osnovne provjere datoteka, bez početne provjere hash vrijednosti.
+Hash vrijednost dijela provjerit će se kada je peer prvi put zatraži. Ako provjera hash vrijednosti ne uspije, sve datoteke u ovom torrentu bit će ponovo provjerene.</translation>
     </message>
     <message>
         <source>Seed mode</source>
-        <translation type="unfinished" />
+        <translation>Mod dijeljenja</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Preuzimanje</translation>
     </message>
     <message>
         <source>%1 free</source>
-        <translation type="unfinished" />
+        <translation type="vanished">%1 slobodno</translation>
     </message>
     <message>
         <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ne kreiraj podmapu</translation>
+        <translation type="vanished">Potrebno: %1 · slobodno: %2</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -247,64 +228,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>Vaša uloga sprema torrente u zadane mape.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>Općenito</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Mreža</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Pohrana</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Peerovi i trackeri</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Ponašanje programa</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>Prikaz i obavještenja</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Mrežna veza</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Sigurnost i privatnost</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Podešavanje veze</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Spremanje i torrent datoteke</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Disk i memorija</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Trackeri</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Peerovi i seedanje</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT i I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -358,7 +300,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Prisilno pokreni torrente</translation>
     </message>
 </context>
 <context>
@@ -504,7 +446,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>Upravljanje uštedama</translation>
+        <translation type="vanished">Upravljanje uštedama</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -568,7 +510,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Zapamti izbor</translation>
+        <translation type="vanished">Zapamti izbor</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -683,28 +625,24 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Greška:</translation>
     </message>
     <message>
-        <source>Could not contact qBittorrent.</source>
-        <translation type="vanished">Nije moguće kontaktirati qBittorrent.</translation>
-    </message>
-    <message>
         <source>BitTorrent session shutdown timeout must be between -1 and 2147483647.</source>
-        <translation type="unfinished" />
+        <translation>Vrijeme čekanja na gašenje BitTorrent sesije mora biti između -1 i 2147483647.</translation>
     </message>
     <message>
         <source>Unable to resume the session.</source>
-        <translation type="unfinished" />
+        <translation>Nije moguće nastaviti sesiju.</translation>
     </message>
     <message>
         <source>Unable to force start torrents.</source>
-        <translation type="unfinished" />
+        <translation>Nije moguće prisilno pokrenuti torrente.</translation>
     </message>
     <message>
         <source>Invalid path to Python executable. Path contains unnecessary leading and trailing quotes.</source>
-        <translation type="unfinished" />
+        <translation>Nevažeća putanja do Python izvršne datoteke. Putanja sadrži nepotrebne navodnike na početku i kraju.</translation>
     </message>
     <message>
         <source>Unable to pause the session.</source>
-        <translation type="unfinished" />
+        <translation>Nije moguće pauzirati sesiju.</translation>
     </message>
     <message>
         <source>More</source>
@@ -717,6 +655,10 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Signed in as</source>
         <translation>Prijavljen kao</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -790,20 +732,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Ne</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Globalno ograničenje brzine otpremanja</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Globalno ograničenje brzine preuzimanja</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>Jeste li sigurni da želite zatvoriti qBittorrent?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>Alternativna ograničenja brzine</translation>
+        <translation type="vanished">Alternativna ograničenja brzine</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -991,11 +925,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remove torrent and content</source>
-        <translation>Uklonite torrent i sadržaj</translation>
+        <translation type="vanished">Uklonite torrent i sadržaj</translation>
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation>Ukloni torrent</translation>
+        <translation type="vanished">Ukloni torrent</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -1003,55 +937,31 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Nastavite sesiju</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[PAUZIRANO]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>Globalna ograničenja brzine</translation>
     </message>
     <message>
-        <source>Pause Session</source>
-        <translation>Pauziraj sesiju</translation>
-    </message>
-    <message>
         <source>Pause session</source>
         <translation>Pauziraj sesiju</translation>
     </message>
     <message>
+        <source>Pause Session</source>
+        <translation>Pauziraj Sesiju</translation>
+    </message>
+    <message>
         <source>Resume Session</source>
-        <translation>Nastavi sesiju</translation>
+        <translation>Nastavite Sesiju</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Nastavi sesiju</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>Vaš račun ne može dodavati torrente.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[PAUZIRANO]</translation>
     </message>
 </context>
 <context>
@@ -1119,18 +1029,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>Ažuriraj naziv moje dinamičke domene</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Sačuvaj nepotpune torrente u:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Kopirajte .torrent datoteke na:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">Kopirajte .torrent datoteke za završena preuzimanja na:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1424,7 +1322,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>Nakon toga obrišite .torrent datoteke</translation>
+        <translation type="vanished">Nakon toga obrišite .torrent datoteke</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1476,7 +1374,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>Kada se promijenila zadana putanja spremanja:</translation>
+        <translation type="vanished">Kada se promijenila zadana putanja spremanja:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1668,7 +1566,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>Interval sačuvanja podataka životopisa:</translation>
+        <translation type="vanished">Interval sačuvanja podataka životopisa:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1772,7 +1670,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>Validacija HTTPS certifikata za trackera:</translation>
+        <translation type="vanished">Validacija HTTPS certifikata za trackera:</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1852,7 +1750,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Max active checking torrents:</source>
-        <translation>Maksimalan broj aktivnih provjera torrenta:</translation>
+        <translation type="vanished">Maksimalan broj aktivnih provjera torrenta:</translation>
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -2144,7 +2042,7 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
     </message>
     <message>
         <source>I2P (Experimental)</source>
-        <translation>I2P (Eksperimentalno)</translation>
+        <translation type="vanished">I2P (Eksperimentalno)</translation>
     </message>
     <message>
         <source>Disk IO type (requires restart):</source>
@@ -2195,10 +2093,6 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
         <translation>Šema boja:</translation>
     </message>
     <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">Prikaži vanjsku IP adresu u statusnoj traci</translation>
-    </message>
-    <message>
         <source>Fetched trackers</source>
         <translation>Preuzeti trackeri</translation>
     </message>
@@ -2233,10 +2127,6 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
     <message>
         <source>URL:</source>
         <translation>URL:</translation>
-    </message>
-    <message>
-        <source>Transfer list</source>
-        <translation type="vanished">Lista transfera</translation>
     </message>
     <message>
         <source>The announce port must be between 0 and 65535.</source>
@@ -2276,7 +2166,7 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
     </message>
     <message>
         <source>Save statistics interval:</source>
-        <translation>Interval spremanja statistike:</translation>
+        <translation type="vanished">Interval spremanja statistike:</translation>
     </message>
     <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
@@ -2320,7 +2210,7 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
     </message>
     <message>
         <source>User interface language:</source>
-        <translation>Jezik korisničkog interfejsa:</translation>
+        <translation type="vanished">Jezik korisničkog interfejsa:</translation>
     </message>
     <message>
         <source>Merge trackers to existing torrent</source>
@@ -2451,10 +2341,6 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
         <translation>SMTP šifriranje:</translation>
     </message>
     <message>
-        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
-        <translation type="vanished">Pokušano slanje e-pošte.\nProvjerite pristiglu poštu da potvrdite uspjeh.\nProvjerite dnevnik izvršavanja za greške.</translation>
-    </message>
-    <message>
         <source>Default port</source>
         <translation>Zadani port</translation>
     </message>
@@ -2504,7 +2390,7 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
     </message>
     <message>
         <source>Localization</source>
-        <translation>Lokalizacija</translation>
+        <translation type="vanished">Lokalizacija</translation>
     </message>
     <message>
         <source>(best choice if supported)</source>
@@ -2512,143 +2398,139 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
     </message>
     <message>
         <source>Provide the sending email address.</source>
-        <translation type="unfinished" />
+        <translation>Unesite adresu e-pošte pošiljaoca.</translation>
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
+        <translation>Omogućite I2P Peer Exchange (I2P PeX) da biste pronašli više peerova (zahtijeva ponovno pokretanje)</translation>
     </message>
     <message>
         <source>Status bar</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Statusna traka</translation>
     </message>
     <message>
         <source>Notification</source>
-        <translation type="unfinished" />
+        <translation>Obavijest</translation>
     </message>
     <message>
         <source>Could not contact qBittorrent.</source>
-        <translation type="unfinished" />
+        <translation>Nije moguće kontaktirati qBittorrent.</translation>
     </message>
     <message>
         <source>Separate multiple emails with a semicolon.</source>
-        <translation type="unfinished" />
+        <translation>Odvojite više adresa e-pošte tačkom i zarezom.</translation>
     </message>
     <message>
         <source>Allow multiple connections from the same Peer ID:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
+        <translation>Dozvoli više konekcija sa istim ID-om peera:</translation>
     </message>
     <message>
         <source>Sessions count limit:</source>
-        <translation type="unfinished" />
+        <translation>Ograničenje broja sesija:</translation>
     </message>
     <message>
         <source>I2P outbound length variance:</source>
-        <translation type="unfinished" />
+        <translation>Varijacija dužine izlazne I2P rute:</translation>
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Lista transfera</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
-        <translation type="unfinished" />
+        <translation>Pokreni BitTorrent sesiju u pauziranom stanju:</translation>
     </message>
     <message>
         <source>Store backup in:</source>
-        <translation type="unfinished" />
+        <translation>Pohrani rezervnu kopiju u:</translation>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Spremi kartice pretrage</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
-        <translation type="unfinished" />
+        <translation>Pohrani rezervnu .torrent datoteku</translation>
     </message>
     <message>
         <source>Note: b@y.com &amp; c@z.com will both see each other's email addresses, whereas a@x.com will not see them nor be seen.</source>
-        <translation type="unfinished" />
+        <translation>Napomena: b@y.com i c@z.com će vidjeti međusobne adrese e-pošte, dok ih a@x.com neće vidjeti niti će oni vidjeti njegovu adresu.</translation>
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>Prikaz torrent sadržaja i neke opcije</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
-        <translation type="unfinished" />
+        <translation>Odvojite više adresa e-pošte unutar svakog e-maila zarezom.</translation>
     </message>
     <message>
         <source>Provide the recipient email address or addresses.</source>
-        <translation type="unfinished" />
+        <translation>Unesite adresu ili adrese e-pošte primatelja.</translation>
     </message>
     <message>
         <source>Show external IP</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Prikaži vanjsku IP</translation>
     </message>
     <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Pretraga</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
-        <translation type="unfinished" />
+        <translation>Vremensko ograničenje gašenja BitTorrent sesije [-1: neograničeno]:</translation>
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Primjer:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
-        <translation type="unfinished" />
+        <translation>Unesite adresu SMTP servera za slanje obavijesti e-poštom.</translation>
     </message>
     <message>
         <source>smtp.example.com:465 - connect to server smtp.example.com on port 465</source>
-        <translation type="unfinished" />
+        <translation>smtp.example.com:465 - povežite se na server smtp.example.com na portu 465</translation>
     </message>
     <message>
         <source>Maximum outstanding block requests from a peer:</source>
-        <translation type="unfinished" />
+        <translation>Maksimalan broj zahtjeva za blokove na čekanju od jednog peera:</translation>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Također pohrani rezultate pretrage</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
-        <translation type="unfinished" />
+        <translation>Varijacija dužine dolazne I2P rute:</translation>
     </message>
     <message>
         <source>To manually specify the server port, add a colon and then the port number to the end.</source>
-        <translation type="unfinished" />
+        <translation>Da biste ručno naveli port servera, dodajte dvotačku, a zatim broj porta na kraju.</translation>
     </message>
     <message>
         <source>Remove backup when removing torrent</source>
-        <translation type="unfinished" />
+        <translation>Ukloni rezervnu kopiju prilikom uklanjanja torrenta</translation>
     </message>
     <message>
         <source>When torrent finished move backup to:</source>
-        <translation type="unfinished" />
+        <translation>Kada torrent završi, premjesti rezervnu kopiju u:</translation>
     </message>
     <message>
         <source>STUN server for WebTorrent NAT traversal:</source>
-        <translation type="unfinished" />
+        <translation>STUN server za WebTorrent prolazak kroz NAT:</translation>
     </message>
     <message>
         <source>The server address can be entered either as a DNS name or an IP address (DNS name recommended).</source>
-        <translation type="unfinished" />
+        <translation>Adresa servera može se unijeti kao DNS naziv ili IP adresa (preporučuje se DNS naziv).</translation>
     </message>
     <message>
         <source>Allow outgoing connections when seeding:</source>
-        <translation type="unfinished" />
+        <translation>Dozvoli odlazne veze prilikom dijeljenja:</translation>
     </message>
     <message>
         <source>a@x.com;b@y.com,c@z.com - send two emails: the first to just a@x.com, the second to both b@y.com and c@z.com</source>
-        <translation type="unfinished" />
+        <translation>a@x.com;b@y.com,c@z.com - pošaljite dvije e-poruke: prvu samo na a@x.com, drugu na b@y.com i c@z.com.</translation>
     </message>
     <message>
         <source>0 means users are logged out after the session timeout.</source>
@@ -2659,20 +2541,8 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
         <translation>Pristup</translation>
     </message>
     <message>
-        <source>All the above</source>
-        <translation> Sve gore navedeno</translation>
-    </message>
-    <message>
-        <source>Allow this login when user accounts exist</source>
-        <translation>Dozvoli ovu prijavu kada postoje korisnički računi</translation>
-    </message>
-    <message>
-        <source>Also save search results</source>
-        <translation>Sačuvaj i rezultate pretrage</translation>
-    </message>
-    <message>
-        <source>Also when addition is cancelled</source>
-        <translation>Također kada se dodavanje otkaže</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation>Potvrdi uklanjanje trackera sa svih torrenta:</translation>
     </message>
     <message>
         <source>Any of the above</source>
@@ -2687,24 +2557,12 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
         <translation>Promjene korisnika, uloga i prijava primjenjuju se odmah.</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ne kreiraj podmapu</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Primjer:</translation>
-    </message>
-    <message>
         <source>I2P (experimental)</source>
         <translation>I2P (eksperimentalno)</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
         <translation>Čuvaj WebUI dnevnik aktivnosti:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>Neodabrane datoteke čuvajte u mapi &quot;.unwanted&quot;</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2743,10 +2601,6 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
         <translation>Prioritet memorije procesa:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Sačuvaj kartice pretrage</translation>
-    </message>
-    <message>
         <source>Search UI</source>
         <translation>Korisnički interfejs za pretragu</translation>
     </message>
@@ -2767,10 +2621,6 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
         <translation>Prikaži prozor pri dodavanju torrenta</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>Navedite IP adrese (ili podmreže obrnutog proxyja, npr. 0.0.0.0/24) kako biste koristili proslijeđenu adresu klijenta (zaglavlje X-Forwarded-For). Koristite znak &apos;;&apos; za razdvajanje više unosa.</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>Statusna traka i dnevnik</translation>
     </message>
@@ -2781,14 +2631,6 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
     <message>
         <source>The settings below apply with OK or Apply.</source>
         <translation>Postavke ispod primjenjuju se s U redu ili Primijeni.</translation>
-    </message>
-    <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Savjet: Parametar stavite u navodnike kako biste izbjegli da se tekst odsijeca na praznim mjestima (npr. &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Lista transfera</translation>
     </message>
     <message>
         <source>Until the first user account is created, this login always works.</source>
@@ -2815,24 +2657,80 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
         <translation>Kada se promijeni zadana putanja za spremanje/nepotpuno spremanje:</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>Bijela lista za filtriranje vrijednosti HTTP Host zaglavlja.
-Da biste se odbranili od napada ponovnog povezivanja DNS-a,
-trebali biste unijeti nazive domena koje koristi WebUI server.
-
-Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &apos;*&apos;.</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>Promijenili ste adresu, port ili HTTPS postavku WebUI-ja. Čuvanje premješta WebUI, pa će Opcije sačuvati, zatvoriti i ponovo učitati stranicu, kao kod U redu. Ako se stranica ne vrati, otvorite WebUI na novoj adresi.\n\nSačuvati svejedno?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>zaključaj na:</translation>
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation> Sve gore navedeno</translation>
+    </message>
+    <message>
+        <source>Allow this login when user accounts exist</source>
+        <translation>Dozvoli ovu prijavu kada postoje korisnički računi</translation>
+    </message>
+    <message>
+        <source>Also when addition is cancelled</source>
+        <translation>Također kada se dodavanje otkaže</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">Također izbrišite .torrent datoteke čije je dodavanje otkazano</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>Koristite drugu putanju za nepotpune torrente:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation>Potvrdite uklanjanje svih oznaka:</translation>
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation>Pokušano slanje e-pošte.\nProvjerite pristiglu poštu da potvrdite uspjeh.\nProvjerite dnevnik izvršavanja za greške.</translation>
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -2919,7 +2817,7 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Contribution</source>
-        <translation type="unfinished" />
+        <translation>Doprinos</translation>
     </message>
 </context>
 <context>
@@ -3252,19 +3150,15 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Copy path</source>
-        <translation type="unfinished" />
+        <translation>Kopiraj putanju</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Preuzimanje</translation>
     </message>
     <message>
         <source>Copy download URL</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Copy path</source>
-        <translation>Kopiraj putanju</translation>
+        <translation>Kopiraj URL za preuzimanje</translation>
     </message>
 </context>
 <context>
@@ -3305,15 +3199,15 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Statistika korisnika</translation>
+        <translation type="vanished">Statistika korisnika</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Statistika keš memorije</translation>
+        <translation type="vanished">Statistika keš memorije</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Pročitajte pogotke keša:</translation>
+        <translation type="vanished">Pročitajte pogotke keša:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3325,19 +3219,19 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>Omjer udjela svih vremena:</translation>
+        <translation type="vanished">Omjer udjela svih vremena:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>Preuzimanje svih vremena:</translation>
+        <translation type="vanished">Preuzimanje svih vremena:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>Otpad sesije:</translation>
+        <translation type="vanished">Otpad sesije:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>Ukupno otpremljeno:</translation>
+        <translation type="vanished">Ukupno otpremljeno:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3345,7 +3239,7 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Statistika performansi</translation>
+        <translation type="vanished">Statistika performansi</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3353,11 +3247,11 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Preopterećenje keš memorije za pisanje:</translation>
+        <translation type="vanished">Preopterećenje keš memorije za pisanje:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Preopterećenje keš memorije za čitanje:</translation>
+        <translation type="vanished">Preopterećenje keš memorije za čitanje:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
@@ -3365,7 +3259,7 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation>Statistika trackera</translation>
+        <translation type="vanished">Statistika trackera</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3373,11 +3267,11 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Kašnjenje zahtjeva:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Vrijeme od primanja zahtjeva od peera do slanja odgovora natrag preko socketa</translation>
     </message>
     <message>
         <source>Activity</source>
@@ -3460,10 +3354,6 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
         <translation>Period</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>Latencija zahtjeva:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>Radi već:</translation>
     </message>
@@ -3514,6 +3404,34 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>Preuzimanja dodana preko WebUI-ja ovaj mjesec</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3652,7 +3570,7 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Prisilno pokreni torrente</translation>
     </message>
 </context>
 <context>
@@ -4361,6 +4279,14 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
         <translation>Radnja kada se dostigne ograničenje</translation>
     </message>
     <message>
+        <source>Mode</source>
+        <translation>Način</translation>
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation>Zadano (Podudaranje s bilo kojim limitom)</translation>
+    </message>
+    <message>
         <source>Match all the limits</source>
         <translation> Podudara se sa svim limitima</translation>
     </message>
@@ -4536,7 +4462,7 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Filter</source>
-        <translation>Filter</translation>
+        <translation type="vanished">Filter</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4548,7 +4474,7 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>out of</source>
-        <translation>iz</translation>
+        <translation type="vanished">iz</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4556,11 +4482,11 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Warning</source>
-        <translation>Upozorenje</translation>
+        <translation type="vanished">Upozorenje</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>Povećajte širinu prozora da biste prikazali dodatne filtere</translation>
+        <translation type="vanished">Povećajte širinu prozora da biste prikazali dodatne filtere</translation>
     </message>
     <message>
         <source>to</source>
@@ -4568,15 +4494,15 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Results</source>
-        <translation>Rezultati</translation>
+        <translation type="vanished">Rezultati</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>prikazano</translation>
+        <translation type="vanished">prikazano</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>Kliknite na dugme "Pretraži dodatke..." u donjem desnom uglu prozora da biste ih instalirali.</translation>
+        <translation type="vanished">Kliknite na dugme "Pretraži dodatke..." u donjem desnom uglu prozora da biste ih instalirali.</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4592,7 +4518,7 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Start a search above.</source>
-        <translation>Započnite pretragu iznad.</translation>
+        <translation type="vanished">Započnite pretragu iznad.</translation>
     </message>
     <message>
         <source>Max size prefix</source>
@@ -4629,6 +4555,18 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Upišite pretragu iznad i pritisnite Enter.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4668,10 +4606,6 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     <message>
         <source>Search plugins</source>
         <translation>Pretraži dodatke</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Upozorenje: Obavezno se pridržavajte zakona o autorskim pravima vaše zemlje prilikom preuzimanja torrenta s bilo koje od ovih tražilica.</translation>
     </message>
 </context>
 <context>
@@ -4795,7 +4729,7 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Prisilno pokreni torrente</translation>
     </message>
 </context>
 <context>
@@ -4821,7 +4755,7 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Forum:</translation>
+        <translation type="vanished">Forum:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4865,7 +4799,7 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorent je izgrađen sa sljedećim programskim jezicima:</translation>
+        <translation type="vanished">qBittorent je izgrađen sa sljedećim programskim jezicima:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4919,6 +4853,14 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
         <source>qBittorrent project:</source>
         <translation>qBittorrent projekt:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4971,7 +4913,7 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Close tab</source>
-        <translation>Zatvori karticu</translation>
+        <translation type="vanished">Zatvori karticu</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4983,11 +4925,11 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>Zatvori sve kartice</translation>
+        <translation type="vanished">Zatvori sve kartice</translation>
     </message>
     <message>
         <source>Refresh tab</source>
-        <translation>Osvježi karticu</translation>
+        <translation type="vanished">Osvježi karticu</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5003,23 +4945,23 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Blocked opening search result description page URL. Only http:// and https:// links can be opened.</source>
-        <translation type="unfinished" />
+        <translation>Blokirano otvaranje URL-a stranice s opisom rezultata pretrage. Mogu se otvoriti samo HTTP i HTTPS poveznice.</translation>
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>Dodajte %1 torrente</translation>
     </message>
     <message>
         <source>Search results are no longer available</source>
-        <translation type="unfinished" />
+        <translation>Rezultati pretrage više nisu dostupni</translation>
     </message>
     <message>
         <source>Open separate download windows</source>
-        <translation type="unfinished" />
+        <translation>Otvori zasebne prozore za preuzimanje</translation>
     </message>
     <message>
         <source>Open shared download window</source>
-        <translation type="unfinished" />
+        <translation>Otvori zajednički prozor za preuzimanje</translation>
     </message>
     <message>
         <source>%1 of %2 shown</source>
@@ -5060,6 +5002,10 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     <message>
         <source>Searching: %1</source>
         <translation>Pretraga: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5197,11 +5143,23 @@ Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &a
     </message>
     <message>
         <source>Blocked opening RSS article URL. Only http:// and https:// links can be opened.</source>
-        <translation type="unfinished" />
+        <translation>Blokirano otvaranje URL-a RSS članka. Mogu se otvoriti samo HTTP i HTTPS poveznice.</translation>
     </message>
     <message>
         <source>Details</source>
         <translation>Detalji</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation>Dodajte %1 torrente</translation>
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation>Otvori zajednički prozor za preuzimanje</translation>
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation>Otvori zasebne prozore za preuzimanje</translation>
     </message>
 </context>
 <context>
@@ -5474,15 +5432,11 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     </message>
     <message>
         <source>Export</source>
-        <translation type="unfinished" />
+        <translation>Izvoz</translation>
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ne kreiraj podmapu</translation>
+        <translation>Uvoz</translation>
     </message>
 </context>
 <context>
@@ -5525,7 +5479,7 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Prisilno pokreni torrente</translation>
     </message>
 </context>
 <context>
@@ -5693,6 +5647,10 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <source>WebUI Activity</source>
         <translation>WebUI aktivnost</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5758,10 +5716,6 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     <message>
         <source>Category does not exist</source>
         <translation>Kategorija ne postoji</translation>
-    </message>
-    <message>
-        <source>Torrent share limits</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Torrent share limits</source>
@@ -5833,7 +5787,7 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>Zatvori karticu</translation>
+        <translation type="vanished">Zatvori karticu</translation>
     </message>
 </context>
 <context>
@@ -5898,11 +5852,6 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <translation>Nije moguće kreirati torrent.</translation>
     </message>
     <message>
-        <source>Private
-                torrent (Won't distribute on DHT network)</source>
-        <translation type="vanished">Privatni torrent (Neće se distribuirati na DHT mreži)</translation>
-    </message>
-    <message>
         <source>Unable to export torrent file</source>
         <translation>Nije moguće izvesti torrent datoteku</translation>
     </message>
@@ -5951,11 +5900,6 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <translation>Stanje</translation>
     </message>
     <message>
-        <source>Align to piece boundary for files larger
-                than:</source>
-        <translation type="vanished">Poravnaj prema granici dijela za datoteke veće od:</translation>
-    </message>
-    <message>
         <source>Select file/folder to share:</source>
         <translation>Odaberite datoteku/mapu za dijeljenje:</translation>
     </message>
@@ -5978,11 +5922,6 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     <message>
         <source>Unable to load torrent creation tasks</source>
         <translation>Nije moguće učitati zadatke kreiranja torrenta</translation>
-    </message>
-    <message>
-        <source>Optimize
-                    alignment</source>
-        <translation type="vanished">Optimiziraj poravnanje</translation>
     </message>
     <message>
         <source>N/A</source>
@@ -6015,14 +5954,6 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     <message>
         <source>Web Seeds</source>
         <translation>Web seederi</translation>
-    </message>
-    <message>
-        <source>Start
-                seeding
-                immediately</source>
-        <translation type="vanished">Pokreni
-                dijeljenje
-                odmah</translation>
     </message>
     <message>
         <source>Format</source>
@@ -6074,63 +6005,43 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Da</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Ignore Dotfiles</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
+        <translation>Zanemari skrivene datoteke</translation>
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
         <translation>Poravnaj prema granici dijela za datoteke veće od:</translation>
     </message>
     <message>
-        <source>Optimize alignment</source>
-        <translation>Optimiziraj poravnanje</translation>
+        <source>Private torrent (Won't distribute on DHT network)</source>
+        <translation>Privatni torrent (Neće se distribuirati na DHT mreži)</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Privatni torrent (Neće se distribuirati na DHT mreži)</translation>
+        <source>Ignore Dotfiles</source>
+        <translation>Zanemari skrivene datoteke</translation>
     </message>
     <message>
         <source>Start seeding immediately</source>
         <translation>Pokreni dijeljenje odmah</translation>
     </message>
+    <message>
+        <source>Optimize alignment</source>
+        <translation>Optimiziraj poravnanje</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>Ne</translation>
+    </message>
+    <message>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation>Ako je označeno, datoteke čiji naziv počinje tačkom `.` neće biti dodane u kreirani torrent.</translation>
+    </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Preuzimanje</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Magnet link</translation>
@@ -6153,23 +6064,23 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>Dodajte %1 torrente</translation>
     </message>
     <message>
         <source>Open separate dialog for each torrent</source>
-        <translation type="unfinished" />
+        <translation>Otvori zaseban dijalog za svaki torrent</translation>
     </message>
     <message>
         <source>Add Torrents</source>
-        <translation type="unfinished" />
+        <translation>Dodajte Torrente</translation>
     </message>
     <message>
         <source>Continue</source>
-        <translation type="unfinished" />
+        <translation>Nastavi</translation>
     </message>
     <message>
         <source>All torrents will use a single options dialog. Check below to configure each one separately.</source>
-        <translation type="unfinished" />
+        <translation>Svi torrenti će koristiti jedan zajednički dijalog s opcijama. Označite opciju ispod kako biste svaki torrent podesili zasebno.</translation>
     </message>
 </context>
 <context>
@@ -6196,47 +6107,43 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     </message>
     <message>
         <source>Upload speed</source>
-        <translation type="unfinished" />
+        <translation>Brzina otpremanja</translation>
     </message>
     <message>
         <source>Download speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative download speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative upload speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Apply</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Upload:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative speed limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Download:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Failed to set speed limits</source>
-        <translation type="unfinished" />
+        <translation>Brzina preuzimanja</translation>
     </message>
     <message>
         <source>Speed limits</source>
         <translation>Ograničenja brzine</translation>
+    </message>
+    <message>
+        <source>Alternative download speed</source>
+        <translation>Alternativna brzina preuzimanja</translation>
+    </message>
+    <message>
+        <source>Alternative upload speed</source>
+        <translation>Alternativna brzina slanja</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>Primijeni</translation>
+    </message>
+    <message>
+        <source>Upload:</source>
+        <translation>Otpremi:</translation>
+    </message>
+    <message>
+        <source>Alternative speed limits</source>
+        <translation>Alternativna ograničenja brzine</translation>
+    </message>
+    <message>
+        <source>Download:</source>
+        <translation>Preuzimanje:</translation>
+    </message>
+    <message>
+        <source>Failed to set speed limits</source>
+        <translation>Postavljanje ograničenja brzine nije uspjelo</translation>
     </message>
 </context>
 <context>
@@ -6267,10 +6174,6 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     <message>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
         <translation>Zamijenite ovaj API ključ? Trenutni odmah prestaje raditi, novi će biti generisan</translation>
-    </message>
-    <message>
-        <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
-        <translation>Generišete li API ključ? Ovaj ključ možete koristiti za interakciju s qBittorrent API-jem.</translation>
     </message>
 </context>
 <context>
@@ -6312,95 +6215,15 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>minuta</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Zadano</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Inactive seeding time:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Match all the limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Ratio:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Match any limit</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Share limit values cannot be empty or invalid.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>From category (%1)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Set to</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>From category</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Default (%1)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Seeding time:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Unlimited</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Stop torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation>Radnja kada se dostigne ograničenje:</translation>
-    </message>
-    <message>
-        <source>Default (%1)</source>
-        <translation>Zadano (%1)</translation>
-    </message>
-    <message>
-        <source>From category</source>
-        <translation>Iz kategorije</translation>
-    </message>
-    <message>
-        <source>From category (%1)</source>
-        <translation>Iz kategorije (%1)</translation>
+        <translation>Omogući super-dijeljenje za torrent</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
@@ -6411,39 +6234,130 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <translation> Podudara se sa svim limitima</translation>
     </message>
     <message>
-        <source>Match any limit</source>
-        <translation>Podudaranje s bilo kojim limitom</translation>
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation>Način:</translation>
-    </message>
-    <message>
         <source>Ratio:</source>
         <translation>Omjer:</translation>
     </message>
     <message>
-        <source>Seeding time:</source>
-        <translation>Vrijeme dijeljenja:</translation>
+        <source>Match any limit</source>
+        <translation>Podudaranje s bilo kojim limitom</translation>
+    </message>
+    <message>
+        <source>Remove torrent and its content</source>
+        <translation>Uklonite torrent i njegov sadržaj</translation>
+    </message>
+    <message>
+        <source>Share limit values cannot be empty or invalid.</source>
+        <translation>Vrijednosti ograničenja dijeljenja ne mogu biti prazne ili nevažeće.</translation>
+    </message>
+    <message>
+        <source>Action when the limit is reached:</source>
+        <translation>Radnja kada se dostigne ograničenje:</translation>
+    </message>
+    <message>
+        <source>From category (%1)</source>
+        <translation>Iz kategorije (%1)</translation>
     </message>
     <message>
         <source>Set to</source>
         <translation>Postavljeno na</translation>
     </message>
     <message>
+        <source>From category</source>
+        <translation>Iz kategorije</translation>
+    </message>
+    <message>
+        <source>Default (%1)</source>
+        <translation>Zadano (%1)</translation>
+    </message>
+    <message>
+        <source>Seeding time:</source>
+        <translation>Vrijeme dijeljenja:</translation>
+    </message>
+    <message>
         <source>Unlimited</source>
         <translation>Neograničeno</translation>
+    </message>
+    <message>
+        <source>Stop torrent</source>
+        <translation>Zaustavi torrent</translation>
+    </message>
+    <message>
+        <source>Mode:</source>
+        <translation>Način:</translation>
+    </message>
+    <message>
+        <source>Remove torrent</source>
+        <translation>Ukloni torrent</translation>
     </message>
 </context>
 <context>
     <name>TorrentContent</name>
     <message>
         <source>Unavailable until all selected files are downloaded</source>
-        <translation type="unfinished" />
+        <translation>Nije dostupno dok se ne preuzmu sve odabrane datoteke.</translation>
     </message>
     <message>
         <source>Not available for folders</source>
-        <translation type="unfinished" />
+        <translation>Nije dostupno za mape.</translation>
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>Općenito</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Mreža</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Pohrana</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Peerovi i trackeri</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Ponašanje programa</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Prikaz i obavještenja</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Mrežna veza</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Sigurnost i privatnost</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Podešavanje veze</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Spremanje i torrent datoteke</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Disk i memorija</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Trackeri</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Peerovi i seedanje</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT i I2P</translation>
     </message>
 </context>
 <context>
@@ -6473,12 +6387,12 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <translation>Dodaj korisnika...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>Jeste li sigurni da želite ukloniti ulogu &apos;%1&apos;?</translation>
+        <source>Are you sure you want to remove the role '%1'?</source>
+        <translation>Jeste li sigurni da želite ukloniti ulogu '%1'?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>Jeste li sigurni da želite ukloniti korisnika &apos;%1&apos;?</translation>
+        <source>Are you sure you want to remove the user '%1'?</source>
+        <translation>Jeste li sigurni da želite ukloniti korisnika '%1'?</translation>
     </message>
     <message>
         <source>At least %1 characters</source>
@@ -6617,7 +6531,7 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <translation>Lozinka mora imati najmanje %1 znakova.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>Lozinke se ne podudaraju.</translation>
     </message>
     <message>
@@ -6627,6 +6541,58 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>Lozinka je promijenjena. Drugi preglednici i uređaji na kojima ste bili prijavljeni su odjavljeni.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6646,6 +6612,18 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     <message>
         <source>Time</source>
         <translation>Vrijeme</translation>
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

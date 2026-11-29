@@ -17,183 +17,166 @@
 <context>
     <name>AboutDialog</name>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="15"/>
+        <location filename="../gui/aboutdialog.ui" line="21"/>
         <source>About qBittorrent</source>
         <translation>qBittorrent को बारेमा</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="55"/>
+        <location filename="../gui/aboutdialog.ui" line="61"/>
         <source>About</source>
         <translation>बारेमा</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="87"/>
+        <location filename="../gui/aboutdialog.ui" line="100"/>
         <source>Authors</source>
         <translation>लेखकहरू</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="93"/>
+        <location filename="../gui/aboutdialog.ui" line="187"/>
         <source>Current maintainer</source>
         <translation>हालको सम्भारकर्ता</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="120"/>
+        <location filename="../gui/aboutdialog.ui" line="214"/>
         <source>Greece</source>
         <translation>ग्रीस</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="113"/>
-        <location filename="../gui/aboutdialog.ui" line="183"/>
+        <location filename="../gui/aboutdialog.ui" line="207"/>
+        <location filename="../gui/aboutdialog.ui" line="277"/>
         <source>Nationality:</source>
         <translation>राष्ट्रियता:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="127"/>
-        <location filename="../gui/aboutdialog.ui" line="197"/>
+        <location filename="../gui/aboutdialog.ui" line="221"/>
+        <location filename="../gui/aboutdialog.ui" line="291"/>
         <source>E-mail:</source>
         <translation>इमेल:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="99"/>
-        <location filename="../gui/aboutdialog.ui" line="169"/>
+        <location filename="../gui/aboutdialog.ui" line="115"/>
+        <location filename="../gui/aboutdialog.ui" line="193"/>
+        <location filename="../gui/aboutdialog.ui" line="263"/>
         <source>Name:</source>
         <translation>नाम:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="163"/>
+        <location filename="../gui/aboutdialog.ui" line="257"/>
         <source>Original author</source>
         <translation>वास्तविक लेखक</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="190"/>
+        <location filename="../gui/aboutdialog.ui" line="284"/>
         <source>France</source>
         <translation>फ्रान्स</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="247"/>
+        <location filename="../gui/aboutdialog.ui" line="341"/>
         <source>Special Thanks</source>
         <translation>विशेष धन्यवाद</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="273"/>
+        <location filename="../gui/aboutdialog.ui" line="367"/>
         <source>Translators</source>
         <translation>अनुवादकहरू</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="302"/>
+        <location filename="../gui/aboutdialog.ui" line="396"/>
         <source>License</source>
         <translation>अनुमतिपत्र</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="328"/>
+        <location filename="../gui/aboutdialog.ui" line="422"/>
         <source>Software Used</source>
         <translation>प्रयोग भएका सफ्टवेयरहरु</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="336"/>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent निम्नानुसारका लाइब्रेरीहरूको प्रयोगद्वारा बनाइएको हो:</translation>
+        <location filename="../gui/aboutdialog.ui" line="430"/>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="356"/>
+        <source>qBittorrent was built with the following libraries:</source>
+        <translation type="vanished">qBittorrent निम्नानुसारका लाइब्रेरीहरूको प्रयोगद्वारा बनाइएको हो:</translation>
+    </message>
+    <message>
+        <location filename="../gui/aboutdialog.ui" line="450"/>
         <source>Copy to clipboard</source>
         <translation>क्लिपबोर्डमा कपी गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="74"/>
+        <location filename="../gui/aboutdialog.cpp" line="79"/>
         <source>An advanced BitTorrent client programmed in C++, based on Qt toolkit and libtorrent-rasterbar.</source>
         <translation>Qt toolkit र libtorrent-rasterbar मा आधारित C++ मा प्रोग्राम गरिएको उन्नत BitTorrent क्लाइन्ट।</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="76"/>
+        <location filename="../gui/aboutdialog.cpp" line="81"/>
         <source>Copyright %1 2006-2026 The qBittorrent project</source>
         <translation>सर्वाधिकार %1 2006-2026 The qBittorent Project</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="77"/>
+        <location filename="../gui/aboutdialog.cpp" line="82"/>
         <source>Home Page:</source>
         <translation>गृहपृष्ठ:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="78"/>
         <source>Forum:</source>
-        <translation>फोरम:</translation>
+        <translation type="vanished">फोरम:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="79"/>
+        <location filename="../gui/aboutdialog.cpp" line="84"/>
         <source>Bug Tracker:</source>
         <translation>त्रुटि ट्र्याकर:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="117"/>
-        <location filename="../gui/aboutdialog.cpp" line="172"/>
+        <location filename="../gui/aboutdialog.cpp" line="132"/>
+        <location filename="../gui/aboutdialog.cpp" line="188"/>
         <source>Lua:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="129"/>
-        <location filename="../gui/aboutdialog.cpp" line="173"/>
+        <location filename="../gui/aboutdialog.cpp" line="144"/>
+        <location filename="../gui/aboutdialog.cpp" line="189"/>
         <source>LuaBridge:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="143"/>
+        <location filename="../gui/aboutdialog.cpp" line="158"/>
         <source>The free IP to Country Lite database by DB-IP is used for resolving the countries of peers. The database is licensed under the Creative Commons Attribution 4.0 International License</source>
         <translation>DB-IP द्वारा नि:शुल्क IP to Country Lite डाटाबेस पियरहरूको देशहरूको समाधान गर्न प्रयोग गरिन्छ। डाटाबेस Creative Commons Attribution 4.0 अन्तर्राष्ट्रिय लाइसेन्स अन्तर्गत इजाजतपत्र प्राप्त छ।</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.ui" line="109"/>
         <source>This edition</source>
         <translation>यो संस्करण</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.ui" line="129"/>
         <source>Edition version:</source>
         <translation>संस्करणको भर्सन:</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.ui" line="143"/>
         <source>Based on:</source>
         <translation>आधारित:</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.ui" line="157"/>
         <source>Maintainer:</source>
         <translation>मर्मतकर्ता:</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.cpp" line="83"/>
         <source>qBittorrent project:</source>
         <translation>qBittorrent परियोजना:</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.cpp" line="85"/>
         <source>Kettle Edition is a personal build of qBittorrent that adds user accounts with roles for the WebUI and the desktop app, an activity log, and an installable WebUI with a phone layout. A kettle is a group of hawks soaring together. This is an unofficial build, not affiliated with the qBittorrent project.</source>
         <translation>Kettle Edition qBittorrent को व्यक्तिगत बिल्ड हो जसले WebUI र डेस्कटप एपका लागि भूमिका भएका प्रयोगकर्ता खाताहरू, गतिविधि लग, र फोन लेआउट भएको स्थापना गर्न मिल्ने WebUI थप्छ। Kettle भनेको सँगै उड्ने बाजहरूको झुण्ड हो। यो अनौपचारिक बिल्ड हो र qBittorrent परियोजनासँग सम्बन्धित छैन।</translation>
     </message>
     <message>
-        <source>N/A</source>
-        <translation>उपलब्ध छैन</translation>
-    </message>
-    <message>
-        <source>This edition</source>
-        <translation>यो संस्करण</translation>
-    </message>
-    <message>
-        <source>Edition version:</source>
-        <translation>संस्करणको भर्सन:</translation>
-    </message>
-    <message>
-        <source>Based on:</source>
-        <translation>आधारित:</translation>
-    </message>
-    <message>
-        <source>Maintainer:</source>
-        <translation>मर्मतकर्ता:</translation>
-    </message>
-    <message>
-        <source>qBittorrent project:</source>
-        <translation>qBittorrent परियोजना:</translation>
-    </message>
-    <message>
-        <source>Kettle Edition is a personal build of qBittorrent that adds user accounts with roles for the WebUI and the desktop app, an activity log, and an installable WebUI with a phone layout. A kettle is a group of hawks soaring together. This is an unofficial build, not affiliated with the qBittorrent project.</source>
-        <translation>Kettle Edition qBittorrent को व्यक्तिगत बिल्ड हो जसले WebUI र डेस्कटप एपका लागि भूमिका भएका प्रयोगकर्ता खाताहरू, गतिविधि लग, र फोन लेआउट भएको स्थापना गर्न मिल्ने WebUI थप्छ। Kettle भनेको सँगै उड्ने बाजहरूको झुण्ड हो। यो अनौपचारिक बिल्ड हो र qBittorrent परियोजनासँग सम्बन्धित छैन।</translation>
-    </message>
-    <message>
+        <location filename="../gui/aboutdialog.cpp" line="122"/>
         <source>N/A</source>
         <translation>उपलब्ध छैन</translation>
     </message>
@@ -230,6 +213,29 @@
     </message>
 </context>
 <context>
+    <name>Access::AccessStore</name>
+    <message>
+        <location filename="../base/access/accessstore.cpp" line="220"/>
+        <source>WebUI access: couldn&apos;t open the user database &quot;%1&quot;. Error: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/access/accessstore.cpp" line="234"/>
+        <source>WebUI access: the user database &quot;%1&quot; was made by a newer version and is not used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/access/accessstore.cpp" line="242"/>
+        <source>WebUI access: couldn&apos;t prepare the user database. Error: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/access/accessstore.cpp" line="947"/>
+        <source>WebUI access: housekeeping failed. %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>AddNewTorrentDialog</name>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="113"/>
@@ -260,10 +266,6 @@
         <location filename="../gui/addnewtorrentdialog.ui" line="381"/>
         <source>Torrent information</source>
         <translation>टोरेन्ट जानकारी</translation>
-    </message>
-    <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">ह्यास जाँच छोड्नुहोस्</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="122"/>
@@ -301,25 +303,25 @@
         <translation>रोकिने अवस्था:</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="213"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="218"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="228"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="233"/>
         <source>None</source>
         <translation>कुनै पनि होइन</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="214"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="391"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="229"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="425"/>
         <source>Metadata received</source>
         <translation>मेटाडेटा प्राप्त भयो</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="215"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="230"/>
         <source>Torrents that have metadata initially will be added as stopped.</source>
         <translation>सुरुमै मेटाडेटा भएका टोरेन्टहरूलाई रोकिएको रूपमा थपिनेछ।</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="216"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="219"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="231"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="234"/>
         <source>Files checked</source>
         <translation>फाइलहरू जाँच गरियो</translation>
     </message>
@@ -444,122 +446,132 @@
         <translation>.torrent फाइलको रूपमा सेभ गर्नुहोस्...</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="597"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="631"/>
         <source>I/O Error</source>
         <translation>I/O त्रुटी</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="419"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="453"/>
         <source>Not Available</source>
         <comment>This comment is unavailable</comment>
         <translation>उपलब्ध छैन</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="420"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="454"/>
         <source>Not Available</source>
         <comment>This date is unavailable</comment>
         <translation>उपलब्ध छैन</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="820"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="854"/>
         <source>Not available</source>
         <translation>उपलब्ध छैन</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="418"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="452"/>
         <source>Magnet link</source>
         <translation>म्याग्नेट लिङ्क</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="422"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="456"/>
         <source>Retrieving metadata...</source>
         <translation>मेटाडाटा प्राप्त गर्दै...</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="205"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="209"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="220"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="224"/>
         <source>Choose save path</source>
         <translation>सेभ गर्ने मार्ग छनौट गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="213"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="228"/>
         <source>No stop condition is set.</source>
         <translation>कुनै रोक्ने अवस्था सेट गरिएको छैन।</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="214"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="229"/>
         <source>Torrent will stop after metadata is received.</source>
         <translation>मेटाडेटा प्राप्त भएपछि टोरेन्ट बन्द हुनेछ।</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="216"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="231"/>
         <source>Torrent will stop after files are initially checked.</source>
         <translation>फाइलहरू सुरुमा जाँच गरिसकेपछि टोरेन्ट बन्द हुनेछ।</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="217"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="232"/>
         <source>This will also download metadata if it wasn&apos;t there initially.</source>
         <translation>यदि सुरुमा मेटाडेटा थिएन भने यसले पनि डाउनलोड गर्नेछ।</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="404"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="405"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="355"/>
+        <source>Windows kept the Add torrent window behind other windows. It was brought to the front.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="357"/>
+        <source>Windows kept the keyboard on another window. The Add torrent window was placed above it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="438"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="439"/>
         <source>N/A</source>
         <translation>लागू हुँदैन</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="507"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="541"/>
         <source>%1 (Free space on disk: %2)</source>
         <translation>%1 (डिस्कमा खाली ठाउँ: %2)</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="508"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="542"/>
         <source>Not available</source>
         <comment>This size is unavailable.</comment>
         <translation>उपलब्ध छैन</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="584"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="618"/>
         <source>Torrent file (*%1)</source>
         <translation>टोरेन्ट फाइल (*%1)</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="586"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="620"/>
         <source>Save as torrent file</source>
         <translation>टोरेन्ट फाइलको रूपमा सेभ गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="598"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="632"/>
         <source>Couldn&apos;t export torrent metadata file &apos;%1&apos;. Reason: %2.</source>
         <translation>टोरेन्ट मेटाडेटा फाइल &apos;%1&apos; निर्यात गर्न सकिएन। कारण: %2।</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="708"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="742"/>
         <source>Invalid save path</source>
         <translation>अवैध सञ्चय मार्ग</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="709"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="743"/>
         <source>The &quot;Save at&quot; path contains invalid characters.</source>
         <translation>&quot;यहाँ सञ्चय गर्नुहोस्&quot; मार्गमा अमान्य वर्णहरू छन्।</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="790"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="824"/>
         <source>Cannot create v2 torrent until its data is fully downloaded.</source>
         <translation>यसको डेटा पूर्ण रूपमा डाउनलोड नभएसम्म v2 टोरेन्ट सिर्जना गर्न सकिँदैन।</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="225"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="240"/>
         <source>Filter files...</source>
         <translation>फाइलहरू फिल्टर गर्नुहोस्...</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="769"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="803"/>
         <source>Parsing metadata...</source>
         <translation>मेटाडेटा पार्स गर्दै...</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="773"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="807"/>
         <source>Metadata retrieval complete</source>
         <translation>मेटाडेटा प्राप्ति पूरा भयो</translation>
     </message>
@@ -685,10 +697,6 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">ह्यास जाँच छोड्नुहोस्</translation>
-    </message>
-    <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="357"/>
         <source>Torrent share limits</source>
         <translation>टोरेन्ट साझा गर्ने सीमाहरू</translation>
@@ -767,808 +775,817 @@
 <context>
     <name>AdvancedSettings</name>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="424"/>
-        <location filename="../gui/advancedsettings.cpp" line="531"/>
-        <location filename="../gui/advancedsettings.cpp" line="592"/>
-        <location filename="../gui/advancedsettings.cpp" line="736"/>
+        <location filename="../gui/advancedsettings.cpp" line="439"/>
+        <location filename="../gui/advancedsettings.cpp" line="536"/>
+        <location filename="../gui/advancedsettings.cpp" line="597"/>
+        <location filename="../gui/advancedsettings.cpp" line="741"/>
         <source> MiB</source>
         <translation> MiB</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="815"/>
+        <location filename="../gui/advancedsettings.cpp" line="820"/>
         <source>Recheck torrents on completion</source>
         <translation>पूरा भएपछि टोरेन्टहरू पुन: जाँच गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="436"/>
-        <location filename="../gui/advancedsettings.cpp" line="824"/>
+        <location filename="../gui/advancedsettings.cpp" line="451"/>
+        <location filename="../gui/advancedsettings.cpp" line="829"/>
         <source> ms</source>
         <comment> milliseconds</comment>
         <translation>मि.सेकेन्ड</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="205"/>
         <source>Setting</source>
-        <translation>सेटिङ</translation>
+        <translation type="vanished">सेटिङ</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="205"/>
         <source>Value</source>
         <comment>Value set for this setting</comment>
-        <translation>मूल्य</translation>
+        <translation type="vanished">मूल्य</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="420"/>
+        <location filename="../gui/advancedsettings.cpp" line="435"/>
         <source> (disabled)</source>
         <translation>(निष्क्रिय)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="422"/>
+        <location filename="../gui/advancedsettings.cpp" line="437"/>
         <source> (auto)</source>
         <translation>(स्वतः)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="722"/>
-        <location filename="../gui/advancedsettings.cpp" line="729"/>
+        <location filename="../gui/advancedsettings.cpp" line="727"/>
+        <location filename="../gui/advancedsettings.cpp" line="734"/>
         <source> min</source>
         <comment> minutes</comment>
         <translation>मिनेट</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="458"/>
+        <location filename="../gui/advancedsettings.cpp" line="473"/>
         <source>All addresses</source>
         <translation>सबै ठेगानाहरू</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="506"/>
         <source>qBittorrent Section</source>
-        <translation>qBittorrent खण्ड</translation>
+        <translation type="vanished">qBittorrent खण्ड</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="503"/>
-        <location filename="../gui/advancedsettings.cpp" line="511"/>
+        <location filename="../gui/advancedsettings.cpp" line="516"/>
         <source>Open documentation</source>
         <translation>कागजात खोल्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="459"/>
+        <location filename="../gui/advancedsettings.cpp" line="474"/>
         <source>All IPv4 addresses</source>
         <translation>सबै IPv4 ठेगानाहरू</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="460"/>
+        <location filename="../gui/advancedsettings.cpp" line="475"/>
         <source>All IPv6 addresses</source>
         <translation>सबै IPv6 ठेगानाहरू</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="514"/>
         <source>libtorrent Section</source>
-        <translation>libtorrent खण्ड</translation>
+        <translation type="vanished">libtorrent खण्ड</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="517"/>
+        <location filename="../gui/advancedsettings.cpp" line="522"/>
         <source>Fastresume files</source>
         <translation>फास्टरिजुम फाइलहरू</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="518"/>
+        <location filename="../gui/advancedsettings.cpp" line="523"/>
         <source>SQLite database (experimental)</source>
         <translation>SQLite डाटाबेस (प्रयोगात्मक)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="520"/>
+        <location filename="../gui/advancedsettings.cpp" line="525"/>
         <source>Resume data storage type (requires restart)</source>
         <translation>डेटा भण्डारण प्रकार फेरि थाल्नुहोस् (पुन: सुरु गर्न आवश्यक हुन्छ)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="537"/>
+        <location filename="../gui/advancedsettings.cpp" line="542"/>
         <source>Normal</source>
         <translation>सामान्य</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="538"/>
+        <location filename="../gui/advancedsettings.cpp" line="543"/>
         <source>Below normal</source>
         <translation>सामान्य भन्दा मुनि</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="539"/>
+        <location filename="../gui/advancedsettings.cpp" line="544"/>
         <source>Medium</source>
         <translation>मध्यम</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="540"/>
+        <location filename="../gui/advancedsettings.cpp" line="545"/>
         <source>Low</source>
         <translation>निम्न</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="541"/>
+        <location filename="../gui/advancedsettings.cpp" line="546"/>
         <source>Very low</source>
         <translation>धेरै निम्न</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="533"/>
+        <location filename="../gui/advancedsettings.cpp" line="538"/>
         <source>Physical memory (RAM) usage limit</source>
         <translation>भौतिक मेमोरी (RAM) प्रयोग सीमा</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="563"/>
+        <location filename="../gui/advancedsettings.cpp" line="568"/>
         <source>Asynchronous I/O threads</source>
         <translation>एसिन्क्रोनस I/O थ्रेडहरू</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="571"/>
+        <location filename="../gui/advancedsettings.cpp" line="576"/>
         <source>Hashing threads</source>
         <translation>ह्यासिङ थ्रेडहरू</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="579"/>
+        <location filename="../gui/advancedsettings.cpp" line="584"/>
         <source>File pool size</source>
         <translation>फाइल पूल आकार</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="593"/>
+        <location filename="../gui/advancedsettings.cpp" line="598"/>
         <source>Outstanding memory when checking torrents</source>
         <translation>टोरेन्ट जाँच गर्दा आवश्यक मेमोरी</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="609"/>
+        <location filename="../gui/advancedsettings.cpp" line="614"/>
         <source>Disk cache</source>
         <translation>डिस्क क्यास</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="615"/>
-        <location filename="../gui/advancedsettings.cpp" line="758"/>
-        <location filename="../gui/advancedsettings.cpp" line="779"/>
-        <location filename="../gui/advancedsettings.cpp" line="877"/>
-        <location filename="../gui/advancedsettings.cpp" line="1012"/>
+        <location filename="../gui/advancedsettings.cpp" line="620"/>
+        <location filename="../gui/advancedsettings.cpp" line="763"/>
+        <location filename="../gui/advancedsettings.cpp" line="784"/>
+        <location filename="../gui/advancedsettings.cpp" line="882"/>
+        <location filename="../gui/advancedsettings.cpp" line="1017"/>
         <source> s</source>
         <comment> seconds</comment>
         <translation>सेकेन्ड</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="616"/>
+        <location filename="../gui/advancedsettings.cpp" line="621"/>
         <source>Disk cache expiry interval</source>
         <translation>डिस्क क्यास समाप्ति अन्तराल</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="624"/>
+        <location filename="../gui/advancedsettings.cpp" line="629"/>
         <source>Disk queue size</source>
         <translation>डिस्क लाइन आकार</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="641"/>
-        <location filename="../gui/advancedsettings.cpp" line="647"/>
+        <location filename="../gui/advancedsettings.cpp" line="646"/>
+        <location filename="../gui/advancedsettings.cpp" line="652"/>
         <source>Enable OS cache</source>
         <translation>OS क्यास सक्रिय गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="657"/>
+        <location filename="../gui/advancedsettings.cpp" line="662"/>
         <source>Coalesce reads &amp; writes</source>
         <translation>पढाइ र लेखाइ समेकन गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="662"/>
+        <location filename="../gui/advancedsettings.cpp" line="667"/>
         <source>Use piece extent affinity</source>
         <translation>पिस एक्स्टेन्ट एफिनिटी प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="665"/>
+        <location filename="../gui/advancedsettings.cpp" line="670"/>
         <source>Send upload piece suggestions</source>
         <translation>अपलोड टुक्रा सुझावहरू पठाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="723"/>
-        <location filename="../gui/advancedsettings.cpp" line="730"/>
-        <location filename="../gui/advancedsettings.cpp" line="742"/>
-        <location filename="../gui/advancedsettings.cpp" line="750"/>
-        <location filename="../gui/advancedsettings.cpp" line="878"/>
+        <location filename="../gui/advancedsettings.cpp" line="728"/>
+        <location filename="../gui/advancedsettings.cpp" line="735"/>
+        <location filename="../gui/advancedsettings.cpp" line="747"/>
+        <location filename="../gui/advancedsettings.cpp" line="755"/>
+        <location filename="../gui/advancedsettings.cpp" line="883"/>
         <source>0 (disabled)</source>
         <translation>0 (निष्क्रिय)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="724"/>
+        <location filename="../gui/advancedsettings.cpp" line="729"/>
         <source>Save resume data interval [0: disabled]</source>
         <comment>How often the fastresume file is saved.</comment>
         <translation>रिजुमे डेटा अन्तराल सेभ गर्नुहोस् [0: निष्क्रिय]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="743"/>
+        <location filename="../gui/advancedsettings.cpp" line="748"/>
         <source>Outgoing ports (Min) [0: disabled]</source>
         <translation>बाहिर जाने पोर्टहरू (न्यूनतम) [0: निष्क्रिय]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="751"/>
+        <location filename="../gui/advancedsettings.cpp" line="756"/>
         <source>Outgoing ports (Max) [0: disabled]</source>
         <translation>बाहिर जाने पोर्टहरू (अधिकतम) [0: निष्क्रिय]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="759"/>
+        <location filename="../gui/advancedsettings.cpp" line="764"/>
         <source>0 (permanent lease)</source>
         <translation>0 (स्थायी लीज)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="760"/>
+        <location filename="../gui/advancedsettings.cpp" line="765"/>
         <source>UPnP lease duration [0: permanent lease]</source>
         <translation>UPnP लीज अवधि [0: स्थायी लीज]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="766"/>
+        <location filename="../gui/advancedsettings.cpp" line="771"/>
         <source>Differentiated Services Code Point (DSCP) for connections to peers</source>
         <translation>पियरहरूसँगको सम्बन्धको लागि विभेदित सेवा कोड पोइन्ट (DSCP)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="818"/>
+        <location filename="../gui/advancedsettings.cpp" line="823"/>
         <source>It appends the text to the window title to help distinguish qBittorrent instances</source>
         <translation>यसले qBittorrent इन्स्ट्यान्सहरू छुट्याउन मद्दत गर्न विन्डो शीर्षकमा पाठ थप्छ</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="879"/>
+        <location filename="../gui/advancedsettings.cpp" line="884"/>
         <source>Stop tracker timeout [0: disabled]</source>
         <translation>ट्रयाकर टाइमआउट रोक्नुहोस् [0: निष्क्रिय]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="895"/>
+        <location filename="../gui/advancedsettings.cpp" line="900"/>
         <source>Notification timeout [0: infinite, -1: system default]</source>
         <translation>सूचना टाइमआउट  [0: अनन्त, -1: सिस्टम डिफल्ट]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1020"/>
+        <location filename="../gui/advancedsettings.cpp" line="1025"/>
         <source>Maximum outstanding requests to a single peer</source>
         <translation>एकल पियरलाई अधिकतम बाँकी अनुरोधहरू</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="623"/>
-        <location filename="../gui/advancedsettings.cpp" line="670"/>
-        <location filename="../gui/advancedsettings.cpp" line="676"/>
-        <location filename="../gui/advancedsettings.cpp" line="700"/>
-        <location filename="../gui/advancedsettings.cpp" line="708"/>
+        <location filename="../gui/advancedsettings.cpp" line="628"/>
+        <location filename="../gui/advancedsettings.cpp" line="675"/>
+        <location filename="../gui/advancedsettings.cpp" line="681"/>
+        <location filename="../gui/advancedsettings.cpp" line="705"/>
+        <location filename="../gui/advancedsettings.cpp" line="713"/>
         <source> KiB</source>
         <translation>KiB</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="432"/>
+        <location filename="../gui/advancedsettings.cpp" line="447"/>
         <source> (infinite)</source>
         <translation>(असीमित)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="434"/>
+        <location filename="../gui/advancedsettings.cpp" line="449"/>
         <source> (system default)</source>
         <translation>(सिस्टम डिफल्ट)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="522"/>
+        <location filename="../gui/advancedsettings.cpp" line="527"/>
         <source>Delete files permanently</source>
         <translation>फाइलहरू स्थायी रूपमा मेटाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="523"/>
+        <location filename="../gui/advancedsettings.cpp" line="528"/>
         <source>Move files to trash (if possible)</source>
         <translation>फाइलहरूलाई ट्रयाशमा सार्नुहोस् (यदि सम्भव छ भने)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="525"/>
+        <location filename="../gui/advancedsettings.cpp" line="530"/>
         <source>Torrent content removing mode</source>
         <translation>टोरेन्ट सामग्री हटाउने तरिका</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="543"/>
+        <location filename="../gui/advancedsettings.cpp" line="548"/>
         <source>Process memory priority</source>
         <translation>प्रक्रिया मेमोरी प्राथमिकता</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="551"/>
+        <location filename="../gui/advancedsettings.cpp" line="556"/>
         <source>Bdecode depth limit</source>
         <translation>Bdecode गहिराई सीमा</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="557"/>
+        <location filename="../gui/advancedsettings.cpp" line="562"/>
         <source>Bdecode token limit</source>
         <translation>Bdecode टोकन सीमा</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="628"/>
+        <location filename="../gui/advancedsettings.cpp" line="633"/>
         <source>Default</source>
         <translation>डिफल्ट</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="629"/>
+        <location filename="../gui/advancedsettings.cpp" line="634"/>
         <source>Memory mapped files</source>
         <translation>मेमोरी म्याप गरिएका फाइलहरू</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="630"/>
+        <location filename="../gui/advancedsettings.cpp" line="635"/>
         <source>POSIX-compliant</source>
         <translation>POSIX-अनुरूप</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="631"/>
+        <location filename="../gui/advancedsettings.cpp" line="636"/>
         <source>Simple pread/pwrite</source>
         <translation>साधारण pread/pwrite</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="633"/>
+        <location filename="../gui/advancedsettings.cpp" line="638"/>
         <source>Pread/pwrite</source>
         <translation>Pread/pwrite</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="636"/>
+        <location filename="../gui/advancedsettings.cpp" line="641"/>
         <source>Disk IO type (requires restart)</source>
         <translation>डिस्क IO प्रकार (पुनः सुरु गर्न आवश्यक हुन्छ)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="640"/>
-        <location filename="../gui/advancedsettings.cpp" line="646"/>
+        <location filename="../gui/advancedsettings.cpp" line="645"/>
+        <location filename="../gui/advancedsettings.cpp" line="651"/>
         <source>Disable OS cache</source>
         <translation>OS क्यास निष्क्रिय पार्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="643"/>
+        <location filename="../gui/advancedsettings.cpp" line="648"/>
         <source>Disk IO read mode</source>
         <translation>डिस्क IO पढ्ने मोड</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="649"/>
+        <location filename="../gui/advancedsettings.cpp" line="654"/>
         <source>Write-through</source>
         <translation>राइट-थ्रु</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="652"/>
+        <location filename="../gui/advancedsettings.cpp" line="657"/>
         <source>Disk IO write mode</source>
         <translation>डिस्क IO लेख्ने तरिका</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="672"/>
+        <location filename="../gui/advancedsettings.cpp" line="677"/>
         <source>Send buffer watermark</source>
         <translation>बफर वाटरमार्क पठाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="678"/>
+        <location filename="../gui/advancedsettings.cpp" line="683"/>
         <source>Send buffer low watermark</source>
         <translation>बफर कम वाटरमार्क पठाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="684"/>
+        <location filename="../gui/advancedsettings.cpp" line="689"/>
         <source>Send buffer watermark factor</source>
         <translation>बफर वाटरमार्क फ्याक्टर पठाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="690"/>
+        <location filename="../gui/advancedsettings.cpp" line="695"/>
         <source>Outgoing connections per second</source>
         <translation>प्रति सेकेन्ड बहिर्गमन जडानहरू</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="694"/>
+        <location filename="../gui/advancedsettings.cpp" line="699"/>
         <source>Allow outgoing connections when seeding</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="701"/>
-        <location filename="../gui/advancedsettings.cpp" line="709"/>
+        <location filename="../gui/advancedsettings.cpp" line="706"/>
+        <location filename="../gui/advancedsettings.cpp" line="714"/>
         <source>0 (system default)</source>
         <translation>0 (सिस्टम डिफल्ट)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="702"/>
+        <location filename="../gui/advancedsettings.cpp" line="707"/>
         <source>Socket send buffer size [0: system default]</source>
         <translation>सकेट पठाउने बफर आकार [0: सिस्टम डिफल्ट]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="710"/>
+        <location filename="../gui/advancedsettings.cpp" line="715"/>
         <source>Socket receive buffer size [0: system default]</source>
         <translation>सकेट पाउने बफर आकार [0: सिस्टम डिफल्ट]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="716"/>
+        <location filename="../gui/advancedsettings.cpp" line="721"/>
         <source>Socket backlog size</source>
         <translation>सकेट ब्याकलग आकार</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="731"/>
+        <location filename="../gui/advancedsettings.cpp" line="736"/>
         <source>Save statistics interval [0: disabled]</source>
         <comment>How often the statistics file is saved.</comment>
         <translation>तथ्याङ्क अन्तराल सेभ गर्नुहोस् [0: निष्क्रिय पारिएको]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="737"/>
+        <location filename="../gui/advancedsettings.cpp" line="742"/>
         <source>.torrent file size limit</source>
         <translation>.torrent फाइल आकार सीमा</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="769"/>
+        <location filename="../gui/advancedsettings.cpp" line="774"/>
         <source>Prefer TCP</source>
         <translation>TCP लाई प्राथमिकता दिनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="770"/>
+        <location filename="../gui/advancedsettings.cpp" line="775"/>
         <source>Peer proportional (throttles TCP)</source>
         <translation>पियर समानुपातिक (TCP लाई थ्रोटल गर्दछ)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="780"/>
+        <location filename="../gui/advancedsettings.cpp" line="785"/>
         <source>Internal hostname resolver cache expiry interval</source>
         <translation>आन्तरिक होस्टनेम रिजल्भर क्यास समाप्ति अन्तराल</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="785"/>
+        <location filename="../gui/advancedsettings.cpp" line="790"/>
         <source>Support internationalized domain name (IDN)</source>
         <translation>अन्तर्राष्ट्रियकृत डोमेन नाम (IDN) लाई समर्थन गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="790"/>
+        <location filename="../gui/advancedsettings.cpp" line="795"/>
         <source>Allow multiple connections from the same IP address</source>
         <translation>एउटै IP ठेगानाबाट धेरै जडानहरूलाई अनुमति दिनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="796"/>
+        <location filename="../gui/advancedsettings.cpp" line="801"/>
         <source>Allow multiple connections from the same Peer ID</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="802"/>
+        <location filename="../gui/advancedsettings.cpp" line="807"/>
         <source>Validate HTTPS tracker certificates</source>
         <translation>HTTPS ट्रयाकर प्रमाणपत्रहरू प्रमाणित गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="807"/>
+        <location filename="../gui/advancedsettings.cpp" line="812"/>
         <source>Server-side request forgery (SSRF) mitigation</source>
         <translation>सर्भर-साइड अनुरोध जालसाजी (SSRF) न्यूनीकरण</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="812"/>
+        <location filename="../gui/advancedsettings.cpp" line="817"/>
         <source>Disallow connection to peers on privileged ports</source>
         <translation>विशेषाधिकार प्राप्त पोर्टहरूमा पियरहरूसँग जडान गर्न अनुमति नदिनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="819"/>
+        <location filename="../gui/advancedsettings.cpp" line="824"/>
         <source>Customize application instance name</source>
         <translation>एप्लिकेसन इन्स्ट्यान्सको नाम अनुकूलित गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="825"/>
+        <location filename="../gui/advancedsettings.cpp" line="830"/>
         <source>It controls the internal state update interval which in turn will affect UI updates</source>
         <translation>यसले आन्तरिक अवस्था अद्यावधिक अन्तराल नियन्त्रण गर्दछ जसले गर्दा UI अपडेटहरूलाई असर गर्नेछ।</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="826"/>
+        <location filename="../gui/advancedsettings.cpp" line="831"/>
         <source>Refresh interval</source>
         <translation>रिफ्रेस अन्तराल</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="832"/>
+        <location filename="../gui/advancedsettings.cpp" line="837"/>
         <source>Resolve peer host names</source>
         <translation>पियर होस्ट नामहरू समाधान गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="859"/>
+        <location filename="../gui/advancedsettings.cpp" line="864"/>
         <source>IP address reported to trackers (requires restart)</source>
         <translation>ट्र्याकरहरूलाई रिपोर्ट गरिएको IP ठेगाना (पुनः सुरु गर्न आवश्यक हुन्छ)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="866"/>
+        <location filename="../gui/advancedsettings.cpp" line="871"/>
         <source>Port reported to trackers (requires restart) [0: listening port]</source>
         <translation>ट्रयाकरहरूलाई रिपोर्ट गरिएको पोर्ट (पुनः सुरु गर्न आवश्यक हुन्छ) [0: सुन्ने पोर्ट]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="899"/>
+        <location filename="../gui/advancedsettings.cpp" line="904"/>
         <source>Reannounce to all trackers when IP or port changed</source>
         <translation>IP वा पोर्ट परिवर्तन हुँदा सबै ट्र्याकरहरूलाई पुन: घोषणा गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="913"/>
+        <location filename="../gui/advancedsettings.cpp" line="918"/>
         <source>Enable icons in menus</source>
         <translation>मेनुहरूमा आइकनहरू सक्रिय गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="916"/>
+        <location filename="../gui/advancedsettings.cpp" line="921"/>
         <source>Attach &quot;Add new torrent&quot; dialog to main window</source>
         <translation>मुख्य विन्डोमा &quot;नयाँ टोरेन्ट थप्नुहोस्&quot; डाइलग संलग्न गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="928"/>
+        <location filename="../gui/advancedsettings.cpp" line="933"/>
         <source>Enable port forwarding for embedded tracker</source>
         <translation>इम्बेडेड ट्रयाकरको लागि पोर्ट फर्वार्डिङ सक्रिय पार्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="932"/>
+        <location filename="../gui/advancedsettings.cpp" line="937"/>
         <source>Enable quarantine for downloaded files</source>
         <translation>डाउनलोड गरिएका फाइलहरूको लागि क्वारेन्टाइन सक्रिय गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="934"/>
+        <location filename="../gui/advancedsettings.cpp" line="939"/>
         <source>Enable Mark-of-the-Web (MOTW) for downloaded files</source>
         <translation>डाउनलोड गरिएका फाइलहरूको लागि मार्क-अफ-द-वेब (MOTW) सक्रिय गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="941"/>
+        <location filename="../gui/advancedsettings.cpp" line="946"/>
         <source>Affects certificate validation and non-torrent protocol activities (e.g. RSS feeds, program updates, torrent files, geoip db, etc)</source>
         <translation>प्रमाणपत्र प्रमाणीकरण र गैर-टोरेन्ट प्रोटोकल गतिविधिहरूलाई असर गर्छ (जस्तै RSS फिडहरू, प्रोग्राम अपडेटहरू, टोरेन्ट फाइलहरू, geoip db, आदि)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="942"/>
+        <location filename="../gui/advancedsettings.cpp" line="947"/>
         <source>Ignore SSL errors</source>
         <translation>SSL त्रुटिहरूलाई बेवास्ता गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="945"/>
+        <location filename="../gui/advancedsettings.cpp" line="950"/>
         <source>Select Python Executable</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="946"/>
+        <location filename="../gui/advancedsettings.cpp" line="951"/>
         <source>(Auto detect if empty)</source>
         <translation>(खाली भए स्वतः पत्ता लगाउनुहोस्)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="948"/>
+        <location filename="../gui/advancedsettings.cpp" line="953"/>
         <source>Python executable path (may require restart)</source>
         <translation>पाइथन एक्जिक्युटेबल मार्ग (पुन: सुरु गर्न आवश्यक पर्न सक्छ)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="951"/>
+        <location filename="../gui/advancedsettings.cpp" line="956"/>
         <source>Start BitTorrent session in paused state</source>
         <translation>रोकिएको अवस्थामा बिटटोरेन्ट सत्र सुरु गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="956"/>
+        <location filename="../gui/advancedsettings.cpp" line="961"/>
         <source> sec</source>
         <comment> seconds</comment>
         <translation>सेकेन्ड</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="957"/>
+        <location filename="../gui/advancedsettings.cpp" line="962"/>
         <source>-1 (unlimited)</source>
         <translation>-1 (असीमित)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="959"/>
+        <location filename="../gui/advancedsettings.cpp" line="964"/>
         <source>BitTorrent session shutdown timeout [-1: unlimited]</source>
         <translation>BitTorrent सत्र बन्द हुने समय सीमा [-1: असीमित]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="984"/>
+        <location filename="../gui/advancedsettings.cpp" line="989"/>
         <source>Confirm removal of tracker from all torrents</source>
         <translation>सबै टोरेन्टहरूबाट ट्र्याकर हटाउने पुष्टि गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1002"/>
+        <location filename="../gui/advancedsettings.cpp" line="1007"/>
         <source>Peer turnover disconnect percentage</source>
         <translation>पियर कारोबार विच्छेद प्रतिशत</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1008"/>
+        <location filename="../gui/advancedsettings.cpp" line="1013"/>
         <source>Peer turnover threshold percentage</source>
         <translation>पियर कारोबार सीमा प्रतिशत</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1014"/>
+        <location filename="../gui/advancedsettings.cpp" line="1019"/>
         <source>Peer turnover disconnect interval</source>
         <translation>पियर कारोबार विच्छेदन अन्तराल</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1026"/>
+        <location filename="../gui/advancedsettings.cpp" line="1031"/>
         <source>Maximum outstanding block requests from a peer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1029"/>
+        <location filename="../gui/advancedsettings.cpp" line="1034"/>
         <source>Resets to default if empty</source>
         <translation>खाली भएमा पूर्वनिर्धारितमा रिसेट हुन्छ</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1031"/>
+        <location filename="../gui/advancedsettings.cpp" line="1036"/>
         <source>DHT bootstrap nodes</source>
         <translation>DHT बुटस्ट्र्याप नोडहरू</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1036"/>
+        <location filename="../gui/advancedsettings.cpp" line="1041"/>
         <source>STUN server for WebTorrent NAT traversal</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1044"/>
+        <location filename="../gui/advancedsettings.cpp" line="1049"/>
         <source>I2P inbound quantity</source>
         <translation>I2P इनबाउन्ड मात्रा</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1049"/>
+        <location filename="../gui/advancedsettings.cpp" line="1054"/>
         <source>I2P outbound quantity</source>
         <translation>I2P आउटबाउन्ड मात्रा</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1054"/>
+        <location filename="../gui/advancedsettings.cpp" line="1059"/>
         <source>I2P inbound length</source>
         <translation>I2P इनबाउन्ड लम्बाइ</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1059"/>
+        <location filename="../gui/advancedsettings.cpp" line="1064"/>
         <source>I2P outbound length</source>
         <translation>I2P आउटबाउन्ड लम्बाइ</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1065"/>
+        <location filename="../gui/advancedsettings.cpp" line="1070"/>
         <source>I2P inbound length variance</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1070"/>
+        <location filename="../gui/advancedsettings.cpp" line="1075"/>
         <source>I2P outbound length variance</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="883"/>
+        <location filename="../gui/advancedsettings.cpp" line="888"/>
         <source>Display notifications</source>
         <translation>सूचनाहरू देखाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="886"/>
+        <location filename="../gui/advancedsettings.cpp" line="891"/>
         <source>Display notifications for added torrents</source>
         <translation>थपिएका टोरेण्टहरू बारे सूचनाहरू देखाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="902"/>
+        <location filename="../gui/advancedsettings.cpp" line="907"/>
         <source>Download tracker&apos;s favicon</source>
         <translation>ट्रयाकरको फेभिकन डाउनलोड गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="906"/>
+        <location filename="../gui/advancedsettings.cpp" line="911"/>
         <source>Save path history length</source>
         <translation>मार्ग इतिहास लम्बाइ सेभ गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="909"/>
+        <location filename="../gui/advancedsettings.cpp" line="914"/>
         <source>Enable speed graphs</source>
         <translation>गति ग्राफहरू सक्रिय पार्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="961"/>
+        <location filename="../gui/advancedsettings.cpp" line="966"/>
         <source>Fixed slots</source>
         <translation>निश्चित स्लटहरू</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="962"/>
+        <location filename="../gui/advancedsettings.cpp" line="967"/>
         <source>Upload rate based</source>
         <translation>अपलोड दरमा आधारित</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="964"/>
+        <location filename="../gui/advancedsettings.cpp" line="969"/>
         <source>Upload slots behavior</source>
         <translation>अपलोड स्लटहरूको  व्यवहार</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="967"/>
+        <location filename="../gui/advancedsettings.cpp" line="972"/>
         <source>Round-robin</source>
         <translation>राउन्ड-रोबिन</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="968"/>
+        <location filename="../gui/advancedsettings.cpp" line="973"/>
         <source>Fastest upload</source>
         <translation>सबैभन्दा छिटो अपलोड</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="969"/>
+        <location filename="../gui/advancedsettings.cpp" line="974"/>
         <source>Anti-leech</source>
         <translation>लिच विरुद्ध</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="971"/>
+        <location filename="../gui/advancedsettings.cpp" line="976"/>
         <source>Upload choking algorithm</source>
         <translation>अपलोड चोकिङ एल्गोरिथम</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="976"/>
+        <location filename="../gui/advancedsettings.cpp" line="981"/>
         <source>Confirm torrent recheck</source>
         <translation>टोरेन्ट पुन: जाँच पुष्टि गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="980"/>
+        <location filename="../gui/advancedsettings.cpp" line="985"/>
         <source>Confirm removal of all tags</source>
         <translation>सबै ट्यागहरू हटाउने पुष्टि गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="988"/>
+        <location filename="../gui/advancedsettings.cpp" line="993"/>
         <source>Always announce to all trackers in a tier</source>
         <translation>एक तहमा सबै ट्र्याकरहरूलाई सधैं घोषणा गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="994"/>
+        <location filename="../gui/advancedsettings.cpp" line="999"/>
         <source>Always announce to all tiers</source>
         <translation>सबै तहहरूमा सधैं घोषणा गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="834"/>
+        <location filename="../gui/advancedsettings.cpp" line="839"/>
         <source>Any interface</source>
         <comment>i.e. Any network interface</comment>
         <translation>कुनै पनि इन्टरफेस</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="772"/>
+        <location filename="../gui/advancedsettings.cpp" line="777"/>
         <source>%1-TCP mixed mode algorithm</source>
         <comment>uTP-TCP mixed mode algorithm</comment>
         <translation>%1-TCP मिश्रित मोड एल्गोरिथ्म</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="829"/>
+        <location filename="../gui/advancedsettings.cpp" line="834"/>
         <source>Resolve peer countries</source>
         <translation>पियर देशहरू समाधान गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="853"/>
+        <location filename="../gui/advancedsettings.cpp" line="858"/>
         <source>Network interface</source>
         <translation>नेटवर्क इन्टरफेस</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="856"/>
+        <location filename="../gui/advancedsettings.cpp" line="861"/>
         <source>Optional IP address to bind to</source>
         <translation>बाइन्ड गर्न वैकल्पिक IP ठेगाना</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="872"/>
+        <location filename="../gui/advancedsettings.cpp" line="877"/>
         <source>Max concurrent HTTP announces</source>
         <translation>अधिकतम समवर्ती HTTP घोषणाहरू</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="920"/>
+        <location filename="../gui/advancedsettings.cpp" line="925"/>
         <source>Enable embedded tracker</source>
         <translation>इम्बेडेड ट्रयाकर सक्रिय पार्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="925"/>
+        <location filename="../gui/advancedsettings.cpp" line="930"/>
         <source>Embedded tracker port</source>
         <translation>इम्बेडेड ट्रयाकर पोर्ट</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1112"/>
         <source>Network</source>
         <translation>नेटवर्क</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1132"/>
         <source>Storage</source>
         <translation>भण्डारण</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1161"/>
         <source>Peers and trackers</source>
         <translation>पियर र ट्र्याकर</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1099"/>
         <source>Program behavior</source>
         <translation>प्रोग्रामको व्यवहार</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1102"/>
         <source>Display and notifications</source>
         <translation>प्रदर्शन र सूचनाहरू</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1114"/>
         <source>Network connection</source>
         <translation>नेटवर्क जडान</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1120"/>
         <source>Security and privacy</source>
         <translation>सुरक्षा र गोपनीयता</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1129"/>
         <source>Connection tuning</source>
         <translation>जडान समायोजन</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1134"/>
         <source>Saving and torrent files</source>
         <translation>बचत र टोरेन्ट फाइलहरू</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1136"/>
         <source>Disk and memory</source>
         <translation>डिस्क र मेमोरी</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1165"/>
         <source>Peers and seeding</source>
         <translation>पियर र सिडिङ</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1167"/>
         <source>DHT and I2P</source>
         <translation>DHT र I2P</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1097"/>
         <source>General</source>
         <translation>साधारण</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1163"/>
         <source>Trackers</source>
         <translation>ट्र्याकरहरू</translation>
     </message>
@@ -1576,38 +1593,38 @@
 <context>
     <name>AppController</name>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="948"/>
+        <location filename="../webui/api/appcontroller.cpp" line="978"/>
         <source>WebUI username must be at least 3 characters long</source>
         <translation>WebUI प्रयोगकर्ता नाम कम्तिमा 3 वर्ण लामो हुनुपर्छ</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="950"/>
+        <location filename="../webui/api/appcontroller.cpp" line="980"/>
         <source>WebUI username cannot contain a colon</source>
         <translation>WebUI प्रयोगकर्ता नाममा कोलोन हुनु हुँदैन</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="957"/>
+        <location filename="../webui/api/appcontroller.cpp" line="987"/>
         <source>WebUI password must be at least 6 characters long</source>
         <translation>WebUI पासवर्ड कम्तिमा 6 वर्ण लामो हुनुपर्छ</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="1287"/>
-        <location filename="../webui/api/appcontroller.cpp" line="1291"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1339"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1343"/>
         <source>Invalid directory path</source>
         <translation>अवैध डाइरेक्टरी मार्ग</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="1293"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1345"/>
         <source>Directory does not exist</source>
         <translation>डाइरेक्टरी अवस्थित छैन</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="1305"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1357"/>
         <source>Invalid mode, allowed values: %1</source>
         <translation>अवैध मोड, अनुमति दिइएका मानहरू: %1</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="1390"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1433"/>
         <source>cookies must be array</source>
         <translation>कुकीहरू एरे हुनुपर्छ</translation>
     </message>
@@ -1615,121 +1632,121 @@
 <context>
     <name>Application</name>
     <message>
-        <location filename="../app/application.cpp" line="365"/>
+        <location filename="../app/application.cpp" line="396"/>
         <source>Running in portable mode. Auto detected profile folder at: %1</source>
         <translation>पोर्टेबल मोडमा चलिरहेको छ। %1 मा स्वतः प्रोफाइल फोल्डर पत्ता लाग्यो</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="367"/>
+        <location filename="../app/application.cpp" line="398"/>
         <source>Redundant command line flag detected: &quot;%1&quot;. Portable mode implies relative fastresume.</source>
         <translation>अनावश्यक कमाण्ड लाइन फ्ल्याग पत्ता लाग्यो: &quot;%1&quot;. पोर्टेबल मोड प्रयोग गर्दा रिलेटिभ फास्ट-रिज्युम स्वतः लागू हुन्छ।</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="371"/>
+        <location filename="../app/application.cpp" line="402"/>
         <source>Using config directory: %1</source>
         <translation>कन्फिग डाइरेक्टरी प्रयोग गर्दै: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="745"/>
+        <location filename="../app/application.cpp" line="776"/>
         <source>Torrent name: %1</source>
         <translation>टोरेन्ट नाम: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="746"/>
+        <location filename="../app/application.cpp" line="777"/>
         <source>Torrent size: %1</source>
         <translation>टोरेन्ट आकार: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="747"/>
+        <location filename="../app/application.cpp" line="778"/>
         <source>Save path: %1</source>
         <translation>सेभ गर्ने मार्ग: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="748"/>
+        <location filename="../app/application.cpp" line="779"/>
         <source>The torrent was downloaded in %1.</source>
         <comment>The torrent was downloaded in 1 hour and 20 seconds</comment>
         <translation>%1 मा टोरेण्ट डाउनलोड गरियो।</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="750"/>
-        <location filename="../app/application.cpp" line="765"/>
+        <location filename="../app/application.cpp" line="781"/>
+        <location filename="../app/application.cpp" line="796"/>
         <source>Thank you for using qBittorrent.</source>
         <translation>क्युबिटटोरेण्ट प्रयोग गर्नुभएकोमा धन्यवाद।</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="793"/>
+        <location filename="../app/application.cpp" line="824"/>
         <source>Torrent: %1, sending mail notification</source>
         <translation>टोरेन्ट: %1, इमेल सूचना पठाउँदै</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="989"/>
+        <location filename="../app/application.cpp" line="1040"/>
         <source>Add torrent failed</source>
         <translation>टोरेन्ट थप्न असफल भयो</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="990"/>
+        <location filename="../app/application.cpp" line="1041"/>
         <source>Couldn&apos;t add torrent &apos;%1&apos;, reason: %2.</source>
         <translation>टोरेन्ट &apos;%1&apos; थप्न सकिएन, कारण: %2।</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1039"/>
+        <location filename="../app/application.cpp" line="1090"/>
         <source>The WebUI administrator username is: %1</source>
         <translation>WebUI प्रशासक प्रयोगकर्ता नाम: %1 हो</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1040"/>
+        <location filename="../app/application.cpp" line="1091"/>
         <source>The WebUI administrator password was not set. A temporary password is provided for this session: %1</source>
         <translation>WebUI प्रशासक पासवर्ड सेट गरिएको थिएन। यस सत्रको लागि अस्थायी पासवर्ड प्रदान गरिएको छ: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1041"/>
+        <location filename="../app/application.cpp" line="1092"/>
         <source>You should set your own password in program preferences.</source>
         <translation>तपाईंले प्रोग्राम प्राथमिकताहरूमा आफ्नो पासवर्ड सेट गर्नुपर्छ।</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1047"/>
+        <location filename="../app/application.cpp" line="1098"/>
         <source>The WebUI is disabled! To enable the WebUI, edit the config file manually.</source>
         <translation>WebUI निष्क्रिय पारिएको छ! WebUI सक्रिय गर्न, कन्फिग फाइल म्यानुअल रूपमा सम्पादन गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="652"/>
+        <location filename="../app/application.cpp" line="683"/>
         <source>Running external program. Torrent: &quot;%1&quot;. Command: `%2`</source>
         <translation>बाह्य प्रोग्राम चलाउँदै। टोरेन्ट: &quot;%1&quot;। आदेश: `%2`</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="653"/>
+        <location filename="../app/application.cpp" line="684"/>
         <source>Failed to run external program. Torrent: &quot;%1&quot;. Command: `%2`</source>
         <translation>बाह्य प्रोग्राम चलाउन असफल भयो। टोरेन्ट: &quot;%1&quot;। आदेश: `%2`</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="755"/>
+        <location filename="../app/application.cpp" line="786"/>
         <source>Torrent &quot;%1&quot; has finished downloading</source>
         <translation>टोरेन्ट &quot;%1&quot; डाउनलोड समाप्त भयो।</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="891"/>
+        <location filename="../app/application.cpp" line="931"/>
         <source>WebUI will be started shortly after internal preparations. Please wait...</source>
         <translation>आन्तरिक तयारी पछि WebUI चाँडै सुरु हुनेछ। कृपया पर्खनुहोस्...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="916"/>
-        <location filename="../app/application.cpp" line="1078"/>
+        <location filename="../app/application.cpp" line="967"/>
+        <location filename="../app/application.cpp" line="1129"/>
         <source>Loading torrents...</source>
         <translation>टोरेन्टहरू लोड गर्दै...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="919"/>
+        <location filename="../app/application.cpp" line="970"/>
         <source>E&amp;xit</source>
         <translation>बाहिर निस्कनुहोस् (&amp;X)</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="971"/>
+        <location filename="../app/application.cpp" line="1022"/>
         <source>I/O Error</source>
         <comment>i.e: Input/Output Error</comment>
         <translation>I/O त्रुटी</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="972"/>
+        <location filename="../app/application.cpp" line="1023"/>
         <source>An I/O error occurred for torrent &apos;%1&apos;.
  Reason: %2</source>
         <comment>e.g: An error occurred for torrent &apos;xxx.avi&apos;.
@@ -1738,130 +1755,130 @@
 कारण: %2</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="984"/>
+        <location filename="../app/application.cpp" line="1035"/>
         <source>Torrent added</source>
         <translation>टोरेन्ट थपियो</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="984"/>
+        <location filename="../app/application.cpp" line="1035"/>
         <source>&apos;%1&apos; was added.</source>
         <comment>e.g: xxx.avi was added.</comment>
         <translation>&apos;%1&apos; थपियो।</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="978"/>
+        <location filename="../app/application.cpp" line="1029"/>
         <source>Download completed</source>
         <translation>डाउनलोड पूरा भयो</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="361"/>
+        <location filename="../app/application.cpp" line="392"/>
         <source>qBittorrent %1 started. Process ID: %2</source>
         <comment>qBittorrent v3.2.0alpha started</comment>
         <translation>qBittorrent %1 सुरु भयो। प्रक्रिया ID: %2</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="764"/>
+        <location filename="../app/application.cpp" line="795"/>
         <source>This is a test email.</source>
         <translation>यो परीक्षण इमेल हो।</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="769"/>
+        <location filename="../app/application.cpp" line="800"/>
         <source>Test email</source>
         <translation>परीक्षण इमेल</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="978"/>
+        <location filename="../app/application.cpp" line="1029"/>
         <source>&apos;%1&apos; has finished downloading.</source>
         <comment>e.g: xxx.avi has finished downloading.</comment>
         <translation>&apos;%1&apos; डाउनलोड समाप्त भयो।</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1021"/>
+        <location filename="../app/application.cpp" line="1072"/>
         <source>Information</source>
         <translation>जानकारी</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1026"/>
+        <location filename="../app/application.cpp" line="1077"/>
         <source>To fix the error, you may need to edit the config file manually.</source>
         <translation>त्रुटि समाधान गर्न, तपाईंले कन्फिग फाइल म्यानुअल रूपमा सम्पादन गर्नुपर्ने हुन सक्छ।</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1035"/>
+        <location filename="../app/application.cpp" line="1086"/>
         <source>To control qBittorrent, access the WebUI at: %1</source>
         <translation>qBittorrent नियन्त्रण गर्न, %1 मा WebUI पहुँच गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1078"/>
+        <location filename="../app/application.cpp" line="1129"/>
         <source>Exit</source>
         <translation>बाहिर निस्कनुहोस्</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1124"/>
+        <location filename="../app/application.cpp" line="1175"/>
         <source>Recursive download confirmation</source>
         <translation>पुनरावृत्ति डाउनलोड पुष्टिकरण</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1125"/>
+        <location filename="../app/application.cpp" line="1176"/>
         <source>The torrent &apos;%1&apos; contains .torrent files, do you want to proceed with their downloads?</source>
         <translation>टोरेन्ट &apos;%1&apos; मा .torrent फाइलहरू छन्, के तपाईं तिनीहरूको डाउनलोड अगाडि बढाउन चाहनुहुन्छ?</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1131"/>
+        <location filename="../app/application.cpp" line="1182"/>
         <source>Never</source>
         <translation>कहिल्यै होइन</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1160"/>
+        <location filename="../app/application.cpp" line="1211"/>
         <source>Recursive download .torrent file within torrent. Source torrent: &quot;%1&quot;. File: &quot;%2&quot;</source>
         <translation>टोरेन्ट भित्र .torrent फाइल पुनरावर्ती डाउनलोड गर्नुहोस्। स्रोत टोरेन्ट: &quot;%1&quot;। फाइल: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1251"/>
+        <location filename="../app/application.cpp" line="1302"/>
         <source>Failed to set physical memory (RAM) usage limit. Error code: %1. Error message: &quot;%2&quot;</source>
         <translation>भौतिक मेमोरी (RAM) प्रयोग सीमा सेट गर्न असफल भयो। त्रुटि कोड: %1। त्रुटि सन्देश: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1286"/>
+        <location filename="../app/application.cpp" line="1337"/>
         <source>Failed to set physical memory (RAM) usage hard limit. Requested size: %1. System hard limit: %2. Error code: %3. Error message: &quot;%4&quot;</source>
         <translation>भौतिक मेमोरी (RAM) प्रयोगको हार्ड सीमा सेट गर्न असफल भयो। अनुरोध गरिएको आकार: %1। प्रणाली हार्ड सीमा: %2। त्रुटि कोड: %3। त्रुटि सन्देश: &quot;%4&quot;</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1389"/>
+        <location filename="../app/application.cpp" line="1440"/>
         <source>Load Qt translation successful. Locale: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1393"/>
+        <location filename="../app/application.cpp" line="1444"/>
         <source>Load Qt translation failed. Temporarily falling back to English. Locale not found: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1401"/>
+        <location filename="../app/application.cpp" line="1452"/>
         <source>Load qBittorrent translation successful. Locale: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1405"/>
+        <location filename="../app/application.cpp" line="1456"/>
         <source>Load qBittorrent translation failed. Temporarily falling back to English. Locale not found: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1423"/>
+        <location filename="../app/application.cpp" line="1474"/>
         <source>qBittorrent termination initiated</source>
         <translation>qBittorrent समाप्ति सुरु गरियो</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1429"/>
+        <location filename="../app/application.cpp" line="1480"/>
         <source>qBittorrent is shutting down...</source>
         <translation>qBittorrent बन्द हुँदैछ...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1457"/>
+        <location filename="../app/application.cpp" line="1508"/>
         <source>Saving torrent progress...</source>
         <translation>टोरेन्ट प्रगति सेभ गर्दै...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1498"/>
+        <location filename="../app/application.cpp" line="1550"/>
         <source>qBittorrent is now ready to exit</source>
         <translation>qBittorrent अब बाहिर निस्कन तयार छ।</translation>
     </message>
@@ -1975,290 +1992,290 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>निर्यात... (&amp;E)</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="114"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="117"/>
         <source>Matches articles based on episode filter.</source>
         <translation>एपिसोड फिल्टरको आधारमा लेखहरू मिलाउँछ।</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="114"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="117"/>
         <source>Example: </source>
         <translation>उदाहरण: </translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="115"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="118"/>
         <source> will match 2, 5, 8 through 15, 30 and onward episodes of season one</source>
         <comment>example X will match</comment>
         <translation>पहिलो सिजनको 2, 5, 8 देखि 15, 30 र त्यसपछिका एपिसोडहरूसँग मिलान गर्नेछ</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="116"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="119"/>
         <source>Episode filter rules: </source>
         <translation>एपिसोड फिल्टर नियमहरू:</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="116"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="119"/>
         <source>Season number is a mandatory non-zero value</source>
         <translation>सिजन नम्बर अनिवार्य गैर-शून्य मान हो</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="118"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="121"/>
         <source>Filter must end with semicolon</source>
         <translation>फिल्टर अर्धविराममा अन्त्य हुनुपर्छ</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="119"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="122"/>
         <source>Three range types for episodes are supported: </source>
         <translation>एपिसोडहरूको लागि तीन दायरा प्रकारहरू समर्थित छन्:</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="120"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="123"/>
         <source>Single number: &lt;b&gt;1x25;&lt;/b&gt; matches episode 25 of season one</source>
         <translation>एकल नम्बर: &lt;b&gt;1x25;&lt;/b&gt; सिजन एकको एपिसोड 25 सँग मेल खान्छ</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="121"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="124"/>
         <source>Normal range: &lt;b&gt;1x25-40;&lt;/b&gt; matches episodes 25 through 40 of season one</source>
         <translation>सामान्य दायरा: &lt;b&gt;1x25-40;&lt;/b&gt; सिजन एकको 25 देखि 40 सम्मका एपिसोडहरूसँग मेल खान्छ।</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="117"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="120"/>
         <source>Episode number is a mandatory positive value</source>
         <translation>एपिसोड नम्बर अनिवार्य धनात्मक मान हो।</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="66"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="67"/>
         <source>Rules</source>
         <translation>नियमहरू</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="67"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="68"/>
         <source>Rules (legacy)</source>
         <translation>नियमहरू (विरासत)</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="97"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="100"/>
         <source>Clone selected rule to a new rule.</source>
         <translation>चयन गरिएको नियमलाई नयाँ नियममा क्लोन गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="98"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="101"/>
         <source>The cloned rule will be set as disabled and the downloaded episodes history will be cleared.</source>
         <translation>क्लोन गरिएको नियमलाई असक्षम पारिएको रूपमा सेट गरिनेछ र डाउनलोड गरिएका एपिसोडहरूको इतिहास खाली गरिनेछ।</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="122"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="125"/>
         <source>Infinite range: &lt;b&gt;1x25-;&lt;/b&gt; matches episodes 25 and upward of season one, and all episodes of later seasons</source>
         <translation>अनन्त दायरा: &lt;b&gt;1x25-;&lt;/b&gt; सिजन एकको 25 र माथिका एपिसोडहरू र पछिल्ला सिजनका सबै एपिसोडहरूसँग मेल खान्छ।</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="325"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="331"/>
         <source>Last Match: %1 days ago</source>
         <translation>अन्तिम मिलान: %1 दिन अघि</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="327"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="333"/>
         <source>Last Match: Unknown</source>
         <translation>अन्तिम मिलान: अज्ञात</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="394"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="400"/>
         <source>New rule name</source>
         <translation>नयाँ नियमको नाम</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="394"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="400"/>
         <source>Please type the name of the new download rule.</source>
         <translation>कृपया नयाँ डाउनलोड नियमको नाम टाइप गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="400"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="576"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="597"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="406"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="582"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="603"/>
         <source>Rule name conflict</source>
         <translation>नियमको नाम द्वन्द्व</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="401"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="577"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="598"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="407"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="583"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="604"/>
         <source>A rule with this name already exists, please choose another name.</source>
         <translation>यस नामको नियम पहिले नै छ, कृपया अर्को नाम छान्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="418"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="424"/>
         <source>Are you sure you want to remove the download rule named &apos;%1&apos;?</source>
         <translation>के तपाईं &apos;%1&apos; नामक डाउनलोड नियम हटाउन निश्चित हुनुहुन्छ?</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="420"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="426"/>
         <source>Are you sure you want to remove the selected download rules?</source>
         <translation>के तपाईं चयन गरिएका डाउनलोड नियमहरू हटाउन चाहनुहुन्छ?</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="421"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="427"/>
         <source>Rule deletion confirmation</source>
         <translation>नियम मेटाउने पुष्टिकरण</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="437"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="443"/>
         <source>Invalid action</source>
         <translation>अमान्य कार्य</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="438"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="444"/>
         <source>The list is empty, there is nothing to export.</source>
         <translation>सूची खाली छ, निर्यात गर्न केही छैन।</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="444"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="450"/>
         <source>Export RSS rules</source>
         <translation>RSS नियमहरू निर्यात गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="471"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="477"/>
         <source>I/O Error</source>
         <translation>I/O त्रुटी</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="472"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="478"/>
         <source>Failed to create the destination file. Reason: %1</source>
         <translation>गन्तव्य फाइल सिर्जना गर्न असफल भयो। कारण: %1</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="480"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="486"/>
         <source>Import RSS rules</source>
         <translation>RSS नियमहरू आयात गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="509"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="515"/>
         <source>Failed to import the selected rules file. Reason: %1</source>
         <translation>चयन गरिएको नियम फाइल आयात गर्न असफल भयो। कारण: %1</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="518"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="524"/>
         <source>Add new rule...</source>
         <translation>नयाँ नियम थप्नुहोस्...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="527"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="533"/>
         <source>Delete rule</source>
         <translation>नियम मेटाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="530"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="536"/>
         <source>Rename rule...</source>
         <translation>नियमको नाम बदल्नुहोस्...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="533"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="539"/>
         <source>Clone rule...</source>
         <translation>नियम क्लोन गर्नुहोस्...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="538"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="544"/>
         <source>Delete selected rules</source>
         <translation>रोजिएका नियमहरू मेटाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="543"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="549"/>
         <source>Clear downloaded episodes...</source>
         <translation>डाउनलोड गरिएका एपिसोडहरू खाली गर्नुहोस्...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="561"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="567"/>
         <source>Rule cloning</source>
         <translation>नियम क्लोनिङ</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="561"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="567"/>
         <source>Please type the name for the clone of the download rule.</source>
         <translation>कृपया डाउनलोड नियमको क्लोनको लागि नाम टाइप गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="590"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="596"/>
         <source>Rule renaming</source>
         <translation>नियमको नाम परिवर्तन गर्दै</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="590"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="596"/>
         <source>Please type the new rule name</source>
         <translation>कृपया नयाँ नियमको नाम टाइप गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="618"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="624"/>
         <source>Clear downloaded episodes</source>
         <translation>डाउनलोड गरिएका एपिसोडहरू खाली गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="619"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="625"/>
         <source>Are you sure you want to clear the list of downloaded episodes for the selected rule?</source>
         <translation>के तपाईं चयन गरिएको नियमको लागि डाउनलोड गरिएका एपिसोडहरूको सूची खाली गर्न चाहनुहुन्छ?</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="733"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="739"/>
         <source>Regex mode: use Perl-compatible regular expressions</source>
         <translation>रेजेक्स मोड: पर्ल-कम्प्याटिबल रेगुलर एक्सप्रेशन प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="783"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="830"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="789"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="836"/>
         <source>Position %1: %2</source>
         <translation>स्थिति %1: %2</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="737"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="743"/>
         <source>Wildcard mode: you can use</source>
         <translation>वाइल्डकार्ड मोड: तपाईं प्रयोग गर्न सक्नुहुन्छ</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="490"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="508"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="496"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="514"/>
         <source>Import error</source>
         <translation>आयात त्रुटि</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="491"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="497"/>
         <source>Failed to read the file. %1</source>
         <translation>फाइल पढ्न असफल भयो। %1</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="738"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="744"/>
         <source>? to match any single character</source>
         <translation>? कुनै एकल वर्ण मिलाउन</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="739"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="745"/>
         <source>* to match zero or more of any characters</source>
         <translation>* कुनै पनि वर्णहरूको शून्य वा बढी मिलाउन</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="740"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="746"/>
         <source>Whitespaces count as AND operators (all words, any order)</source>
         <translation>ह्वाइटस्पेसहरूलाई AND अपरेटरको रूपमा गणना गरिन्छ (सबै शब्दहरू, कुनै पनि क्रम)</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="741"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="747"/>
         <source>| is used as OR operator</source>
         <translation>| लाई OR अपरेटरको रूपमा प्रयोग गरिन्छ</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="742"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="748"/>
         <source>If word order is important use * instead of whitespace.</source>
         <translation>यदि शब्द क्रम महत्त्वपूर्ण छ भने खाली ठाउँको सट्टा * प्रयोग गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="749"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="755"/>
         <source>An expression with an empty %1 clause (e.g. %2)</source>
         <comment>We talk about regex/wildcards in the RSS filters section here. So a valid sentence would be: An expression with an empty | clause (e.g. expr|)</comment>
         <translation>खाली %1 खण्ड भएको अभिव्यक्ति (जस्तै %2)</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="753"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="759"/>
         <source> will match all articles.</source>
         <translation>सबै लेखहरूसँग मेल खानेछ।</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="754"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="760"/>
         <source> will exclude all articles.</source>
         <translation>सबै लेखहरू बहिष्कृत गर्नेछ।</translation>
     </message>
@@ -2300,72 +2317,69 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 <context>
     <name>BitTorrent::BencodeResumeDataStorage</name>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="119"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="175"/>
         <source>Cannot create torrent resume folder: &quot;%1&quot;</source>
         <translation>टोरेन्ट रिजुम फोल्डर सिर्जना गर्न सकिँदैन: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="240"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="300"/>
         <source>Cannot parse resume data: invalid format</source>
         <translation>रिजुम डेटा पार्स गर्न सकिँदैन: अमान्य ढाँचा</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="318"/>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="330"/>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="339"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="378"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="390"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="399"/>
         <source>Cannot parse torrent info: %1</source>
         <translation>टोरेन्ट जानकारी पार्स गर्न सकिँदैन: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="321"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="381"/>
         <source>Cannot parse torrent info: invalid format</source>
         <translation>टोरेन्ट जानकारी पार्स गर्न सकिँदैन: अमान्य ढाँचा</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="351"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="411"/>
         <source>Mismatching info-hash detected in resume data</source>
         <translation>रिजुम डेटामा नमिल्ने जानकारी-ह्यास पत्ता लाग्यो</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="358"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="418"/>
         <source>Corrupted resume data: %1</source>
         <translation>बिग्रिएको रिजुम डेटा: % 1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="358"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="418"/>
         <source>save_path is invalid</source>
         <translation>save_path अमान्य छ।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="449"/>
         <source>Couldn&apos;t save torrent metadata to &apos;%1&apos;. Error: %2.</source>
-        <translation>&apos;%1&apos; मा टोरेन्ट मेटाडेटा सेभ गर्न सकिएन। त्रुटि: %2।</translation>
+        <translation type="vanished">&apos;%1&apos; मा टोरेन्ट मेटाडेटा सेभ गर्न सकिएन। त्रुटि: %2।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="487"/>
         <source>Couldn&apos;t save torrent resume data to &apos;%1&apos;. Error: %2.</source>
-        <translation>&apos;%1&apos; मा टोरेन्ट रिजुम डेटा सेभ गर्न सकिएन। त्रुटि: %2।</translation>
+        <translation type="vanished">&apos;%1&apos; मा टोरेन्ट रिजुम डेटा सेभ गर्न सकिएन। त्रुटि: %2।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="194"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="254"/>
         <source>Couldn&apos;t load torrents queue: %1</source>
         <translation>टोरेन्ट लाम लोड गर्न सकिएन: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="237"/>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="311"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="297"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="371"/>
         <source>Cannot parse resume data: %1</source>
         <translation>रिजुम डेटा पार्स गर्न सकिँदैन: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="372"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="432"/>
         <source>Resume data is invalid: neither metadata nor info-hash was found</source>
         <translation>रिजुम डेटा अमान्य छ: न त मेटाडेटा न त जानकारी-ह्यास फेला पर्यो।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="512"/>
         <source>Couldn&apos;t save data to &apos;%1&apos;. Error: %2</source>
-        <translation>&apos;%1&apos; मा डेटा सेभ गर्न सकिएन। त्रुटि: %2</translation>
+        <translation type="vanished">&apos;%1&apos; मा डेटा सेभ गर्न सकिएन। त्रुटि: %2</translation>
     </message>
 </context>
 <context>
@@ -2425,617 +2439,616 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>save_path अमान्य छ।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="774"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="777"/>
         <source>Save resume data transaction failed. Error: %1</source>
         <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t begin transaction. Error: %1</source>
-        <translation type="vanished">कारोबार सुरु गर्न सकिएन। त्रुटि: %1</translation>
     </message>
 </context>
 <context>
     <name>BitTorrent::ResumeDataStorage</name>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="906"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="908"/>
         <source>Couldn&apos;t save torrent metadata. Error: %1.</source>
         <translation>टोरेन्ट मेटाडेटा सेभ गर्न सकिएन। त्रुटि: %1।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="967"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="969"/>
         <source>Couldn&apos;t store resume data for torrent &apos;%1&apos;. Error: %2</source>
         <translation>टोरेन्ट &apos;%1&apos; को रिजुम डेटा भण्डारण गर्न सकिएन। त्रुटि: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="995"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="997"/>
         <source>Couldn&apos;t delete resume data of torrent &apos;%1&apos;. Error: %2</source>
         <translation>टोरेन्ट &apos;%1&apos; को रिजुम डेटा मेटाउन सकिएन। त्रुटि: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="1029"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="1031"/>
         <source>Couldn&apos;t store torrents queue positions. Error: %1</source>
         <translation>टोरेन्ट क्यु स्थितिहरू भण्डारण गर्न सकिएन। त्रुटि: %1</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="566"/>
+        <source>Couldn&apos;t save torrent metadata to &apos;%1&apos;. Error: %2.</source>
+        <translation type="unfinished">&apos;%1&apos; मा टोरेन्ट मेटाडेटा सेभ गर्न सकिएन। त्रुटि: %2।</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="604"/>
+        <source>Couldn&apos;t save torrent resume data to &apos;%1&apos;. Error: %2.</source>
+        <translation type="unfinished">&apos;%1&apos; मा टोरेन्ट रिजुम डेटा सेभ गर्न सकिएन। त्रुटि: %2।</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="639"/>
+        <source>Couldn&apos;t save data to &apos;%1&apos;. Error: %2</source>
+        <translation type="unfinished">&apos;%1&apos; मा डेटा सेभ गर्न सकिएन। त्रुटि: %2</translation>
     </message>
 </context>
 <context>
     <name>BitTorrent::SessionImpl</name>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="855"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1864"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
         <source>Distributed Hash Table (DHT) support: %1</source>
         <translation>वितरित ह्यास तालिका (DHT) समर्थन: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="855"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1864"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1865"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1866"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3936"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4947"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
         <source>ON</source>
         <translation>खुला</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="855"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1864"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1865"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1866"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3936"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4947"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
         <source>OFF</source>
         <translation>बन्द</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1865"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
         <source>Local Peer Discovery support: %1</source>
         <translation>स्थानीय पियर डिस्कभरी समर्थन: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="884"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="889"/>
         <source>Restart is required to toggle Peer Exchange (PeX) support</source>
         <translation>पियर एक्सचेन्ज (PeX) समर्थन टगल गर्न पुन: सुरु गर्न आवश्यक छ।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1576"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1581"/>
         <source>Failed to resume torrent. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>टोरेन्ट पुन: सुरु गर्न असफल भयो। टोरेन्ट: &quot;%1&quot;। कारण: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1627"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1634"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1632"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1639"/>
         <source>Failed to resume torrent: inconsistent torrent ID is detected. Torrent: &quot;%1&quot;</source>
         <translation>टोरेन्ट पुन: सुरु गर्न असफल: असंगत टोरेन्ट ID पत्ता लाग्यो। टोरेन्ट: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1668"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1673"/>
         <source>Detected inconsistent data: category is missing from the configuration file. Category will be recovered but its settings will be reset to default. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>असंगत डेटा पत्ता लाग्यो: कन्फिगरेसन फाइलबाट वर्ग हराइरहेको छ। वर्ग पुन: प्राप्त गरिनेछ तर यसको सेटिङहरू पूर्वनिर्धारितमा रिसेट गरिनेछ। टोरेन्ट: &quot;%1&quot;। वर्ग: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1675"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1680"/>
         <source>Detected inconsistent data: invalid category. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>असंगत डेटा पत्ता लाग्यो: अमान्य वर्ग। टोरेन्ट: &quot;%1&quot;। वर्ग: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1690"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1695"/>
         <source>Detected mismatch between the save paths of the recovered category and the current save path of the torrent. Torrent is now switched to Manual mode. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>पुन: प्राप्त वर्गको सेभ मार्ग र टोरेन्टको हालको सेभ मार्ग बीच बेमेल पत्ता लाग्यो। टोरेन्ट अब म्यानुअल मोडमा स्विच गरिएको छ। टोरेन्ट: &quot;%1&quot;। वर्ग: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1704"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1709"/>
         <source>Detected inconsistent data: tag is missing from the configuration file. Tag will be recovered. Torrent: &quot;%1&quot;. Tag: &quot;%2&quot;</source>
         <translation>असंगत डेटा पत्ता लाग्यो: कन्फिगरेसन फाइलबाट ट्याग हराइरहेको छ। ट्याग पुन: प्राप्त गरिनेछ। टोरेन्ट: &quot;%1&quot;। ट्याग: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1710"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1715"/>
         <source>Detected inconsistent data: invalid tag. Torrent: &quot;%1&quot;. Tag: &quot;%2&quot;</source>
         <translation>असंगत डेटा पत्ता लाग्यो: अमान्य ट्याग। टोरेन्ट: &quot;%1&quot;। ट्याग: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1788"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1793"/>
         <source>System wake-up event detected. Re-announcing to all the trackers...</source>
         <translation>प्रणाली जागृत हुने घटना पत्ता लाग्यो। सबै ट्र्याकरहरूलाई पुन: घोषणा गर्दै...</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1862"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
         <source>Peer ID: &quot;%1&quot;</source>
         <translation>पियर ID: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1863"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
         <source>HTTP User-Agent: &quot;%1&quot;</source>
         <translation>HTTP प्रयोगकर्ता-एजेन्ट: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1866"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
         <source>Peer Exchange (PeX) support: %1</source>
         <translation>पियर एक्सचेन्ज (PeX) समर्थन: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4947"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
         <source>Anonymous mode: %1</source>
         <translation>बेनामी मोड: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3935"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3940"/>
         <source>Encryption support: %1</source>
         <translation>गुप्तिकरण समर्थन: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3936"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
         <source>FORCED</source>
         <translation>जबरजस्ती</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2346"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2351"/>
         <source>Could not find GUID of network interface. Interface: &quot;%1&quot;</source>
         <translation>नेटवर्क इन्टरफेसको GUID फेला पार्न सकिएन। इन्टरफेस: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2363"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2368"/>
         <source>Trying to listen on the following list of IP addresses: &quot;%1&quot;</source>
         <translation>निम्न IP ठेगानाहरूको सूचीमा सुन्न प्रयास गर्दै: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2518"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2523"/>
         <source>Torrent reached the share ratio limit.</source>
         <translation>टोरेन्ट शेयर अनुपात सीमामा पुग्यो।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2536"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2541"/>
         <source>Torrent reached the share limit(s).</source>
         <translation>टोरेन्ट शेयर सीमा(हरू) मा पुग्यो।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2557"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2562"/>
         <source>Torrent: &quot;%1&quot;.</source>
         <translation>टोरेन्ट: &quot;%1&quot;।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2577"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2582"/>
         <source>Super seeding enabled.</source>
         <translation>सुपर सिडिङ सक्रिय पारियो।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2710"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2715"/>
         <source>Could not remove .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: %3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5509"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5532"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5514"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5537"/>
         <source>Failed to backup .torrent file. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5538"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5543"/>
         <source>Could not parse backup Magnet URI. Torrent: &quot;%1&quot;. URI: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5681"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5686"/>
         <source>Could not move .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6407"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6419"/>
         <source>Port forwarding failed. Protocol: %1. Local address: &quot;%2&quot;. Message: &quot;%3&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6411"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6423"/>
         <source>Port forwarding failed. Protocol: %1. Message: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6420"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6432"/>
         <source>Port forwarding succeeded. Protocol: %1. Local address: &quot;%2&quot;. External port: %3. Message: &quot;%4&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6424"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6436"/>
         <source>Port forwarding succeeded. Protocol: %1. External port: %2. Message: &quot;%3&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6861"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6873"/>
         <source>IP banned by libtorrent. IP: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7057"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7149"/>
         <source>Failed to load additional trackers from file. Reason: %1</source>
         <translation>फाइलबाट थप ट्रयाकरहरू लोड गर्न असफल भयो। कारण: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2524"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2529"/>
         <source>Torrent reached the seeding time limit.</source>
         <translation>टोरेन्टको सिडिङ समय सीमा पुग्यो।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2530"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2535"/>
         <source>Torrent reached the inactive seeding time limit.</source>
         <translation>टोरेन्टको निष्क्रिय सिडिङ समय सीमा पुग्यो।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1727"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1732"/>
         <source>Failed to load torrent. Reason: &quot;%1&quot;</source>
         <translation>टोरेन्ट लोड गर्न असफल भयो। कारण: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6760"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6772"/>
         <source>I2P error. Message: &quot;%1&quot;.</source>
         <translation>I2P त्रुटि। सन्देश: &quot;%1&quot;।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3207"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3212"/>
         <source>UPnP/NAT-PMP support: ON</source>
         <translation>UPnP/NAT-PMP समर्थन: खुला</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="799"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="804"/>
         <source>Saving resume data completed.</source>
         <translation>रिजुम डेटा सेभ गर्ने काम पूरा भयो।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="810"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="815"/>
         <source>BitTorrent session successfully finished.</source>
         <translation>BitTorrent सत्र सफलतापूर्वक समाप्त भयो।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="812"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="817"/>
         <source>Session shutdown timed out.</source>
         <translation>सत्र बन्द गर्ने समय सकियो।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2561"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2566"/>
         <source>Removing torrent.</source>
         <translation>टोरेन्ट हटाउँदै।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2566"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2571"/>
         <source>Removing torrent and deleting its content.</source>
         <translation>टोरेन्ट हटाउँदै र यसको सामग्री मेटाउँदै।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2572"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2577"/>
         <source>Torrent stopped.</source>
         <translation>टोरेन्ट रोकियो।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2586"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2591"/>
         <source>Torrent content removed. Torrent: &quot;%1&quot;</source>
         <translation>टोरेन्ट सामग्री हटाइयो। टोरेन्ट: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2590"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2595"/>
         <source>Failed to remove torrent content. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>टोरेन्ट सामग्री हटाउन असफल भयो। टोरेन्ट: &quot;%1&quot;। त्रुटि: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2718"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2723"/>
         <source>Torrent removed. Torrent: &quot;%1&quot;</source>
         <translation>टोरेन्ट हटाइयो। टोरेन्ट: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2910"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2915"/>
         <source>Merging of trackers is disabled</source>
         <translation>ट्र्याकरहरूको मर्ज गर्न निष्क्रिय पारिएको छ।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2920"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2925"/>
         <source>Trackers cannot be merged because it is a private torrent</source>
         <translation>ट्र्याकरहरू मर्ज गर्न सकिँदैन किनभने यो एक निजी टोरेन्ट हो।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2931"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2936"/>
         <source>Trackers are merged from new source</source>
         <translation>ट्रयाकरहरू नयाँ स्रोतबाट मर्ज गरिएका छन्</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3153"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3158"/>
         <source>Failed to add torrent. Reason: &quot;%1&quot;</source>
         <translation>टोरेन्ट थप्न असफल भयो। कारण: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3226"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3231"/>
         <source>UPnP/NAT-PMP support: OFF</source>
         <translation>UPnP/NAT-PMP समर्थन: बन्द</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3333"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3338"/>
         <source>Failed to download torrent metadata. Reason: &quot;%1&quot;</source>
         <translation>टोरेन्ट मेटाडेटा डाउनलोड गर्न असफल भयो। कारण: &quot;%1&quot;</translation>
     </message>
     <message>
-        <source>Failed to export torrent. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
-        <translation type="vanished">टोरेन्ट निर्यात गर्न असफल भयो। टोरेन्ट: &quot;%1&quot;। गन्तव्य: &quot;%2&quot;। कारण: &quot;%3&quot;</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3397"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3402"/>
         <source>Aborted saving resume data. Number of outstanding torrents: %1</source>
         <translation>रिजुम डेटा सेभ गर्ने कार्य रद्द गरियो। बाँकी रहेका टोरेन्टहरूको संख्या: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3533"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3538"/>
         <source>The configured network address is invalid. Address: &quot;%1&quot;</source>
         <translation>कन्फिगर गरिएको नेटवर्क ठेगाना अमान्य छ। ठेगाना: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3574"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3608"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3579"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3613"/>
         <source>Failed to find the configured network address to listen on. Address: &quot;%1&quot;</source>
         <translation>सुन्नको लागि कन्फिगर गरिएको नेटवर्क ठेगाना फेला पार्न असफल भयो। ठेगाना: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3587"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3592"/>
         <source>The configured network interface is invalid. Interface: &quot;%1&quot;</source>
         <translation>कन्फिगर गरिएको नेटवर्क इन्टरफेस अमान्य छ। इन्टरफेस: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4246"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4251"/>
         <source>Tracker list updated</source>
         <translation>ट्रयाकर सूची अद्यावधिक गरियो</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4250"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4255"/>
         <source>Failed to update tracker list. Reason: &quot;%1&quot;</source>
         <translation>ट्रयाकर सूची अद्यावधिक गर्न असफल भयो। कारण: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5581"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5586"/>
         <source>Added tracker to torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
         <translation>टोरेन्टमा ट्रयाकर थपियो। टोरेन्ट: &quot;%1&quot;। ट्रयाकर: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5588"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5593"/>
         <source>Removed tracker from torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
         <translation>टोरेन्टबाट ट्रयाकर हटाइयो। टोरेन्ट: &quot;%1&quot;। ट्रयाकर: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5600"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5605"/>
         <source>Added URL seed to torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
         <translation>टोरेन्टमा URL सिड थपियो। टोरेन्ट: &quot;%1&quot;। URL: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5606"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5611"/>
         <source>Removed URL seed from torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
         <translation>टोरेन्टबाट URL सिड हटाइयो। टोरेन्ट: &quot;%1&quot;। URL: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6889"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6901"/>
         <source>Generate resume data failed. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>रिजुम डेटा उत्पन्न गर्न असफल भयो। टोरेन्ट: &quot;%1&quot;। कारण: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6905"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6917"/>
         <source>Failed to restore torrent. Files were probably moved or storage isn&apos;t accessible. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>टोरेन्ट पुनर्स्थापित गर्न असफल भयो। फाइलहरू सम्भवतः सारिएका थिए वा भण्डारण पहुँचयोग्य थिएन। टोरेन्ट: &quot;%1&quot;। कारण: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6932"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6944"/>
         <source>File rename failed. Torrent: &quot;%1&quot;, file: &quot;%2&quot;, reason: &quot;%3&quot;</source>
         <translation>फाइल पुन: नामकरण असफल भयो। टोरेन्ट: &quot;%1&quot;, फाइल: &quot;%2&quot;, कारण: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6949"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6961"/>
         <source>Performance alert: %1. More info: %2</source>
         <translation>कार्यसम्पादन अलर्ट: %1। थप जानकारी: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7026"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7118"/>
         <source>Failed to remove partfile. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;.</source>
         <translation>पार्टफाइल हटाउन असफल भयो। टोरेन्ट: &quot;%1&quot;। कारण: &quot;%2&quot;।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5639"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5644"/>
         <source>Torrent resumed. Torrent: &quot;%1&quot;</source>
         <translation>टोरेन्ट पुनः सुरु भयो। टोरेन्ट: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5853"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5860"/>
         <source>Torrent download finished. Torrent: &quot;%1&quot;</source>
         <translation>टोरेन्ट डाउनलोड समाप्त भयो। टोरेन्ट: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5756"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5763"/>
         <source>Torrent move canceled. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
         <translation>टोरेन्ट सार्ने काम रद्द गरियो। टोरेन्ट: &quot;%1&quot;। स्रोत: &quot;%2&quot;। गन्तव्य: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2911"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2921"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2932"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3147"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2916"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2926"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2937"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3152"/>
         <source>Detected an attempt to add a duplicate torrent. Existing torrent: &quot;%1&quot;. Torrent infohash: %2. Result: %3</source>
         <translation>डुप्लिकेट टोरेन्ट थप्ने प्रयास पत्ता लाग्यो। अवस्थित टोरेन्ट: &quot;%1&quot;। टोरेन्ट इन्फोह्यास: %2। नतिजा: %3</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5633"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5638"/>
         <source>Torrent stopped. Torrent: &quot;%1&quot;</source>
         <translation>टोरेन्ट रोकियो। टोरेन्ट: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5767"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5774"/>
         <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: torrent is currently moving to the destination</source>
         <translation>टोरेन्ट सार्न लामबद्ध गर्न असफल भयो। टोरेन्ट: &quot;%1&quot;। स्रोत: &quot;%2&quot;। गन्तव्य: &quot;%3&quot;। कारण: टोरेन्ट हाल गन्तव्यमा सर्दै छ।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5776"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5783"/>
         <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot; Destination: &quot;%3&quot;. Reason: both paths point to the same location</source>
         <translation>टोरेन्ट सार्न लामबद्ध गर्न असफल भयो। टोरेन्ट: &quot;%1&quot;। स्रोत: &quot;%2&quot; गन्तव्य: &quot;%3&quot;। कारण: दुबै मार्गहरूले एउटै स्थानमा इंगित गर्छन्।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5784"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5791"/>
         <source>Enqueued torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
         <translation>टोरेन्ट सार्न पङ्क्तिबद्ध गरियो। टोरेन्ट: &quot;%1&quot;। स्रोत: &quot;%2&quot;। गन्तव्य: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5811"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5818"/>
         <source>Start moving torrent. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
         <translation>टोरेन्ट सार्न सुरु गर्नुहोस्। टोरेन्ट: &quot;%1&quot;। गन्तव्य: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5884"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5891"/>
         <source>Failed to save Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>वर्गहरूको कन्फिगरेसन सेभ गर्न असफल भयो। फाइल: &quot;%1&quot;। त्रुटि: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5931"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5938"/>
         <source>Failed to parse Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>वर्गहरूको कन्फिगरेसन पार्स गर्न असफल भयो। फाइल: &quot;%1&quot;। त्रुटि: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6036"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6048"/>
         <source>Successfully parsed the IP filter file. Number of rules applied: %1</source>
         <translation>IP फिल्टर फाइल सफलतापूर्वक पार्स गरियो। लागू गरिएका नियमहरूको संख्या: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6046"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6058"/>
         <source>Failed to parse the IP filter file</source>
         <translation>IP फिल्टर फाइल पार्स गर्न असफल भयो।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1734"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1739"/>
         <source>Restored torrent. Torrent: &quot;%1&quot;</source>
         <translation>टोरेन्ट पुनर्स्थापित गरियो। टोरेन्ट: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3167"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3172"/>
         <source>Added new torrent. Torrent: &quot;%1&quot;</source>
         <translation>नयाँ टोरेन्ट थपियो। टोरेन्ट: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4381"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4386"/>
         <source>Rejected invalid IP address range while applying the list of banned IP addresses. IP range: &quot;%1&quot;</source>
         <translation>प्रतिबन्धित IP ठेगानाहरूको सूची लागू गर्दा अवैध IP ठेगाना दायरा अस्वीकृत गरियो। IP दायरा: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6276"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6288"/>
         <source>Torrent errored. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>टोरेन्ट त्रुटि भयो। टोरेन्ट: &quot;%1&quot;। त्रुटि: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6332"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6344"/>
         <source>Torrent is missing SSL parameters. Torrent: &quot;%1&quot;. Message: &quot;%2&quot;</source>
         <translation>टोरेन्टमा SSL प्यारामिटरहरू छैनन्। टोरेन्ट: &quot;%1&quot;। सन्देश: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6395"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6407"/>
         <source>File error alert. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation>फाइल त्रुटि अलर्ट। टोरेन्ट: &quot;%1&quot;। फाइल: &quot;%2&quot;। कारण: &quot;%3&quot;</translation>
     </message>
     <message>
-        <source>UPnP/NAT-PMP port mapping failed. Message: &quot;%1&quot;</source>
-        <translation type="vanished">UPnP/NAT-PMP पोर्ट म्यापिङ असफल भयो। सन्देश: &quot;%1&quot;</translation>
-    </message>
-    <message>
-        <source>UPnP/NAT-PMP port mapping succeeded. Message: &quot;%1&quot;</source>
-        <translation type="vanished">UPnP/NAT-PMP पोर्ट म्यापिङ सफल भयो। सन्देश: &quot;%1&quot;</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6445"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6457"/>
         <source>IP filter</source>
         <comment>this peer was blocked. Reason: IP filter.</comment>
         <translation>IP फिल्टर</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6448"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6460"/>
         <source>filtered port (%1)</source>
         <comment>this peer was blocked. Reason: filtered port (8899).</comment>
         <translation>फिल्टर गरिएको पोर्ट (%1)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6454"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6466"/>
         <source>privileged port (%1)</source>
         <comment>this peer was blocked. Reason: privileged port (80).</comment>
         <translation>विशेषाधिकार प्राप्त पोर्ट (%1)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6493"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6505"/>
         <source>URL seed connection failed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Error: &quot;%3&quot;</source>
         <translation>URL सीड जडान असफल भयो। टोरेन्ट: &quot;%1&quot;। URL: &quot;%2&quot;। त्रुटि: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6548"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6560"/>
         <source>BitTorrent session encountered a serious error. Reason: &quot;%1&quot;</source>
         <translation>BitTorrent सत्रमा गम्भीर त्रुटि भयो। कारण: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6746"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6758"/>
         <source>SOCKS5 proxy error. Address: %1. Message: &quot;%2&quot;.</source>
         <translation>SOCKS5 प्रोक्सी त्रुटि। ठेगाना: %1। सन्देश: &quot;%2&quot;।</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6451"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6463"/>
         <source>%1 mixed mode restrictions</source>
         <comment>this peer was blocked. Reason: I2P mixed mode restrictions.</comment>
         <translation>%1 मिश्रित मोड प्रतिबन्धहरू</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5923"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5930"/>
         <source>Failed to load Categories. %1</source>
         <translation>वर्गहरू लोड गर्न असफल। %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5938"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5945"/>
         <source>Failed to load Categories configuration. File: &quot;%1&quot;. Error: &quot;Invalid data format&quot;</source>
         <translation>वर्गहरूको कन्फिगरेसन लोड गर्न असफल भयो। फाइल: &quot;%1&quot;। त्रुटि: &quot;अमान्य डेटा ढाँचा&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6457"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6469"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: uTP is disabled.</comment>
         <translation>%1 असक्षम पारिएको छ</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6460"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6472"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: TCP is disabled.</comment>
         <translation>%1 असक्षम पारिएको छ</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6499"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6511"/>
         <source>Received error message from URL seed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Message: &quot;%3&quot;</source>
         <translation>URL सिडबाट त्रुटि सन्देश प्राप्त भयो। टोरेन्ट: &quot;%1&quot;। URL: &quot;%2&quot;। सन्देश: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6508"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6520"/>
         <source>Successfully listening on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;</source>
         <translation>IP मा सफलतापूर्वक सुन्दै। IP: &quot;%1&quot;। पोर्ट: &quot;%2/%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6515"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6527"/>
         <source>Failed to listen on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;. Reason: &quot;%4&quot;</source>
         <translation>IP मा सुन्न असफल भयो। IP: &quot;%1&quot;। पोर्ट: &quot;%2/%3&quot;। कारण: &quot;%4&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6527"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6539"/>
         <source>Detected external IP. IP: &quot;%1&quot;</source>
         <translation>बाह्य IP पत्ता लाग्यो। IP: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6673"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6685"/>
         <source>Error: Internal alert queue is full and alerts are dropped, you might see degraded performance. Dropped alert type: &quot;%1&quot;. Message: &quot;%2&quot;</source>
         <translation>त्रुटि: आन्तरिक अलर्ट क्यु भरिएको छ र अलर्टहरू छोडिएका छन्, तपाईंले कार्यसम्पादन घटेको देख्न सक्नुहुन्छ। अलर्ट प्रकार छोडियो: &quot;%1&quot;। सन्देश: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6689"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6701"/>
         <source>Moved torrent successfully. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
         <translation>टोरेन्ट सफलतापूर्वक सारियो। टोरेन्ट: &quot;%1&quot;। गन्तव्य: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6706"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6718"/>
         <source>Failed to move torrent. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: &quot;%4&quot;</source>
         <translation>टोरेन्ट सार्न असफल भयो। टोरेन्ट: &quot;%1&quot;। स्रोत: &quot;%2&quot;। गन्तव्य: &quot;%3&quot;। कारण: &quot;%4&quot;</translation>
     </message>
@@ -3046,39 +3059,39 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="41"/>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="67"/>
         <source>The old path is invalid: &apos;%1&apos;.</source>
-        <translation type="unfinished">पुरानो मार्ग मान्य छैन:&apos;%1&apos;।</translation>
+        <translation>पुरानो मार्ग मान्य छैन:&apos;%1&apos;।</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="43"/>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="69"/>
         <source>The new path is invalid: &apos;%1&apos;.</source>
-        <translation type="unfinished">नयाँ मार्ग मान्य छैन:&apos;%1&apos;।</translation>
+        <translation>नयाँ मार्ग मान्य छैन:&apos;%1&apos;।</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="45"/>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="71"/>
         <source>Absolute path isn&apos;t allowed: &apos;%1&apos;.</source>
-        <translation type="unfinished">पूर्ण मार्गको अनुमति छैन: &apos;%1&apos;।</translation>
+        <translation>पूर्ण मार्गको अनुमति छैन: &apos;%1&apos;।</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="55"/>
         <source>The file already exists: &apos;%1&apos;.</source>
-        <translation type="unfinished">फाइल पहिले नै अवस्थित छ: &apos;%1&apos;।</translation>
+        <translation>फाइल पहिले नै अवस्थित छ: &apos;%1&apos;।</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="59"/>
         <source>No such file: &apos;%1&apos;.</source>
-        <translation type="unfinished">त्यस्तो कुनै फाइल छैन: &apos;%1&apos;।</translation>
+        <translation>त्यस्तो कुनै फाइल छैन: &apos;%1&apos;।</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="80"/>
         <source>The folder already exists: &apos;%1&apos;.</source>
-        <translation type="unfinished">फोल्डर पहिले नै अवस्थित छ: &apos;%1&apos;।</translation>
+        <translation>फोल्डर पहिले नै अवस्थित छ: &apos;%1&apos;।</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="87"/>
         <source>No such folder: &apos;%1&apos;.</source>
-        <translation type="unfinished">त्यस्तो कुनै फोल्डर छैन: &apos;%1&apos;।</translation>
+        <translation>त्यस्तो कुनै फोल्डर छैन: &apos;%1&apos;।</translation>
     </message>
 </context>
 <context>
@@ -3152,7 +3165,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>टोरेन्ट पुन: लोड गर्न असफल भयो। टोरेन्ट: %1। कारण: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/torrentimpl.cpp" line="2867"/>
+        <location filename="../base/bittorrent/torrentimpl.cpp" line="2868"/>
         <source>Missing metadata</source>
         <translation>मेटाडेटा हराएको छ</translation>
     </message>
@@ -3325,10 +3338,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>टोरेन्टहरूलाई चलिरहेको वा रोकिएको को रूपमा थप्नुहोस्</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">ह्यास जाँच छोड्नुहोस्</translation>
-    </message>
-    <message>
         <location filename="../app/cmdoptions.cpp" line="403"/>
         <source>Assign torrents to category. If the category doesn&apos;t exist, it will be created.</source>
         <translation>वर्गमा टोरेन्टहरू तोक्नुहोस्। यदि वर्ग अवस्थित छैन भने, यो सिर्जना गरिनेछ।</translation>
@@ -3451,27 +3460,28 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 <context>
     <name>ClientDataStorage</name>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="53"/>
+        <location filename="../webui/clientdatastorage.cpp" line="55"/>
         <source>Failed to load web client data. %1</source>
         <translation>वेब क्लाइन्ट डेटा लोड गर्न असफल भयो। %1</translation>
     </message>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="61"/>
+        <location filename="../webui/clientdatastorage.cpp" line="63"/>
         <source>Failed to parse web client data. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>वेब क्लाइन्ट डेटा पार्स गर्न असफल भयो। फाइल: &quot;%1&quot;। त्रुटि: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="68"/>
+        <location filename="../webui/clientdatastorage.cpp" line="70"/>
         <source>Failed to load web client data. File: &quot;%1&quot;. Error: &quot;Invalid data format&quot;</source>
         <translation>वेब क्लाइन्ट डेटा लोड गर्न असफल भयो। फाइल: &quot;%1&quot;। त्रुटि: &quot;अमान्य डेटा ढाँचा&quot;</translation>
     </message>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="113"/>
+        <location filename="../webui/clientdatastorage.cpp" line="124"/>
         <source>Total web client data must not be larger than %1 bytes</source>
         <translation>कुल वेब क्लाइन्ट डेटा %1 बाइट भन्दा ठूलो हुनुहुँदैन।</translation>
     </message>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="116"/>
+        <location filename="../webui/clientdatastorage.cpp" line="133"/>
+        <location filename="../webui/clientdatastorage.cpp" line="140"/>
         <source>Failed to save web client data. Error: &quot;%1&quot;</source>
         <translation>वेब क्लाइन्ट डेटा सेभ गर्न असफल भयो। त्रुटि: &quot;%1&quot;</translation>
     </message>
@@ -3559,52 +3569,41 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>टोरेन्ट(हरू) हटाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.ui" line="67"/>
         <source>Remember choice</source>
-        <translation>रोजाइ सम्झनुहोस्</translation>
+        <translation type="vanished">रोजाइ सम्झनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.ui" line="91"/>
+        <location filename="../gui/deletionconfirmationdialog.ui" line="77"/>
         <source>Also remove the content files</source>
         <translation>सामग्री फाइलहरू पनि हटाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="48"/>
+        <location filename="../gui/deletionconfirmationdialog.cpp" line="50"/>
         <source>Are you sure you want to remove &apos;%1&apos; from the transfer list?</source>
         <comment>Are you sure you want to remove &apos;ubuntu-linux-iso&apos; from the transfer list?</comment>
         <translation>के तपाईं स्थानान्तरण सूचीबाट &apos;%1&apos; हटाउन निश्चित हुनुहुन्छ?</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="50"/>
+        <location filename="../gui/deletionconfirmationdialog.cpp" line="52"/>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
         <comment>Are you sure you want to remove these 5 torrents from the transfer list?</comment>
         <translation>के तपाईं स्थानान्तरण सूचीबाट यी %1 टोरेन्टहरू हटाउन निश्चित हुनुहुन्छ?</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="70"/>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="72"/>
         <source>Remove torrent and content</source>
-        <translation>टोरेन्ट र सामग्री हटाउनुहोस्</translation>
+        <translation type="vanished">टोरेन्ट र सामग्री हटाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="70"/>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="72"/>
         <source>Remove torrent</source>
-        <translation>टोरेन्ट हटाउनुहोस्</translation>
+        <translation type="vanished">टोरेन्ट हटाउनुहोस्</translation>
     </message>
     <message>
+        <location filename="../gui/deletionconfirmationdialog.ui" line="87"/>
         <source>This choice is remembered for the next removal.</source>
         <translation>यो छनोट अर्को हटाउँदा सम्झिइनेछ।</translation>
     </message>
     <message>
-        <source>Remove</source>
-        <translation>हटाउनुहोस्</translation>
-    </message>
-    <message>
-        <source>This choice is remembered for the next removal.</source>
-        <translation>यो छनोट अर्को हटाउँदा सम्झिइनेछ।</translation>
-    </message>
-    <message>
+        <location filename="../gui/deletionconfirmationdialog.cpp" line="74"/>
         <source>Remove</source>
         <translation>हटाउनुहोस्</translation>
     </message>
@@ -3673,20 +3672,17 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>अवरुद्ध IP हरू</translation>
     </message>
     <message>
-        <location filename="../gui/executionlogwidget.cpp" line="95"/>
+        <location filename="../gui/executionlogwidget.cpp" line="98"/>
         <source>Copy</source>
         <translation>प्रतिलिपि गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/executionlogwidget.cpp" line="99"/>
+        <location filename="../gui/executionlogwidget.cpp" line="102"/>
         <source>Clear</source>
         <translation>खाली गर्नुहोस्</translation>
     </message>
     <message>
-        <source>WebUI Activity</source>
-        <translation>WebUI गतिविधि</translation>
-    </message>
-    <message>
+        <location filename="../gui/executionlogwidget.ui" line="48"/>
         <source>WebUI Activity</source>
         <translation>WebUI गतिविधि</translation>
     </message>
@@ -4011,32 +4007,32 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 <context>
     <name>KeyValueDataStorage</name>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="110"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="111"/>
         <source>Inserting (updating) database record failed. Database: %1. Error: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="155"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="156"/>
         <source>Fetching database record failed. Database: %1. Error: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="192"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="193"/>
         <source>Deleting database record failed. Database: %1. Error: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="406"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="411"/>
         <source>Opening database failed. Database: %1. Error: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="413"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="418"/>
         <source>Starting database transaction failed. Database: %1. Error: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="424"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="429"/>
         <source>Creating database table failed. Database: %1. Error: %2</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4087,54 +4083,54 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 <context>
     <name>Main</name>
     <message>
-        <location filename="../app/main.cpp" line="226"/>
+        <location filename="../app/main.cpp" line="230"/>
         <source>%1 is an unknown command line parameter.</source>
         <comment>--random-parameter is an unknown command line parameter.</comment>
         <translation>%1 एउटा अज्ञात कमाण्ड लाइन प्यारामिटर हो।</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="94"/>
+        <location filename="../app/main.cpp" line="93"/>
         <source>Run application with -h option to read about command line parameters.</source>
         <translation>कमाण्ड लाइन प्यारामिटरहरूको बारेमा पढ्न -h विकल्पको साथ एप्लिकेसन चलाउनुहोस्।</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="96"/>
+        <location filename="../app/main.cpp" line="95"/>
         <source>Bad command line</source>
         <translation>खराब कमाण्ड लाइन</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="102"/>
+        <location filename="../app/main.cpp" line="101"/>
         <source>Bad command line: </source>
         <translation>खराब कमाण्ड लाइन:</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="116"/>
+        <location filename="../app/main.cpp" line="115"/>
         <source>An unrecoverable error occurred.</source>
         <translation>पुन: प्राप्ति गर्न नसकिने त्रुटि भयो।</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="124"/>
-        <location filename="../app/main.cpp" line="128"/>
+        <location filename="../app/main.cpp" line="123"/>
+        <location filename="../app/main.cpp" line="127"/>
         <source>qBittorrent has encountered an unrecoverable error.</source>
         <translation>qBittorrent ले पुन: प्राप्ति गर्न नसकिने त्रुटिको सामना गरेको छ।</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="237"/>
+        <location filename="../app/main.cpp" line="241"/>
         <source>You cannot use %1: qBittorrent is already running.</source>
         <translation>तपाईँले %1 प्रयोग गर्न सक्नुहुन्न: qBittorrent पहिले नै चलिरहेको छ।</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="244"/>
+        <location filename="../app/main.cpp" line="248"/>
         <source>Another qBittorrent instance is already running.</source>
         <translation>अर्को qBittorrent इन्स्ट्यान्स पहिले नै चलिरहेको छ।</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="300"/>
+        <location filename="../app/main.cpp" line="303"/>
         <source>Found unexpected qBittorrent instance. Exiting this instance. Current process ID: %1.</source>
         <translation>अप्रत्याशित qBittorrent इन्स्ट्यान्स फेला पर्यो। यो इन्स्ट्यान्सबाट बाहिर निस्कँदै। हालको प्रक्रिया ID: %1।</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="309"/>
+        <location filename="../app/main.cpp" line="312"/>
         <source>Error when daemonizing. Reason: &quot;%1&quot;. Error code: %2.</source>
         <translation>डिमोनाइज गर्दा त्रुटि भयो। कारण: &quot;%1&quot;। त्रुटि कोड: %2।</translation>
     </message>
@@ -4170,11 +4166,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <location filename="../gui/mainwindow.ui" line="101"/>
         <source>&amp;View</source>
         <translation>हेर्ने (&amp;V)</translation>
-    </message>
-    <message>
-        <location filename="../gui/mainwindow.ui" line="130"/>
-        <source>Plugins</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="194"/>
@@ -4323,6 +4314,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>लग (&amp;L)</translation>
     </message>
     <message>
+        <location filename="../gui/mainwindow.ui" line="130"/>
+        <source>&amp;Plugins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../gui/mainwindow.ui" line="204"/>
         <source>Sta&amp;rt</source>
         <translation>सुरु गर्नुहोस् (&amp;R)</translation>
@@ -4455,12 +4451,12 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <location filename="../gui/mainwindow.ui" line="428"/>
         <location filename="../gui/mainwindow.ui" line="462"/>
-        <location filename="../gui/mainwindow.cpp" line="1541"/>
+        <location filename="../gui/mainwindow.cpp" line="1625"/>
         <source>Show</source>
         <translation>देखाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1699"/>
+        <location filename="../gui/mainwindow.cpp" line="1783"/>
         <source>Check for program updates</source>
         <translation>प्रोग्राम अपडेटहरू जाँच गर्नुहोस्</translation>
     </message>
@@ -4475,431 +4471,409 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>यदि तपाईंलाई qBittorrent मन पर्छ भने, कृपया दान गर्नुहोस्!</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1779"/>
-        <location filename="../gui/mainwindow.cpp" line="1781"/>
+        <location filename="../gui/mainwindow.cpp" line="1867"/>
+        <location filename="../gui/mainwindow.cpp" line="1869"/>
         <source>Execution Log</source>
         <translation>कार्यान्वयन लग</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="707"/>
+        <location filename="../gui/mainwindow.cpp" line="783"/>
         <source>Clear the password</source>
         <translation>पासवर्ड खाली गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="221"/>
+        <location filename="../gui/mainwindow.cpp" line="271"/>
         <source>&amp;Set Password</source>
         <translation>पासवर्ड सेट गर्नुहोस् (&amp;S)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="171"/>
+        <location filename="../gui/mainwindow.cpp" line="219"/>
         <source>Preferences</source>
         <translation>प्राथमिकताहरू</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="222"/>
+        <location filename="../gui/mainwindow.cpp" line="272"/>
         <source>&amp;Clear Password</source>
         <translation>पासवर्ड खाली गर्नुहोस् (&amp;C)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="279"/>
+        <location filename="../gui/mainwindow.cpp" line="352"/>
         <source>Transfers</source>
         <translation>स्थानान्तरणहरू</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="360"/>
+        <location filename="../gui/mainwindow.cpp" line="436"/>
         <source>&amp;Window</source>
         <translation>विन्डो (&amp;W)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="492"/>
-        <location filename="../gui/mainwindow.cpp" line="1312"/>
+        <location filename="../gui/mainwindow.cpp" line="568"/>
+        <location filename="../gui/mainwindow.cpp" line="1393"/>
         <source>qBittorrent is minimized to tray</source>
         <translation>qBittorrent ट्रेमा न्यूनतम गरिएको छ</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="492"/>
-        <location filename="../gui/mainwindow.cpp" line="1219"/>
-        <location filename="../gui/mainwindow.cpp" line="1312"/>
+        <location filename="../gui/mainwindow.cpp" line="568"/>
+        <location filename="../gui/mainwindow.cpp" line="1300"/>
+        <location filename="../gui/mainwindow.cpp" line="1393"/>
         <source>This behavior can be changed in the settings. You won&apos;t be reminded again.</source>
         <translation>यो व्यवहार सेटिङहरूमा परिवर्तन गर्न सकिन्छ। तपाईंलाई फेरि सम्झाइने छैन।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="605"/>
+        <location filename="../gui/mainwindow.cpp" line="681"/>
         <source>Icons Only</source>
         <translation>आइकनहरू मात्र</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="606"/>
+        <location filename="../gui/mainwindow.cpp" line="682"/>
         <source>Text Only</source>
         <translation>पाठ मात्र</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="607"/>
+        <location filename="../gui/mainwindow.cpp" line="683"/>
         <source>Text Alongside Icons</source>
         <translation>आइकनहरूसँगै पाठ</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="608"/>
+        <location filename="../gui/mainwindow.cpp" line="684"/>
         <source>Text Under Icons</source>
         <translation>आइकनहरू मुनि पाठ</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="609"/>
+        <location filename="../gui/mainwindow.cpp" line="685"/>
         <source>Follow System Style</source>
         <translation>सिस्टम शैली पालना गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="690"/>
-        <location filename="../gui/mainwindow.cpp" line="1060"/>
+        <location filename="../gui/mainwindow.cpp" line="766"/>
+        <location filename="../gui/mainwindow.cpp" line="1141"/>
         <source>UI lock password</source>
         <translation>UI लक पासवर्ड</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="691"/>
-        <location filename="../gui/mainwindow.cpp" line="1061"/>
+        <location filename="../gui/mainwindow.cpp" line="767"/>
+        <location filename="../gui/mainwindow.cpp" line="1142"/>
         <source>Please type the UI lock password:</source>
         <translation>कृपया UI लक पासवर्ड टाइप गर्नुहोस्:</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="708"/>
+        <location filename="../gui/mainwindow.cpp" line="784"/>
         <source>Are you sure you want to clear the password?</source>
         <translation>के तपाईं पासवर्ड खाली गर्न निश्चित हुनुहुन्छ?</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="767"/>
+        <location filename="../gui/mainwindow.cpp" line="848"/>
         <source>Use regular expressions</source>
         <translation>रेगुलर एक्सप्रेसनहरू प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="790"/>
-        <location filename="../gui/mainwindow.cpp" line="792"/>
+        <location filename="../gui/mainwindow.cpp" line="871"/>
+        <location filename="../gui/mainwindow.cpp" line="873"/>
         <source>Search Engine</source>
         <translation>खोज इन्जिन</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="790"/>
+        <location filename="../gui/mainwindow.cpp" line="871"/>
         <source>Search has failed</source>
         <translation>खोज असफल भयो</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="792"/>
+        <location filename="../gui/mainwindow.cpp" line="873"/>
         <source>Search has finished</source>
         <translation>खोज समाप्त भयो</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="799"/>
+        <location filename="../gui/mainwindow.cpp" line="308"/>
+        <location filename="../gui/mainwindow.cpp" line="880"/>
         <source>Search</source>
         <translation>खोज्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="824"/>
+        <location filename="../gui/mainwindow.cpp" line="905"/>
         <source>Transfers (%1)</source>
         <translation>स्थानान्तरणहरू (%1)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1083"/>
+        <location filename="../gui/mainwindow.cpp" line="1164"/>
         <source>qBittorrent was just updated and needs to be restarted for the changes to be effective.</source>
         <translation>qBittorrent भर्खरै अद्यावधिक गरिएको थियो र परिवर्तनहरू प्रभावकारी हुनको लागि पुन: सुरु गर्न आवश्यक छ।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1219"/>
+        <location filename="../gui/mainwindow.cpp" line="1300"/>
         <source>qBittorrent is closed to tray</source>
         <translation>qBittorrent ट्रेमा बन्द छ।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1239"/>
+        <location filename="../gui/mainwindow.cpp" line="1320"/>
         <source>Some files are currently transferring.</source>
         <translation>केही फाइलहरू हाल स्थानान्तरण भइरहेका छन्।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1239"/>
+        <location filename="../gui/mainwindow.cpp" line="1320"/>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>के तपाईं qBittorrent बन्द गर्न निश्चित हुनुहुन्छ?</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1241"/>
+        <location filename="../gui/mainwindow.cpp" line="1322"/>
         <source>&amp;No</source>
         <translation>होइन (&amp;N)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1242"/>
+        <location filename="../gui/mainwindow.cpp" line="1323"/>
         <source>&amp;Yes</source>
         <translation>हो (&amp;Y)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1243"/>
+        <location filename="../gui/mainwindow.cpp" line="1324"/>
         <source>&amp;Always Yes</source>
         <translation>सधैं हो (&amp;A)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1372"/>
+        <location filename="../gui/mainwindow.cpp" line="1453"/>
         <source>Options saved.</source>
         <translation>विकल्पहरू सेभ गरियो।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1890"/>
+        <location filename="../gui/mainwindow.cpp" line="1825"/>
+        <source>qBittorrent Kettle Edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/mainwindow.cpp" line="1978"/>
         <source>[PAUSED] %1</source>
         <comment>%1 is the rest of the window title</comment>
         <translation>[रोकिएको] %1</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1897"/>
+        <location filename="../gui/mainwindow.cpp" line="1985"/>
         <source>[D: %1, U: %2] %3</source>
         <comment>D = Download; U = Upload; %3 is the rest of the window title</comment>
         <translation>[डा: %1, अ: %2] %3</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1972"/>
+        <location filename="../gui/mainwindow.cpp" line="2060"/>
         <source>Failed SHA2-256 hash check for Python installer. File: &quot;%1&quot;. Result hash: &quot;%2&quot;. Expected hash: &quot;%3&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1994"/>
+        <location filename="../gui/mainwindow.cpp" line="2082"/>
         <source>Python installer could not be downloaded. Error: %1.
 Please install it manually.</source>
         <translation>पाइथन इन्स्टलर डाउनलोड गर्न सकिएन। त्रुटि: %1।
 कृपया यसलाई म्यानुअली इन्स्टल गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2002"/>
+        <location filename="../gui/mainwindow.cpp" line="2090"/>
         <source>Rename Python installer failed. Source: &quot;%1&quot;. Destination: &quot;%2&quot;.</source>
         <translation>पाइथन इन्स्टलरको नाम परिवर्तन गर्न असफल भयो। स्रोत: &quot;%1&quot;। गन्तव्य: &quot;%2&quot;।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2019"/>
+        <location filename="../gui/mainwindow.cpp" line="2107"/>
         <source>Python installation success.</source>
         <translation>पाइथन इन्स्टल सफल भयो।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2034"/>
+        <location filename="../gui/mainwindow.cpp" line="2122"/>
         <source>Exit code: %1.</source>
         <translation>प्रस्थान कोड: %1।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2035"/>
+        <location filename="../gui/mainwindow.cpp" line="2123"/>
         <source>Reason: installer crashed.</source>
         <translation>कारण: इन्स्टलर क्र्यास भयो।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2036"/>
+        <location filename="../gui/mainwindow.cpp" line="2124"/>
         <source>Python installation failed.</source>
         <translation>पाइथन इन्स्टल असफल भयो।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2039"/>
+        <location filename="../gui/mainwindow.cpp" line="2127"/>
         <source>Launching Python installer. File: &quot;%1&quot;.</source>
         <translation>पाइथन इन्स्टलर सुरु गर्दै। फाइल: &quot;%1&quot;।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1641"/>
-        <location filename="../gui/mainwindow.cpp" line="1647"/>
+        <location filename="../gui/mainwindow.cpp" line="1725"/>
+        <location filename="../gui/mainwindow.cpp" line="1731"/>
         <source>Missing Python Runtime</source>
         <translation>पाइथन रनटाइम अनुपस्थित छ</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1714"/>
         <source>qBittorrent Update Available</source>
-        <translation>qBittorrent अपडेट उपलब्ध छ</translation>
+        <translation type="vanished">qBittorrent अपडेट उपलब्ध छ</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1642"/>
+        <location filename="../gui/mainwindow.cpp" line="1726"/>
         <source>Python is required to use the search engine but it does not seem to be installed.
 Do you want to install it now?</source>
         <translation>खोज इन्जिन प्रयोग गर्न पाइथन आवश्यक छ तर यो स्थापना भएको देखिँदैन।
 के तपाईं यसलाई अहिले स्थापना गर्न चाहनुहुन्छ?</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1648"/>
+        <location filename="../gui/mainwindow.cpp" line="1732"/>
         <source>Python is required to use the search engine but it does not seem to be installed.</source>
         <translation>खोज इन्जिन प्रयोग गर्न पाइथन आवश्यक छ तर यो स्थापना भएको देखिँदैन।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1660"/>
-        <location filename="../gui/mainwindow.cpp" line="1667"/>
+        <location filename="../gui/mainwindow.cpp" line="1744"/>
+        <location filename="../gui/mainwindow.cpp" line="1751"/>
         <source>Old Python Runtime</source>
         <translation>पुरानो पाइथन रनटाइम</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1711"/>
         <source>A new version is available.</source>
-        <translation>नयाँ संस्करण उपलब्ध छ।</translation>
+        <translation type="vanished">नयाँ संस्करण उपलब्ध छ।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1712"/>
         <source>Do you want to download %1?</source>
-        <translation>के तपाईं %1 डाउनलोड गर्न चाहनुहुन्छ?</translation>
+        <translation type="vanished">के तपाईं %1 डाउनलोड गर्न चाहनुहुन्छ?</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1713"/>
         <source>Open changelog...</source>
-        <translation>चेन्जलग खोल्नुहोस्...</translation>
+        <translation type="vanished">चेन्जलग खोल्नुहोस्...</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1735"/>
         <source>No updates available.
 You are already using the latest version.</source>
-        <translation>कुनै अपडेट उपलब्ध छैन।
+        <translation type="vanished">कुनै अपडेट उपलब्ध छैन।
 तपाईं पहिले नै पछिल्लो संस्करण प्रयोग गर्दै हुनुहुन्छ।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1698"/>
+        <location filename="../gui/mainwindow.cpp" line="1782"/>
         <source>&amp;Check for Updates</source>
         <translation>अपडेटहरू जाँच गर्नुहोस् (&amp;C)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1661"/>
+        <location filename="../gui/mainwindow.cpp" line="1745"/>
         <source>Your Python version (%1) is outdated. Minimum requirement: %2.
 Do you want to install a newer version now?</source>
         <translation>तपाईंको पाइथन संस्करण (%1) पुरानो भइसकेको छ। न्यूनतम आवश्यकता: %2।
 के तपाईं अहिले नयाँ संस्करण स्थापना गर्न चाहनुहुन्छ?</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1668"/>
+        <location filename="../gui/mainwindow.cpp" line="1752"/>
         <source>Your Python version (%1) is outdated. Please upgrade to latest version for search engines to work.
 Minimum requirement: %2.</source>
         <translation>तपाईंको पाइथन संस्करण (%1) पुरानो भइसकेको छ। खोज इन्जिनहरूले काम गर्नको लागि कृपया पछिल्लो संस्करणमा स्तरोन्नति गर्नुहोस्।
 न्यूनतम आवश्यकता: %2।</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1920"/>
+        <location filename="../gui/mainwindow.cpp" line="2008"/>
         <source>Paused</source>
         <translation>रोकिएको</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1931"/>
+        <location filename="../gui/mainwindow.cpp" line="2019"/>
         <source>Checking for Updates...</source>
         <translation>अपडेटहरू जाँच गर्दै...</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1932"/>
+        <location filename="../gui/mainwindow.cpp" line="2020"/>
         <source>Already checking for program updates in the background</source>
         <translation>पृष्ठभूमिमा प्रोग्राम अपडेटहरूको लागि पहिले नै जाँच गर्दै</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1948"/>
+        <location filename="../gui/mainwindow.cpp" line="2036"/>
         <source>Python installation in progress...</source>
         <translation>पाइथन स्थापना प्रगतिमा छ...</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1964"/>
+        <location filename="../gui/mainwindow.cpp" line="2052"/>
         <source>Failed to open Python installer. File: &quot;%1&quot;.</source>
         <translation>पाइथन इन्स्टलर खोल्न असफल भयो। फाइल: &quot;%1&quot;।</translation>
     </message>
     <message>
-        <source>Failed MD5 hash check for Python installer. File: &quot;%1&quot;. Result hash: &quot;%2&quot;. Expected hash: &quot;%3&quot;.</source>
-        <translation type="vanished">पाइथन इन्स्टलरको लागि MD5 ह्यास जाँच असफल भयो। फाइल: &quot;%1&quot;। नतिजा ह्यास: &quot;%2&quot;। अपेक्षित ह्यास: &quot;%3&quot;।</translation>
-    </message>
-    <message>
-        <source>Failed SHA3-512 hash check for Python installer. File: &quot;%1&quot;. Result hash: &quot;%2&quot;. Expected hash: &quot;%3&quot;.</source>
-        <translation type="vanished">पाइथन इन्स्टलरको लागि SHA3-512 ह्यास जाँच असफल भयो। फाइल: &quot;%1&quot;। नतिजा ह्यास: &quot;%2&quot;। अपेक्षित ह्यास: &quot;%3&quot;।</translation>
-    </message>
-    <message>
-        <location filename="../gui/mainwindow.cpp" line="1993"/>
+        <location filename="../gui/mainwindow.cpp" line="2081"/>
         <source>Download error</source>
         <translation>डाउनलोड त्रुटि</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="697"/>
-        <location filename="../gui/mainwindow.cpp" line="1069"/>
+        <location filename="../gui/mainwindow.cpp" line="773"/>
+        <location filename="../gui/mainwindow.cpp" line="1150"/>
         <source>Invalid password</source>
         <translation>अमान्य पासवर्ड</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="246"/>
+        <location filename="../gui/mainwindow.cpp" line="299"/>
         <source>Filter torrents...</source>
         <translation>टोरेन्टहरू फिल्टर गर्नुहोस्...</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="256"/>
+        <location filename="../gui/mainwindow.cpp" line="324"/>
         <source>Filter by:</source>
         <translation>निम्न अनुसार फिल्टर गर्नुहोस्:</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="697"/>
+        <location filename="../gui/mainwindow.cpp" line="773"/>
         <source>The password must be at least 3 characters long</source>
         <translation>पासवर्ड कम्तिमा 3 वर्ण लामो हुनुपर्छ</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="733"/>
-        <location filename="../gui/mainwindow.cpp" line="746"/>
-        <location filename="../gui/mainwindow.cpp" line="748"/>
+        <location filename="../gui/mainwindow.cpp" line="809"/>
+        <location filename="../gui/mainwindow.cpp" line="827"/>
+        <location filename="../gui/mainwindow.cpp" line="829"/>
         <source>RSS (%1)</source>
         <translation>RSS (%1)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1069"/>
+        <location filename="../gui/mainwindow.cpp" line="1150"/>
         <source>The password is invalid</source>
         <translation>पासवर्ड अमान्य छ</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1914"/>
+        <location filename="../gui/mainwindow.cpp" line="2002"/>
         <source>DL speed: %1</source>
         <comment>e.g: Download speed: 10 KiB/s</comment>
         <translation>डा. गति: %1</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1915"/>
+        <location filename="../gui/mainwindow.cpp" line="2003"/>
         <source>UP speed: %1</source>
         <comment>e.g: Upload speed: 10 KiB/s</comment>
         <translation>अ. गति: %1</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1541"/>
+        <location filename="../gui/mainwindow.cpp" line="1625"/>
         <source>Hide</source>
         <translation>लुकाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1237"/>
+        <location filename="../gui/mainwindow.cpp" line="1318"/>
         <source>Exiting qBittorrent</source>
         <translation>qBittorrent बाट बाहिर निस्कँदै</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1345"/>
+        <location filename="../gui/mainwindow.cpp" line="1426"/>
         <source>Open Torrent Files</source>
         <translation>टोरेन्ट फाइलहरू खोल्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1346"/>
+        <location filename="../gui/mainwindow.cpp" line="1427"/>
         <source>Torrent Files</source>
         <translation>टोरेन्ट फाइलहरू</translation>
     </message>
     <message>
+        <location filename="../gui/mainwindow.cpp" line="1796"/>
         <source>Kettle Edition %1 is available.</source>
         <translation>Kettle Edition %1 उपलब्ध छ।</translation>
     </message>
     <message>
+        <location filename="../gui/mainwindow.cpp" line="1809"/>
         <source>qBittorrent Kettle Edition %1 is available. It is downloaded now and installed at 4:00 AM, or when qBittorrent starts next.</source>
         <translation>qBittorrent Kettle Edition %1 उपलब्ध छ। यो अहिले डाउनलोड हुँदैछ र बिहान ४:०० बजे वा qBittorrent अर्को पटक सुरु हुँदा स्थापना हुनेछ।</translation>
     </message>
     <message>
+        <location filename="../gui/mainwindow.cpp" line="1811"/>
         <source>qBittorrent Kettle Edition %1 is available. It is downloaded now. Turn on &quot;Automatically install Kettle Edition updates&quot; in Options to install it.</source>
         <translation>qBittorrent Kettle Edition %1 उपलब्ध छ। यो अहिले डाउनलोड हुँदैछ। स्थापना गर्न विकल्पमा &quot;Kettle Edition अपडेट आफैँ स्थापना गर्नुहोस्&quot; खोल्नुहोस्।</translation>
     </message>
     <message>
+        <location filename="../gui/mainwindow.cpp" line="1816"/>
         <source>You have the latest qBittorrent Kettle Edition (%1).</source>
         <translation>तपाईंसँग qBittorrent Kettle Edition को पछिल्लो संस्करण (%1) छ।</translation>
     </message>
     <message>
-        <source>Could not check for qBittorrent Kettle Edition updates. See the Execution Log for details.</source>
-        <translation>qBittorrent Kettle Edition अपडेट जाँच गर्न सकिएन। विवरणका लागि कार्यान्वयन लग हेर्नुहोस्।</translation>
-    </message>
-    <message>
-        <source>Kettle Edition %1 is available.</source>
-        <translation>Kettle Edition %1 उपलब्ध छ।</translation>
-    </message>
-    <message>
-        <source>qBittorrent Kettle Edition %1 is available. It is downloaded now and installed at 4:00 AM, or when qBittorrent starts next.</source>
-        <translation>qBittorrent Kettle Edition %1 उपलब्ध छ। यो अहिले डाउनलोड हुँदैछ र बिहान ४:०० बजे वा qBittorrent अर्को पटक सुरु हुँदा स्थापना हुनेछ।</translation>
-    </message>
-    <message>
-        <source>qBittorrent Kettle Edition %1 is available. It is downloaded now. Turn on &quot;Automatically install Kettle Edition updates&quot; in Options to install it.</source>
-        <translation>qBittorrent Kettle Edition %1 उपलब्ध छ। यो अहिले डाउनलोड हुँदैछ। स्थापना गर्न विकल्पमा &quot;Kettle Edition अपडेट आफैँ स्थापना गर्नुहोस्&quot; खोल्नुहोस्।</translation>
-    </message>
-    <message>
-        <source>You have the latest qBittorrent Kettle Edition (%1).</source>
-        <translation>तपाईंसँग qBittorrent Kettle Edition को पछिल्लो संस्करण (%1) छ।</translation>
-    </message>
-    <message>
+        <location filename="../gui/mainwindow.cpp" line="1820"/>
         <source>Could not check for qBittorrent Kettle Edition updates. See the Execution Log for details.</source>
         <translation>qBittorrent Kettle Edition अपडेट जाँच गर्न सकिएन। विवरणका लागि कार्यान्वयन लग हेर्नुहोस्।</translation>
     </message>
@@ -5104,12 +5078,12 @@ Minimum requirement: %2.</source>
 <context>
     <name>Net::DownloadManager</name>
     <message>
-        <location filename="../base/net/downloadmanager.cpp" line="155"/>
+        <location filename="../base/net/downloadmanager.cpp" line="156"/>
         <source>SSL error, URL: &quot;%1&quot;, errors: &quot;%2&quot;</source>
         <translation>SSL त्रुटि, URL: &quot;%1&quot;, त्रुटिहरू: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/net/downloadmanager.cpp" line="159"/>
+        <location filename="../base/net/downloadmanager.cpp" line="160"/>
         <source>Ignoring SSL error, URL: &quot;%1&quot;, errors: &quot;%2&quot;</source>
         <translation>SSL त्रुटिलाई बेवास्ता गर्दै, URL: &quot;%1&quot;, त्रुटिहरू: &quot;%2&quot;</translation>
     </message>
@@ -6405,17 +6379,17 @@ Minimum requirement: %2.</source>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="293"/>
         <source>Connection failed, unrecognized reply: %1</source>
-        <translation type="unfinished">जडान असफल भयो, अपरिचित जवाफ: %1</translation>
+        <translation>जडान असफल भयो, अपरिचित जवाफ: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="319"/>
         <source>STARTTLS is required but was not enabled by the server. Unable to send the email.</source>
-        <translation type="unfinished">STARTTLS आवश्यक छ तर सर्भरले सक्षम पारेको थिएन। इमेल पठाउन सकिएन।</translation>
+        <translation>STARTTLS आवश्यक छ तर सर्भरले सक्षम पारेको थिएन। इमेल पठाउन सकिएन।</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="345"/>
         <source>Authentication failed, msg: %1</source>
-        <translation type="unfinished">प्रमाणीकरण असफल भयो, सन्देश: %1</translation>
+        <translation>प्रमाणीकरण असफल भयो, सन्देश: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="364"/>
@@ -6426,42 +6400,42 @@ Minimum requirement: %2.</source>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="366"/>
         <source>&lt;mail from&gt; was rejected by server, msg: %1</source>
-        <translation type="unfinished">सर्भरद्वारा &lt;mail from&gt; अस्वीकार गरिएको थियो, सन्देश: %1</translation>
+        <translation>सर्भरद्वारा &lt;mail from&gt; अस्वीकार गरिएको थियो, सन्देश: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="392"/>
         <source>&lt;data&gt; was rejected by server, msg: %1</source>
-        <translation type="unfinished">सर्भरद्वारा &lt;data&gt; अस्वीकार गरिएको थियो, सन्देश: %1</translation>
+        <translation>सर्भरद्वारा &lt;data&gt; अस्वीकार गरिएको थियो, सन्देश: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="406"/>
         <source>Message was rejected by the server, error: %1</source>
-        <translation type="unfinished">सर्भरद्वारा सन्देश अस्वीकार गरियो, त्रुटि: %1</translation>
+        <translation>सर्भरद्वारा सन्देश अस्वीकार गरियो, त्रुटि: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="450"/>
         <source>Both EHLO and HELO failed, msg: %1</source>
-        <translation type="unfinished">EHLO र HELO दुवै असफल भए, सन्देश: %1</translation>
+        <translation>EHLO र HELO दुवै असफल भए, सन्देश: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="491"/>
         <source>STARTTLS is required but was not offered by the server. Unable to send the email.</source>
-        <translation type="unfinished">STARTTLS आवश्यक छ तर सर्भरले प्रस्ताव गरेको थिएन। इमेल पठाउन सकिएन।</translation>
+        <translation>STARTTLS आवश्यक छ तर सर्भरले प्रस्ताव गरेको थिएन। इमेल पठाउन सकिएन।</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="537"/>
         <source>The SMTP server does not seem to support any of the authentications modes we support [CRAM-MD5|PLAIN|LOGIN], skipping authentication, knowing it is likely to fail... Server Auth Modes: %1</source>
-        <translation type="unfinished">SMTP सर्भरले हामीले समर्थन गर्ने कुनै पनि प्रमाणीकरण मोडहरूलाई समर्थन गरेको देखिँदैन [CRAM-MD5|PLAIN|LOGIN], प्रमाणीकरण छोड्दै, यो असफल हुने सम्भावना छ भन्ने थाहा पाउँदा... सर्भर प्रमाणीकरण मोडहरू: %1</translation>
+        <translation>SMTP सर्भरले हामीले समर्थन गर्ने कुनै पनि प्रमाणीकरण मोडहरूलाई समर्थन गरेको देखिँदैन [CRAM-MD5|PLAIN|LOGIN], प्रमाणीकरण छोड्दै, यो असफल हुने सम्भावना छ भन्ने थाहा पाउँदा... सर्भर प्रमाणीकरण मोडहरू: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="622"/>
         <source>Email Notification Error: %1</source>
-        <translation type="unfinished">इमेल सूचना त्रुटि: %1</translation>
+        <translation>इमेल सूचना त्रुटि: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="634"/>
         <source>Check the email server supports SMTPS (SMTP over SSL) and you are using the correct port</source>
-        <translation type="unfinished">जाँच गर्नुहोस् कि इमेल सर्भरले SMTPS (SSL माथि SMTP) समर्थन गर्छ कि गर्दैन र तपाईं सही पोर्ट प्रयोग गर्दै हुनुहुन्छ</translation>
+        <translation>जाँच गर्नुहोस् कि इमेल सर्भरले SMTPS (SSL माथि SMTP) समर्थन गर्छ कि गर्दैन र तपाईं सही पोर्ट प्रयोग गर्दै हुनुहुन्छ</translation>
     </message>
 </context>
 <context>
@@ -6523,366 +6497,368 @@ Minimum requirement: %2.</source>
         <translation>विकल्पहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="52"/>
+        <location filename="../gui/optionsdialog.ui" line="34"/>
         <source>Behavior</source>
         <translation>व्यवहार</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="57"/>
+        <location filename="../gui/optionsdialog.ui" line="39"/>
         <source>Downloads</source>
         <translation>डाउनलोडहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="62"/>
+        <location filename="../gui/optionsdialog.ui" line="44"/>
         <source>Connection</source>
         <translation>जडान</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="67"/>
+        <location filename="../gui/optionsdialog.ui" line="49"/>
         <source>Speed</source>
         <translation>गति</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="72"/>
+        <location filename="../gui/optionsdialog.ui" line="54"/>
         <source>BitTorrent</source>
         <translation>BitTorrent</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="82"/>
+        <location filename="../gui/optionsdialog.ui" line="59"/>
         <source>RSS</source>
         <translation>RSS</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="92"/>
+        <location filename="../gui/optionsdialog.ui" line="74"/>
         <source>Advanced</source>
         <translation>उन्नत</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="264"/>
+        <location filename="../gui/optionsdialog.ui" line="249"/>
         <source>Customize UI Theme...</source>
         <translation>UI थिम अनुकूलित गर्नुहोस्...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="274"/>
+        <location filename="../gui/optionsdialog.ui" line="259"/>
         <source>Transfer List</source>
         <translation>स्थानान्तरण सूची</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="283"/>
+        <location filename="../gui/optionsdialog.ui" line="268"/>
         <source>Confirm when deleting torrents</source>
         <translation>टोरेन्टहरू मेटाउँदा पुष्टि गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="293"/>
+        <location filename="../gui/optionsdialog.ui" line="278"/>
         <source>Use alternating row colors</source>
         <extracomment>In table elements, every other row will have a grey background.</extracomment>
         <translation>वैकल्पिक पङ्क्ति रङहरू प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="322"/>
+        <location filename="../gui/optionsdialog.ui" line="307"/>
         <source>Hide zero and infinity values</source>
         <translation>शून्य र अनन्त मानहरू लुकाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="330"/>
+        <location filename="../gui/optionsdialog.ui" line="315"/>
         <source>Always</source>
         <translation>सधैं</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="358"/>
+        <location filename="../gui/optionsdialog.ui" line="343"/>
         <source>Action on double-click</source>
         <translation>डबल-क्लिकमा कार्य</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="364"/>
+        <location filename="../gui/optionsdialog.ui" line="349"/>
         <source>Downloading torrents:</source>
         <translation>टोरेन्टहरू डाउनलोड गर्दै:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="380"/>
-        <location filename="../gui/optionsdialog.ui" line="429"/>
+        <location filename="../gui/optionsdialog.ui" line="365"/>
+        <location filename="../gui/optionsdialog.ui" line="414"/>
         <source>Open destination folder</source>
         <translation>गन्तव्य फोल्डर खोल्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="395"/>
-        <location filename="../gui/optionsdialog.ui" line="444"/>
+        <location filename="../gui/optionsdialog.ui" line="380"/>
+        <location filename="../gui/optionsdialog.ui" line="429"/>
         <source>No action</source>
         <translation>कुनै कार्य होइन</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="416"/>
+        <location filename="../gui/optionsdialog.ui" line="401"/>
         <source>Completed torrents:</source>
         <translation>पूरा भएका टोरेन्टहरू:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="455"/>
+        <location filename="../gui/optionsdialog.ui" line="440"/>
         <source>Auto hide zero status filters</source>
         <translation>शून्य स्थिति फिल्टरहरू स्वतः लुकाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="462"/>
+        <location filename="../gui/optionsdialog.ui" line="447"/>
         <source>Use separate &quot;Tracker status&quot; filter. Otherwise it gets merged with &quot;Trackers&quot; filter.</source>
         <translation>छुट्टै &quot;ट्र्याकर स्थिति&quot; फिल्टर प्रयोग गर्नुहोस्। अन्यथा यो &quot;ट्र्याकरहरू&quot; फिल्टरसँग मर्ज हुन्छ।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="465"/>
+        <location filename="../gui/optionsdialog.ui" line="450"/>
         <source>Use separate &quot;Tracker status&quot; filter</source>
         <translation>छुट्टै &quot;ट्र्याकर स्थिति&quot; फिल्टर प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="517"/>
+        <location filename="../gui/optionsdialog.ui" line="479"/>
         <source>Desktop</source>
         <translation>डेस्कटप</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="523"/>
+        <location filename="../gui/optionsdialog.ui" line="485"/>
         <source>Start qBittorrent on Windows start up</source>
         <translation>विन्डोज स्टार्टअपमा qBittorrent सुरु गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="530"/>
+        <location filename="../gui/optionsdialog.ui" line="492"/>
         <source>Show splash screen on start up</source>
         <translation>सुरु गर्दा स्प्ल्याश स्क्रिन देखाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="574"/>
+        <location filename="../gui/optionsdialog.ui" line="536"/>
         <source>Confirmation on exit when torrents are active</source>
         <translation>टोरेन्टहरू सक्रिय हुँदा बाहिर निस्कँदा पुष्टिकरण</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="584"/>
+        <location filename="../gui/optionsdialog.ui" line="546"/>
         <source>Confirmation on auto-exit when downloads finish</source>
         <translation>डाउनलोड समाप्त भएपछि स्वतः बाहिर निस्कँदा पुष्टिकरण</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="641"/>
+        <location filename="../gui/optionsdialog.ui" line="603"/>
         <source>Monochrome</source>
         <translation>मोनोक्रोम</translation>
     </message>
     <message>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;To set qBittorrent as default program for .torrent files and/or Magnet links&lt;br/&gt;you can use &lt;span style=&quot; font-weight:600;&quot;&gt;Default Programs&lt;/span&gt; dialog from &lt;span style=&quot; font-weight:600;&quot;&gt;Control Panel&lt;/span&gt;.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="vanished">&lt;html&gt;&lt;head&gt;&lt;body&gt;&lt;p&gt;.torrent फाइलहरू र/वा म्याग्नेट लिङ्कहरू&lt;br/&gt;को लागि पूर्वनिर्धारित कार्यक्रमको रूपमा qBittorrent सेट गर्न तपाईंले &lt;span style=&quot; font-weight:600;&quot;&gt;कन्ट्रोल प्यानल&lt;/span&gt; बाट &lt;span style=&quot; font-weight:600;&quot;&gt;पूर्वनिर्धारित कार्यक्रम&lt;/span&gt; संवाद प्रयोग गर्न सक्नुहुन्छ।&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="756"/>
+        <location filename="../gui/optionsdialog.ui" line="718"/>
         <source>Show speed in Dock</source>
         <translation>डकमा गति देखाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="763"/>
+        <location filename="../gui/optionsdialog.ui" line="725"/>
         <source>Show qBittorrent in menu bar</source>
         <translation>मेनु पट्टीमा qBittorrent देखाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="840"/>
+        <location filename="../gui/optionsdialog.ui" line="871"/>
         <source> KiB</source>
         <translation>कि.बी.</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="964"/>
         <source>Show free disk space in status bar</source>
-        <translation type="vanished">स्थिति पट्टीमा खाली डिस्क ठाउँ देखाउनुहोस्</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1018"/>
+        <location filename="../gui/optionsdialog.ui" line="971"/>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.ui" line="1063"/>
         <source>Torrent content layout:</source>
         <translation>टोरेन्ट सामग्री लेआउट:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1029"/>
+        <location filename="../gui/optionsdialog.ui" line="1074"/>
         <source>Original</source>
         <translation>सक्कल</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1034"/>
+        <location filename="../gui/optionsdialog.ui" line="1079"/>
         <source>Create subfolder</source>
         <translation>सबफोल्डर निर्माण गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1039"/>
+        <location filename="../gui/optionsdialog.ui" line="1084"/>
         <source>Don&apos;t create subfolder</source>
         <translation>सबफोल्डर सिर्जना नगर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1062"/>
+        <location filename="../gui/optionsdialog.ui" line="1107"/>
         <source>The torrent will be added to the top of the download queue</source>
         <translation>टोरेन्ट डाउनलोड लाइनको शीर्षमा थपिनेछ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1065"/>
+        <location filename="../gui/optionsdialog.ui" line="1110"/>
         <source>Add to top of queue</source>
         <extracomment>The torrent will be added to the top of the download queue</extracomment>
         <translation>लाइनको शीर्षमा थप्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1134"/>
+        <location filename="../gui/optionsdialog.ui" line="1179"/>
         <source>Merge trackers to existing torrent</source>
         <translation>अवस्थित टोरेन्टमा ट्र्याकरहरू मर्ज गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1157"/>
+        <location filename="../gui/optionsdialog.ui" line="1202"/>
         <source>Store backup .torrent file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1163"/>
+        <location filename="../gui/optionsdialog.ui" line="1208"/>
         <source>Store backup in:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1173"/>
+        <location filename="../gui/optionsdialog.ui" line="1218"/>
         <source>When torrent finished move backup to:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1183"/>
+        <location filename="../gui/optionsdialog.ui" line="1228"/>
         <source>Remove backup when removing torrent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1196"/>
+        <location filename="../gui/optionsdialog.ui" line="1241"/>
         <source>De&amp;lete .torrent file afterwards </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1265"/>
+        <location filename="../gui/optionsdialog.ui" line="1310"/>
         <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
         <translation>चयन नगरिएका फाइलहरूलाई &quot;.unwanted&quot; फोल्डरमा राख्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1541"/>
+        <location filename="../gui/optionsdialog.ui" line="1586"/>
         <source>Add...</source>
         <translation>थप्नुहोस्...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1551"/>
+        <location filename="../gui/optionsdialog.ui" line="1596"/>
         <source>Options..</source>
         <translation>विकल्पहरू..</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1561"/>
+        <location filename="../gui/optionsdialog.ui" line="1606"/>
         <source>Remove</source>
         <translation>हटाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1628"/>
+        <location filename="../gui/optionsdialog.ui" line="1673"/>
         <source>Email notification &amp;upon download completion</source>
         <translation>डाउनलोड पूरा भएपछि इमेल सूचना (&amp;U)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1686"/>
+        <location filename="../gui/optionsdialog.ui" line="1731"/>
         <source>SMTP encryption:</source>
         <translation>SMTP इन्क्रिप्शन:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1698"/>
+        <location filename="../gui/optionsdialog.ui" line="1743"/>
         <source>Default port: </source>
         <translation>पूर्वनिर्धारित पोर्ट:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1767"/>
+        <location filename="../gui/optionsdialog.ui" line="1812"/>
         <source>Send test email</source>
         <translation>परीक्षण इमेल पठाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1783"/>
+        <location filename="../gui/optionsdialog.ui" line="1828"/>
         <source>Run on torrent added:</source>
         <translation>टोरेन्टमा चलाउने थपियो:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1801"/>
+        <location filename="../gui/optionsdialog.ui" line="1846"/>
         <source>Run on torrent finished:</source>
         <translation>टोरेन्टमा चलाउने समाप्त भयो:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1873"/>
+        <location filename="../gui/optionsdialog.ui" line="1918"/>
         <source>Peer connection protocol:</source>
         <translation>पियर जडान प्रोटोकल:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1932"/>
+        <location filename="../gui/optionsdialog.ui" line="1977"/>
         <source>Any</source>
         <translation>कुनै</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2082"/>
+        <location filename="../gui/optionsdialog.ui" line="2127"/>
         <source>I2P (experimental)</source>
         <translation>I2P (प्रयोगात्मक)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2144"/>
+        <location filename="../gui/optionsdialog.ui" line="2189"/>
         <source>Mixed mode</source>
         <translation>मिश्रित मोड</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2151"/>
+        <location filename="../gui/optionsdialog.ui" line="2196"/>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2239"/>
+        <location filename="../gui/optionsdialog.ui" line="2284"/>
         <source>If checked, hostname lookups are done via the proxy</source>
         <translation>यदि जाँच गरियो भने, होस्टनाम लुकअपहरू प्रोक्सी मार्फत गरिन्छन्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2242"/>
+        <location filename="../gui/optionsdialog.ui" line="2287"/>
         <source>Perform hostname lookup via proxy</source>
         <translation>प्रोक्सी मार्फत होस्टनाम लुकअप गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2302"/>
+        <location filename="../gui/optionsdialog.ui" line="2347"/>
         <source>Use proxy for BitTorrent purposes</source>
         <translation>बिटटोरेन्ट उद्देश्यका लागि प्रोक्सी प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2327"/>
+        <location filename="../gui/optionsdialog.ui" line="2372"/>
         <source>RSS feeds will use proxy</source>
         <translation>RSS फिडहरूले प्रोक्सी प्रयोग गर्नेछन्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2330"/>
+        <location filename="../gui/optionsdialog.ui" line="2375"/>
         <source>Use proxy for RSS purposes</source>
         <translation>RSS उद्देश्यका लागि प्रोक्सी प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2340"/>
+        <location filename="../gui/optionsdialog.ui" line="2385"/>
         <source>Search engine, software updates or anything else will use proxy</source>
         <translation>खोज इन्जिन, सफ्टवेयर अपडेट वा अन्य कुनै पनि कुराले प्रोक्सी प्रयोग गर्नेछ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2343"/>
+        <location filename="../gui/optionsdialog.ui" line="2388"/>
         <source>Use proxy for general purposes</source>
         <translation>सामान्य उद्देश्यका लागि प्रोक्सी प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2356"/>
+        <location filename="../gui/optionsdialog.ui" line="2401"/>
         <source>IP Fi&amp;ltering</source>
         <translation>IP फिल्टरिङ (&amp;L)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2605"/>
+        <location filename="../gui/optionsdialog.ui" line="2650"/>
         <source>Schedule &amp;the use of alternative rate limits</source>
         <translation>वैकल्पिक दर सीमाको प्रयोग तालिका बनाउनुहोस् (&amp;T)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2620"/>
+        <location filename="../gui/optionsdialog.ui" line="2665"/>
         <source>From:</source>
         <comment>From start time</comment>
         <translation>बाट:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2650"/>
+        <location filename="../gui/optionsdialog.ui" line="2695"/>
         <source>To:</source>
         <comment>To end time</comment>
         <translation>लाई:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2809"/>
+        <location filename="../gui/optionsdialog.ui" line="2854"/>
         <source>Find peers on the DHT network</source>
         <translation>DHT नेटवर्कमा पियरहरू खोज्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2857"/>
+        <location filename="../gui/optionsdialog.ui" line="2902"/>
         <source>Allow encryption: Connect to peers regardless of setting
 Require encryption: Only connect to peers with protocol encryption
 Disable encryption: Only connect to peers without protocol encryption</source>
@@ -6891,230 +6867,215 @@ Disable encryption: Only connect to peers without protocol encryption</source>
 इन्क्रिप्शन असक्षम गर्नुहोस्: प्रोटोकल इन्क्रिप्शन बिना पियरहरूसँग मात्र जडान गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2863"/>
+        <location filename="../gui/optionsdialog.ui" line="2908"/>
         <source>Allow encryption</source>
         <translation>इन्क्रिप्सनलाई अनुमति दिनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2908"/>
+        <location filename="../gui/optionsdialog.ui" line="2953"/>
         <source>(&lt;a href=&quot;https://github.com/qbittorrent/qBittorrent/wiki/Anonymous-Mode&quot;&gt;More information&lt;/a&gt;)</source>
         <translation>(&lt;a href=&quot;https://github.com/qbittorrent/qBittorrent/wiki/Anonymous-Mode&quot;&gt;थप जानकारी&lt;/a&gt;)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2941"/>
+        <location filename="../gui/optionsdialog.ui" line="2986"/>
         <source>Maximum active checking torrents:</source>
         <translation>अधिकतम सक्रिय जाँच टोरेन्टहरू:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2976"/>
+        <location filename="../gui/optionsdialog.ui" line="3021"/>
         <source>&amp;Torrent Queueing</source>
         <translation>टोरेन्ट क्युइङ (&amp;T)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3200"/>
+        <location filename="../gui/optionsdialog.ui" line="3245"/>
         <source>When total seeding time reaches</source>
         <translation>जब कुल सिडिङ समय पुग्छ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3223"/>
+        <location filename="../gui/optionsdialog.ui" line="3268"/>
         <source>When inactive seeding time reaches</source>
         <translation>निष्क्रिय सिडिङ समय पुग्दा</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3248"/>
+        <location filename="../gui/optionsdialog.ui" line="3293"/>
         <source>Any of the above</source>
         <translation>माथिका मध्ये कुनै</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3258"/>
+        <location filename="../gui/optionsdialog.ui" line="3303"/>
         <source>All the above</source>
         <translation>माथिका सबै</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3492"/>
+        <location filename="../gui/optionsdialog.ui" line="817"/>
         <source>Allow closing tabs with middle-click</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3550"/>
+        <location filename="../gui/optionsdialog.ui" line="3478"/>
         <source>RSS Reader</source>
         <translation>RSS रिडर</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3556"/>
+        <location filename="../gui/optionsdialog.ui" line="3484"/>
         <source>Enable fetching RSS feeds</source>
         <translation>RSS फिडहरू ल्याउने सुविधा सक्षम पार्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3565"/>
+        <location filename="../gui/optionsdialog.ui" line="3493"/>
         <source>Feeds refresh interval:</source>
         <translation>फिडहरू रिफ्रेस गर्ने अन्तराल:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3601"/>
+        <location filename="../gui/optionsdialog.ui" line="3529"/>
         <source>Same host request delay:</source>
         <translation>उही होस्ट अनुरोध ढिलाइ:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3621"/>
+        <location filename="../gui/optionsdialog.ui" line="3549"/>
         <source>Maximum number of articles per feed:</source>
         <translation>प्रति फिड लेखहरूको अधिकतम संख्या:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3210"/>
-        <location filename="../gui/optionsdialog.ui" line="3233"/>
-        <location filename="../gui/optionsdialog.ui" line="3572"/>
+        <location filename="../gui/optionsdialog.ui" line="3255"/>
+        <location filename="../gui/optionsdialog.ui" line="3278"/>
+        <location filename="../gui/optionsdialog.ui" line="3500"/>
         <source> min</source>
         <extracomment>minutes</extracomment>
         <translation>न्यूनतम</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3161"/>
+        <location filename="../gui/optionsdialog.ui" line="3206"/>
         <source>Seeding Limits</source>
         <translation>सिडिङ सीमाहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3299"/>
+        <location filename="../gui/optionsdialog.ui" line="3344"/>
         <source>Remove torrent</source>
         <translation>टोरेन्ट हटाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3304"/>
+        <location filename="../gui/optionsdialog.ui" line="3349"/>
         <source>Remove torrent and its files</source>
         <translation>टोरेन्ट र यसका फाइलहरू हटाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3309"/>
+        <location filename="../gui/optionsdialog.ui" line="3354"/>
         <source>Enable super seeding for torrent</source>
         <translation>टोरेन्टको लागि सुपर सिडिङ सक्षम गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3167"/>
+        <location filename="../gui/optionsdialog.ui" line="3212"/>
         <source>When ratio reaches</source>
         <translation>जब अनुपात पुग्छ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="494"/>
-        <source>Status Bar</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="500"/>
-        <source>Show free disk space</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="507"/>
-        <source>Show external IP</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="720"/>
+        <location filename="../gui/optionsdialog.ui" line="682"/>
         <source>To set qBittorrent as the default program for .torrent files and Magnet links, click the button below and add them manually:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="736"/>
+        <location filename="../gui/optionsdialog.ui" line="698"/>
         <source>Open Windows Default Apps settings page</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2232"/>
+        <location filename="../gui/optionsdialog.ui" line="2277"/>
         <source>Some functions are unavailable with the chosen proxy type!</source>
         <translation>छनौट गरिएको प्रोक्सी प्रकारमा केही प्रकार्यहरू उपलब्ध छैनन्!</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2292"/>
+        <location filename="../gui/optionsdialog.ui" line="2337"/>
         <source>Note: The password is saved unencrypted</source>
         <translation>नोट: पासवर्ड इन्क्रिप्ट नगरी सुरक्षित गरिएको छ।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3294"/>
+        <location filename="../gui/optionsdialog.ui" line="3339"/>
         <source>Stop torrent</source>
         <translation>टोरेन्ट रोक्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3320"/>
+        <location filename="../gui/optionsdialog.ui" line="3365"/>
         <source>A&amp;utomatically append these trackers to new downloads:</source>
         <translation>यी ट्र्याकरहरूलाई नयाँ डाउनलोडहरूमा स्वचालित रूपमा थप्नुहोस्: (&amp;U)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3342"/>
+        <location filename="../gui/optionsdialog.ui" line="3387"/>
         <source>Automatically append trackers from URL to new downloads:</source>
         <translation>URL बाट नयाँ डाउनलोडहरूमा ट्र्याकरहरू स्वचालित रूपमा थप्नुहोस्:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3356"/>
+        <location filename="../gui/optionsdialog.ui" line="3401"/>
         <source>URL:</source>
         <translation>URL:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3368"/>
+        <location filename="../gui/optionsdialog.ui" line="3413"/>
         <source>Fetched trackers</source>
         <translation>प्राप्त गरिएका ट्र्याकरहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3433"/>
+        <location filename="../gui/optionsdialog.ui" line="758"/>
         <source>Search UI</source>
         <translation>खोज UI</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3439"/>
+        <location filename="../gui/optionsdialog.ui" line="764"/>
         <source>Store opened tabs</source>
         <translation>खोलिएका ट्याबहरू भण्डारण गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3451"/>
+        <location filename="../gui/optionsdialog.ui" line="776"/>
         <source>Also store search results</source>
         <translation>खोज परिणामहरू पनि भण्डारण गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3463"/>
+        <location filename="../gui/optionsdialog.ui" line="788"/>
         <source>History length</source>
         <translation>इतिहास लम्बाइ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3643"/>
+        <location filename="../gui/optionsdialog.ui" line="3571"/>
         <source>RSS Torrent Auto Downloader</source>
         <translation>RSS टोरेन्ट अटो डाउनलोडर</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3649"/>
+        <location filename="../gui/optionsdialog.ui" line="3577"/>
         <source>Enable auto downloading of RSS torrents</source>
         <translation>RSS टोरेन्टहरूको स्वतः डाउनलोड सक्षम गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3656"/>
+        <location filename="../gui/optionsdialog.ui" line="3584"/>
         <source>Edit auto downloading rules...</source>
         <translation>स्वतः डाउनलोड गर्ने नियमहरू सम्पादन गर्नुहोस्...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3666"/>
+        <location filename="../gui/optionsdialog.ui" line="3594"/>
         <source>RSS Smart Episode Filter</source>
         <translation>RSS स्मार्ट एपिसोड फिल्टर</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3672"/>
+        <location filename="../gui/optionsdialog.ui" line="3600"/>
         <source>Download REPACK/PROPER episodes</source>
         <translation>REPACK/PROPER एपिसोडहरू डाउनलोड गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3679"/>
+        <location filename="../gui/optionsdialog.ui" line="3607"/>
         <source>Filters:</source>
         <translation>फिल्टरहरू:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3744"/>
+        <location filename="../gui/optionsdialog.ui" line="3672"/>
         <source>Web User Interface (Remote control)</source>
         <translation>वेब प्रयोगकर्ता इन्टरफेस (रिमोट कन्ट्रोल)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3770"/>
+        <location filename="../gui/optionsdialog.ui" line="3698"/>
         <source>IP address:</source>
         <translation>आईपी ​​ठेगाना:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3777"/>
+        <location filename="../gui/optionsdialog.ui" line="3705"/>
         <source>IP address that the Web UI will bind to.
 Specify an IPv4 or IPv6 address. You can specify &quot;0.0.0.0&quot; for any IPv4 address,
 &quot;::&quot; for any IPv6 address, or &quot;*&quot; for both IPv4 and IPv6.</source>
@@ -7123,80 +7084,81 @@ IPv4 वा IPv6 ठेगाना निर्दिष्ट गर्नु�
 कुनै पनि IPv6 ठेगानाको लागि &quot;::&quot;, वा IPv4 र IPv6 दुवैको लागि &quot;*&quot; निर्दिष्ट गर्न सक्नुहुन्छ।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3878"/>
+        <location filename="../gui/optionsdialog.ui" line="3806"/>
         <source>User</source>
         <translation>प्रयोगकर्ता</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3914"/>
+        <location filename="../gui/optionsdialog.ui" line="3852"/>
         <source>API Key</source>
         <translation>API कुञ्जी</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3932"/>
+        <location filename="../gui/optionsdialog.ui" line="3870"/>
         <source>Generate a key</source>
         <translation>कुञ्जी उत्पन्न गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3942"/>
+        <location filename="../gui/optionsdialog.ui" line="3880"/>
         <source>Copy API key</source>
         <translation>API कुञ्जी प्रतिलिपि गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3953"/>
-        <location filename="../gui/optionsdialog.cpp" line="1585"/>
-        <location filename="../gui/optionsdialog.cpp" line="1638"/>
+        <location filename="../gui/optionsdialog.ui" line="3891"/>
+        <location filename="../gui/optionsdialog.cpp" line="1847"/>
+        <location filename="../gui/optionsdialog.cpp" line="1900"/>
         <source>Generate API key</source>
         <translation>कुञ्जी उत्पन्न गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3964"/>
-        <location filename="../gui/optionsdialog.cpp" line="1607"/>
+        <location filename="../gui/optionsdialog.ui" line="3902"/>
+        <location filename="../gui/optionsdialog.cpp" line="1869"/>
         <source>Delete API key</source>
         <translation>API कुञ्जी मेटाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4009"/>
+        <location filename="../gui/optionsdialog.ui" line="3947"/>
         <source>Ban client after consecutive failures:</source>
         <translation>लगातार असफलता पछि क्लाइन्टलाई प्रतिबन्धित गर्नुहोस्:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4016"/>
+        <location filename="../gui/optionsdialog.ui" line="3967"/>
+        <location filename="../gui/optionsdialog.ui" line="4449"/>
         <source>Never</source>
         <translation>कहिल्यै होइन</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4039"/>
+        <location filename="../gui/optionsdialog.ui" line="3977"/>
         <source>ban for:</source>
         <translation>को लागि प्रतिबन्ध:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4066"/>
+        <location filename="../gui/optionsdialog.ui" line="4001"/>
         <source>Session timeout:</source>
         <translation>सत्र समयसीमा:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4073"/>
+        <location filename="../gui/optionsdialog.ui" line="4008"/>
         <source>Disabled</source>
         <translation>असक्षम</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4103"/>
+        <location filename="../gui/optionsdialog.ui" line="4038"/>
         <source>Sessions count limit:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4110"/>
+        <location filename="../gui/optionsdialog.ui" line="4045"/>
         <source>Unlimited</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4218"/>
+        <location filename="../gui/optionsdialog.ui" line="4153"/>
         <source>Server domains:</source>
         <translation>सर्भर डोमेनहरू:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4225"/>
+        <location filename="../gui/optionsdialog.ui" line="4160"/>
         <source>Whitelist for filtering HTTP Host header values.
 In order to defend against DNS rebinding attack,
 you should put in domain names used by WebUI server.
@@ -7209,497 +7171,479 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
 धेरै प्रविष्टिहरू विभाजन गर्न &apos;;&apos; प्रयोग गर्नुहोस्। वाइल्डकार्ड &apos;*&apos; प्रयोग गर्न सकिन्छ।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3818"/>
+        <location filename="../gui/optionsdialog.ui" line="3746"/>
         <source>&amp;Use HTTPS instead of HTTP</source>
         <translation>HTTP को सट्टा HTTPS &amp;प्रयोग गर्नुहोस् (&amp;U)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3980"/>
+        <location filename="../gui/optionsdialog.ui" line="3918"/>
         <source>Bypass authentication for clients on localhost</source>
         <translation>लोकलहोस्टमा क्लाइन्टहरूको लागि प्रमाणीकरण बाइपास गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3987"/>
+        <location filename="../gui/optionsdialog.ui" line="3925"/>
         <source>Bypass authentication for clients in whitelisted IP subnets</source>
         <translation>श्वेतसूचीमा रहेका IP सबनेटहरूमा क्लाइन्टहरूको लागि प्रमाणीकरण बाइपास गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4000"/>
+        <location filename="../gui/optionsdialog.ui" line="3938"/>
         <source>IP subnet whitelist...</source>
         <translation>IP सबनेट श्वेतसूची...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4138"/>
+        <location filename="../gui/optionsdialog.ui" line="4073"/>
         <source>Use alternative WebUI</source>
         <translation>वैकल्पिक WebUI प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4287"/>
+        <location filename="../gui/optionsdialog.ui" line="4222"/>
         <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
         <translation>फर्वार्ड गरिएको क्लाइन्ट ठेगाना (X-Forwarded-For हेडर) प्रयोग गर्न रिभर्स प्रोक्सी IP हरू (वा सबनेटहरू, जस्तै 0.0.0.0/24) निर्दिष्ट गर्नुहोस्। धेरै प्रविष्टिहरू विभाजित गर्न &apos;;&apos; प्रयोग गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4312"/>
+        <location filename="../gui/optionsdialog.ui" line="4247"/>
         <source>Upda&amp;te my dynamic domain name</source>
         <translation>मेरो गतिशील डोमेन नाम अपडेट गर्नुहोस् (&amp;T)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="606"/>
+        <location filename="../gui/optionsdialog.ui" line="568"/>
         <source>Minimize qBittorrent to notification area</source>
         <translation>qBittorrent लाई सूचना क्षेत्रमा न्यूनतम गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="77"/>
         <source>Search</source>
-        <translation>खोज्नुहोस्</translation>
+        <translation type="vanished">खोज्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="87"/>
+        <location filename="../gui/optionsdialog.ui" line="64"/>
         <source>WebUI</source>
         <translation>WebUI</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="138"/>
+        <location filename="../gui/optionsdialog.ui" line="120"/>
         <source>Interface</source>
         <translation>इन्टरफेस</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="158"/>
+        <location filename="../gui/optionsdialog.ui" line="140"/>
         <source>Language:</source>
         <translation>भाषा:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="185"/>
+        <location filename="../gui/optionsdialog.ui" line="167"/>
         <source>Style:</source>
         <translation>शैली:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="204"/>
+        <location filename="../gui/optionsdialog.ui" line="189"/>
         <source>Color scheme:</source>
         <translation>रङ योजना:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="303"/>
+        <location filename="../gui/optionsdialog.ui" line="288"/>
         <source>Use different text colors by torrent states</source>
         <translation>टोरेन्ट अवस्था अनुसार फरक पाठ रङहरू प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="313"/>
+        <location filename="../gui/optionsdialog.ui" line="298"/>
         <source>Make progress bars follow text colors</source>
         <extracomment>Progress bar color is based on text color.</extracomment>
         <translation>प्रगति पट्टीहरूलाई पाठ रङहरू पछ्याउने बनाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="335"/>
+        <location filename="../gui/optionsdialog.ui" line="320"/>
         <source>Stopped torrents only</source>
         <translation>रोकिएका टोरेन्टहरू मात्र</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="375"/>
-        <location filename="../gui/optionsdialog.ui" line="424"/>
+        <location filename="../gui/optionsdialog.ui" line="360"/>
+        <location filename="../gui/optionsdialog.ui" line="409"/>
         <source>Start / stop torrent</source>
         <translation>टोरेन्ट सुरु/रोक्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="390"/>
-        <location filename="../gui/optionsdialog.ui" line="439"/>
+        <location filename="../gui/optionsdialog.ui" line="375"/>
+        <location filename="../gui/optionsdialog.ui" line="424"/>
         <source>Open torrent options dialog</source>
         <translation>टोरेन्ट विकल्प संवाद खोल्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="475"/>
+        <location filename="../gui/optionsdialog.ui" line="460"/>
         <source>Torrent Content View</source>
         <translation>टोरेन्ट सामग्री दृश्य</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="481"/>
+        <location filename="../gui/optionsdialog.ui" line="466"/>
         <source>Replaces multi-selection (hold Alt key to invert)</source>
         <translation>बहु-चयनलाई प्रतिस्थापन गर्छ (उल्टो पार्न Alt कुञ्जी थिचिराख्नुहोस्)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="484"/>
+        <location filename="../gui/optionsdialog.ui" line="469"/>
         <source>Drag content from qBittorrent</source>
         <translation>qBittorrent बाट सामग्री तान्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="628"/>
+        <location filename="../gui/optionsdialog.ui" line="590"/>
         <source>Tray icon style:</source>
         <translation>ट्रे आइकन शैली:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="636"/>
-        <location filename="../gui/optionsdialog.cpp" line="322"/>
+        <location filename="../gui/optionsdialog.ui" line="598"/>
+        <location filename="../gui/optionsdialog.cpp" line="565"/>
         <source>Normal</source>
         <translation>सामान्य</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="667"/>
+        <location filename="../gui/optionsdialog.ui" line="629"/>
         <source>File association</source>
         <translation>फाइल सम्बद्धता</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="688"/>
+        <location filename="../gui/optionsdialog.ui" line="650"/>
         <source>Use qBittorrent for .torrent files</source>
         <translation>.torrent फाइलहरूको लागि qBittorrent प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="695"/>
+        <location filename="../gui/optionsdialog.ui" line="657"/>
         <source>Use qBittorrent for magnet links</source>
         <translation>म्याग्नेट लिङ्कहरूको लागि qBittorrent प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="749"/>
         <source>Check for program updates</source>
-        <translation>प्रोग्राम अपडेटहरू जाँच गर्नुहोस्</translation>
+        <translation type="vanished">प्रोग्राम अपडेटहरू जाँच गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="773"/>
+        <location filename="../gui/optionsdialog.ui" line="735"/>
         <source>Power Management</source>
         <translation>पावर व्यवस्थापन</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="796"/>
+        <location filename="../gui/optionsdialog.ui" line="827"/>
         <source>&amp;Log Files</source>
         <translation>लग फाइलहरू (&amp;L)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="816"/>
+        <location filename="../gui/optionsdialog.ui" line="847"/>
         <source>Save path:</source>
         <translation>सेभ मार्ग:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="833"/>
+        <location filename="../gui/optionsdialog.ui" line="864"/>
         <source>Backup the log file after:</source>
         <translation>लग फाइलको ब्याकअप निम्न पछि गर्नुहोस्:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="873"/>
+        <location filename="../gui/optionsdialog.ui" line="904"/>
         <source>Delete backup logs older than:</source>
         <translation>भन्दा पुरानो ब्याकअप लगहरू मेटाउनुहोस्:</translation>
     </message>
     <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">स्थिति पट्टीमा बाह्य IP देखाउनुहोस्</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="988"/>
+        <location filename="../gui/optionsdialog.ui" line="1033"/>
         <source>When adding a torrent</source>
         <translation>टोरेन्ट थप्दा</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1003"/>
+        <location filename="../gui/optionsdialog.ui" line="1048"/>
         <source>Bring torrent dialog to the front</source>
         <translation>टोरेन्ट संवाद अगाडि ल्याउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1072"/>
+        <location filename="../gui/optionsdialog.ui" line="1117"/>
         <source>The torrent will be added to download list in a stopped state</source>
         <translation>टोरेन्ट रोकिएको अवस्थामा डाउनलोड सूचीमा थपिनेछ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1128"/>
+        <location filename="../gui/optionsdialog.ui" line="1173"/>
         <source>When adding a duplicate torrent</source>
         <translation>डुप्लिकेट टोरेन्ट थप्दा</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1144"/>
+        <location filename="../gui/optionsdialog.ui" line="1189"/>
         <source>Ask to merge trackers for manually added torrent</source>
         <translation>म्यानुअल रूपमा थपिएको टोरेन्टको लागि ट्र्याकरहरू मर्ज गर्न सोध्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1208"/>
+        <location filename="../gui/optionsdialog.ui" line="1253"/>
         <source>Also delete .torrent files whose addition was cancelled</source>
         <translation>थप रद्द गरिएका .torrent फाइलहरू पनि मेटाउनुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1211"/>
+        <location filename="../gui/optionsdialog.ui" line="1256"/>
         <source>Also when addition is cancelled</source>
         <translation>जब थप्ने काम रद्द गरिन्छ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1233"/>
+        <location filename="../gui/optionsdialog.ui" line="1278"/>
         <source>Warning! Data loss possible!</source>
         <translation>चेतावनी! डेटा हराउन सक्छ!</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1282"/>
+        <location filename="../gui/optionsdialog.ui" line="1327"/>
         <source>Saving Management</source>
         <translation>सञ्चय व्यवस्थापन</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1290"/>
+        <location filename="../gui/optionsdialog.ui" line="1335"/>
         <source>Default Torrent Management Mode:</source>
         <translation>पूर्वनिर्धारित टोरेन्ट व्यवस्थापन मोड:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1307"/>
+        <location filename="../gui/optionsdialog.ui" line="1352"/>
         <source>Manual</source>
         <translation>म्यानुअल</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1312"/>
+        <location filename="../gui/optionsdialog.ui" line="1357"/>
         <source>Automatic</source>
         <translation>स्वचालित</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1335"/>
+        <location filename="../gui/optionsdialog.ui" line="1380"/>
         <source>When Torrent Category changed:</source>
         <translation>जब टोरेन्ट श्रेणी परिवर्तन भयो:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1345"/>
+        <location filename="../gui/optionsdialog.ui" line="1390"/>
         <source>Relocate torrent</source>
         <translation>टोरेन्ट स्थानान्तरण गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1350"/>
+        <location filename="../gui/optionsdialog.ui" line="1395"/>
         <source>Switch torrent to Manual Mode</source>
         <translation>टोरेन्टलाई म्यानुअल मोडमा स्विच गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1386"/>
-        <location filename="../gui/optionsdialog.ui" line="1427"/>
+        <location filename="../gui/optionsdialog.ui" line="1431"/>
+        <location filename="../gui/optionsdialog.ui" line="1472"/>
         <source>Relocate affected torrents</source>
         <translation>प्रभावित टोरेन्टहरू स्थानान्तरण गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1391"/>
-        <location filename="../gui/optionsdialog.ui" line="1432"/>
+        <location filename="../gui/optionsdialog.ui" line="1436"/>
+        <location filename="../gui/optionsdialog.ui" line="1477"/>
         <source>Switch affected torrents to Manual Mode</source>
         <translation>प्रभावित टोरेन्टहरूलाई म्यानुअल मोडमा स्विच गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1469"/>
+        <location filename="../gui/optionsdialog.ui" line="1514"/>
         <source>Default Save Path:</source>
         <translation>पूर्वनिर्धारित सञ्चय मार्ग:</translation>
     </message>
     <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">मा .torrent फाइलहरू प्रतिलिपि गर्नुहोस्:</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="594"/>
+        <location filename="../gui/optionsdialog.ui" line="556"/>
         <source>Show &amp;qBittorrent in notification area</source>
         <translation>सूचना क्षेत्रमा &amp;qBittorrent देखाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="994"/>
+        <location filename="../gui/optionsdialog.ui" line="1039"/>
         <source>Display &amp;torrent content and some options</source>
         <translation>टोरेन्ट सामग्री र केही विकल्पहरू प्रदर्शन गर्नुहोस् (&amp;T)</translation>
     </message>
     <message>
-        <source>De&amp;lete .torrent files afterwards </source>
-        <translation type="vanished">पछि .torrent फाइलहरू मेटाउनुहोस् (&amp;E)</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">डाउनलोड सकिएपछि .torrent फाइलहरू यहाँ प्रतिलिपि गर्नुहोस्:</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="1251"/>
+        <location filename="../gui/optionsdialog.ui" line="1296"/>
         <source>Pre-allocate disk space for all files</source>
         <translation>सबै फाइलहरूको लागि डिस्क स्पेस पहिले नै बाँडफाँड गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="229"/>
+        <location filename="../gui/optionsdialog.ui" line="214"/>
         <source>Use custom UI Theme</source>
         <translation>कस्टम UI थिम प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="238"/>
+        <location filename="../gui/optionsdialog.ui" line="223"/>
         <source>UI Theme file:</source>
         <translation>UI थिम फाइल:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="149"/>
+        <location filename="../gui/optionsdialog.ui" line="131"/>
         <source>Changing Interface settings requires application restart</source>
         <translation>इन्टरफेस सेटिङहरू परिवर्तन गर्न एप्लिकेसन पुन: सुरु गर्न आवश्यक छ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="280"/>
+        <location filename="../gui/optionsdialog.ui" line="265"/>
         <source>Shows a confirmation dialog upon torrent deletion</source>
         <translation>टोरेन्ट मेटाउँदा पुष्टिकरण संवाद देखाउँछ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="385"/>
-        <location filename="../gui/optionsdialog.ui" line="434"/>
+        <location filename="../gui/optionsdialog.ui" line="370"/>
+        <location filename="../gui/optionsdialog.ui" line="419"/>
         <source>Preview file, otherwise open destination folder</source>
         <translation>फाइल पूर्वावलोकन गर्नुहोस्, अन्यथा गन्तव्य फोल्डर खोल्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="571"/>
+        <location filename="../gui/optionsdialog.ui" line="533"/>
         <source>Shows a confirmation dialog when exiting with active torrents</source>
         <translation>सक्रिय टोरेन्टहरूसँग बाहिर निस्कँदा पुष्टिकरण संवाद देखाउँछ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="603"/>
+        <location filename="../gui/optionsdialog.ui" line="565"/>
         <source>When minimizing, the main window is closed and must be reopened from the systray icon</source>
         <translation>न्यूनीकरण गर्दा, मुख्य विन्डो बन्द हुन्छ र सिस्ट्रे आइकनबाट पुन: खोल्नु पर्छ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="616"/>
+        <location filename="../gui/optionsdialog.ui" line="578"/>
         <source>The systray icon will still be visible when closing the main window</source>
         <translation>मुख्य विन्डो बन्द गर्दा पनि सिस्ट्रे आइकन देखिनेछ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="619"/>
+        <location filename="../gui/optionsdialog.ui" line="581"/>
         <source>Close qBittorrent to notification area</source>
         <extracomment>The systray icon will still be visible when closing the main window</extracomment>
         <translation>सूचना क्षेत्रमा qBittorrent बन्द गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="779"/>
+        <location filename="../gui/optionsdialog.ui" line="741"/>
         <source>Inhibit system sleep when torrents are downloading</source>
         <translation>टोरेन्टहरू डाउनलोड हुँदा सिस्टम स्लीपमा रोक लगाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="786"/>
+        <location filename="../gui/optionsdialog.ui" line="748"/>
         <source>Inhibit system sleep when torrents are seeding</source>
         <translation>टोरेन्टहरू सिडिङ हुँदा सिस्टम स्लीपमा रोक लगाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="830"/>
+        <location filename="../gui/optionsdialog.ui" line="861"/>
         <source>Creates an additional log file after the log file reaches the specified file size</source>
         <translation>लग फाइलले निर्दिष्ट फाइल आकारमा पुगेपछि थप लग फाइल सिर्जना गर्दछ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="897"/>
+        <location filename="../gui/optionsdialog.ui" line="928"/>
         <source>days</source>
         <extracomment>Delete backup logs older than 10 days</extracomment>
         <translation>दिनहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="902"/>
+        <location filename="../gui/optionsdialog.ui" line="933"/>
         <source>months</source>
         <extracomment>Delete backup logs older than 10 months</extracomment>
         <translation>महिनाहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="907"/>
+        <location filename="../gui/optionsdialog.ui" line="938"/>
         <source>years</source>
         <extracomment>Delete backup logs older than 10 years</extracomment>
         <translation>वर्षहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="933"/>
+        <location filename="../gui/optionsdialog.ui" line="978"/>
         <source>Log performance warnings</source>
         <translation>कार्यसम्पादन चेतावनीहरू लग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1075"/>
+        <location filename="../gui/optionsdialog.ui" line="1120"/>
         <source>Do not start the download automatically</source>
         <extracomment>The torrent will be added to download list in a stopped state</extracomment>
         <translation>डाउनलोड स्वतः सुरु नगर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1193"/>
+        <location filename="../gui/optionsdialog.ui" line="1238"/>
         <source>Whether the .torrent file should be deleted after adding it</source>
         <translation>.torrent फाइल थपेपछि मेटाउनु पर्छ कि पर्दैन</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1248"/>
+        <location filename="../gui/optionsdialog.ui" line="1293"/>
         <source>Allocate full file sizes on disk before starting downloads, to minimize fragmentation. Only useful for HDDs.</source>
         <translation>खण्डीकरण कम गर्न, डाउनलोड सुरु गर्नु अघि डिस्कमा पूरा फाइल आकारहरू छुट्याउनुहोस्। HDD हरूको लागि मात्र उपयोगी।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1258"/>
+        <location filename="../gui/optionsdialog.ui" line="1303"/>
         <source>Append .!qB extension to incomplete files</source>
         <translation>अपूर्ण फाइलहरूमा .!qB एक्सटेन्सन थप्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1272"/>
+        <location filename="../gui/optionsdialog.ui" line="1317"/>
         <source>When a torrent is downloaded, offer to add torrents from any .torrent files found inside it</source>
         <translation>टोरेन्ट डाउनलोड भएपछि, त्यस भित्र भेटिने कुनै पनि .torrent फाइलहरूबाट टोरेन्टहरू थप्न प्रस्ताव गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1275"/>
+        <location filename="../gui/optionsdialog.ui" line="1320"/>
         <source>Enable recursive download dialog</source>
         <translation>पुनरावर्ती डाउनलोड संवाद सक्षम पार्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1302"/>
+        <location filename="../gui/optionsdialog.ui" line="1347"/>
         <source>Automatic: Various torrent properties (e.g. save path) will be decided by the associated category
 Manual: Various torrent properties (e.g. save path) must be assigned manually</source>
         <translation>स्वचालित: विभिन्न टोरेन्ट गुणहरू (जस्तै सञ्चय मार्ग) सम्बन्धित वर्गद्वारा निर्णय गरिनेछ
 म्यानुअल: विभिन्न टोरेन्ट गुणहरू (जस्तै सञ्चय मार्ग) म्यानुअल रूपमा तोकिएको हुनुपर्छ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1373"/>
+        <location filename="../gui/optionsdialog.ui" line="1418"/>
         <source>When Default Save/Incomplete Path changed:</source>
         <translation>पूर्वनिर्धारित सञ्चय/अपूर्ण मार्ग परिवर्तन हुँदा:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1414"/>
+        <location filename="../gui/optionsdialog.ui" line="1459"/>
         <source>When Category Save Path changed:</source>
         <translation>वर्ग सञ्चय मार्ग परिवर्तन हुँदा:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1460"/>
+        <location filename="../gui/optionsdialog.ui" line="1505"/>
         <source>Use Category paths in Manual Mode</source>
         <translation>म्यानुअल मोडमा वर्ग मार्गहरू प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1457"/>
+        <location filename="../gui/optionsdialog.ui" line="1502"/>
         <source>Resolve relative Save Path against appropriate Category path instead of Default one</source>
         <translation>पूर्वनिर्धारित मार्गको सट्टा उपयुक्त वर्ग मार्ग विरुद्ध सापेक्ष सञ्चय मार्ग समाधान गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="251"/>
+        <location filename="../gui/optionsdialog.ui" line="236"/>
         <source>Use icons from system theme</source>
         <translation>सिस्टम थिमबाट आइकनहरू प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="542"/>
+        <location filename="../gui/optionsdialog.ui" line="504"/>
         <source>Window state on start up:</source>
         <translation>सुरु गर्दा विन्डोको अवस्था:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="549"/>
+        <location filename="../gui/optionsdialog.ui" line="511"/>
         <source>qBittorrent window state on start up</source>
         <translation>सुरु गर्दा qBittorrent विन्डोको अवस्था</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1084"/>
+        <location filename="../gui/optionsdialog.ui" line="1129"/>
         <source>Torrent stop condition:</source>
         <translation>टोरेन्ट रोकिने अवस्था:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1095"/>
-        <location filename="../gui/optionsdialog.cpp" line="586"/>
-        <location filename="../gui/optionsdialog.cpp" line="700"/>
-        <location filename="../gui/optionsdialog.cpp" line="712"/>
+        <location filename="../gui/optionsdialog.ui" line="1140"/>
+        <location filename="../gui/optionsdialog.cpp" line="830"/>
+        <location filename="../gui/optionsdialog.cpp" line="944"/>
+        <location filename="../gui/optionsdialog.cpp" line="956"/>
         <source>None</source>
         <translation>कुनै पनि होइन</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1100"/>
-        <location filename="../gui/optionsdialog.cpp" line="587"/>
+        <location filename="../gui/optionsdialog.ui" line="1145"/>
+        <location filename="../gui/optionsdialog.cpp" line="831"/>
         <source>Metadata received</source>
         <translation>मेटाडेटा प्राप्त भयो</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1105"/>
-        <location filename="../gui/optionsdialog.cpp" line="589"/>
+        <location filename="../gui/optionsdialog.ui" line="1150"/>
+        <location filename="../gui/optionsdialog.cpp" line="833"/>
         <source>Files checked</source>
         <translation>फाइलहरू जाँच गरियो</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1479"/>
+        <location filename="../gui/optionsdialog.ui" line="1524"/>
         <source>Use another path for incomplete torrents:</source>
         <translation>अपूर्ण टोरेन्टहरूको लागि अर्को मार्ग प्रयोग गर्नुहोस्:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1494"/>
+        <location filename="../gui/optionsdialog.ui" line="1539"/>
         <source>Automatically add torrents from:</source>
         <translation>बाट स्वचालित रूपमा टोरेन्टहरू थप्नुहोस्:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1588"/>
+        <location filename="../gui/optionsdialog.ui" line="1633"/>
         <source>Excluded file names</source>
         <translation>बहिष्कृत फाइल नामहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1600"/>
+        <location filename="../gui/optionsdialog.ui" line="1645"/>
         <source>Blacklist filtered file names from being downloaded from torrent(s).
 Files matching any of the filters in this list will have their priority automatically set to &quot;Do not download&quot;.
 
@@ -7728,905 +7672,916 @@ readme.txt: ठ्याक्कै फाइल नाम फिल्टर �
 readme[0-9].txt: &apos;readme1.txt&apos;, &apos;readme2.txt&apos; फिल्टर गर्नुहोस् तर &apos;readme10.txt&apos; होइन।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1659"/>
+        <location filename="../gui/optionsdialog.ui" line="1704"/>
         <source>Receiver</source>
         <translation>प्राप्त गर्ने</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1662"/>
+        <location filename="../gui/optionsdialog.ui" line="1707"/>
         <source>To:</source>
         <comment>To receiver</comment>
         <translation>लाई:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1672"/>
+        <location filename="../gui/optionsdialog.ui" line="1717"/>
         <source>SMTP server:</source>
         <translation>SMTP सर्भर:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1642"/>
+        <location filename="../gui/optionsdialog.ui" line="1687"/>
         <source>Sender</source>
         <translation>पठाउने</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1645"/>
+        <location filename="../gui/optionsdialog.ui" line="1690"/>
         <source>From:</source>
         <comment>From sender</comment>
         <translation>बाट:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1722"/>
-        <location filename="../gui/optionsdialog.ui" line="3872"/>
+        <location filename="../gui/optionsdialog.ui" line="1767"/>
+        <location filename="../gui/optionsdialog.ui" line="3800"/>
         <source>Authentication</source>
         <translation>प्रमाणीकरण</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1734"/>
-        <location filename="../gui/optionsdialog.ui" line="2266"/>
-        <location filename="../gui/optionsdialog.ui" line="3884"/>
-        <location filename="../gui/optionsdialog.ui" line="4370"/>
+        <location filename="../gui/optionsdialog.ui" line="1779"/>
+        <location filename="../gui/optionsdialog.ui" line="2311"/>
+        <location filename="../gui/optionsdialog.ui" line="3812"/>
+        <location filename="../gui/optionsdialog.ui" line="4305"/>
         <source>Username:</source>
         <translation>प्रयोगकर्ता नाम:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1744"/>
-        <location filename="../gui/optionsdialog.ui" line="2276"/>
-        <location filename="../gui/optionsdialog.ui" line="3894"/>
-        <location filename="../gui/optionsdialog.ui" line="4380"/>
+        <location filename="../gui/optionsdialog.ui" line="1789"/>
+        <location filename="../gui/optionsdialog.ui" line="2321"/>
+        <location filename="../gui/optionsdialog.ui" line="3822"/>
+        <location filename="../gui/optionsdialog.ui" line="4315"/>
         <source>Password:</source>
         <translation>पासवर्ड:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1777"/>
+        <location filename="../gui/optionsdialog.ui" line="1822"/>
         <source>Run external program</source>
         <translation>बाह्य प्रोग्राम चलाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1819"/>
+        <location filename="../gui/optionsdialog.ui" line="1864"/>
         <source>Show console window</source>
         <translation>कन्सोल विन्डो देखाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1881"/>
+        <location filename="../gui/optionsdialog.ui" line="1926"/>
         <source>TCP and μTP</source>
         <translation>TCP र μTP</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1914"/>
+        <location filename="../gui/optionsdialog.ui" line="1959"/>
         <source>Listening Port</source>
         <translation>सुन्ने पोर्ट</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1922"/>
+        <location filename="../gui/optionsdialog.ui" line="1967"/>
         <source>Port used for incoming connections:</source>
         <translation>आगमन जडानहरूको लागि प्रयोग गरिने पोर्ट:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1929"/>
+        <location filename="../gui/optionsdialog.ui" line="1974"/>
         <source>Set to 0 to let your system pick an unused port</source>
         <translation>तपाईंको सिस्टमलाई प्रयोग नगरिएको पोर्ट छनौट गर्न दिन 0 मा सेट गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1942"/>
+        <location filename="../gui/optionsdialog.ui" line="1987"/>
         <source>Random</source>
         <translation>अनियमित</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1964"/>
+        <location filename="../gui/optionsdialog.ui" line="2009"/>
         <source>Use UPnP / NAT-PMP port forwarding from my router</source>
         <translation>मेरो राउटरबाट UPnP / NAT-PMP पोर्ट फर्वार्डिङ प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1977"/>
+        <location filename="../gui/optionsdialog.ui" line="2022"/>
         <source>Connections Limits</source>
         <translation>जडान सीमाहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2022"/>
+        <location filename="../gui/optionsdialog.ui" line="2067"/>
         <source>Maximum number of connections per torrent:</source>
         <translation>प्रति टोरेन्ट जडानहरूको अधिकतम संख्या:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1983"/>
+        <location filename="../gui/optionsdialog.ui" line="2028"/>
         <source>Global maximum number of connections:</source>
         <translation>विश्वव्यापी अधिकतम जडान संख्या:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2062"/>
+        <location filename="../gui/optionsdialog.ui" line="2107"/>
         <source>Maximum number of upload slots per torrent:</source>
         <translation>प्रति टोरेन्ट अपलोड स्लटहरूको अधिकतम संख्या:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2045"/>
+        <location filename="../gui/optionsdialog.ui" line="2090"/>
         <source>Global maximum number of upload slots:</source>
         <translation>अपलोड स्लटहरूको विश्वव्यापी अधिकतम संख्या:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2164"/>
+        <location filename="../gui/optionsdialog.ui" line="2209"/>
         <source>Proxy Server</source>
         <translation>प्रोक्सी सर्भर</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2172"/>
+        <location filename="../gui/optionsdialog.ui" line="2217"/>
         <source>Type:</source>
         <translation>प्रकार:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="974"/>
+        <location filename="../gui/optionsdialog.cpp" line="1218"/>
         <source>SOCKS4</source>
         <translation>SOCKS4</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="975"/>
+        <location filename="../gui/optionsdialog.cpp" line="1219"/>
         <source>SOCKS5</source>
         <translation>SOCKS5</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="976"/>
+        <location filename="../gui/optionsdialog.cpp" line="1220"/>
         <source>HTTP</source>
         <translation>HTTP</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2096"/>
-        <location filename="../gui/optionsdialog.ui" line="2182"/>
+        <location filename="../gui/optionsdialog.ui" line="2141"/>
+        <location filename="../gui/optionsdialog.ui" line="2227"/>
         <source>Host:</source>
         <translation>होस्ट:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2106"/>
-        <location filename="../gui/optionsdialog.ui" line="2192"/>
-        <location filename="../gui/optionsdialog.ui" line="3786"/>
+        <location filename="../gui/optionsdialog.ui" line="2151"/>
+        <location filename="../gui/optionsdialog.ui" line="2237"/>
+        <location filename="../gui/optionsdialog.ui" line="3714"/>
         <source>Port:</source>
         <translation>पोर्ट:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2314"/>
+        <location filename="../gui/optionsdialog.ui" line="2359"/>
         <source>Otherwise, the proxy server is only used for tracker connections</source>
         <translation>अन्यथा, प्रोक्सी सर्भर केवल ट्र्याकर जडानहरूको लागि प्रयोग गरिन्छ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2317"/>
+        <location filename="../gui/optionsdialog.ui" line="2362"/>
         <source>Use proxy for peer connections</source>
         <translation>पियर जडानहरूको लागि प्रोक्सी प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2252"/>
+        <location filename="../gui/optionsdialog.ui" line="2297"/>
         <source>A&amp;uthentication</source>
         <translation>प्रमाणीकरण (&amp;U)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2364"/>
+        <location filename="../gui/optionsdialog.ui" line="2409"/>
         <source>Filter path (.dat, .p2p, .p2b):</source>
         <translation>फिल्टर मार्ग (.dat, .p2p, .p2b):</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2374"/>
+        <location filename="../gui/optionsdialog.ui" line="2419"/>
         <source>Reload the filter</source>
         <translation>फिल्टर पुन: लोड गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2389"/>
+        <location filename="../gui/optionsdialog.ui" line="2434"/>
         <source>Manually banned IP addresses...</source>
         <translation>म्यानुअल रूपमा प्रतिबन्धित IP ठेगानाहरू...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2396"/>
+        <location filename="../gui/optionsdialog.ui" line="2441"/>
         <source>Apply to trackers</source>
         <translation>ट्र्याकरहरूमा लागू गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2454"/>
+        <location filename="../gui/optionsdialog.ui" line="2499"/>
         <source>Global Rate Limits</source>
         <translation>विश्वव्यापी दर सीमाहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2470"/>
-        <location filename="../gui/optionsdialog.ui" line="2509"/>
-        <location filename="../gui/optionsdialog.ui" line="2547"/>
-        <location filename="../gui/optionsdialog.ui" line="2586"/>
-        <location filename="../gui/optionsdialog.ui" line="2995"/>
-        <location filename="../gui/optionsdialog.ui" line="3028"/>
-        <location filename="../gui/optionsdialog.ui" line="3048"/>
+        <location filename="../gui/optionsdialog.ui" line="2515"/>
+        <location filename="../gui/optionsdialog.ui" line="2554"/>
+        <location filename="../gui/optionsdialog.ui" line="2592"/>
+        <location filename="../gui/optionsdialog.ui" line="2631"/>
+        <location filename="../gui/optionsdialog.ui" line="3040"/>
+        <location filename="../gui/optionsdialog.ui" line="3073"/>
+        <location filename="../gui/optionsdialog.ui" line="3093"/>
         <source>∞</source>
         <translation>∞</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2473"/>
-        <location filename="../gui/optionsdialog.ui" line="2512"/>
-        <location filename="../gui/optionsdialog.ui" line="2550"/>
-        <location filename="../gui/optionsdialog.ui" line="2589"/>
-        <location filename="../gui/optionsdialog.ui" line="3080"/>
-        <location filename="../gui/optionsdialog.ui" line="3116"/>
+        <location filename="../gui/optionsdialog.ui" line="2518"/>
+        <location filename="../gui/optionsdialog.ui" line="2557"/>
+        <location filename="../gui/optionsdialog.ui" line="2595"/>
+        <location filename="../gui/optionsdialog.ui" line="2634"/>
+        <location filename="../gui/optionsdialog.ui" line="3125"/>
+        <location filename="../gui/optionsdialog.ui" line="3161"/>
         <source> KiB/s</source>
         <translation>किबी/से</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2463"/>
-        <location filename="../gui/optionsdialog.ui" line="2540"/>
+        <location filename="../gui/optionsdialog.ui" line="2508"/>
+        <location filename="../gui/optionsdialog.ui" line="2585"/>
         <source>Upload:</source>
         <translation>अपलोड:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2502"/>
-        <location filename="../gui/optionsdialog.ui" line="2579"/>
+        <location filename="../gui/optionsdialog.ui" line="2547"/>
+        <location filename="../gui/optionsdialog.ui" line="2624"/>
         <source>Download:</source>
         <translation>डाउनलोड:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2531"/>
+        <location filename="../gui/optionsdialog.ui" line="2576"/>
         <source>Alternative Rate Limits</source>
         <translation>वैकल्पिक दर सीमाहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2617"/>
+        <location filename="../gui/optionsdialog.ui" line="2662"/>
         <source>Start time</source>
         <translation>सुरु समय</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2647"/>
+        <location filename="../gui/optionsdialog.ui" line="2692"/>
         <source>End time</source>
         <translation>अन्त्य समय</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2687"/>
+        <location filename="../gui/optionsdialog.ui" line="2732"/>
         <source>When:</source>
         <translation>कहिले:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2701"/>
+        <location filename="../gui/optionsdialog.ui" line="2746"/>
         <source>Every day</source>
         <translation>हरेक दिन</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2706"/>
+        <location filename="../gui/optionsdialog.ui" line="2751"/>
         <source>Weekdays</source>
         <translation>कार्यदिनहरु</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2711"/>
+        <location filename="../gui/optionsdialog.ui" line="2756"/>
         <source>Weekends</source>
         <translation>सप्ताहांतहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2725"/>
+        <location filename="../gui/optionsdialog.ui" line="2770"/>
         <source>Rate Limits Settings</source>
         <translation>दर सीमा सेटिङहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2745"/>
+        <location filename="../gui/optionsdialog.ui" line="2790"/>
         <source>Apply rate limit to peers on LAN</source>
         <translation>LAN मा पियरहरूलाई दर सीमा लागू गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2738"/>
+        <location filename="../gui/optionsdialog.ui" line="2783"/>
         <source>Apply rate limit to transport overhead</source>
         <translation>अतिरिक्त ढुवानीमा दर सीमा लागू गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2141"/>
+        <location filename="../gui/optionsdialog.ui" line="2186"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If &quot;mixed mode&quot; is enabled I2P torrents are allowed to also get peers from other sources than the tracker, and connect to regular IPs, not providing any anonymization. This may be useful if the user is not interested in the anonymization of I2P, but still wants to be able to connect to I2P peers.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head&gt;&lt;body&gt;&lt;p&gt;यदि &quot;मिश्रित मोड&quot; सक्षम पारिएको छ भने I2P टोरेन्टहरूलाई कुनै पनि गुमनामीकरण प्रदान नगरी ट्र्याकर बाहेक अन्य स्रोतहरूबाट पनि पियरहरू प्राप्त गर्न र नियमित IP हरूमा जडान गर्न अनुमति दिइन्छ। यदि प्रयोगकर्ता I2P को गुमनामीकरणमा रुचि राख्दैन भने, तर अझै पनि I2P साथीहरूसँग जडान गर्न सक्षम हुन चाहन्छ भने यो उपयोगी हुन सक्छ।&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2731"/>
+        <location filename="../gui/optionsdialog.ui" line="2776"/>
         <source>Apply rate limit to µTP protocol</source>
         <translation>µTP प्रोटोकलमा दर सीमा लागू गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2803"/>
+        <location filename="../gui/optionsdialog.ui" line="2848"/>
         <source>Privacy</source>
         <translation>गोपनीयता</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2812"/>
+        <location filename="../gui/optionsdialog.ui" line="2857"/>
         <source>Enable DHT (decentralized network) to find more peers</source>
         <translation>थप पियरहरू फेला पार्न DHT (विकेन्द्रीकृत नेटवर्क) सक्षम गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2822"/>
+        <location filename="../gui/optionsdialog.ui" line="2867"/>
         <source>Exchange peers with compatible Bittorrent clients (µTorrent, Vuze, ...)</source>
         <translation>मिल्दो Bittorrent क्लाइन्टहरू (µTorrent, Vuze, ...) सँग पियरहरू साटासाट गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2825"/>
+        <location filename="../gui/optionsdialog.ui" line="2870"/>
         <source>Enable Peer Exchange (PeX) to find more peers</source>
         <translation>थप पियरहरू फेला पार्न पियर एक्सचेन्ज (PeX) सक्षम पार्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2835"/>
+        <location filename="../gui/optionsdialog.ui" line="2880"/>
         <source>Look for peers on your local network</source>
         <translation>तपाईंको स्थानीय नेटवर्कमा पियरहरू खोज्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2838"/>
+        <location filename="../gui/optionsdialog.ui" line="2883"/>
         <source>Enable Local Peer Discovery to find more peers</source>
         <translation>थप पियरहरू फेला पार्न स्थानीय पियर खोज सक्षम गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2850"/>
+        <location filename="../gui/optionsdialog.ui" line="2895"/>
         <source>Encryption mode:</source>
         <translation>इन्क्रिप्शन मोड:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2868"/>
+        <location filename="../gui/optionsdialog.ui" line="2913"/>
         <source>Require encryption</source>
         <translation>इन्क्रिप्सन आवश्यक पर्दछ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2873"/>
+        <location filename="../gui/optionsdialog.ui" line="2918"/>
         <source>Disable encryption</source>
         <translation>इन्क्रिप्सन असक्षम पार्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2898"/>
+        <location filename="../gui/optionsdialog.ui" line="2943"/>
         <source>Enable when using a proxy or a VPN connection</source>
         <translation>प्रोक्सी वा VPN जडान प्रयोग गर्दा सक्षम गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2901"/>
+        <location filename="../gui/optionsdialog.ui" line="2946"/>
         <source>Enable anonymous mode</source>
         <translation>बेनामी मोड सक्षम गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2988"/>
+        <location filename="../gui/optionsdialog.ui" line="3033"/>
         <source>Maximum active downloads:</source>
         <translation>अधिकतम सक्रिय डाउनलोडहरू:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3021"/>
+        <location filename="../gui/optionsdialog.ui" line="3066"/>
         <source>Maximum active uploads:</source>
         <translation>अधिकतम सक्रिय अपलोडहरू:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3041"/>
+        <location filename="../gui/optionsdialog.ui" line="3086"/>
         <source>Maximum active torrents:</source>
         <translation>अधिकतम सक्रिय टोरेन्टहरू:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3061"/>
+        <location filename="../gui/optionsdialog.ui" line="3106"/>
         <source>Do not count slow torrents in these limits</source>
         <translation>यी सीमाहरूमा ढिलो टोरेन्टहरू गणना नगर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3109"/>
+        <location filename="../gui/optionsdialog.ui" line="3154"/>
         <source>Upload rate threshold:</source>
         <translation>अपलोड दर सीमा:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3073"/>
+        <location filename="../gui/optionsdialog.ui" line="3118"/>
         <source>Download rate threshold:</source>
         <translation>डाउनलोड दर सीमा:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3139"/>
-        <location filename="../gui/optionsdialog.ui" line="3608"/>
-        <location filename="../gui/optionsdialog.ui" line="4049"/>
-        <location filename="../gui/optionsdialog.ui" line="4076"/>
+        <location filename="../gui/optionsdialog.ui" line="3184"/>
+        <location filename="../gui/optionsdialog.ui" line="3536"/>
+        <location filename="../gui/optionsdialog.ui" line="3984"/>
+        <location filename="../gui/optionsdialog.ui" line="4011"/>
+        <location filename="../gui/optionsdialog.ui" line="4466"/>
         <source> sec</source>
         <extracomment>seconds</extracomment>
         <translation>सेकेन्ड</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3132"/>
+        <location filename="../gui/optionsdialog.ui" line="3177"/>
         <source>Torrent inactivity timer:</source>
         <translation>टोरेन्ट निष्क्रियता टाइमर:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3280"/>
+        <location filename="../gui/optionsdialog.ui" line="3325"/>
         <source>then</source>
         <translation>त्यसपछि</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3808"/>
+        <location filename="../gui/optionsdialog.ui" line="3736"/>
         <source>Use UPnP / NAT-PMP to forward the port from my router</source>
         <translation>मेरो राउटरबाट पोर्ट फर्वार्ड गर्न UPnP / NAT-PMP प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3833"/>
+        <location filename="../gui/optionsdialog.ui" line="3761"/>
         <source>Certificate:</source>
         <translation>प्रमाणपत्र:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3846"/>
-        <location filename="../gui/optionsdialog.ui" line="3920"/>
+        <location filename="../gui/optionsdialog.ui" line="3774"/>
+        <location filename="../gui/optionsdialog.ui" line="3858"/>
         <source>Key:</source>
         <translation>कुञ्जी:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3856"/>
+        <location filename="../gui/optionsdialog.ui" line="3784"/>
         <source>&lt;a href=https://httpd.apache.org/docs/current/ssl/ssl_faq.html#aboutcerts&gt;Information about certificates&lt;/a&gt;</source>
         <translation>&lt;a href=https://httpd.apache.org/docs/current/ssl/ssl_faq.html#aboutcerts&gt;प्रमाणपत्रहरूको बारेमा जानकारी&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3904"/>
+        <location filename="../gui/optionsdialog.ui" line="3832"/>
         <source>Change current password</source>
         <translation>हालको पासवर्ड परिवर्तन गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4152"/>
+        <location filename="../gui/optionsdialog.ui" line="4087"/>
         <source>Files location:</source>
         <translation>फाइल स्थान:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4164"/>
+        <location filename="../gui/optionsdialog.ui" line="4099"/>
         <source>&lt;a href=&quot;https://github.com/qbittorrent/qBittorrent/wiki/List-of-known-alternate-WebUIs&quot;&gt;List of alternative WebUI&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://github.com/qbittorrent/qBittorrent/wiki/List-of-known-alternate-WebUIs&quot;&gt;वैकल्पिक WebUI को सूची&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4180"/>
+        <location filename="../gui/optionsdialog.ui" line="4115"/>
         <source>Security</source>
         <translation>सुरक्षा</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4186"/>
+        <location filename="../gui/optionsdialog.ui" line="4121"/>
         <source>Enable clickjacking protection</source>
         <translation>क्लिकज्याकिङ सुरक्षा सक्षम गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4193"/>
+        <location filename="../gui/optionsdialog.ui" line="4128"/>
         <source>Enable Cross-Site Request Forgery (CSRF) protection</source>
         <translation>क्रस-साइट अनुरोध जालसाजी (CSRF) सुरक्षा सक्षम गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4200"/>
+        <location filename="../gui/optionsdialog.ui" line="4135"/>
         <source>Enable cookie Secure flag (requires HTTPS or localhost connection)</source>
         <translation>कुकी सुरक्षित फ्ल्याग सक्षम गर्नुहोस् (HTTPS वा स्थानीय होस्ट जडान आवश्यक छ)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4207"/>
+        <location filename="../gui/optionsdialog.ui" line="4142"/>
         <source>Enable Host header validation</source>
         <translation>होस्ट हेडर प्रमाणीकरण सक्षम गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4244"/>
+        <location filename="../gui/optionsdialog.ui" line="4179"/>
         <source>Add custom HTTP headers</source>
         <translation>कस्टम HTTP हेडरहरू थप्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4259"/>
+        <location filename="../gui/optionsdialog.ui" line="4194"/>
         <source>Header: value pairs, one per line</source>
         <translation>हेडर: मान जोडी, प्रति लाइन एउटा</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4269"/>
+        <location filename="../gui/optionsdialog.ui" line="4204"/>
         <source>Enable reverse proxy support</source>
         <translation>रिभर्स प्रोक्सी समर्थन सक्षम गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4280"/>
+        <location filename="../gui/optionsdialog.ui" line="4215"/>
         <source>Trusted proxies list:</source>
         <translation>विश्वसनीय प्रोक्सीहरूको सूची:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4296"/>
+        <location filename="../gui/optionsdialog.ui" line="4231"/>
         <source>&lt;a href=https://github.com/qbittorrent/qBittorrent/wiki#reverse-proxy-setup-for-webui-access&gt;Reverse proxy setup examples&lt;/a&gt;</source>
         <translation>&lt;a href=https://github.com/qbittorrent/qBittorrent/wiki#reverse-proxy-setup-for-webui-access&gt;रिभर्स प्रोक्सी सेटअप उदाहरणहरू&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4324"/>
+        <location filename="../gui/optionsdialog.ui" line="4259"/>
         <source>Service:</source>
         <translation>सेवा:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4347"/>
+        <location filename="../gui/optionsdialog.ui" line="4282"/>
         <source>Register</source>
         <translation>दर्ता गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4356"/>
+        <location filename="../gui/optionsdialog.ui" line="4291"/>
         <source>Domain name:</source>
         <translation>डोमेन नाम:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="628"/>
+        <location filename="../gui/optionsdialog.cpp" line="872"/>
         <source>By enabling these options, you can &lt;strong&gt;irrevocably lose&lt;/strong&gt; your .torrent files!</source>
         <translation>यी विकल्पहरू सक्षम गरेर, तपाईंले आफ्नो .torrent फाइलहरू &lt;strong&gt;अपरिवर्तनीय रूपमा हराउन&lt;/strong&gt; सक्नुहुन्छ!</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="635"/>
+        <location filename="../gui/optionsdialog.cpp" line="879"/>
         <source>If you enable the second option (&amp;ldquo;Also when addition is cancelled&amp;rdquo;) the .torrent file &lt;strong&gt;will be deleted&lt;/strong&gt; even if you press &amp;ldquo;&lt;strong&gt;Cancel&lt;/strong&gt;&amp;rdquo; in the &amp;ldquo;Add torrent&amp;rdquo; dialog</source>
         <translation>यदि तपाईंले दोस्रो विकल्प (&amp;ldquo;थप रद्द हुँदा पनि&amp;rdquo;) सक्षम गर्नुभयो भने, &amp;ldquo;टोरेन्ट थप्नुहोस्&amp;rdquo; संवादमा &amp;ldquoरद्द गर्नुहोस्&amp;rdquo; थिच्दा पनि .torrent फाइल मेटिनेछ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="272"/>
+        <location filename="../gui/optionsdialog.cpp" line="515"/>
         <source>Select qBittorrent UI Theme file</source>
         <translation>qBittorrent UI थिम फाइल चयन गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1431"/>
+        <location filename="../gui/optionsdialog.cpp" line="1675"/>
         <source>Choose Alternative UI files location</source>
         <translation>वैकल्पिक UI फाइल स्थान छनौट गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="731"/>
+        <location filename="../gui/optionsdialog.cpp" line="975"/>
         <source>Supported parameters (case sensitive):</source>
         <translation>समर्थित प्यारामिटरहरू (केस सेन्सेटिभ):</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="323"/>
+        <location filename="../gui/optionsdialog.cpp" line="566"/>
         <source>Minimized</source>
         <translation>न्यूनतम गरिएको</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="325"/>
+        <location filename="../gui/optionsdialog.cpp" line="568"/>
         <source>Hidden</source>
         <translation>लुकेको</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="340"/>
+        <location filename="../gui/optionsdialog.cpp" line="583"/>
         <source>Disabled due to failed to detect system tray presence</source>
         <translation>सिस्टम ट्रे उपस्थिति पत्ता लगाउन असफल भएको कारणले असक्षम पारिएको छ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="586"/>
+        <location filename="../gui/optionsdialog.cpp" line="830"/>
         <source>No stop condition is set.</source>
         <translation>कुनै रोक्ने अवस्था सेट गरिएको छैन।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="587"/>
+        <location filename="../gui/optionsdialog.cpp" line="831"/>
         <source>Torrent will stop after metadata is received.</source>
         <translation>मेटाडेटा प्राप्त भएपछि टोरेन्ट बन्द हुनेछ।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="589"/>
+        <location filename="../gui/optionsdialog.cpp" line="833"/>
         <source>Torrent will stop after files are initially checked.</source>
         <translation>फाइलहरू सुरुमा जाँच गरिसकेपछि टोरेन्ट बन्द हुनेछ।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="590"/>
+        <location filename="../gui/optionsdialog.cpp" line="834"/>
         <source>This will also download metadata if it wasn&apos;t there initially.</source>
         <translation>यदि सुरुमा मेटाडेटा थिएन भने यसले पनि डाउनलोड गर्नेछ।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="608"/>
-        <location filename="../gui/optionsdialog.cpp" line="614"/>
+        <location filename="../gui/optionsdialog.cpp" line="852"/>
+        <location filename="../gui/optionsdialog.cpp" line="858"/>
         <source>Choose backup directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="674"/>
+        <location filename="../gui/optionsdialog.cpp" line="918"/>
         <source>Provide the sending email address.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="676"/>
+        <location filename="../gui/optionsdialog.cpp" line="920"/>
         <source>Provide the recipient email address or addresses.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="678"/>
+        <location filename="../gui/optionsdialog.cpp" line="922"/>
         <source>Separate multiple emails with a semicolon.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="680"/>
+        <location filename="../gui/optionsdialog.cpp" line="924"/>
         <source>Separate multiple email addresses within each email with a comma.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="682"/>
-        <location filename="../gui/optionsdialog.cpp" line="694"/>
+        <location filename="../gui/optionsdialog.cpp" line="926"/>
+        <location filename="../gui/optionsdialog.cpp" line="938"/>
         <source>Example:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="684"/>
+        <location filename="../gui/optionsdialog.cpp" line="928"/>
         <source>a@x.com;b@y.com,c@z.com - send two emails: the first to just a@x.com, the second to both b@y.com and c@z.com</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="686"/>
+        <location filename="../gui/optionsdialog.cpp" line="930"/>
         <source>Note: b@y.com &amp; c@z.com will both see each other&apos;s email addresses, whereas a@x.com will not see them nor be seen.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="688"/>
+        <location filename="../gui/optionsdialog.cpp" line="932"/>
         <source>Provide the SMTP server address for sending email notifications.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="690"/>
+        <location filename="../gui/optionsdialog.cpp" line="934"/>
         <source>The server address can be entered either as a DNS name or an IP address (DNS name recommended).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="692"/>
+        <location filename="../gui/optionsdialog.cpp" line="936"/>
         <source>To manually specify the server port, add a colon and then the port number to the end.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="696"/>
+        <location filename="../gui/optionsdialog.cpp" line="940"/>
         <source>smtp.example.com:465 - connect to server smtp.example.com on port 465</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="698"/>
+        <location filename="../gui/optionsdialog.cpp" line="942"/>
         <source>Select the encryption type used when sending SMTP emails</source>
         <translation>SMTP इमेलहरू पठाउँदा प्रयोग गरिने इन्क्रिप्शन प्रकार चयन गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="700"/>
+        <location filename="../gui/optionsdialog.cpp" line="944"/>
         <source>no encryption used when sending emails</source>
         <translation>इमेल पठाउँदा कुनै इन्क्रिप्शन प्रयोग गरिएन</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="701"/>
+        <location filename="../gui/optionsdialog.cpp" line="945"/>
         <source>(last choice if no other option)</source>
         <translation>(अन्य विकल्प नभए अन्तिम विकल्प)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="701"/>
-        <location filename="../gui/optionsdialog.cpp" line="705"/>
-        <location filename="../gui/optionsdialog.cpp" line="709"/>
+        <location filename="../gui/optionsdialog.cpp" line="945"/>
+        <location filename="../gui/optionsdialog.cpp" line="949"/>
+        <location filename="../gui/optionsdialog.cpp" line="953"/>
         <source>Default port</source>
         <translation>पूर्वनिर्धारित पोर्ट</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="704"/>
-        <location filename="../gui/optionsdialog.cpp" line="713"/>
+        <location filename="../gui/optionsdialog.cpp" line="948"/>
+        <location filename="../gui/optionsdialog.cpp" line="957"/>
         <source>STARTTLS</source>
         <translation>STARTTLS</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="704"/>
+        <location filename="../gui/optionsdialog.cpp" line="948"/>
         <source>use STARTTLS encryption when sending emails</source>
         <translation>इमेल पठाउँदा STARTTLS इन्क्रिप्सन प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="705"/>
+        <location filename="../gui/optionsdialog.cpp" line="949"/>
         <source>(alternative choice if supported)</source>
         <translation>(समर्थित भएमा वैकल्पिक विकल्प)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="708"/>
-        <location filename="../gui/optionsdialog.cpp" line="714"/>
+        <location filename="../gui/optionsdialog.cpp" line="952"/>
+        <location filename="../gui/optionsdialog.cpp" line="958"/>
         <source>SMTPS</source>
         <translation>SMTPS</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="708"/>
+        <location filename="../gui/optionsdialog.cpp" line="952"/>
         <source>use SMTPS encryption when sending emails</source>
         <translation>इमेल पठाउँदा SMTPS इन्क्रिप्शन प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="709"/>
+        <location filename="../gui/optionsdialog.cpp" line="953"/>
         <source>(best choice if supported)</source>
         <translation>(समर्थित भएमा उत्तम विकल्प)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="732"/>
+        <location filename="../gui/optionsdialog.cpp" line="976"/>
         <source>%N: Torrent name</source>
         <translation>%N: टोरेन्ट नाम</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="733"/>
+        <location filename="../gui/optionsdialog.cpp" line="977"/>
         <source>%L: Category</source>
         <translation>%L: वर्ग</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="735"/>
+        <location filename="../gui/optionsdialog.cpp" line="979"/>
         <source>%F: Content path (same as root path for multifile torrent)</source>
         <translation>%F: सामग्री मार्ग (बहुफाइल टोरेन्टको लागि मूल मार्ग जस्तै)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="736"/>
+        <location filename="../gui/optionsdialog.cpp" line="980"/>
         <source>%R: Root path (first torrent subdirectory path)</source>
         <translation>%R: मूल मार्ग (पहिलो टोरेन्ट सबडाइरेक्टरी मार्ग)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="737"/>
+        <location filename="../gui/optionsdialog.cpp" line="981"/>
         <source>%D: Save path</source>
         <translation>%D: सञ्चय मार्ग</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="738"/>
+        <location filename="../gui/optionsdialog.cpp" line="982"/>
         <source>%C: Number of files</source>
         <translation>%C: फाइलहरूको संख्या</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="739"/>
+        <location filename="../gui/optionsdialog.cpp" line="983"/>
         <source>%Z: Torrent size (bytes)</source>
         <translation>%Z: टोरेन्ट आकार (बाइट)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="740"/>
+        <location filename="../gui/optionsdialog.cpp" line="984"/>
         <source>%T: Current tracker</source>
         <translation>%T: हालको ट्रयाकर</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="744"/>
+        <location filename="../gui/optionsdialog.cpp" line="988"/>
         <source>%M: Comment</source>
         <translation>%M: टिप्पणी</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="745"/>
+        <location filename="../gui/optionsdialog.cpp" line="989"/>
         <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
         <translation>सुझाव: ह्वाइटस्पेसमा पाठ काट्नबाट बच्नको लागि उद्धरण चिन्हहरू सहित प्यारामिटरलाई समेट्नुहोस् (जस्तै, &quot;%N&quot;)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="813"/>
+        <location filename="../gui/optionsdialog.cpp" line="1057"/>
         <source>Test email</source>
         <translation>परीक्षण इमेल</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="973"/>
+        <location filename="../gui/optionsdialog.cpp" line="1217"/>
         <source>(None)</source>
         <translation>(कुनै पनि होइन)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1196"/>
+        <location filename="../gui/optionsdialog.cpp" line="1440"/>
         <source>A torrent will be considered slow if its download and upload rates stay below these values for &quot;Torrent inactivity timer&quot; seconds</source>
         <translation>&quot;टोरेन्ट निष्क्रियता टाइमर&quot; सेकेन्डको लागि यदि यसको डाउनलोड र अपलोड दर यी मानहरू भन्दा कम रह्यो भने टोरेन्टलाई ढिलो मानिनेछ।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1425"/>
+        <location filename="../gui/optionsdialog.cpp" line="1669"/>
         <source>Certificate</source>
         <translation>प्रमाणपत्र</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1426"/>
+        <location filename="../gui/optionsdialog.cpp" line="1670"/>
         <source>Select certificate</source>
         <translation>प्रमाणपत्र चयन गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1428"/>
+        <location filename="../gui/optionsdialog.cpp" line="1672"/>
         <source>Private key</source>
         <translation>निजी कुञ्जी</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1429"/>
+        <location filename="../gui/optionsdialog.cpp" line="1673"/>
         <source>Select private key</source>
         <translation>निजी कुञ्जी चयन गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1434"/>
+        <location filename="../gui/optionsdialog.cpp" line="1678"/>
         <source>WebUI configuration failed. Reason: %1</source>
         <translation>WebUI कन्फिगरेसन असफल भयो। कारण: %1</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1586"/>
-        <location filename="../gui/optionsdialog.cpp" line="1630"/>
+        <location filename="../gui/optionsdialog.cpp" line="1848"/>
+        <location filename="../gui/optionsdialog.cpp" line="1892"/>
         <source>Rotate API key</source>
         <translation>API कुञ्जी घुमाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1588"/>
+        <location filename="../gui/optionsdialog.cpp" line="1850"/>
         <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
         <translation>API कुञ्जी उत्पन्न गर्ने हो? यो कुञ्जी qBittorrent को API सँग अन्तर्क्रिया गर्न प्रयोग गर्न सकिन्छ।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1589"/>
+        <location filename="../gui/optionsdialog.cpp" line="1851"/>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
         <translation>यो API कुञ्जी घुमाउने हो? हालको कुञ्जीले तुरुन्तै काम गर्न छोड्नेछ र नयाँ कुञ्जी उत्पन्न हुनेछ।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1608"/>
+        <location filename="../gui/optionsdialog.cpp" line="1870"/>
         <source>Delete this API key? The current key will immediately stop working.</source>
         <translation>यो API कुञ्जी मेटाउने हो? हालको कुञ्जीले तुरुन्तै काम गर्न बन्द गर्नेछ।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1948"/>
+        <location filename="../gui/optionsdialog.cpp" line="2429"/>
         <source>Default port: %1</source>
         <translation>पूर्वनिर्धारित पोर्ट: %1</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1959"/>
         <source>%1 is recommended for best compatibility with Windows dark mode</source>
         <comment>Fusion is recommended for best compatibility with Windows dark mode</comment>
-        <translation>विन्डोज अँध्यारो मोडसँग उत्तम अनुकूलताको लागि %1 सिफारिस गरिएको छ</translation>
+        <translation type="vanished">विन्डोज अँध्यारो मोडसँग उत्तम अनुकूलताको लागि %1 सिफारिस गरिएको छ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1966"/>
+        <location filename="../gui/optionsdialog.cpp" line="2447"/>
         <source>System</source>
         <comment>System default Qt style</comment>
         <translation>सिस्टम</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1967"/>
+        <location filename="../gui/optionsdialog.cpp" line="2448"/>
         <source>Let Qt decide the style for this system</source>
         <translation>यो सिस्टमको लागि Qt लाई शैली निर्णय गर्न दिनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1984"/>
+        <location filename="../gui/optionsdialog.cpp" line="2456"/>
+        <source>Windows 11</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2458"/>
+        <source>Windows Vista</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2460"/>
+        <source>Windows Classic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2475"/>
         <source>Dark</source>
         <comment>Dark color scheme</comment>
         <translation>अँध्यारो</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1985"/>
+        <location filename="../gui/optionsdialog.cpp" line="2476"/>
         <source>Light</source>
         <comment>Light color scheme</comment>
         <translation>उज्यालो</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1986"/>
+        <location filename="../gui/optionsdialog.cpp" line="2477"/>
         <source>System</source>
         <comment>System color scheme</comment>
         <translation>सिस्टम</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2097"/>
+        <location filename="../gui/optionsdialog.cpp" line="2588"/>
         <source>Select folder to monitor</source>
         <translation>निगरानी गर्न फोल्डर चयन गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2119"/>
+        <location filename="../gui/optionsdialog.cpp" line="2610"/>
         <source>Adding entry failed</source>
         <translation>प्रविष्टि थप्न असफल भयो</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2219"/>
+        <location filename="../gui/optionsdialog.cpp" line="2710"/>
         <source>The WebUI username must be at least 3 characters long.</source>
         <translation>WebUI प्रयोगकर्ता नाम कम्तिमा 3 वर्ण लामो हुनुपर्छ।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2224"/>
+        <location filename="../gui/optionsdialog.cpp" line="2715"/>
         <source>Character Error</source>
         <translation>वर्ण त्रुटि</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2224"/>
+        <location filename="../gui/optionsdialog.cpp" line="2715"/>
         <source>The WebUI username must not contain a colon.</source>
         <translation>WebUI प्रयोगकर्ता नाममा कोलोन हुनु हुँदैन।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2231"/>
+        <location filename="../gui/optionsdialog.cpp" line="2722"/>
         <source>The WebUI password must be at least 6 characters long.</source>
         <translation>WebUI पासवर्ड कम्तिमा 6 वर्ण लामो हुनुपर्छ।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2241"/>
+        <location filename="../gui/optionsdialog.cpp" line="2732"/>
         <source>Location Error</source>
         <translation>स्थान त्रुटि</translation>
     </message>
     <message>
-        <source>Choose export directory</source>
-        <translation type="vanished">निर्यात डाइरेक्टरी छनौट गर्नुहोस्</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.cpp" line="630"/>
+        <location filename="../gui/optionsdialog.cpp" line="874"/>
         <source>When these options are enabled, qBittorrent will &lt;strong&gt;delete&lt;/strong&gt; .torrent files after they were successfully (the first option) or not (the second option) added to its download queue. This will be applied &lt;strong&gt;not only&lt;/strong&gt; to the files opened via &amp;ldquo;Add torrent&amp;rdquo; menu action but to those opened via &lt;strong&gt;file type association&lt;/strong&gt; as well</source>
         <translation>यी विकल्पहरू सक्षम पारिएपछि, qBittorrent ले .torrent फाइलहरू सफलतापूर्वक यसको डाउनलोड क्युमा थपिएको होस् (पहिलो विकल्प) वा नहोस् (दोस्रो विकल्प), &lt;strong&gt;मेटाउनेछ&lt;/strong&gt;। यो &amp;ldquo;टोरेन्ट थप्नुहोस्&amp;rdquo; मेनु कार्य मार्फत खोलिएका फाइलहरूमा &lt;strong&gt;मात्र लागू हुनेछैन&lt;/strong&gt; तर &lt;strong&gt;फाइल प्रकार सम्बद्धता&lt;/strong&gt; मार्फत खोलिएकाहरूमा पनि लागू हुनेछ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="273"/>
+        <location filename="../gui/optionsdialog.cpp" line="516"/>
         <source>qBittorrent UI Theme file (*.qbtheme config.json)</source>
         <translation>qBittorrent UI थिम फाइल (*.qbtheme config.json)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="734"/>
+        <location filename="../gui/optionsdialog.cpp" line="978"/>
         <source>%G: Tags (separated by comma)</source>
         <translation>%G: ट्यागहरू (अल्पविरामद्वारा छुट्याइएको)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="741"/>
+        <location filename="../gui/optionsdialog.cpp" line="985"/>
         <source>%I: Info hash v1 (or &apos;-&apos; if unavailable)</source>
         <translation>%I: जानकारी ह्यास v1 (वा &apos;-&apos; यदि उपलब्ध छैन भने)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="742"/>
+        <location filename="../gui/optionsdialog.cpp" line="986"/>
         <source>%J: Info hash v2 (or &apos;-&apos; if unavailable)</source>
         <translation>%J: जानकारी ह्यास v2 (वा &apos;-&apos; यदि उपलब्ध छैन भने)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="743"/>
+        <location filename="../gui/optionsdialog.cpp" line="987"/>
         <source>%K: Torrent ID (either sha-1 info hash for v1 torrent or truncated sha-256 info hash for v2/hybrid torrent)</source>
         <translation>%K: टोरेन्ट ID (v1 टोरेन्टको लागि sha-1 जानकारी ह्यास वा v2/हाइब्रिड टोरेन्टको लागि काटिएको sha-256 जानकारी ह्यास)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="373"/>
-        <location filename="../gui/optionsdialog.cpp" line="652"/>
-        <location filename="../gui/optionsdialog.cpp" line="657"/>
+        <location filename="../gui/optionsdialog.cpp" line="616"/>
+        <location filename="../gui/optionsdialog.cpp" line="896"/>
+        <location filename="../gui/optionsdialog.cpp" line="901"/>
         <source>Choose a save directory</source>
         <translation>सञ्चय डाइरेक्टरी छनौट गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="588"/>
+        <location filename="../gui/optionsdialog.cpp" line="832"/>
         <source>Torrents that have metadata initially will be added as stopped.</source>
         <translation>सुरुमै मेटाडेटा भएका टोरेन्टहरूलाई रोकिएको रूपमा थपिनेछ।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="813"/>
+        <location filename="../gui/optionsdialog.cpp" line="1057"/>
         <source>Attempted to send test email.
 Check your inbox to confirm success.
 Check the Execution Log for errors.</source>
@@ -8635,239 +8590,175 @@ Check the Execution Log for errors.</source>
 त्रुटिहरूको लागि कार्यान्वयन लग जाँच गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="993"/>
+        <location filename="../gui/optionsdialog.cpp" line="1237"/>
         <source>Choose an IP filter file</source>
         <translation>IP फिल्टर फाइल छनौट गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="995"/>
+        <location filename="../gui/optionsdialog.cpp" line="1239"/>
         <source>All supported filters</source>
         <translation>सबै समर्थित फिल्टरहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2241"/>
+        <location filename="../gui/optionsdialog.cpp" line="2440"/>
+        <source>%1 works best with Windows dark mode</source>
+        <comment>Fusion works best with Windows dark mode</comment>
+        <translation type="unfinished">%1 Windows को डार्क मोडसँग सबैभन्दा राम्रो चल्छ</translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2732"/>
         <source>The alternative WebUI files location cannot be blank.</source>
         <translation>वैकल्पिक WebUI फाइलहरूको स्थान खाली हुन सक्दैन।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2278"/>
+        <location filename="../gui/optionsdialog.cpp" line="2795"/>
         <source>Parsing error</source>
         <translation>पार्सिङ त्रुटि</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2278"/>
+        <location filename="../gui/optionsdialog.cpp" line="2795"/>
         <source>Failed to parse the provided IP filter</source>
         <translation>प्रदान गरिएको IP फिल्टर पार्स गर्न असफल भयो</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2280"/>
+        <location filename="../gui/optionsdialog.cpp" line="2797"/>
         <source>Successfully refreshed</source>
         <translation>सफलतापूर्वक पुनःताजा गरियो</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2280"/>
+        <location filename="../gui/optionsdialog.cpp" line="2797"/>
         <source>Successfully parsed the provided IP filter: %1 rules were applied.</source>
         <comment>%1 is a number</comment>
         <translation>प्रदान गरिएको IP फिल्टर सफलतापूर्वक पार्स गरियो: %1 नियमहरू लागू गरियो।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="172"/>
+        <location filename="../gui/optionsdialog.cpp" line="391"/>
         <source>Preferences</source>
         <translation>प्राथमिकताहरू</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2289"/>
+        <location filename="../gui/optionsdialog.cpp" line="2806"/>
         <source>Time Error</source>
         <translation>समय त्रुटि</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2289"/>
+        <location filename="../gui/optionsdialog.cpp" line="2806"/>
         <source>The start time and the end time can&apos;t be the same.</source>
         <translation>सुरु समय र अन्त्य समय एउटै हुन सक्दैन।</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2219"/>
-        <location filename="../gui/optionsdialog.cpp" line="2231"/>
+        <location filename="../gui/optionsdialog.cpp" line="2710"/>
+        <location filename="../gui/optionsdialog.cpp" line="2722"/>
         <source>Length Error</source>
         <translation>लम्बाइ त्रुटि</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="25"/>
         <source>Search settings</source>
         <translation>सेटिङ खोज्नुहोस्</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="25"/>
         <source>No settings match</source>
         <translation>मिल्ने सेटिङ छैन</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="69"/>
         <source>User Accounts</source>
         <translation>प्रयोगकर्ता खाताहरू</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="711"/>
         <source>Automatically install Kettle Edition updates</source>
         <translation>Kettle Edition अपडेट आफैँ स्थापना गर्नुहोस्</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="961"/>
         <source>Status bar and log</source>
         <translation>स्थिति पट्टी र लग</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="1290"/>
         <source>Files</source>
         <translation>फाइलहरू</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="2981"/>
         <source>Checking</source>
         <translation>जाँच</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="3839"/>
         <source>Until the first user account is created, this login always works.</source>
         <translation>पहिलो प्रयोगकर्ता खाता नबनेसम्म यो लगइन सधैँ काम गर्छ।</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="3842"/>
         <source>Allow this login when user accounts exist</source>
         <translation>प्रयोगकर्ता खाताहरू हुँदा पनि यो लगइनलाई अनुमति दिनुहोस्</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="3915"/>
         <source>Access</source>
         <translation>पहुँच</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4368"/>
         <source>Changes to users, roles and logins apply at once. The settings below apply with OK or Apply.</source>
         <translation>प्रयोगकर्ता, भूमिका र लगइनमा परिवर्तन तुरुन्तै लागू हुन्छ। तलका सेटिङ ठिक छ वा लागू गर्नुहोस् थिचेपछि लागू हुन्छन्।</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4378"/>
         <source>Logins and Activity Log</source>
         <translation>लगइन र गतिविधि लग</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4386"/>
         <source>0 means users are logged out after the session timeout.</source>
         <translation>० को अर्थ सत्रको समय सकिएपछि प्रयोगकर्ता लग आउट हुन्छन्।</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4389"/>
         <source>Keep users logged in for:</source>
         <translation>प्रयोगकर्तालाई लगइन राख्नुहोस्:</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4396"/>
         <source>Until session timeout</source>
         <translation>सत्रको समय सकिनेसम्म</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4399"/>
+        <location filename="../gui/optionsdialog.ui" line="4436"/>
         <source> days</source>
         <translation> दिन</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4422"/>
         <source>Lock account after consecutive failures:</source>
         <translation>लगातार असफलता पछि खाता लक गर्नुहोस्:</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4429"/>
         <source>Keep WebUI activity log for:</source>
         <translation>WebUI गतिविधि लग राख्नुहोस्:</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4459"/>
         <source>lock for:</source>
         <translation>लक गर्नुहोस्:</translation>
     </message>
     <message>
         <source>%1 works best with Windows dark mode</source>
-        <translation>%1 Windows को डार्क मोडसँग सबैभन्दा राम्रो चल्छ</translation>
+        <translation type="vanished">%1 Windows को डार्क मोडसँग सबैभन्दा राम्रो चल्छ</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.cpp" line="2747"/>
         <source>WebUI address</source>
         <translation>WebUI ठेगाना</translation>
     </message>
     <message>
-        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.
-
-Save anyway?</source>
-        <translation>WebUI ठेगाना %1 राखिएमा यही PC ले मात्र WebUI पुग्न सक्छ। अर्को मेसिनको रिभर्स प्रोक्सी मार्फत सहित टाढाको पहुँच चल्न छोड्नेछ।
-
-तैपनि सेभ गर्ने?</translation>
-    </message>
-    <message>
-        <source>Search settings</source>
-        <translation>सेटिङ खोज्नुहोस्</translation>
-    </message>
-    <message>
-        <source>No settings match</source>
-        <translation>मिल्ने सेटिङ छैन</translation>
-    </message>
-    <message>
-        <source>User Accounts</source>
-        <translation>प्रयोगकर्ता खाताहरू</translation>
-    </message>
-    <message>
-        <source>Automatically install Kettle Edition updates</source>
-        <translation>Kettle Edition अपडेट आफैँ स्थापना गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Status bar and log</source>
-        <translation>स्थिति पट्टी र लग</translation>
-    </message>
-    <message>
-        <source>Files</source>
-        <translation>फाइलहरू</translation>
-    </message>
-    <message>
-        <source>Checking</source>
-        <translation>जाँच</translation>
-    </message>
-    <message>
-        <source>Until the first user account is created, this login always works.</source>
-        <translation>पहिलो प्रयोगकर्ता खाता नबनेसम्म यो लगइन सधैँ काम गर्छ।</translation>
-    </message>
-    <message>
-        <source>Allow this login when user accounts exist</source>
-        <translation>प्रयोगकर्ता खाताहरू हुँदा पनि यो लगइनलाई अनुमति दिनुहोस्</translation>
-    </message>
-    <message>
-        <source>Access</source>
-        <translation>पहुँच</translation>
-    </message>
-    <message>
-        <source>Changes to users, roles and logins apply at once. The settings below apply with OK or Apply.</source>
-        <translation>प्रयोगकर्ता, भूमिका र लगइनमा परिवर्तन तुरुन्तै लागू हुन्छ। तलका सेटिङ ठिक छ वा लागू गर्नुहोस् थिचेपछि लागू हुन्छन्।</translation>
-    </message>
-    <message>
-        <source>Logins and Activity Log</source>
-        <translation>लगइन र गतिविधि लग</translation>
-    </message>
-    <message>
-        <source>0 means users are logged out after the session timeout.</source>
-        <translation>० को अर्थ सत्रको समय सकिएपछि प्रयोगकर्ता लग आउट हुन्छन्।</translation>
-    </message>
-    <message>
-        <source>Keep users logged in for:</source>
-        <translation>प्रयोगकर्तालाई लगइन राख्नुहोस्:</translation>
-    </message>
-    <message>
-        <source>Until session timeout</source>
-        <translation>सत्रको समय सकिनेसम्म</translation>
-    </message>
-    <message>
-        <source> days</source>
-        <translation> दिन</translation>
-    </message>
-    <message>
-        <source>Lock account after consecutive failures:</source>
-        <translation>लगातार असफलता पछि खाता लक गर्नुहोस्:</translation>
-    </message>
-    <message>
-        <source>Keep WebUI activity log for:</source>
-        <translation>WebUI गतिविधि लग राख्नुहोस्:</translation>
-    </message>
-    <message>
-        <source>lock for:</source>
-        <translation>लक गर्नुहोस्:</translation>
-    </message>
-    <message>
-        <source>%1 works best with Windows dark mode</source>
-        <translation>%1 Windows को डार्क मोडसँग सबैभन्दा राम्रो चल्छ</translation>
-    </message>
-    <message>
-        <source>WebUI address</source>
-        <translation>WebUI ठेगाना</translation>
-    </message>
-    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2748"/>
         <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.
 
 Save anyway?</source>
@@ -8886,12 +8777,12 @@ Save anyway?</source>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="314"/>
         <source>Interested (local) and choked (peer)</source>
-        <translation type="unfinished"></translation>
+        <translation>इच्छुक (स्थानीय) र निसासिएको (पियर)</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="319"/>
         <source>Interested (local) and unchoked (peer)</source>
-        <translation type="unfinished"></translation>
+        <translation>इच्छुक (स्थानीय) र ननिसासिएको (पियर)</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="328"/>
@@ -8962,185 +8853,179 @@ Save anyway?</source>
 <context>
     <name>PeerListWidget</name>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="114"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="115"/>
         <source>Country/Region</source>
         <translation>देश/क्षेत्र</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="115"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="116"/>
         <source>IP/Address</source>
         <translation>IP/ठेगाना</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="116"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="117"/>
         <source>Port</source>
         <translation>पोर्ट</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="117"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="118"/>
         <source>Flags</source>
         <translation>फ्ल्यागहरू</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="118"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="119"/>
         <source>Connection</source>
         <translation>जडान</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="119"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="120"/>
         <source>Client</source>
         <comment>i.e.: Client application</comment>
         <translation>क्लाइन्ट</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="120"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="121"/>
         <source>Peer ID Client</source>
         <comment>i.e.: Client resolved from Peer ID</comment>
         <translation>पियर ID क्लाइन्ट</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="121"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="122"/>
         <source>Progress</source>
         <comment>i.e: % downloaded</comment>
         <translation>प्रगति</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="122"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="123"/>
         <source>Down Speed</source>
         <comment>i.e: Download speed</comment>
         <translation>तलको गति</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="123"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="124"/>
         <source>Up Speed</source>
         <comment>i.e: Upload speed</comment>
         <translation>माथिल्लो गति</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="124"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="125"/>
         <source>Downloaded</source>
         <comment>i.e: total data downloaded</comment>
         <translation>डाउनलोड गरियो</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="125"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="126"/>
         <source>Uploaded</source>
         <comment>i.e: total data uploaded</comment>
         <translation>अपलोड गरियो</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="126"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="127"/>
         <source>Relevance</source>
         <comment>i.e: How relevant this peer is to us. How many pieces it has that we don&apos;t.</comment>
         <translation>सान्दर्भिकता</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="127"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="128"/>
         <source>Contribution</source>
         <comment>i.e: How much of this peer&apos;s current progress was provided by us</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="128"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="129"/>
         <source>Files</source>
         <comment>i.e. files that are being downloaded right now</comment>
         <translation>फाइलहरू</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="207"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="211"/>
         <source>Column visibility</source>
         <translation>स्तम्भको दृश्यता</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="233"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="237"/>
         <source>Resize columns</source>
         <translation>स्तम्भहरूको आकार बदल्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="242"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="246"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>सबै गैर-लुकेका स्तम्भहरूलाई तिनीहरूको सामग्रीको आकारमा रिसाइज गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="296"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="306"/>
         <source>Add peers...</source>
         <translation>पियरहरू थप्नुहोस्...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="305"/>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="307"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="315"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="317"/>
         <source>Adding peers</source>
         <translation>पियरहरू थप्दै</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="305"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="315"/>
         <source>Some peers cannot be added. Check the Log for details.</source>
         <translation>केही पियरहरू थप्न सकिँदैन। विवरणहरूको लागि लग जाँच गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="307"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="317"/>
         <source>Peers are added to this torrent.</source>
         <translation>यस टोरेन्टमा पियरहरू थपिएका छन्।</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="312"/>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="355"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="322"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="365"/>
         <source>Ban peer permanently</source>
         <translation>पियरलाई स्थायी रूपमा प्रतिबन्ध लगाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="323"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="333"/>
         <source>Cannot add peers to a private torrent</source>
         <translation>निजी टोरेन्टमा पियरहरू थप्न सकिँदैन</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="325"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="335"/>
         <source>Cannot add peers when the torrent is checking</source>
         <translation>टोरेन्ट जाँच गर्दा पियरहरू थप्न सकिँदैन</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="327"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="337"/>
         <source>Cannot add peers when the torrent is queued</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="331"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="341"/>
         <source>No peer was selected</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="356"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="366"/>
         <source>Are you sure you want to permanently ban the selected peers?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="362"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="372"/>
         <source>Peer &quot;%1&quot; is manually banned</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="453"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="463"/>
         <source>N/A</source>
         <translation>अनुपलब्ध</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="309"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="319"/>
         <source>Copy IP:port</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="247"/>
         <source>Reset auto width</source>
         <translation>स्वचालित चौडाइ रिसेट गर्नुहोस्</translation>
     </message>
     <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>देखिने सबै स्तम्भलाई तिनको सामग्री अनुसार फेरि मिलाउनुहोस् र हातले राखिएको चौडाइ बिर्सनुहोस्</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>स्वचालित चौडाइ रिसेट गर्नुहोस्</translation>
-    </message>
-    <message>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="252"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>देखिने सबै स्तम्भलाई तिनको सामग्री अनुसार फेरि मिलाउनुहोस् र हातले राखिएको चौडाइ बिर्सनुहोस्</translation>
     </message>
@@ -9199,27 +9084,27 @@ Save anyway?</source>
 <context>
     <name>PiecesBar</name>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="291"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="296"/>
         <source>Files in this piece:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="293"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="298"/>
         <source>File in this piece:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="295"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="300"/>
         <source>File in these pieces:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="314"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="319"/>
         <source>Wait until metadata become available to see detailed information</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="316"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="321"/>
         <source>Hold Shift key for detailed information</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9286,7 +9171,7 @@ Save anyway?</source>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="57"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>म</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="62"/>
@@ -9307,7 +9192,7 @@ Save anyway?</source>
         <location filename="../gui/plugins/pluginsdialog.ui" line="75"/>
         <location filename="../gui/plugins/pluginsdialog.ui" line="117"/>
         <source>Enabled</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">सक्रिय</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="98"/>
@@ -9341,7 +9226,7 @@ Save anyway?</source>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="281"/>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="391"/>
         <source>Yes</source>
-        <translation type="unfinished">हो</translation>
+        <translation>हो</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="218"/>
@@ -9350,7 +9235,7 @@ Save anyway?</source>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="281"/>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="396"/>
         <source>No</source>
-        <translation type="unfinished">होइन</translation>
+        <translation>होइन</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="314"/>
@@ -9606,8 +9491,19 @@ Save anyway?</source>
 <context>
     <name>ProgramUpdater</name>
     <message>
-        <location filename="../gui/programupdater.cpp" line="111"/>
+        <location filename="../gui/programupdater.cpp" line="149"/>
+        <location filename="../gui/programupdater.cpp" line="159"/>
         <source>Failed to download the program update info. URL: &quot;%1&quot;. Error: &quot;%2&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/programupdater.cpp" line="160"/>
+        <source>The file is larger than expected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/programupdater.cpp" line="192"/>
+        <source>Ignored the Kettle Edition update info because its signature is not valid.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9649,7 +9545,7 @@ Save anyway?</source>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="262"/>
         <source>Downloaded:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">डाउनलोड:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="117"/>
@@ -9664,7 +9560,7 @@ Save anyway?</source>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="157"/>
         <source>Transfer</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">स्थानान्तरण</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="175"/>
@@ -9680,7 +9576,7 @@ Save anyway?</source>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="291"/>
         <source>Uploaded:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">अपलोड:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="320"/>
@@ -9819,124 +9715,124 @@ Save anyway?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="461"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="462"/>
         <source>Never</source>
         <translation>कहिल्यै होइन</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="469"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="470"/>
         <source>%1 x %2 (have %3)</source>
         <comment>(torrent pieces) eg 152 x 4MB (have 25)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="404"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="407"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="405"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="408"/>
         <source>%1 (%2 this session)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="319"/>
         <location filename="../gui/properties/propertieswidget.cpp" line="320"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="339"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="321"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="340"/>
         <source>N/A</source>
         <translation>अनुपलब्ध</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="335"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
         <source>Yes</source>
         <translation>हो</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="335"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
         <source>No</source>
         <translation>होइन</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="417"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="418"/>
         <source>%1 (seeded for %2)</source>
         <comment>e.g. 4m39s (seeded for 3m10s)</comment>
         <translation>%1 (%2 को लागि सिड गरिएको)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="427"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="428"/>
         <source>%1 (%2 max)</source>
         <comment>%1 and %2 are numbers, e.g. 3 (10 max)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="443"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="447"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="444"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="448"/>
         <source>%1 (%2 total)</source>
         <comment>%1 and %2 are numbers, e.g. 3 (10 total)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="453"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="458"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="454"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="459"/>
         <source>%1 (%2 avg.)</source>
         <comment>%1 and %2 are speed rates, e.g. 200KiB/s (100KiB/s avg.)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="610"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="612"/>
         <source>Add web seed</source>
         <comment>Add HTTP source</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="611"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="613"/>
         <source>Add web seed:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="617"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="670"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="619"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="672"/>
         <source>This web seed is already in the list.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="82"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="83"/>
         <source>Filter files...</source>
         <translation>फाइलहरू फिल्टर गर्नुहोस्...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="548"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="549"/>
         <source>Add web seed...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="552"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="553"/>
         <source>Remove web seed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="555"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="556"/>
         <source>Copy web seed URL</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="557"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="558"/>
         <source>Edit web seed URL...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="597"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="598"/>
         <source>Speed graphs are disabled</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="597"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="598"/>
         <source>You can enable it in Advanced Options</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="662"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="664"/>
         <source>Web seed editing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="663"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="665"/>
         <source>Web seed URL:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10208,30 +10104,30 @@ Save anyway?</source>
         <translation>खोज्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="31"/>
-        <source>Fetching of RSS feeds is disabled now! You can enable it in application settings.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/rss/rsswidget.ui" line="43"/>
+        <location filename="../gui/rss/rsswidget.ui" line="25"/>
         <source>New subscription</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="50"/>
+        <location filename="../gui/rss/rsswidget.ui" line="32"/>
         <location filename="../gui/rss/rsswidget.ui" line="171"/>
         <location filename="../gui/rss/rsswidget.ui" line="174"/>
         <source>Mark items read</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="57"/>
+        <location filename="../gui/rss/rsswidget.ui" line="39"/>
         <source>Refresh RSS streams</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="60"/>
+        <location filename="../gui/rss/rsswidget.ui" line="42"/>
         <source>Update all</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/rss/rsswidget.ui" line="57"/>
+        <source>Fetching of RSS feeds is disabled now! You can enable it in application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10240,7 +10136,7 @@ Save anyway?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="108"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="146"/>
         <source>Torrents: (double-click to download)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10303,110 +10199,107 @@ Save anyway?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="137"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="169"/>
         <source>Filter feed items...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="310"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="356"/>
         <source>Please choose a folder name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="310"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="356"/>
         <source>Folder name:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="311"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="357"/>
         <source>New folder</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="404"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="450"/>
         <source>Deletion confirmation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="404"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="450"/>
         <source>Are you sure you want to delete the selected RSS feeds?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="517"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="563"/>
         <source>Blocked opening RSS article URL. URL pointing to local file might be malicious behaviour. Article: &quot;%1&quot;. URL: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="528"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="574"/>
         <source>Blocked opening RSS article URL. The following article URL is pointing to local file and it may be malicious behaviour:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="485"/>
-        <location filename="../gui/rss/rsswidget.cpp" line="530"/>
-        <location filename="../gui/rss/rsswidget.cpp" line="537"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="531"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="576"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="583"/>
         <source>There are %1 more articles with the same issue.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="471"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="517"/>
         <source>Blocked adding torrent from RSS article. Unsupported torrent URL. Only HTTP(S) URLs, magnet URIs and info hashes are supported. Article: &quot;%1&quot;. URL: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="483"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="529"/>
         <source>Blocked adding torrent from RSS article. The following article has an unsupported torrent URL and it may be malicious behaviour:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="535"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="581"/>
         <source>The following article has no news URL provided:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="557"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="603"/>
         <source>Please choose a new name for this RSS feed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="557"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="603"/>
         <source>New feed name:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="565"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="611"/>
         <source>Rename failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="745"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="815"/>
         <source>Date: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="747"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="817"/>
         <source>Feed: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="749"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="819"/>
         <source>Author: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="751"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="821"/>
         <source>Open link</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Details</source>
-        <translation>विवरण</translation>
-    </message>
-    <message>
+        <location filename="../gui/rss/rsswidget.cpp" line="147"/>
         <source>Details</source>
         <translation>विवरण</translation>
     </message>
@@ -10425,22 +10318,22 @@ Save anyway?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/searchcontroller.cpp" line="294"/>
+        <location filename="../webui/api/searchcontroller.cpp" line="296"/>
         <source>All plugins are already up to date.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/searchcontroller.cpp" line="298"/>
+        <location filename="../webui/api/searchcontroller.cpp" line="300"/>
         <source>Updating %1 plugins</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/searchcontroller.cpp" line="303"/>
+        <location filename="../webui/api/searchcontroller.cpp" line="305"/>
         <source>Updating plugin %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/searchcontroller.cpp" line="312"/>
+        <location filename="../webui/api/searchcontroller.cpp" line="314"/>
         <source>Failed to check for plugin updates: %1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10527,299 +10420,282 @@ Save anyway?</source>
 <context>
     <name>SearchJobWidget</name>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="19"/>
-        <source>Results(xxx)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="39"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="40"/>
         <source>Search in:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="46"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="47"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Some search engines search in torrent description and in torrent file names too. Whether such results will be shown in the list below is controlled by this mode.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Everywhere &lt;/span&gt;disables filtering and shows everything returned by the search engines.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Torrent names only&lt;/span&gt; shows only torrents whose names match the search query.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="69"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="72"/>
         <source>Set minimum and maximum allowed number of seeders</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="79"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="82"/>
         <source>Minimum number of seeds</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="96"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="99"/>
         <source>Maximum number of seeds</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="125"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="130"/>
         <source>Set minimum and maximum allowed size of a torrent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="137"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="142"/>
         <source>Minimum torrent size</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="161"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="166"/>
         <source>Maximum torrent size</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="72"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="75"/>
         <source>Seeds:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="89"/>
-        <location filename="../gui/search/searchjobwidget.ui" line="152"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="92"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="157"/>
         <source>to</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="99"/>
-        <location filename="../gui/search/searchjobwidget.ui" line="164"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="102"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="169"/>
         <source>∞</source>
         <translation>∞</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="128"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="133"/>
         <source>Size:</source>
         <translation>आकार:</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="108"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="135"/>
         <source>Name</source>
         <comment>i.e: file name</comment>
         <translation>म</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="109"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="136"/>
         <source>Size</source>
         <comment>i.e: file size</comment>
         <translation>आकार</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="110"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="137"/>
         <source>Seeders</source>
         <comment>i.e: Number of full sources</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="111"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="138"/>
         <source>Leechers</source>
         <comment>i.e: Number of partial sources</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="169"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="201"/>
         <source>Filter search results...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="350"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="398"/>
         <source>Blocked opening search result description page URL. URL pointing to local file might be malicious behaviour. Name: &quot;%1&quot;. URL: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="361"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="409"/>
         <source>Blocked opening search result description page URL. The following result URL is pointing to local file and it may be malicious behaviour:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="363"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="411"/>
         <source>There are %1 more results with the same issue.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="368"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="416"/>
         <source>Entry &quot;%1&quot; has no description page URL provided.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="370"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="418"/>
         <source>There are %1 more entries with the same issue.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="451"/>
-        <source>Results (showing &lt;i&gt;%1&lt;/i&gt; out of &lt;i&gt;%2&lt;/i&gt;):</source>
-        <comment>i.e: Search results</comment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="510"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="632"/>
         <source>Torrent names only</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="511"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="633"/>
         <source>Everywhere</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="533"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="661"/>
         <source>Use regular expressions</source>
         <translation>रेगुलर एक्सप्रेसनहरू प्रयोग गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="548"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="676"/>
         <source>Open download window</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="550"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="200"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="678"/>
         <source>Download</source>
         <translation>डाउनलोड</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="552"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="210"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="680"/>
         <source>Open description page</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="556"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="684"/>
         <source>Copy</source>
         <translation>नक्कल</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="558"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="686"/>
         <source>Name</source>
         <translation>म</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="560"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="688"/>
         <source>Download link</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="562"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="690"/>
         <source>Description page URL</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="74"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="79"/>
         <source>Searching...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="76"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="81"/>
         <source>Search has finished</source>
         <translation>खोज समाप्त भयो</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="78"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="83"/>
         <source>Search aborted</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="80"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="85"/>
         <source>An error occurred during search...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="82"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="87"/>
         <source>Search returned no results</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="112"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="139"/>
         <source>Engine</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="113"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="140"/>
         <source>Engine URL</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="114"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="141"/>
         <source>Published On</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="594"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="512"/>
+        <source>%1 of %2 shown (%3 hidden)</source>
+        <comment>i.e: Search results</comment>
+        <translation type="unfinished">%2 मध्ये %1 देखाइयो (%3 लुकाइयो)</translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="513"/>
+        <source>%1 of %2 shown</source>
+        <comment>i.e: Search results</comment>
+        <translation type="unfinished">%2 मध्ये %1 देखाइयो</translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="534"/>
+        <source>%1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="722"/>
         <source>Column visibility</source>
         <translation>स्तम्भको दृश्यता</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="617"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="745"/>
         <source>Resize columns</source>
         <translation>स्तम्भहरूको आकार बदल्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="626"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="754"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>सबै गैर-लुकेका स्तम्भहरूलाई तिनीहरूको सामग्रीको आकारमा रिसाइज गर्नुहोस्</translation>
     </message>
     <message>
         <source>%1 of %2 shown (%3 hidden)</source>
-        <translation>%2 मध्ये %1 देखाइयो (%3 लुकाइयो)</translation>
+        <translation type="vanished">%2 मध्ये %1 देखाइयो (%3 लुकाइयो)</translation>
     </message>
     <message>
         <source>%1 of %2 shown</source>
-        <translation>%2 मध्ये %1 देखाइयो</translation>
+        <translation type="vanished">%2 मध्ये %1 देखाइयो</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="522"/>
         <source>Searching: %1</source>
         <translation>खोजिँदै: %1</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="525"/>
         <source>Finished: %1</source>
         <translation>सकियो: %1</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="528"/>
         <source>Search aborted: %1</source>
         <translation>खोजी रोकियो: %1</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="755"/>
         <source>Reset auto width</source>
         <translation>स्वचालित चौडाइ रिसेट गर्नुहोस्</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="760"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>देखिने सबै स्तम्भलाई तिनको सामग्री अनुसार फेरि मिलाउनुहोस् र हातले राखिएको चौडाइ बिर्सनुहोस्</translation>
     </message>
     <message>
-        <source>Unknown</source>
-        <translation>अज्ञात</translation>
-    </message>
-    <message>
-        <source>%1 of %2 shown (%3 hidden)</source>
-        <translation>%2 मध्ये %1 देखाइयो (%3 लुकाइयो)</translation>
-    </message>
-    <message>
-        <source>%1 of %2 shown</source>
-        <translation>%2 मध्ये %1 देखाइयो</translation>
-    </message>
-    <message>
-        <source>Searching: %1</source>
-        <translation>खोजिँदै: %1</translation>
-    </message>
-    <message>
-        <source>Finished: %1</source>
-        <translation>सकियो: %1</translation>
-    </message>
-    <message>
-        <source>Search aborted: %1</source>
-        <translation>खोजी रोकियो: %1</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>स्वचालित चौडाइ रिसेट गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>देखिने सबै स्तम्भलाई तिनको सामग्री अनुसार फेरि मिलाउनुहोस् र हातले राखिएको चौडाइ बिर्सनुहोस्</translation>
-    </message>
-    <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="807"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="808"/>
         <source>Unknown</source>
         <translation>अज्ञात</translation>
     </message>
@@ -10933,7 +10809,7 @@ Save anyway?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/search/searchpluginmanager.cpp" line="750"/>
+        <location filename="../base/search/searchpluginmanager.cpp" line="751"/>
         <source>Search plugin &apos;%1&apos; contains invalid version string (&apos;%2&apos;)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10953,7 +10829,7 @@ Save anyway?</source>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="52"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>म</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="57"/>
@@ -10967,9 +10843,9 @@ Save anyway?</source>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="67"/>
-        <location filename="../gui/search/searchpluginselectdialog.ui" line="133"/>
+        <location filename="../gui/search/searchpluginselectdialog.ui" line="140"/>
         <source>Enabled</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">सक्रिय</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="80"/>
@@ -10987,131 +10863,128 @@ Save anyway?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.ui" line="114"/>
+        <location filename="../gui/search/searchpluginselectdialog.ui" line="121"/>
         <source>Check for updates</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.ui" line="121"/>
+        <location filename="../gui/search/searchpluginselectdialog.ui" line="128"/>
         <source>Close</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.ui" line="138"/>
+        <location filename="../gui/search/searchpluginselectdialog.ui" line="145"/>
         <source>Uninstall</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="160"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="231"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="296"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="166"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="237"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="302"/>
         <source>Yes</source>
-        <translation type="unfinished">हो</translation>
+        <translation>हो</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="165"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="210"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="236"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="301"/>
-        <source>No</source>
-        <translation type="unfinished">होइन</translation>
-    </message>
-    <message>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="171"/>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="216"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="242"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="307"/>
+        <source>No</source>
+        <translation>होइन</translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="222"/>
         <source>Uninstall warning</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="216"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="222"/>
         <source>Some plugins could not be uninstalled because they are included in qBittorrent. Only the ones you added yourself can be uninstalled.
 Those plugins were disabled.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="218"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="224"/>
         <source>Uninstall success</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="218"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="224"/>
         <source>All selected plugins were uninstalled successfully</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="341"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="448"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="463"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="495"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="347"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="454"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="469"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="501"/>
         <source>Search plugin update</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="341"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="347"/>
         <source>Plugins installed or updated: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="363"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="371"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="369"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="377"/>
         <source>New search engine plugin URL</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="364"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="372"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="370"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="378"/>
         <source>URL:</source>
-        <translation type="unfinished">URL:</translation>
+        <translation>URL:</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="369"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="375"/>
         <source>Invalid link</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="369"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="375"/>
         <source>The link doesn&apos;t seem to point to a search engine plugin.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="386"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="392"/>
         <source>Select search plugins</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="387"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="393"/>
         <source>qBittorrent search plugin</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="448"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="454"/>
         <source>All your plugins are already up to date.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="463"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="469"/>
         <source>Sorry, couldn&apos;t check for plugin updates. %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="477"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="483"/>
         <source>Search plugin install</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="478"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="484"/>
         <source>Couldn&apos;t install &quot;%1&quot; search engine plugin. %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="496"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="502"/>
         <source>Couldn&apos;t update &quot;%1&quot; search engine plugin. %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Install Kettle Plugins</source>
-        <translation>Kettle प्लगइन स्थापना गर्नुहोस्</translation>
-    </message>
-    <message>
+        <location filename="../gui/search/searchpluginselectdialog.ui" line="114"/>
         <source>Install Kettle Plugins</source>
         <translation>Kettle प्लगइन स्थापना गर्नुहोस्</translation>
     </message>
@@ -11143,198 +11016,150 @@ Those plugins were disabled.</source>
     <name>SearchWidget</name>
     <message>
         <location filename="../gui/search/searchwidget.ui" line="14"/>
-        <location filename="../gui/search/searchwidget.ui" line="51"/>
+        <location filename="../gui/search/searchwidget.ui" line="146"/>
         <source>Search</source>
         <translation>खोज्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.ui" line="86"/>
-        <source>There aren&apos;t any search plugins installed.
-Click the &quot;Search plugins...&quot; button at the bottom right of the window to install some.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/search/searchwidget.ui" line="142"/>
+        <location filename="../gui/search/searchwidget.ui" line="160"/>
         <source>Search plugins...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="358"/>
+        <location filename="../gui/search/searchwidget.cpp" line="442"/>
         <source>A phrase to search for.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="359"/>
+        <location filename="../gui/search/searchwidget.cpp" line="443"/>
         <source>Spaces in a search term may be protected by double quotes.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="361"/>
+        <location filename="../gui/search/searchwidget.cpp" line="445"/>
         <source>Example:</source>
         <comment>Search phrase example</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="367"/>
+        <location filename="../gui/search/searchwidget.cpp" line="451"/>
         <source>&lt;b&gt;&amp;quot;foo bar&amp;quot;&lt;/b&gt;: search for &lt;b&gt;foo bar&lt;/b&gt;</source>
         <comment>Search phrase example, illustrates quotes usage, double quotedpair of space delimited words, the whole pair is highlighted</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="594"/>
+        <location filename="../gui/search/searchwidget.cpp" line="748"/>
         <source>All plugins</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="593"/>
+        <location filename="../gui/search/searchwidget.cpp" line="747"/>
         <source>Only enabled</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="196"/>
-        <location filename="../gui/search/searchwidget.cpp" line="254"/>
+        <location filename="../gui/search/searchwidget.cpp" line="208"/>
+        <location filename="../gui/search/searchwidget.cpp" line="266"/>
         <source>Invalid data format.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="363"/>
+        <location filename="../gui/search/searchwidget.cpp" line="447"/>
         <source>&lt;b&gt;foo bar&lt;/b&gt;: search for &lt;b&gt;foo&lt;/b&gt; and &lt;b&gt;bar&lt;/b&gt;</source>
         <comment>Search phrase example, illustrates quotes usage, a pair of space delimited words, individual words are highlighted</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="849"/>
-        <source>Close tab</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/search/searchwidget.cpp" line="850"/>
-        <source>Close all tabs</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/search/searchwidget.cpp" line="595"/>
+        <location filename="../gui/search/searchwidget.cpp" line="749"/>
         <source>Select...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="841"/>
-        <source>Refresh tab</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/search/searchwidget.cpp" line="845"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1080"/>
         <source>Stop search</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="892"/>
-        <location filename="../gui/search/searchwidget.cpp" line="969"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1127"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1206"/>
         <source>Search Engine</source>
         <translation>खोज इन्जिन</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="892"/>
-        <location filename="../gui/search/searchwidget.cpp" line="969"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1127"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1206"/>
         <source>Please install Python to use the Search Engine.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="886"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1121"/>
         <source>Empty search pattern</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="886"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1121"/>
         <source>Please type a search pattern first</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.ui" line="58"/>
+        <location filename="../gui/search/searchwidget.ui" line="153"/>
         <source>Stop</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="45"/>
         <source>Searches</source>
         <translation>खोजीहरू</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="68"/>
         <source>Close the selected search</source>
         <translation>चयन गरिएको खोजी बन्द गर्नुहोस्</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="71"/>
+        <source>×</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchwidget.ui" line="107"/>
         <source>Search for torrents...</source>
         <translation>टोरेन्ट खोज्नुहोस्...</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="114"/>
         <source>Category to search in</source>
         <translation>खोज्ने वर्ग</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="127"/>
         <source>Search engines to use</source>
         <translation>प्रयोग गर्ने खोज इन्जिन</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="188"/>
         <source>There aren&apos;t any search plugins installed.
 Click the &quot;Search plugins...&quot; button at the top right of the window to install some.</source>
         <translation>कुनै खोज प्लगइन स्थापना गरिएको छैन।
 स्थापना गर्न विन्डोको माथि दायाँतिरको &quot;खोज प्लगइन...&quot; बटन थिच्नुहोस्।</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="214"/>
         <source>Type a search above and press Enter.</source>
         <translation>माथि खोज लेखेर Enter थिच्नुहोस्।</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.cpp" line="1076"/>
         <source>Refresh search</source>
         <translation>खोजी ताजा गर्नुहोस्</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.cpp" line="1084"/>
         <source>Close search</source>
         <translation>खोजी बन्द गर्नुहोस्</translation>
     </message>
     <message>
-        <source>Close all searches</source>
-        <translation>सबै खोजी बन्द गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Searches</source>
-        <translation>खोजीहरू</translation>
-    </message>
-    <message>
-        <source>Close the selected search</source>
-        <translation>चयन गरिएको खोजी बन्द गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Search for torrents...</source>
-        <translation>टोरेन्ट खोज्नुहोस्...</translation>
-    </message>
-    <message>
-        <source>Category to search in</source>
-        <translation>खोज्ने वर्ग</translation>
-    </message>
-    <message>
-        <source>Search engines to use</source>
-        <translation>प्रयोग गर्ने खोज इन्जिन</translation>
-    </message>
-    <message>
-        <source>There aren&apos;t any search plugins installed.
-Click the &quot;Search plugins...&quot; button at the top right of the window to install some.</source>
-        <translation>कुनै खोज प्लगइन स्थापना गरिएको छैन।
-स्थापना गर्न विन्डोको माथि दायाँतिरको &quot;खोज प्लगइन...&quot; बटन थिच्नुहोस्।</translation>
-    </message>
-    <message>
-        <source>Type a search above and press Enter.</source>
-        <translation>माथि खोज लेखेर Enter थिच्नुहोस्।</translation>
-    </message>
-    <message>
-        <source>Refresh search</source>
-        <translation>खोजी ताजा गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Close search</source>
-        <translation>खोजी बन्द गर्नुहोस्</translation>
-    </message>
-    <message>
+        <location filename="../gui/search/searchwidget.cpp" line="1085"/>
         <source>Close all searches</source>
         <translation>सबै खोजी बन्द गर्नुहोस्</translation>
     </message>
@@ -11342,32 +11167,32 @@ Click the &quot;Search plugins...&quot; button at the top right of the window to
 <context>
     <name>SearchWidget::DataStorage</name>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="984"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1221"/>
         <source>Failed to load Search UI saved state data. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1004"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1242"/>
         <source>Failed to load saved search results. Tab: &quot;%1&quot;. File: &quot;%2&quot;. Error: &quot;%3&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1036"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1274"/>
         <source>Failed to save Search UI state. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1068"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1306"/>
         <source>Failed to save search results. Tab: &quot;%1&quot;. File: &quot;%2&quot;. Error: &quot;%3&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1084"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1322"/>
         <source>Failed to load Search UI history. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1098"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1336"/>
         <source>Failed to save search history. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11532,52 +11357,52 @@ Click the &quot;Search plugins...&quot; button at the top right of the window to
 <context>
     <name>SpeedPlotView</name>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="172"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="177"/>
         <source>Total Upload</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="173"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="178"/>
         <source>Total Download</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="177"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="182"/>
         <source>Payload Upload</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="178"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="183"/>
         <source>Payload Download</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="182"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="187"/>
         <source>Overhead Upload</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="183"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="188"/>
         <source>Overhead Download</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="187"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="192"/>
         <source>DHT Upload</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="188"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="193"/>
         <source>DHT Download</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="192"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="197"/>
         <source>Tracker Upload</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="193"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="198"/>
         <source>Tracker Download</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11585,97 +11410,97 @@ Click the &quot;Search plugins...&quot; button at the top right of the window to
 <context>
     <name>SpeedWidget</name>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="67"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="70"/>
         <source>Period:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="70"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="73"/>
         <source>1 Minute</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="71"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="74"/>
         <source>5 Minutes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="72"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="75"/>
         <source>30 Minutes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="74"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="77"/>
         <source>6 Hours</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="104"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="107"/>
         <source>Select Graphs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="82"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="85"/>
         <source>Total Upload</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="73"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="76"/>
         <source>3 Hours</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="75"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="78"/>
         <source>12 Hours</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="76"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="79"/>
         <source>24 Hours</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="83"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="86"/>
         <source>Total Download</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="84"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="87"/>
         <source>Payload Upload</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="85"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="88"/>
         <source>Payload Download</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="86"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="89"/>
         <source>Overhead Upload</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="87"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="90"/>
         <source>Overhead Download</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="88"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="91"/>
         <source>DHT Upload</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="89"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="92"/>
         <source>DHT Download</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="90"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="93"/>
         <source>Tracker Upload</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="91"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="94"/>
         <source>Tracker Download</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11696,500 +11521,329 @@ Click the &quot;Search plugins...&quot; button at the top right of the window to
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="38"/>
-        <source>User statistics</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/statsdialog.ui" line="117"/>
-        <source>Cache statistics</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/statsdialog.ui" line="123"/>
+        <location filename="../gui/statsdialog.cpp" line="352"/>
         <source>Read cache hits:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="202"/>
+        <location filename="../gui/statsdialog.cpp" line="347"/>
         <source>Average time in queue:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="230"/>
-        <source>The time it takes from receiving a request from a peer until we&apos;re sending the response back on the socket</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/statsdialog.ui" line="233"/>
+        <location filename="../gui/statsdialog.cpp" line="349"/>
         <source>Request latency:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="250"/>
-        <source>Tracker statistics</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/statsdialog.ui" line="256"/>
+        <location filename="../gui/statsdialog.cpp" line="357"/>
         <source>Queued tracker announces:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="100"/>
+        <location filename="../gui/statsdialog.cpp" line="294"/>
         <source>Connected peers:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="72"/>
-        <source>All-time share ratio:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/statsdialog.ui" line="58"/>
-        <source>All-time download:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/statsdialog.ui" line="86"/>
-        <source>Session waste:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/statsdialog.ui" line="44"/>
-        <source>All-time upload:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/statsdialog.ui" line="137"/>
+        <location filename="../gui/statsdialog.cpp" line="350"/>
         <source>Total buffer size:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="154"/>
-        <source>Performance statistics</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/statsdialog.ui" line="188"/>
+        <location filename="../gui/statsdialog.cpp" line="346"/>
         <source>Queued I/O jobs:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="160"/>
-        <source>Write cache overload:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/statsdialog.ui" line="174"/>
-        <source>Read cache overload:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/statsdialog.ui" line="216"/>
+        <location filename="../gui/statsdialog.cpp" line="348"/>
         <source>Total queued size:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.cpp" line="111"/>
-        <source>%1 ms</source>
+        <location filename="../gui/statsdialog.cpp" line="174"/>
+        <source>Copy</source>
+        <translation>कपी गर्नुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="256"/>
+        <source>Overview</source>
+        <translation>सिंहावलोकन</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="258"/>
+        <source>Transfer</source>
+        <translation>स्थानान्तरण</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="264"/>
+        <source>This session</source>
+        <translation>यो सत्र</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="264"/>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
+        <source>All time</source>
+        <translation>सधैँभरि</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="281"/>
+        <location filename="../gui/statsdialog.cpp" line="311"/>
+        <source>Downloaded:</source>
+        <translation>डाउनलोड:</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="282"/>
+        <location filename="../gui/statsdialog.cpp" line="312"/>
+        <source>Uploaded:</source>
+        <translation>अपलोड:</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="283"/>
+        <location filename="../gui/statsdialog.cpp" line="313"/>
+        <source>Share ratio:</source>
+        <translation>साझेदारी अनुपात:</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="286"/>
+        <source>Current speed:</source>
+        <translation>हालको गति:</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="289"/>
+        <source>Activity</source>
+        <translation>गतिविधि</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="290"/>
+        <source>Torrents downloading:</source>
+        <translation>डाउनलोड हुँदै गरेका टोरेन्ट:</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="291"/>
+        <source>Torrents seeding:</source>
+        <translation>सिड गर्दै गरेका टोरेन्ट:</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="292"/>
+        <source>Torrents stopped:</source>
+        <translation>रोकिएका टोरेन्ट:</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="293"/>
+        <source>Torrents with errors:</source>
+        <translation>त्रुटि भएका टोरेन्ट:</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="295"/>
+        <source>Running for:</source>
+        <translation>चलेको समय:</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="302"/>
+        <source>History</source>
+        <translation>इतिहास</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="304"/>
+        <source>Period</source>
+        <translation>अवधि</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
+        <source>Today</source>
+        <translation>आज</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
+        <source>Last 7 days</source>
+        <translation>पछिल्ला ७ दिन</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
+        <source>This month</source>
+        <translation>यो महिना</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
+        <source>Last month</source>
+        <translation>गएको महिना</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
+        <source>Last 12 months</source>
+        <translation>पछिल्ला १२ महिना</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="314"/>
+        <source>Tracking since:</source>
+        <translation>ट्र्याकिङ सुरु भएदेखि:</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="316"/>
+        <source>By month</source>
+        <translation>महिनाअनुसार</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="320"/>
+        <source>Month</source>
+        <translation>महिना</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="320"/>
+        <source>Downloaded</source>
+        <translation>डाउनलोड</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="320"/>
+        <source>Uploaded</source>
+        <translation>अपलोड</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="320"/>
+        <source>Share ratio</source>
+        <translation>साझेदारी अनुपात</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="331"/>
+        <source>WebUI downloads added, this month</source>
+        <translation>WebUI बाट थपिएका डाउनलोड, यो महिना</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="332"/>
+        <source>Counts the requests that added a download. Apps without a login, such as Sonarr and Radarr, are shown as (localhost). Downloads added in the desktop window are not counted.</source>
+        <translation>डाउनलोड थपेका अनुरोधहरू गनिन्छ। Sonarr र Radarr जस्ता लगइन नगर्ने एपहरू (localhost) देखिन्छन्। डेस्कटप विन्डोमा थपिएका डाउनलोड गनिँदैन।</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="341"/>
+        <source>Technical</source>
+        <translation>प्राविधिक</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="343"/>
+        <source>Disk</source>
+        <translation>डिस्क</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="344"/>
+        <source>Peers waiting on disk writes:</source>
+        <translation>डिस्कमा लेख्न पर्खिरहेका पियर:</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="345"/>
+        <source>Peers waiting on disk reads:</source>
+        <translation>डिस्कबाट पढ्न पर्खिरहेका पियर:</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="355"/>
+        <source>Network</source>
+        <translation>नेटवर्क</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="356"/>
+        <source>DHT nodes:</source>
+        <translation>DHT नोड:</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="358"/>
+        <source>Data discarded this session:</source>
+        <translation>यो सत्रमा त्यागिएको डाटा:</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="468"/>
+        <source>Before tracking began</source>
+        <translation>ट्र्याकिङ सुरु हुनुअघि</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="520"/>
+        <source>Nothing added yet</source>
+        <translation>अहिलेसम्म केही थपिएको छैन</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="549"/>
+        <source>Off</source>
+        <translation>बन्द</translation>
+    </message>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="536"/>
+        <source>%1 μs</source>
         <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Copy</source>
-        <translation>कपी गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Overview</source>
-        <translation>सिंहावलोकन</translation>
-    </message>
-    <message>
-        <source>Transfer</source>
-        <translation>स्थानान्तरण</translation>
-    </message>
-    <message>
-        <source>This session</source>
-        <translation>यो सत्र</translation>
-    </message>
-    <message>
-        <source>All time</source>
-        <translation>सधैँभरि</translation>
-    </message>
-    <message>
-        <source>Downloaded:</source>
-        <translation>डाउनलोड:</translation>
-    </message>
-    <message>
-        <source>Uploaded:</source>
-        <translation>अपलोड:</translation>
-    </message>
-    <message>
-        <source>Share ratio:</source>
-        <translation>साझेदारी अनुपात:</translation>
-    </message>
-    <message>
-        <source>Current speed:</source>
-        <translation>हालको गति:</translation>
-    </message>
-    <message>
-        <source>Activity</source>
-        <translation>गतिविधि</translation>
-    </message>
-    <message>
-        <source>Torrents downloading:</source>
-        <translation>डाउनलोड हुँदै गरेका टोरेन्ट:</translation>
-    </message>
-    <message>
-        <source>Torrents seeding:</source>
-        <translation>सिड गर्दै गरेका टोरेन्ट:</translation>
-    </message>
-    <message>
-        <source>Torrents stopped:</source>
-        <translation>रोकिएका टोरेन्ट:</translation>
-    </message>
-    <message>
-        <source>Torrents with errors:</source>
-        <translation>त्रुटि भएका टोरेन्ट:</translation>
-    </message>
-    <message>
-        <source>Running for:</source>
-        <translation>चलेको समय:</translation>
-    </message>
-    <message>
-        <source>History</source>
-        <translation>इतिहास</translation>
-    </message>
-    <message>
-        <source>Period</source>
-        <translation>अवधि</translation>
-    </message>
-    <message>
-        <source>Today</source>
-        <translation>आज</translation>
-    </message>
-    <message>
-        <source>Last 7 days</source>
-        <translation>पछिल्ला ७ दिन</translation>
-    </message>
-    <message>
-        <source>This month</source>
-        <translation>यो महिना</translation>
-    </message>
-    <message>
-        <source>Last month</source>
-        <translation>गएको महिना</translation>
-    </message>
-    <message>
-        <source>Last 12 months</source>
-        <translation>पछिल्ला १२ महिना</translation>
-    </message>
-    <message>
-        <source>Tracking since:</source>
-        <translation>ट्र्याकिङ सुरु भएदेखि:</translation>
-    </message>
-    <message>
-        <source>By month</source>
-        <translation>महिनाअनुसार</translation>
-    </message>
-    <message>
-        <source>Month</source>
-        <translation>महिना</translation>
-    </message>
-    <message>
-        <source>Downloaded</source>
-        <translation>डाउनलोड</translation>
-    </message>
-    <message>
-        <source>Uploaded</source>
-        <translation>अपलोड</translation>
-    </message>
-    <message>
-        <source>Share ratio</source>
-        <translation>साझेदारी अनुपात</translation>
-    </message>
-    <message>
-        <source>WebUI downloads added, this month</source>
-        <translation>WebUI बाट थपिएका डाउनलोड, यो महिना</translation>
-    </message>
-    <message>
-        <source>Counts the requests that added a download. Apps without a login, such as Sonarr and Radarr, are shown as (localhost). Downloads added in the desktop window are not counted.</source>
-        <translation>डाउनलोड थपेका अनुरोधहरू गनिन्छ। Sonarr र Radarr जस्ता लगइन नगर्ने एपहरू (localhost) देखिन्छन्। डेस्कटप विन्डोमा थपिएका डाउनलोड गनिँदैन।</translation>
-    </message>
-    <message>
-        <source>Technical</source>
-        <translation>प्राविधिक</translation>
-    </message>
-    <message>
-        <source>Disk</source>
-        <translation>डिस्क</translation>
-    </message>
-    <message>
-        <source>Peers waiting on disk writes:</source>
-        <translation>डिस्कमा लेख्न पर्खिरहेका पियर:</translation>
-    </message>
-    <message>
-        <source>Peers waiting on disk reads:</source>
-        <translation>डिस्कबाट पढ्न पर्खिरहेका पियर:</translation>
-    </message>
-    <message>
-        <source>Network</source>
-        <translation>नेटवर्क</translation>
-    </message>
-    <message>
-        <source>DHT nodes:</source>
-        <translation>DHT नोड:</translation>
-    </message>
-    <message>
-        <source>Data discarded this session:</source>
-        <translation>यो सत्रमा त्यागिएको डाटा:</translation>
-    </message>
-    <message>
-        <source>Before tracking began</source>
-        <translation>ट्र्याकिङ सुरु हुनुअघि</translation>
-    </message>
-    <message>
-        <source>Nothing added yet</source>
-        <translation>अहिलेसम्म केही थपिएको छैन</translation>
-    </message>
-    <message>
-        <source>Off</source>
-        <translation>बन्द</translation>
-    </message>
-    <message>
-        <source>Copy</source>
-        <translation>कपी गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Overview</source>
-        <translation>सिंहावलोकन</translation>
-    </message>
-    <message>
-        <source>Transfer</source>
-        <translation>स्थानान्तरण</translation>
-    </message>
-    <message>
-        <source>This session</source>
-        <translation>यो सत्र</translation>
-    </message>
-    <message>
-        <source>All time</source>
-        <translation>सधैँभरि</translation>
-    </message>
-    <message>
-        <source>Downloaded:</source>
-        <translation>डाउनलोड:</translation>
-    </message>
-    <message>
-        <source>Uploaded:</source>
-        <translation>अपलोड:</translation>
-    </message>
-    <message>
-        <source>Share ratio:</source>
-        <translation>साझेदारी अनुपात:</translation>
-    </message>
-    <message>
-        <source>Current speed:</source>
-        <translation>हालको गति:</translation>
-    </message>
-    <message>
-        <source>Activity</source>
-        <translation>गतिविधि</translation>
-    </message>
-    <message>
-        <source>Torrents downloading:</source>
-        <translation>डाउनलोड हुँदै गरेका टोरेन्ट:</translation>
-    </message>
-    <message>
-        <source>Torrents seeding:</source>
-        <translation>सिड गर्दै गरेका टोरेन्ट:</translation>
-    </message>
-    <message>
-        <source>Torrents stopped:</source>
-        <translation>रोकिएका टोरेन्ट:</translation>
-    </message>
-    <message>
-        <source>Torrents with errors:</source>
-        <translation>त्रुटि भएका टोरेन्ट:</translation>
-    </message>
-    <message>
-        <source>Running for:</source>
-        <translation>चलेको समय:</translation>
-    </message>
-    <message>
-        <source>History</source>
-        <translation>इतिहास</translation>
-    </message>
-    <message>
-        <source>Period</source>
-        <translation>अवधि</translation>
-    </message>
-    <message>
-        <source>Today</source>
-        <translation>आज</translation>
-    </message>
-    <message>
-        <source>Last 7 days</source>
-        <translation>पछिल्ला ७ दिन</translation>
-    </message>
-    <message>
-        <source>This month</source>
-        <translation>यो महिना</translation>
-    </message>
-    <message>
-        <source>Last month</source>
-        <translation>गएको महिना</translation>
-    </message>
-    <message>
-        <source>Last 12 months</source>
-        <translation>पछिल्ला १२ महिना</translation>
-    </message>
-    <message>
-        <source>Tracking since:</source>
-        <translation>ट्र्याकिङ सुरु भएदेखि:</translation>
-    </message>
-    <message>
-        <source>By month</source>
-        <translation>महिनाअनुसार</translation>
-    </message>
-    <message>
-        <source>Month</source>
-        <translation>महिना</translation>
-    </message>
-    <message>
-        <source>Downloaded</source>
-        <translation>डाउनलोड</translation>
-    </message>
-    <message>
-        <source>Uploaded</source>
-        <translation>अपलोड</translation>
-    </message>
-    <message>
-        <source>Share ratio</source>
-        <translation>साझेदारी अनुपात</translation>
-    </message>
-    <message>
-        <source>WebUI downloads added, this month</source>
-        <translation>WebUI बाट थपिएका डाउनलोड, यो महिना</translation>
-    </message>
-    <message>
-        <source>Counts the requests that added a download. Apps without a login, such as Sonarr and Radarr, are shown as (localhost). Downloads added in the desktop window are not counted.</source>
-        <translation>डाउनलोड थपेका अनुरोधहरू गनिन्छ। Sonarr र Radarr जस्ता लगइन नगर्ने एपहरू (localhost) देखिन्छन्। डेस्कटप विन्डोमा थपिएका डाउनलोड गनिँदैन।</translation>
-    </message>
-    <message>
-        <source>Technical</source>
-        <translation>प्राविधिक</translation>
-    </message>
-    <message>
-        <source>Disk</source>
-        <translation>डिस्क</translation>
-    </message>
-    <message>
-        <source>Peers waiting on disk writes:</source>
-        <translation>डिस्कमा लेख्न पर्खिरहेका पियर:</translation>
-    </message>
-    <message>
-        <source>Peers waiting on disk reads:</source>
-        <translation>डिस्कबाट पढ्न पर्खिरहेका पियर:</translation>
-    </message>
-    <message>
-        <source>Network</source>
-        <translation>नेटवर्क</translation>
-    </message>
-    <message>
-        <source>DHT nodes:</source>
-        <translation>DHT नोड:</translation>
-    </message>
-    <message>
-        <source>Data discarded this session:</source>
-        <translation>यो सत्रमा त्यागिएको डाटा:</translation>
-    </message>
-    <message>
-        <source>Before tracking began</source>
-        <translation>ट्र्याकिङ सुरु हुनुअघि</translation>
-    </message>
-    <message>
-        <source>Nothing added yet</source>
-        <translation>अहिलेसम्म केही थपिएको छैन</translation>
-    </message>
-    <message>
-        <source>Off</source>
-        <translation>बन्द</translation>
     </message>
 </context>
 <context>
     <name>StatusBar</name>
     <message>
-        <location filename="../gui/statusbar.cpp" line="86"/>
+        <location filename="../gui/statusbar.cpp" line="80"/>
         <source>Connection status:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="87"/>
-        <location filename="../gui/statusbar.cpp" line="192"/>
+        <location filename="../gui/statusbar.cpp" line="81"/>
+        <location filename="../gui/statusbar.cpp" line="242"/>
         <source>No direct connections. This may indicate network configuration problems.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="96"/>
+        <location filename="../gui/statusbar.cpp" line="102"/>
         <source>Free space: N/A</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="100"/>
-        <location filename="../gui/statusbar.cpp" line="229"/>
+        <location filename="../gui/statusbar.cpp" line="106"/>
+        <location filename="../gui/statusbar.cpp" line="279"/>
         <source>External IP: N/A</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="105"/>
-        <location filename="../gui/statusbar.cpp" line="204"/>
+        <location filename="../gui/statusbar.cpp" line="110"/>
+        <location filename="../gui/statusbar.cpp" line="254"/>
         <source>DHT: %1 nodes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="157"/>
+        <location filename="../gui/statusbar.cpp" line="207"/>
         <source>qBittorrent needs to be restarted!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="177"/>
-        <location filename="../gui/statusbar.cpp" line="186"/>
-        <location filename="../gui/statusbar.cpp" line="192"/>
+        <location filename="../gui/statusbar.cpp" line="227"/>
+        <location filename="../gui/statusbar.cpp" line="236"/>
+        <location filename="../gui/statusbar.cpp" line="242"/>
         <source>Connection Status:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="177"/>
+        <location filename="../gui/statusbar.cpp" line="227"/>
         <source>Offline. This usually means that qBittorrent failed to listen on the selected port for incoming connections.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="186"/>
+        <location filename="../gui/statusbar.cpp" line="236"/>
         <source>Online</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="215"/>
+        <location filename="../gui/statusbar.cpp" line="265"/>
         <source>Free space: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="235"/>
+        <location filename="../gui/statusbar.cpp" line="285"/>
         <source>External IPs: %1, %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="237"/>
+        <location filename="../gui/statusbar.cpp" line="287"/>
         <source>External IP: %1%2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="287"/>
+        <location filename="../gui/statusbar.cpp" line="337"/>
         <source>Click to switch to alternative speed limits</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="281"/>
+        <location filename="../gui/statusbar.cpp" line="331"/>
         <source>Click to switch to regular speed limits</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12497,39 +12151,39 @@ Click the &quot;Search plugins...&quot; button at the top right of the window to
         <translation>सेभ मार्ग:</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="46"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="49"/>
         <source>Choose save path</source>
         <translation>सङ्ग्रह स्थानको पाथ</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="49"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="52"/>
         <source>Choose download path</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="84"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="90"/>
         <source>New Category</source>
         <translation>नयाँ वर्ग</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="94"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="100"/>
         <source>Invalid category name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="95"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="101"/>
         <source>Category name cannot contain &apos;\&apos;.
 Category name cannot start/end with &apos;/&apos;.
 Category name cannot contain &apos;//&apos; sequence.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="102"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="108"/>
         <source>Category creation error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="103"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="109"/>
         <source>Category with the given name already exists.
 Please choose a different name and try again.</source>
         <translation type="unfinished"></translation>
@@ -12592,17 +12246,17 @@ Please choose a different name and try again.</source>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.cpp" line="126"/>
         <source>Rename error</source>
-        <translation type="unfinished">पुनर्नामाकरण गर्दा त्रुटी</translation>
+        <translation>पुनर्नामाकरण गर्दा त्रुटी</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.cpp" line="156"/>
         <source>Resize columns</source>
-        <translation type="unfinished">स्तम्भहरूको आकार बदल्नुहोस्</translation>
+        <translation>स्तम्भहरूको आकार बदल्नुहोस्</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.cpp" line="166"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
-        <translation type="unfinished">सबै गैर-लुकेका स्तम्भहरूलाई तिनीहरूको सामग्रीको आकारमा रिसाइज गर्नुहोस्</translation>
+        <translation>सबै गैर-लुकेका स्तम्भहरूलाई तिनीहरूको सामग्रीको आकारमा रिसाइज गर्नुहोस्</translation>
     </message>
 </context>
 <context>
@@ -12615,48 +12269,48 @@ Please choose a different name and try again.</source>
     <message>
         <location filename="../gui/torrentcontentlayoutmodel.cpp" line="62"/>
         <source>Path</source>
-        <translation type="unfinished">मार्ग</translation>
+        <translation>पथ</translation>
     </message>
 </context>
 <context>
     <name>TorrentContentModel</name>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Name</source>
         <translation>नाम</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Progress</source>
         <translation>प्रगति</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Download Priority</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Remaining</source>
         <translation>बाँकी</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Availability</source>
         <translation>उलपब्धता</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Total Size</source>
         <translation>कुल आकार</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="308"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="323"/>
         <source>The name is invalid: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/torrentcontentmodel.cpp" line="788"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="791"/>
         <source>Failed to rename folder &apos;%1&apos; to &apos;%2&apos;. There are %n file(s) left in the old folder.</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -12705,115 +12359,97 @@ Please choose a different name and try again.</source>
 <context>
     <name>TorrentContentWidget</name>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="91"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="92"/>
         <source>Rename error</source>
         <translation>पुनर्नामाकरण गर्दा त्रुटी</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="289"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="291"/>
         <source>Renaming</source>
         <translation>पुनर्नामाकरण</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="289"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="291"/>
         <source>New name:</source>
         <translation>नयाँ नाम:</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="385"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="387"/>
         <source>Column visibility</source>
         <translation>स्तम्भको दृश्यता</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="408"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="410"/>
         <source>Resize columns</source>
         <translation>स्तम्भहरूको आकार बदल्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="418"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="420"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>सबै गैर-लुकेका स्तम्भहरूलाई तिनीहरूको सामग्रीको आकारमा रिसाइज गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="438"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="446"/>
         <source>Open</source>
         <translation>खोल्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="440"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="448"/>
         <source>Open containing folder</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="442"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="450"/>
         <source>Copy path</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="445"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="453"/>
         <source>Rename...</source>
         <translation>नाम फेर्नुहोस्...</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="449"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="457"/>
         <source>Batch rename...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="453"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="461"/>
         <source>Priority</source>
         <translation>प्राथमिकता</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="454"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="462"/>
         <source>Do not download</source>
         <translation>डाउनलोड नगर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="458"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="466"/>
         <source>Normal</source>
         <translation>सामान्य</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="462"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="470"/>
         <source>High</source>
         <translation>धेरै</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="466"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="474"/>
         <source>Maximum</source>
         <translation>सबै भन्दा धेरै</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="471"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="479"/>
         <source>By shown file order</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Normal priority</source>
-        <translation type="vanished">साधारण प्राथमिकता</translation>
-    </message>
-    <message>
-        <source>High priority</source>
-        <translation type="vanished">उच्च प्राथमिकता</translation>
-    </message>
-    <message>
-        <source>Maximum priority</source>
-        <translation type="vanished">अति उच्च प्राथमिकता</translation>
-    </message>
-    <message>
+        <location filename="../gui/torrentcontentwidget.cpp" line="421"/>
         <source>Reset auto width</source>
         <translation>स्वचालित चौडाइ रिसेट गर्नुहोस्</translation>
     </message>
     <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>देखिने सबै स्तम्भलाई तिनको सामग्री अनुसार फेरि मिलाउनुहोस् र हातले राखिएको चौडाइ बिर्सनुहोस्</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>स्वचालित चौडाइ रिसेट गर्नुहोस्</translation>
-    </message>
-    <message>
+        <location filename="../gui/torrentcontentwidget.cpp" line="426"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>देखिने सबै स्तम्भलाई तिनको सामग्री अनुसार फेरि मिलाउनुहोस् र हातले राखिएको चौडाइ बिर्सनुहोस्</translation>
     </message>
@@ -12860,13 +12496,13 @@ Please choose a different name and try again.</source>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="101"/>
-        <location filename="../gui/torrentcreatordialog.cpp" line="182"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="188"/>
         <source>Select file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="108"/>
-        <location filename="../gui/torrentcreatordialog.cpp" line="174"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="180"/>
         <source>Select folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12891,7 +12527,7 @@ Please choose a different name and try again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="125"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="128"/>
         <source>Auto</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12981,68 +12617,68 @@ Please choose a different name and try again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="133"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="136"/>
         <source>Create Torrent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="238"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="244"/>
         <source>Calculating...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="285"/>
-        <location filename="../gui/torrentcreatordialog.cpp" line="342"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="291"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="348"/>
         <source>Torrent creation failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="285"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="291"/>
         <source>Reason: Path to file/folder is not readable.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="291"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="297"/>
         <source>Select where to save the new torrent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="291"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="297"/>
         <source>Torrent Files (*.torrent)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="296"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="302"/>
         <source>Invalid file name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="296"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="302"/>
         <source>The name is invalid: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="381"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="387"/>
         <source>Add torrent to transfer list failed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="381"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="387"/>
         <source>Reason: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="382"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="388"/>
         <source>Add torrent failed</source>
         <translation>टोरेन्ट थप्न सकिएन</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="351"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="357"/>
         <source>Torrent creator</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="352"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="358"/>
         <source>Torrent created:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13203,18 +12839,18 @@ Please choose a different name and try again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentoptionsdialog.cpp" line="64"/>
+        <location filename="../gui/torrentoptionsdialog.cpp" line="66"/>
         <source>Currently used categories</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentoptionsdialog.cpp" line="74"/>
-        <location filename="../gui/torrentoptionsdialog.cpp" line="76"/>
+        <location filename="../gui/torrentoptionsdialog.cpp" line="78"/>
+        <location filename="../gui/torrentoptionsdialog.cpp" line="80"/>
         <source>Choose save path</source>
         <translation>सङ्ग्रह स्थानको पाथ</translation>
     </message>
     <message>
-        <location filename="../gui/torrentoptionsdialog.cpp" line="339"/>
+        <location filename="../gui/torrentoptionsdialog.cpp" line="343"/>
         <source>Not applicable to private torrents</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13542,89 +13178,89 @@ Please choose a different name and try again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2272"/>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2385"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2277"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2390"/>
         <source>Must specify URI or hash</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2276"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2281"/>
         <source>downloader must be a valid search plugin</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2307"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2312"/>
         <source>Unable to download metadata for &apos;%1&apos;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2350"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2355"/>
         <source>Unable to parse &apos;%1&apos;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2359"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2364"/>
         <source>Must specify torrent file(s)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2320"/>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2372"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2325"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2377"/>
         <source>&apos;%1&apos; is not a valid torrent file.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2401"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2406"/>
         <source>Metadata is not yet available</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2405"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2410"/>
         <source>Unable to export torrent metadata. Error: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2417"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2422"/>
         <source>Torrent not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2420"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2425"/>
         <source>Torrent metadata not available</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2429"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2434"/>
         <source>&quot;%1&quot; is not a valid file index</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2432"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2437"/>
         <source>File index %1 is out of bounds</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2448"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2453"/>
         <source>&quot;%1&quot; is not a valid file path</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2452"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2457"/>
         <source>File not fully downloaded</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2477"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2482"/>
         <source>Parse magnet URI failed. URI: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2523"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2528"/>
         <source>Reading downloaded torrent data failed. Data: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2540"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2545"/>
         <source>Parse torrent failed. URL: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13825,89 +13461,83 @@ Please choose a different name and try again.</source>
         <translation>यो टोरेण्ड नीजि हो</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="274"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="276"/>
         <source>Tracker editing</source>
         <translation>ट्र्याकर सम्पादन</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="274"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="276"/>
         <source>Tracker URL:</source>
         <translation>ट्र्याकर युआरएल:</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="281"/>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="299"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="283"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="301"/>
         <source>Tracker editing failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="281"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="283"/>
         <source>The tracker URL entered is invalid.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="299"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="301"/>
         <source>The tracker URL already exists.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="370"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="372"/>
         <source>Edit tracker URL...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="372"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="374"/>
         <source>Remove tracker</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="374"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="376"/>
         <source>Copy tracker URL</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="378"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="380"/>
         <source>Force reannounce to selected trackers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="386"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="388"/>
         <source>Force reannounce to all trackers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="451"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="453"/>
         <source>Resize columns</source>
         <translation>स्तम्भहरूको आकार बदल्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="460"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="462"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>सबै गैर-लुकेका स्तम्भहरूलाई तिनीहरूको सामग्रीको आकारमा रिसाइज गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="365"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="367"/>
         <source>Add trackers...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="428"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="430"/>
         <source>Column visibility</source>
         <translation>स्तम्भको दृश्यता</translation>
     </message>
     <message>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="463"/>
         <source>Reset auto width</source>
         <translation>स्वचालित चौडाइ रिसेट गर्नुहोस्</translation>
     </message>
     <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>देखिने सबै स्तम्भलाई तिनको सामग्री अनुसार फेरि मिलाउनुहोस् र हातले राखिएको चौडाइ बिर्सनुहोस्</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>स्वचालित चौडाइ रिसेट गर्नुहोस्</translation>
-    </message>
-    <message>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="468"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>देखिने सबै स्तम्भलाई तिनको सामग्री अनुसार फेरि मिलाउनुहोस् र हातले राखिएको चौडाइ बिर्सनुहोस्</translation>
     </message>
@@ -14076,7 +13706,7 @@ Please choose a different name and try again.</source>
 <context>
     <name>TransferController</name>
     <message>
-        <location filename="../webui/api/transfercontroller.cpp" line="171"/>
+        <location filename="../webui/api/transfercontroller.cpp" line="193"/>
         <source>&apos;mode&apos;: invalid argument</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14084,27 +13714,27 @@ Please choose a different name and try again.</source>
 <context>
     <name>TransferListFiltersWidget</name>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="69"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="80"/>
         <source>Status</source>
         <translation>स्थिति</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="90"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="102"/>
         <source>Categories</source>
         <translation>श्रेणीहरू</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="113"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="126"/>
         <source>Tags</source>
         <translation>चिनोहरू</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="128"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="142"/>
         <source>Trackers</source>
         <translation>ट्र्याकरहरू</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="149"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="171"/>
         <source>Tracker status</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14112,224 +13742,224 @@ Please choose a different name and try again.</source>
 <context>
     <name>TransferListModel</name>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="96"/>
+        <location filename="../gui/transferlistmodel.cpp" line="122"/>
         <source>Downloading</source>
         <translation>डाउनलोड गर्दै</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="97"/>
+        <location filename="../gui/transferlistmodel.cpp" line="123"/>
         <source>Stalled</source>
         <comment>Torrent is waiting for download to begin</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="98"/>
+        <location filename="../gui/transferlistmodel.cpp" line="124"/>
         <source>Downloading metadata</source>
         <comment>Used when loading a magnet link</comment>
         <translation>मेटाडाटा डाउनलोड गर्दै</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="99"/>
+        <location filename="../gui/transferlistmodel.cpp" line="125"/>
         <source>[F] Downloading metadata</source>
         <comment>Used when forced to load a magnet link. You probably shouldn&apos;t translate the F.</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="100"/>
+        <location filename="../gui/transferlistmodel.cpp" line="126"/>
         <source>[F] Downloading</source>
         <comment>Used when the torrent is forced started. You probably shouldn&apos;t translate the F.</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="101"/>
-        <location filename="../gui/transferlistmodel.cpp" line="102"/>
+        <location filename="../gui/transferlistmodel.cpp" line="127"/>
+        <location filename="../gui/transferlistmodel.cpp" line="128"/>
         <source>Seeding</source>
         <comment>Torrent is complete and in upload-only mode</comment>
         <translation>सिड गर्दै</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="103"/>
+        <location filename="../gui/transferlistmodel.cpp" line="129"/>
         <source>[F] Seeding</source>
         <comment>Used when the torrent is forced started. You probably shouldn&apos;t translate the F.</comment>
         <translation>[F] सिड गर्दै</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="104"/>
-        <location filename="../gui/transferlistmodel.cpp" line="105"/>
+        <location filename="../gui/transferlistmodel.cpp" line="130"/>
+        <location filename="../gui/transferlistmodel.cpp" line="131"/>
         <source>Queued</source>
         <comment>Torrent is queued</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="106"/>
-        <location filename="../gui/transferlistmodel.cpp" line="107"/>
+        <location filename="../gui/transferlistmodel.cpp" line="132"/>
+        <location filename="../gui/transferlistmodel.cpp" line="133"/>
         <source>Checking</source>
         <comment>Torrent local data is being checked</comment>
         <translation>जाँच गर्दै</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="108"/>
+        <location filename="../gui/transferlistmodel.cpp" line="134"/>
         <source>Checking resume data</source>
         <comment>Used when loading the torrents from disk after qbt is launched. It checks the correctness of the .fastresume file. Normally it is completed in a fraction of a second, unless loading many many torrents.</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="110"/>
+        <location filename="../gui/transferlistmodel.cpp" line="136"/>
         <source>Completed</source>
         <translation>सकिएको</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="111"/>
+        <location filename="../gui/transferlistmodel.cpp" line="137"/>
         <source>Moving</source>
         <comment>Torrent local data are being moved/relocated</comment>
         <translation>सार्दै</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="112"/>
+        <location filename="../gui/transferlistmodel.cpp" line="138"/>
         <source>Missing Files</source>
         <translation>छुटेको फाइलहरू</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="113"/>
+        <location filename="../gui/transferlistmodel.cpp" line="139"/>
         <source>Errored</source>
         <comment>Torrent status, the torrent has an error</comment>
         <translation>त्रुटि भयो</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="163"/>
+        <location filename="../gui/transferlistmodel.cpp" line="189"/>
         <source>Name</source>
         <comment>i.e: torrent name</comment>
         <translation>नाम</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="164"/>
+        <location filename="../gui/transferlistmodel.cpp" line="190"/>
         <source>Size</source>
         <comment>i.e: torrent size</comment>
         <translation>आकार</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="165"/>
+        <location filename="../gui/transferlistmodel.cpp" line="191"/>
         <source>Progress</source>
         <comment>% Done</comment>
         <translation>प्रगति</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="109"/>
+        <location filename="../gui/transferlistmodel.cpp" line="135"/>
         <source>Stopped</source>
         <translation>रोकियो</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="166"/>
+        <location filename="../gui/transferlistmodel.cpp" line="192"/>
         <source>Status</source>
         <comment>Torrent status (e.g. downloading, seeding, stopped)</comment>
         <translation>स्थिति</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="167"/>
+        <location filename="../gui/transferlistmodel.cpp" line="193"/>
         <source>Seeds</source>
         <comment>i.e. full sources (often untranslated)</comment>
         <translation>सिडहरू</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="168"/>
+        <location filename="../gui/transferlistmodel.cpp" line="194"/>
         <source>Peers</source>
         <comment>i.e. partial sources (often untranslated)</comment>
         <translation>पियरहरू</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="169"/>
+        <location filename="../gui/transferlistmodel.cpp" line="195"/>
         <source>Down Speed</source>
         <comment>i.e: Download speed</comment>
         <translation>तलको गति</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="170"/>
+        <location filename="../gui/transferlistmodel.cpp" line="196"/>
         <source>Up Speed</source>
         <comment>i.e: Upload speed</comment>
         <translation>माथिल्लो गति</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="171"/>
+        <location filename="../gui/transferlistmodel.cpp" line="197"/>
         <source>Ratio</source>
         <comment>Share ratio</comment>
         <translation>अनुपात</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="172"/>
+        <location filename="../gui/transferlistmodel.cpp" line="198"/>
         <source>Popularity</source>
         <translation>लोकप्रियता</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="173"/>
+        <location filename="../gui/transferlistmodel.cpp" line="199"/>
         <source>ETA</source>
         <comment>i.e: Estimated Time of Arrival / Time left</comment>
         <translation>बाँकी समय</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="174"/>
+        <location filename="../gui/transferlistmodel.cpp" line="200"/>
         <source>Category</source>
         <translation>वर्ग</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="175"/>
+        <location filename="../gui/transferlistmodel.cpp" line="201"/>
         <source>Tags</source>
         <translation>ट्यागहरु</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="176"/>
+        <location filename="../gui/transferlistmodel.cpp" line="202"/>
         <source>Created On</source>
         <comment>Torrent was initially created on 01/01/2010 08:00</comment>
         <translation>मा सिर्जना गरिएको</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="177"/>
+        <location filename="../gui/transferlistmodel.cpp" line="203"/>
         <source>Added On</source>
         <comment>Torrent was added to transfer list on 01/01/2010 08:00</comment>
         <translation>मा थपिएको</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="178"/>
+        <location filename="../gui/transferlistmodel.cpp" line="204"/>
         <source>Completed On</source>
         <comment>Torrent was completed on 01/01/2010 08:00</comment>
         <translation>मा सकिएको</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="179"/>
+        <location filename="../gui/transferlistmodel.cpp" line="205"/>
         <source>Tracker</source>
         <translation>ट्र्याकर</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="180"/>
+        <location filename="../gui/transferlistmodel.cpp" line="206"/>
         <source>Down Limit</source>
         <comment>i.e: Download limit</comment>
         <translation>तलको सीमा</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="181"/>
+        <location filename="../gui/transferlistmodel.cpp" line="207"/>
         <source>Up Limit</source>
         <comment>i.e: Upload limit</comment>
         <translation>माथिल्लो सीमा</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="182"/>
+        <location filename="../gui/transferlistmodel.cpp" line="208"/>
         <source>Downloaded</source>
         <comment>Amount of data downloaded (e.g. in MB)</comment>
         <translation>डाउनलोड गरिएको</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="183"/>
+        <location filename="../gui/transferlistmodel.cpp" line="209"/>
         <source>Uploaded</source>
         <comment>Amount of data uploaded (e.g. in MB)</comment>
         <translation>अपलोड गरिएको</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="186"/>
+        <location filename="../gui/transferlistmodel.cpp" line="212"/>
         <source>Remaining</source>
         <comment>Amount of data left to download (e.g. in MB)</comment>
         <translation>बाँकी</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="187"/>
+        <location filename="../gui/transferlistmodel.cpp" line="213"/>
         <source>Time Active</source>
         <comment>Time (duration) the torrent is active (not stopped)</comment>
         <translation>सक्रिय समय</translation>
@@ -14345,91 +13975,91 @@ Please choose a different name and try again.</source>
         <translation>होइन</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="188"/>
+        <location filename="../gui/transferlistmodel.cpp" line="214"/>
         <source>Save Path</source>
         <comment>Torrent save path</comment>
         <translation>सञ्चय मार्ग</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="184"/>
+        <location filename="../gui/transferlistmodel.cpp" line="210"/>
         <source>Session Downloaded</source>
         <comment>Amount of data downloaded since program open (e.g. in MB)</comment>
         <translation>सत्र डाउनलोड गरियो</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="185"/>
+        <location filename="../gui/transferlistmodel.cpp" line="211"/>
         <source>Session Uploaded</source>
         <comment>Amount of data uploaded since program open (e.g. in MB)</comment>
         <translation>सत्र अपलोड गरियो</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="189"/>
+        <location filename="../gui/transferlistmodel.cpp" line="215"/>
         <source>Incomplete Save Path</source>
         <comment>Torrent incomplete save path</comment>
         <translation>अपूर्ण सेभ मार्ग</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="190"/>
+        <location filename="../gui/transferlistmodel.cpp" line="216"/>
         <source>Completed</source>
         <comment>Amount of data completed (e.g. in MB)</comment>
         <translation>पुरा भइसकेको</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="191"/>
+        <location filename="../gui/transferlistmodel.cpp" line="217"/>
         <source>Ratio Limit</source>
         <comment>Upload share ratio limit</comment>
         <translation>अनुपात सीमा</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="192"/>
+        <location filename="../gui/transferlistmodel.cpp" line="218"/>
         <source>Last Seen Complete</source>
         <comment>Indicates the time when the torrent was last seen complete/whole</comment>
         <translation>अन्तिम पटक हेरिएको पूरा</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="193"/>
+        <location filename="../gui/transferlistmodel.cpp" line="219"/>
         <source>Last Activity</source>
         <comment>Time passed since a chunk was downloaded/uploaded</comment>
         <translation>अन्तिम गतिविधि</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="194"/>
+        <location filename="../gui/transferlistmodel.cpp" line="220"/>
         <source>Total Size</source>
         <comment>i.e. Size including unwanted data</comment>
         <translation>कुल आकार</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="195"/>
+        <location filename="../gui/transferlistmodel.cpp" line="221"/>
         <source>Availability</source>
         <comment>The number of distributed copies of the torrent</comment>
         <translation>उलपब्धता</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="196"/>
+        <location filename="../gui/transferlistmodel.cpp" line="222"/>
         <source>Info Hash v1</source>
         <comment>i.e: torrent info hash v1</comment>
         <translation>जानकारी ह्यास v1</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="197"/>
+        <location filename="../gui/transferlistmodel.cpp" line="223"/>
         <source>Info Hash v2</source>
         <comment>i.e: torrent info hash v2</comment>
         <translation>जानकारी ह्यास v2</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="198"/>
+        <location filename="../gui/transferlistmodel.cpp" line="224"/>
         <source>Reannounce In</source>
         <comment>Indicates the time until next trackers reannounce</comment>
         <translation>पछि पुन: घोषणा गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="199"/>
+        <location filename="../gui/transferlistmodel.cpp" line="225"/>
         <source>Private</source>
         <comment>Flags private torrents</comment>
         <translation>निजी</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="207"/>
+        <location filename="../gui/transferlistmodel.cpp" line="233"/>
         <source>Ratio / Time Active (in months), indicates how popular the torrent is</source>
         <translation>अनुपात / सक्रिय समय (महिनाहरूमा), टोरेन्ट कति लोकप्रिय छ भनेर जनाउँछ</translation>
     </message>
@@ -14456,340 +14086,334 @@ Please choose a different name and try again.</source>
 <context>
     <name>TransferListWidget</name>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="696"/>
+        <location filename="../gui/transferlistwidget.cpp" line="698"/>
         <source>Column visibility</source>
         <translation>स्तम्भको दृश्यता</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="662"/>
+        <location filename="../gui/transferlistwidget.cpp" line="664"/>
         <source>Recheck confirmation</source>
         <translation>पुन: जाँच पुष्टिकरण</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="662"/>
+        <location filename="../gui/transferlistwidget.cpp" line="664"/>
         <source>Are you sure you want to recheck the selected torrent(s)?</source>
         <translation>के तपाईं चयन गरिएका टोरेन्ट(हरू) पुन: जाँच गर्न चाहनुहुन्छ?</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="961"/>
+        <location filename="../gui/transferlistwidget.cpp" line="969"/>
         <source>Rename</source>
         <translation>पुन: नामाकरण गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="961"/>
+        <location filename="../gui/transferlistwidget.cpp" line="969"/>
         <source>New name:</source>
         <translation>नयाँ नाम:</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="349"/>
+        <location filename="../gui/transferlistwidget.cpp" line="351"/>
         <source>Choose save path</source>
         <translation>सेभ गर्ने मार्ग छनौट गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="642"/>
+        <location filename="../gui/transferlistwidget.cpp" line="644"/>
         <source>Unable to preview</source>
         <translation>पूर्वावलोकन गर्न असमर्थ</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="642"/>
+        <location filename="../gui/transferlistwidget.cpp" line="644"/>
         <source>The selected torrent &quot;%1&quot; does not contain previewable files</source>
         <translation>चयन गरिएको टोरेन्ट &quot;% 1&quot; मा पूर्वावलोकनयोग्य फाइलहरू छैनन्।</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="725"/>
+        <location filename="../gui/transferlistwidget.cpp" line="727"/>
         <source>Resize columns</source>
         <translation>स्तम्भहरूको आकार बदल्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="734"/>
+        <location filename="../gui/transferlistwidget.cpp" line="736"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>सबै गैर-लुकेका स्तम्भहरूलाई तिनीहरूको सामग्रीको आकारमा रिसाइज गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="764"/>
+        <location filename="../gui/transferlistwidget.cpp" line="772"/>
         <source>Enable automatic torrent management</source>
         <translation>स्वचालित टोरेन्ट व्यवस्थापन सक्षम गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="765"/>
+        <location filename="../gui/transferlistwidget.cpp" line="773"/>
         <source>Are you sure you want to enable Automatic Torrent Management for the selected torrent(s)? They may be relocated.</source>
         <translation>के तपाईं चयन गरिएका टोरेन्ट(हरू) को लागि स्वचालित टोरेन्ट व्यवस्थापन सक्षम गर्न चाहनुहुन्छ? तिनीहरूलाई स्थानान्तरण गर्न सकिन्छ।</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="846"/>
+        <location filename="../gui/transferlistwidget.cpp" line="854"/>
         <source>Choose folder to save exported .torrent files</source>
         <translation>निर्यात गरिएको .torrent फाइलहरू सेभ गर्न फोल्डर छनौट गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="860"/>
+        <location filename="../gui/transferlistwidget.cpp" line="868"/>
         <source>Export .torrent file failed. Torrent: &quot;%1&quot;. Save path: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation>.torrent फाइल निर्यात गर्न असफल भयो। टोरेन्ट: &quot;%1&quot;। सेभ मार्ग: &quot;%2&quot;। कारण: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="885"/>
+        <location filename="../gui/transferlistwidget.cpp" line="893"/>
         <source>Export .torrent file error</source>
         <translation>.torrent फाइल त्रुटि निर्यात गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="896"/>
+        <location filename="../gui/transferlistwidget.cpp" line="904"/>
         <source>Remove All Tags</source>
         <translation>सबै ट्यागहरू हटाउनुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="896"/>
+        <location filename="../gui/transferlistwidget.cpp" line="904"/>
         <source>Remove all tags from selected torrents?</source>
         <translation>चयन गरिएका टोरेन्टहरूबाट सबै ट्यागहरू हटाउने हो?</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="911"/>
+        <location filename="../gui/transferlistwidget.cpp" line="919"/>
         <source>Comma-separated tags:</source>
         <translation>अल्पविराम-विभाजित ट्यागहरू:</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="922"/>
+        <location filename="../gui/transferlistwidget.cpp" line="930"/>
         <source>Invalid tag</source>
         <translation>अमान्य ट्याग</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="922"/>
+        <location filename="../gui/transferlistwidget.cpp" line="930"/>
         <source>Tag name: &apos;%1&apos; is invalid</source>
         <translation>ट्याग नाम: &apos;%1&apos; अमान्य छ।</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1010"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1018"/>
         <source>Pre&amp;view file...</source>
         <translation>फाइल पूर्वावलोकन गर्नुहोस्... (&amp;V)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1012"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1020"/>
         <source>Torrent &amp;options...</source>
         <translation>टोरेन्ट विकल्पहरू... (&amp;O)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1014"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1022"/>
         <source>Open destination &amp;folder</source>
         <translation>गन्तव्य फोल्डर खोल्नुहोस् (&amp;F)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1016"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1024"/>
         <source>Move &amp;up</source>
         <comment>i.e. move up in the queue</comment>
         <translation>माथि सार्नुहोस् (&amp;U)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1018"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1026"/>
         <source>Move &amp;down</source>
         <comment>i.e. Move down in the queue</comment>
         <translation>तल सार्नुहोस् (&amp;D)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1020"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1028"/>
         <source>Move to &amp;top</source>
         <comment>i.e. Move to top of the queue</comment>
         <translation>टुप्पोमा सार्नुहोस् (&amp;T)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1022"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1030"/>
         <source>Move to &amp;bottom</source>
         <comment>i.e. Move to bottom of the queue</comment>
         <translation>पिंधमा सार्नुहोस् (&amp;B)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1024"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1032"/>
         <source>Set loc&amp;ation...</source>
         <translation>स्थान सेट गर्नुहोस्... (&amp;A)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1026"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1034"/>
         <source>Force rec&amp;heck</source>
         <translation>जबरजस्ती पुन: जाँच गर्नुहोस् (&amp;H)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1028"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1036"/>
         <source>Force r&amp;eannounce</source>
         <translation>जबरजस्ती पुन: घोषणा गर्नुहोस् (&amp;E)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1030"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1038"/>
         <source>&amp;Magnet link</source>
         <translation>म्याग्नेट लिङ्क (&amp;M)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1032"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1040"/>
         <source>Torrent &amp;ID</source>
         <translation>टोरेन्ट ID (&amp;I)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1034"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1042"/>
         <source>&amp;Comment</source>
         <translation>टिप्पणी (&amp;C)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1036"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1044"/>
         <source>&amp;Name</source>
         <translation>नाम (&amp;N)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1038"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1046"/>
         <source>Info &amp;hash v1</source>
         <translation>जानकारी ह्यास v1 (&amp;H)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1040"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1048"/>
         <source>Info h&amp;ash v2</source>
         <translation>जानकारी ह्यास v2 (&amp;A)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1042"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1050"/>
         <source>Content &amp;Path</source>
         <translation>सामग्री मार्ग (&amp;P)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1046"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1054"/>
         <source>Re&amp;name...</source>
         <translation>पुन: नामाकरण गर्नुहोस्... (&amp;N)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1048"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1056"/>
         <source>Manage content...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1057"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1065"/>
         <source>Edit trac&amp;kers...</source>
         <translation>ट्र्याकरहरू सम्पादन गर्नुहोस्... (&amp;K)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1059"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1067"/>
         <source>E&amp;xport .torrent...</source>
         <translation>.torrent निर्यात गर्नुहोस्... (&amp;X)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1206"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1214"/>
         <source>Categor&amp;y</source>
         <translation>वर्ग (&amp;Y)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1208"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1216"/>
         <source>&amp;New...</source>
         <comment>New category...</comment>
         <translation>नयाँ (&amp;N)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1210"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1218"/>
         <source>&amp;Reset</source>
         <comment>Reset category</comment>
         <translation>रिसेट (&amp;R)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1228"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1236"/>
         <source>Ta&amp;gs</source>
         <translation>ट्यागहरू (&amp;G)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1230"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1238"/>
         <source>&amp;Add...</source>
         <comment>Add / assign multiple tags...</comment>
         <translation>थप्नुहोस्... (&amp;A)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1232"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1240"/>
         <source>&amp;Remove All</source>
         <comment>Remove all tags</comment>
         <translation>सबै हटाउनुहोस् (&amp;R)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1308"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1316"/>
         <source>Can not force reannounce if torrent is Stopped/Queued/Errored/Checking</source>
         <translation>टोरेन्ट रोकिएको/लामबद्ध गरिएको/त्रुटि भएको/जाँच भइरहेको अवस्थामा जबरजस्ती पुन: घोषणा गर्न सकिँदैन।</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1315"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1323"/>
         <source>&amp;Queue</source>
         <translation>लाम (&amp;Q)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1322"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1330"/>
         <source>&amp;Copy</source>
         <translation>प्रतिलिपि गर्नुहोस् (&amp;C)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1333"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1341"/>
         <source>Exported torrent is not necessarily the same as the imported</source>
         <translation>निर्यात गरिएको टोरेन्ट आयात गरिएको टोरेन्ट जस्तै हुनुपर्छ भन्ने छैन।</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1050"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1058"/>
         <source>Download in sequential order</source>
         <translation>क्रमिक क्रममा डाउनलोड गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="783"/>
+        <location filename="../gui/transferlistwidget.cpp" line="791"/>
         <source>Add tags</source>
         <translation>ट्यागहरू थप्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="886"/>
+        <location filename="../gui/transferlistwidget.cpp" line="894"/>
         <source>Errors occurred when exporting .torrent files. Check execution log for details.</source>
         <translation>.torrent फाइलहरू निर्यात गर्दा त्रुटिहरू भए। विवरणहरूको लागि कार्यान्वयन लग जाँच गर्नुहोस्।</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1002"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1010"/>
         <source>&amp;Start</source>
         <comment>Resume/start the torrent</comment>
         <translation>सुरु गर्नुहोस् (&amp;S)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1004"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1012"/>
         <source>Sto&amp;p</source>
         <comment>Stop the torrent</comment>
         <translation>रोक्नुहोस् (&amp;P)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1006"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1014"/>
         <source>Force Star&amp;t</source>
         <comment>Force Resume/start the torrent</comment>
         <translation>जबरजस्ती सुरु गर्नुहोस् (&amp;T)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1008"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1016"/>
         <source>&amp;Remove</source>
         <comment>Remove the torrent</comment>
         <translation>हटाउनुहोस् (&amp;R)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1052"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1060"/>
         <source>Download first and last pieces first</source>
         <translation>पहिलो र अन्तिम टुक्राहरू पहिले डाउनलोड गर्नुहोस्</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1054"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1062"/>
         <source>Automatic Torrent Management</source>
         <translation>स्वचालित टोरेन्ट व्यवस्थापन</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1055"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1063"/>
         <source>Automatic mode means that various torrent properties (e.g. save path) will be decided by the associated category</source>
         <translation>स्वचालित तरिका भन्नाले टोरेन्टका विभिन्न गुणहरू (जस्तै सेभ गर्ने मार्ग) टोरेन्टको प्रकारमा आधारित हुनेछन्</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1044"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1052"/>
         <source>Super seeding mode</source>
         <translation>सुपर सिडिङ मोड</translation>
     </message>
     <message>
+        <location filename="../gui/transferlistwidget.cpp" line="737"/>
         <source>Reset auto width</source>
         <translation>स्वचालित चौडाइ रिसेट गर्नुहोस्</translation>
     </message>
     <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>देखिने सबै स्तम्भलाई तिनको सामग्री अनुसार फेरि मिलाउनुहोस् र हातले राखिएको चौडाइ बिर्सनुहोस्</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>स्वचालित चौडाइ रिसेट गर्नुहोस्</translation>
-    </message>
-    <message>
+        <location filename="../gui/transferlistwidget.cpp" line="742"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>देखिने सबै स्तम्भलाई तिनको सामग्री अनुसार फेरि मिलाउनुहोस् र हातले राखिएको चौडाइ बिर्सनुहोस्</translation>
     </message>
@@ -14868,12 +14492,12 @@ Please choose a different name and try again.</source>
 <context>
     <name>UIThemeManager</name>
     <message>
-        <location filename="../gui/uithememanager.cpp" line="98"/>
+        <location filename="../gui/uithememanager.cpp" line="882"/>
         <source>Set app style failed. Unknown style: &quot;%1&quot;</source>
         <translation>एप शैली सेट गर्न असफल भयो। अज्ञात शैली: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/uithememanager.cpp" line="116"/>
+        <location filename="../gui/uithememanager.cpp" line="792"/>
         <source>Failed to load UI theme from file: &quot;%1&quot;</source>
         <translation>फाइलबाट UI थिम लोड गर्न असफल: &quot;%1&quot;</translation>
     </message>
@@ -14902,6 +14526,140 @@ Please choose a different name and try again.</source>
     </message>
 </context>
 <context>
+    <name>UpdateInstaller</name>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="267"/>
+        <source>%1 is missing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="272"/>
+        <source>no permission to change the files in %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="281"/>
+        <source>%1 could not be copied</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="321"/>
+        <source>the state file could not be written</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="324"/>
+        <source>%1 could not be started</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="332"/>
+        <source>Installing Kettle Edition %1. qBittorrent restarts now.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="336"/>
+        <source>Failed to install Kettle Edition %1. Error: &quot;%2&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="389"/>
+        <source>Kettle Edition %1 was not installed: %2. It is downloaded again later.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="393"/>
+        <source>Update to Kettle Edition %1 failed and was undone: %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="396"/>
+        <source>Kettle Edition %1 did not work, so qBittorrent went back to your previous version. Your settings are unchanged.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="399"/>
+        <source>Kettle Edition update</source>
+        <translation>Kettle Edition अपडेट</translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="462"/>
+        <source>Kettle Edition %1 was installed but reports itself as %2. It will not be offered again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="468"/>
+        <source>Updated Kettle Edition %1 → %2%3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="475"/>
+        <source>Kettle Edition was updated to %1.</source>
+        <translation>Kettle Edition %1 मा अपडेट गरियो।</translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="478"/>
+        <source>Kettle Edition updated</source>
+        <translation>Kettle Edition अपडेट भयो</translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="557"/>
+        <location filename="../gui/updateinstaller.cpp" line="571"/>
+        <location filename="../gui/updateinstaller.cpp" line="579"/>
+        <source>Failed to download the Kettle Edition update. Error: &quot;%1&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="557"/>
+        <location filename="../gui/updateinstaller.cpp" line="571"/>
+        <location filename="../gui/updateinstaller.cpp" line="579"/>
+        <source>The release info is not valid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="585"/>
+        <source>Kettle Edition %1 is not downloaded: installing it failed earlier.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="618"/>
+        <source>Downloading Kettle Edition %1 (%2 changed files).</source>
+        <translation>Kettle Edition %1 डाउनलोड हुँदैछ (%2 फाइल परिवर्तित)।</translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="651"/>
+        <source>Failed to download &quot;%1&quot;. Error: &quot;%2&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="658"/>
+        <source>&quot;%1&quot; does not have the expected size.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="663"/>
+        <location filename="../gui/updateinstaller.cpp" line="703"/>
+        <source>&quot;%1&quot; does not match its checksum.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="672"/>
+        <location filename="../gui/updateinstaller.cpp" line="716"/>
+        <source>Failed to save &quot;%1&quot;. Error: &quot;%2&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="682"/>
+        <source>Failed to download Kettle Edition %1. %2 The update is discarded and checked again later.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="721"/>
+        <source>Kettle Edition %1 is downloaded and ready to install.</source>
+        <translation>Kettle Edition %1 डाउनलोड भयो र स्थापनाका लागि तयार छ।</translation>
+    </message>
+</context>
+<context>
     <name>Upgrade</name>
     <message>
         <location filename="../app/upgrade.cpp" line="64"/>
@@ -14921,6 +14679,319 @@ Please choose a different name and try again.</source>
         <location filename="../app/upgrade.cpp" line="514"/>
         <source>Invalid value found in configuration file, reverting it to default. Key: &quot;%1&quot;. Invalid value: &quot;%2&quot;.</source>
         <translation>कन्फिगरेसन फाइलमा अवैध मान फेला पर्यो, यसलाई पूर्वनिर्धारितमा उल्टाउँदै। कुञ्जी: &quot;%1&quot;। अवैध मान: &quot;%2&quot;।</translation>
+    </message>
+</context>
+<context>
+    <name>UserAccountDialog</name>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="14"/>
+        <source>User</source>
+        <translation>प्रयोगकर्ता</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="22"/>
+        <source>Username:</source>
+        <translation>प्रयोगकर्ता नाम:</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="39"/>
+        <source>Role:</source>
+        <translation>भूमिका:</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="52"/>
+        <source>Password:</source>
+        <translation>पासवर्ड:</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="69"/>
+        <source>Confirm password:</source>
+        <translation>पासवर्ड पुष्टि गर्नुहोस्:</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="86"/>
+        <source>Disable this account</source>
+        <translation>यो खाता निष्क्रिय गर्नुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="59"/>
+        <source>Edit User</source>
+        <translation>प्रयोगकर्ता सम्पादन गर्नुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="64"/>
+        <source>Leave empty to keep the current password</source>
+        <translation>हालको पासवर्ड राख्न खाली छोड्नुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="69"/>
+        <source>Add User</source>
+        <translation>प्रयोगकर्ता थप्नुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="70"/>
+        <source>At least %1 characters</source>
+        <translation>कम्तीमा %1 वर्ण</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="118"/>
+        <source>Enter a username.</source>
+        <translation>प्रयोगकर्ता नाम राख्नुहोस्।</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="123"/>
+        <source>The password must be at least %1 characters long.</source>
+        <translation>पासवर्ड कम्तीमा %1 वर्णको हुनुपर्छ।</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="128"/>
+        <source>The passwords don&apos;t match.</source>
+        <translation>पासवर्ड मिलेन।</translation>
+    </message>
+</context>
+<context>
+    <name>UserAccountsWidget</name>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="14"/>
+        <source>User Accounts</source>
+        <translation>प्रयोगकर्ता खाताहरू</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="43"/>
+        <location filename="../gui/useraccountswidget.cpp" line="98"/>
+        <source>Users</source>
+        <translation>प्रयोगकर्ताहरू</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="49"/>
+        <location filename="../gui/useraccountswidget.cpp" line="194"/>
+        <source>People who can log in to the WebUI with their own username and password.</source>
+        <translation>आफ्नै प्रयोगकर्ता नाम र पासवर्डले WebUI मा लगइन गर्न सक्ने मानिसहरू।</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="85"/>
+        <source>Add User...</source>
+        <translation>प्रयोगकर्ता थप्नुहोस्...</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="92"/>
+        <location filename="../gui/useraccountswidget.ui" line="171"/>
+        <location filename="../gui/useraccountswidget.cpp" line="470"/>
+        <location filename="../gui/useraccountswidget.cpp" line="488"/>
+        <source>Edit...</source>
+        <translation>सम्पादन गर्नुहोस्...</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="99"/>
+        <location filename="../gui/useraccountswidget.ui" line="178"/>
+        <location filename="../gui/useraccountswidget.cpp" line="477"/>
+        <location filename="../gui/useraccountswidget.cpp" line="490"/>
+        <source>Remove</source>
+        <translation>हटाउनुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="122"/>
+        <source>Roles</source>
+        <translation>भूमिकाहरू</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="128"/>
+        <source>A role decides what its users are allowed to do.</source>
+        <translation>भूमिकाले यसका प्रयोगकर्ताले के गर्न पाउँछन् भन्ने तय गर्छ।</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="164"/>
+        <source>Add Role...</source>
+        <translation>भूमिका थप्नुहोस्...</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="201"/>
+        <source>Logged In</source>
+        <translation>लगइन भएका</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="207"/>
+        <source>Browsers and devices where someone is logged in with a user account.</source>
+        <translation>प्रयोगकर्ता खाताबाट कसैले लगइन गरेका ब्राउजर र उपकरणहरू।</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="246"/>
+        <location filename="../gui/useraccountswidget.cpp" line="501"/>
+        <source>Log Out</source>
+        <translation>लग आउट</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Username</source>
+        <translation>प्रयोगकर्ता नाम</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Role</source>
+        <translation>भूमिका</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Status</source>
+        <translation>स्थिति</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Last login</source>
+        <translation>पछिल्लो लगइन</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Created</source>
+        <translation>बनाइएको</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="98"/>
+        <source>Name</source>
+        <translation>नाम</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="98"/>
+        <source>Description</source>
+        <translation>विवरण</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="98"/>
+        <source>Permissions</source>
+        <translation>अनुमति</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>User</source>
+        <translation>प्रयोगकर्ता</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>Browser</source>
+        <translation>ब्राउजर</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>Logged in</source>
+        <translation>लगइन गरेको</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>Last active</source>
+        <translation>पछिल्लो सक्रियता</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>Expires</source>
+        <translation>म्याद सकिन्छ</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>IP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="124"/>
+        <source>The user database could not be opened. See the Execution Log for details.</source>
+        <translation>प्रयोगकर्ता डाटाबेस खोल्न सकिएन। विवरणका लागि कार्यान्वयन लग हेर्नुहोस्।</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="180"/>
+        <source>Disabled</source>
+        <translation>निष्क्रिय</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="180"/>
+        <source>Enabled</source>
+        <translation>सक्रिय</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="184"/>
+        <source>Never</source>
+        <translation>कहिल्यै होइन</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="193"/>
+        <source>No accounts yet, so everyone still uses the shared WebUI login. Add an Admin account first.</source>
+        <translation>अहिलेसम्म कुनै खाता छैन, त्यसैले सबैले अझै साझा WebUI लगइन प्रयोग गर्छन्। पहिले Admin खाता थप्नुहोस्।</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="275"/>
+        <source>Couldn&apos;t read the user database. %1</source>
+        <translation>प्रयोगकर्ता डाटाबेस पढ्न सकिएन। %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="380"/>
+        <source>Remove user</source>
+        <translation>प्रयोगकर्ता हटाउनुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="381"/>
+        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
+        <translation>के तपाईं प्रयोगकर्ता &apos;%1&apos; लाई हटाउन चाहनुहुन्छ?</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="433"/>
+        <source>Remove role</source>
+        <translation>भूमिका हटाउनुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="434"/>
+        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
+        <translation>के तपाईं भूमिका &apos;%1&apos; लाई हटाउन चाहनुहुन्छ?</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="472"/>
+        <source>Enable</source>
+        <translation>सक्रिय गर्नुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="474"/>
+        <source>Disable</source>
+        <translation>निष्क्रिय गर्नुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="475"/>
+        <source>Log Out Everywhere</source>
+        <translation>सबै ठाउँबाट लग आउट</translation>
+    </message>
+</context>
+<context>
+    <name>UserRoleDialog</name>
+    <message>
+        <location filename="../gui/userroledialog.ui" line="14"/>
+        <source>Role</source>
+        <translation>भूमिका</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.ui" line="22"/>
+        <source>Name:</source>
+        <translation>नाम:</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.ui" line="39"/>
+        <source>Description:</source>
+        <translation>विवरण:</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.cpp" line="74"/>
+        <source>Gives control over the PC or qBittorrent itself.</source>
+        <translation>PC वा qBittorrent आफैँमाथि नियन्त्रण दिन्छ।</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.cpp" line="103"/>
+        <source>Add Role</source>
+        <translation>भूमिका थप्नुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.cpp" line="107"/>
+        <source>Edit Role</source>
+        <translation>भूमिका सम्पादन गर्नुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.cpp" line="145"/>
+        <source>Enter a role name.</source>
+        <translation>भूमिकाको नाम राख्नुहोस्।</translation>
     </message>
 </context>
 <context>
@@ -15038,132 +15109,139 @@ Please choose a different name and try again.</source>
 <context>
     <name>WebApplication</name>
     <message>
-        <location filename="../webui/webapplication.cpp" line="229"/>
+        <location filename="../webui/webapplication.cpp" line="268"/>
         <source>Unacceptable file type, only regular file is allowed.</source>
         <translation>अस्वीकार्य फाइल प्रकार, नियमित फाइल मात्र अनुमति छ।</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="247"/>
+        <location filename="../webui/webapplication.cpp" line="286"/>
         <source>Symlinks inside alternative UI folder are forbidden.</source>
         <translation>वैकल्पिक UI फोल्डर भित्र सिमलिङ्कहरू निषेधित छन्।</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="478"/>
+        <location filename="../webui/webapplication.cpp" line="557"/>
         <source>Using built-in WebUI.</source>
         <translation>बिल्ट-इन WebUI प्रयोग गर्दै।</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="480"/>
+        <location filename="../webui/webapplication.cpp" line="559"/>
         <source>Using custom WebUI. Location: &quot;%1&quot;.</source>
         <translation>कस्टम WebUI प्रयोग गर्दै। स्थान: &quot;%1&quot;।</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="492"/>
+        <location filename="../webui/webapplication.cpp" line="571"/>
         <source>WebUI translation for selected locale (%1) has been successfully loaded.</source>
         <translation>चयन गरिएको लोकेल (%1) को लागि WebUI अनुवाद सफलतापूर्वक लोड गरिएको छ।</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="497"/>
+        <location filename="../webui/webapplication.cpp" line="576"/>
         <source>Couldn&apos;t load WebUI translation for selected locale (%1).</source>
         <translation>चयन गरिएको लोकेल (%1) को लागि WebUI अनुवाद लोड गर्न सकिएन।</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="564"/>
+        <location filename="../webui/webapplication.cpp" line="643"/>
         <source>Missing &apos;:&apos; separator in WebUI custom HTTP header: &quot;%1&quot;</source>
         <translation>WebUI कस्टम HTTP हेडरमा &apos;:&apos; विभाजक छुटेको छ: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="635"/>
+        <location filename="../webui/webapplication.cpp" line="714"/>
         <source>Web server error. %1</source>
         <translation>वेब सर्भर त्रुटि। %1</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="655"/>
+        <location filename="../webui/webapplication.cpp" line="734"/>
         <source>Web server error. Unknown error.</source>
         <translation>वेब सर्भर त्रुटि। अज्ञात त्रुटि।</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1004"/>
+        <location filename="../webui/webapplication.cpp" line="832"/>
+        <source>WebUI: request failed. %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../webui/webapplication.cpp" line="1143"/>
         <source>WebUI: Cross-site request blocked. Source IP: &apos;%1&apos;. Sec-Fetch-Site header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1017"/>
+        <location filename="../webui/webapplication.cpp" line="1159"/>
         <source>WebUI: Origin header &amp; Target origin mismatch! Source IP: &apos;%1&apos;. Origin header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
         <translation>WebUI: उत्पत्ति हेडर र लक्ष्य उत्पत्ति बेमेल! स्रोत IP: &apos;%1&apos;। उत्पत्ति हेडर: &apos;%2&apos;। लक्ष्य उत्पत्ति: &apos;%3&apos;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1029"/>
+        <location filename="../webui/webapplication.cpp" line="1171"/>
         <source>WebUI: Referer header &amp; Target origin mismatch! Source IP: &apos;%1&apos;. Referer header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
         <translation>WebUI: रेफरर हेडर र लक्ष्य उत्पत्ति बेमेल! स्रोत आईपी: &apos;% 1&apos;। रेफरर हेडर: &apos;% 2&apos;। लक्ष्य उत्पत्ति: &apos;% 3&apos;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1048"/>
+        <location filename="../webui/webapplication.cpp" line="1192"/>
         <source>WebUI: Invalid Host header, port mismatch. Request source IP: &apos;%1&apos;. Server port: &apos;%2&apos;. Received Host header: &apos;%3&apos;</source>
         <translation>WebUI: अमान्य होस्ट हेडर, पोर्ट बेमेल। अनुरोध स्रोत IP: &apos;%1&apos;। सर्भर पोर्ट: &apos;%2&apos;। प्राप्त होस्ट हेडर: &apos;%3&apos;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1068"/>
+        <location filename="../webui/webapplication.cpp" line="1212"/>
         <source>WebUI: Invalid Host header. Request source IP: &apos;%1&apos;. Received Host header: &apos;%2&apos;</source>
         <translation>WebUI: अमान्य होस्ट हेडर। अनुरोध स्रोत IP: &apos;%1&apos;। प्राप्त होस्ट हेडर: &apos;%2&apos;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1089"/>
+        <location filename="../webui/webapplication.cpp" line="1257"/>
+        <location filename="../webui/webapplication.cpp" line="1585"/>
+        <source>WebUI access: couldn&apos;t write the activity log. %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../webui/webapplication.cpp" line="1270"/>
         <source>WebAPI login failure. Reason: IP has been banned, IP: %1, username: %2</source>
         <translation>WebAPI लगइन असफल भयो। कारण: IP प्रतिबन्धित गरिएको छ, IP: %1, प्रयोगकर्ता नाम: %2</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1092"/>
+        <location filename="../webui/webapplication.cpp" line="1273"/>
         <source>Your IP address has been banned after too many failed authentication attempts.</source>
         <translation>धेरै असफल प्रमाणीकरण प्रयासहरू पछि तपाईंको IP ठेगाना प्रतिबन्धित गरिएको छ।</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1101"/>
+        <location filename="../webui/webapplication.cpp" line="1290"/>
+        <location filename="../webui/webapplication.cpp" line="1295"/>
+        <source>WebAPI login success. IP: %1, user: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../webui/webapplication.cpp" line="1310"/>
+        <source>WebUI access: the user database isn&apos;t open, so the shared WebUI login was accepted without roles or limits. IP: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../webui/webapplication.cpp" line="1316"/>
         <source>WebAPI login success. IP: %1</source>
         <translation>WebAPI लगइन सफल भयो। IP: %1</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1109"/>
+        <location filename="../webui/webapplication.cpp" line="1328"/>
         <source>WebAPI login failure. Reason: invalid credentials, attempt count: %1, IP: %2, username: %3</source>
         <translation>WebAPI लगइन असफल भयो। कारण: अमान्य प्रमाणपत्रहरू, प्रयास गणना: %1, IP: %2, प्रयोगकर्ता नाम: %3</translation>
     </message>
     <message>
+        <location filename="../webui/webapplication.cpp" line="836"/>
         <source>Something went wrong on the server. Details are in qBittorrent&apos;s log.</source>
         <translation>सर्भरमा केही गडबड भयो। विवरण qBittorrent को लगमा छ।</translation>
     </message>
     <message>
+        <location filename="../webui/webapplication.cpp" line="1264"/>
         <source>This account is locked after too many failed login attempts. Try again in %1 minute(s).</source>
         <translation>धेरै असफल लगइन प्रयासका कारण यो खाता लक गरिएको छ। %1 मिनेटपछि फेरि प्रयास गर्नुहोस्।</translation>
     </message>
     <message>
+        <location filename="../webui/webapplication.cpp" line="1478"/>
         <source>Your role (%1) doesn&apos;t allow this: %2.</source>
         <translation>तपाईंको भूमिका (%1) ले यसलाई अनुमति दिँदैन: %2।</translation>
     </message>
     <message>
+        <location filename="../webui/webapplication.cpp" line="1516"/>
         <source>Only an admin can remove the tag that says who added a torrent.</source>
         <translation>टोरेन्ट कसले थप्यो भन्ने ट्याग Admin ले मात्र हटाउन सक्छ।</translation>
     </message>
     <message>
-        <source>Only an admin can clear or replace all tags of a torrent that has a tag saying who added it.</source>
-        <translation>थप्नेलाई देखाउने ट्याग भएको टोरेन्टका सबै ट्याग Admin ले मात्र खाली वा बदल्न सक्छ।</translation>
-    </message>
-    <message>
-        <source>Something went wrong on the server. Details are in qBittorrent&apos;s log.</source>
-        <translation>सर्भरमा केही गडबड भयो। विवरण qBittorrent को लगमा छ।</translation>
-    </message>
-    <message>
-        <source>This account is locked after too many failed login attempts. Try again in %1 minute(s).</source>
-        <translation>धेरै असफल लगइन प्रयासका कारण यो खाता लक गरिएको छ। %1 मिनेटपछि फेरि प्रयास गर्नुहोस्।</translation>
-    </message>
-    <message>
-        <source>Your role (%1) doesn&apos;t allow this: %2.</source>
-        <translation>तपाईंको भूमिका (%1) ले यसलाई अनुमति दिँदैन: %2।</translation>
-    </message>
-    <message>
-        <source>Only an admin can remove the tag that says who added a torrent.</source>
-        <translation>टोरेन्ट कसले थप्यो भन्ने ट्याग Admin ले मात्र हटाउन सक्छ।</translation>
-    </message>
-    <message>
+        <location filename="../webui/webapplication.cpp" line="1525"/>
         <source>Only an admin can clear or replace all tags of a torrent that has a tag saying who added it.</source>
         <translation>थप्नेलाई देखाउने ट्याग भएको टोरेन्टका सबै ट्याग Admin ले मात्र खाली वा बदल्न सक्छ।</translation>
     </message>
@@ -15197,9 +15275,112 @@ Please choose a different name and try again.</source>
     </message>
 </context>
 <context>
+    <name>WebUIActivityWidget</name>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="92"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="93"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="95"/>
+        <source>All</source>
+        <translation>सबै</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="98"/>
+        <source>Filter activity</source>
+        <translation>गतिविधि फिल्टर गर्नुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="100"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="247"/>
+        <source>Export...</source>
+        <translation>निर्यात गर्नुहोस्...</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="104"/>
+        <source>User:</source>
+        <translation>प्रयोगकर्ता:</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="106"/>
+        <source>Category:</source>
+        <translation>वर्ग:</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="108"/>
+        <source>Result:</source>
+        <translation>नतिजा:</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Time</source>
+        <translation>समय</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>User</source>
+        <translation>प्रयोगकर्ता</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Role</source>
+        <translation>भूमिका</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Category</source>
+        <translation>वर्ग</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Action</source>
+        <translation>कार्य</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Result</source>
+        <translation>नतिजा</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>IP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="141"/>
+        <source>The user database could not be opened. See the General tab for details.</source>
+        <translation>प्रयोगकर्ता डाटाबेस खोल्न सकिएन। विवरणका लागि सामान्य ट्याब हेर्नुहोस्।</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="227"/>
+        <source>Results (showing %1 out of %2)</source>
+        <translation>नतिजा (%2 मध्ये %1 देखाइयो)</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="246"/>
+        <source>Copy</source>
+        <translation>कपी गर्नुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="267"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="283"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="290"/>
+        <source>Export WebUI activity</source>
+        <translation>WebUI गतिविधि निर्यात गर्नुहोस्</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="268"/>
+        <source>CSV files</source>
+        <translation>CSV फाइलहरू</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="291"/>
+        <source>Couldn&apos;t save the file. Reason: %1</source>
+        <translation>फाइल सेभ गर्न सकिएन। कारण: %1</translation>
+    </message>
+</context>
+<context>
     <name>fs</name>
     <message>
-        <location filename="../base/utils/fs.cpp" line="453"/>
+        <location filename="../base/utils/fs.cpp" line="463"/>
         <source>Unknown error</source>
         <translation>अज्ञात त्रुटि</translation>
     </message>
@@ -15207,86 +15388,86 @@ Please choose a different name and try again.</source>
 <context>
     <name>misc</name>
     <message>
-        <location filename="../base/utils/misc.cpp" line="59"/>
+        <location filename="../base/utils/misc.cpp" line="62"/>
         <source>B</source>
         <comment>bytes</comment>
         <translation>बा.</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="60"/>
+        <location filename="../base/utils/misc.cpp" line="63"/>
         <source>KiB</source>
         <comment>kibibytes (1024 bytes)</comment>
         <translation>कि.बी.</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="61"/>
+        <location filename="../base/utils/misc.cpp" line="64"/>
         <source>MiB</source>
         <comment>mebibytes (1024 kibibytes)</comment>
         <translation>एम.बी.</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="62"/>
+        <location filename="../base/utils/misc.cpp" line="65"/>
         <source>GiB</source>
         <comment>gibibytes (1024 mibibytes)</comment>
         <translation>जि.बि.</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="63"/>
+        <location filename="../base/utils/misc.cpp" line="66"/>
         <source>TiB</source>
         <comment>tebibytes (1024 gibibytes)</comment>
         <translation>टी.बी.</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="64"/>
+        <location filename="../base/utils/misc.cpp" line="67"/>
         <source>PiB</source>
         <comment>pebibytes (1024 tebibytes)</comment>
         <translation>पी.बी.</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="65"/>
+        <location filename="../base/utils/misc.cpp" line="68"/>
         <source>EiB</source>
         <comment>exbibytes (1024 pebibytes)</comment>
         <translation>इ.बी.</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="101"/>
+        <location filename="../base/utils/misc.cpp" line="104"/>
         <source>/s</source>
         <comment>per second</comment>
         <translation>/सेकेन्ड</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="239"/>
+        <location filename="../base/utils/misc.cpp" line="242"/>
         <source>%1s</source>
         <comment>e.g: 10 seconds</comment>
         <translation>%1 सेकेन्ड</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="244"/>
+        <location filename="../base/utils/misc.cpp" line="247"/>
         <source>%1m</source>
         <comment>e.g: 10 minutes</comment>
         <translation>%1 मिनेट</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="250"/>
+        <location filename="../base/utils/misc.cpp" line="253"/>
         <source>%1h %2m</source>
         <comment>e.g: 3 hours 5 minutes</comment>
         <translation>%1 घन्टा %2 मिनेट</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="257"/>
+        <location filename="../base/utils/misc.cpp" line="260"/>
         <source>%1d %2h</source>
         <comment>e.g: 2 days 10 hours</comment>
         <translation>%1 दिन %2 घण्टा</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="262"/>
+        <location filename="../base/utils/misc.cpp" line="265"/>
         <source>%1y %2d</source>
         <comment>e.g: 2 years 10 days</comment>
         <translation>%1 वर्ष %2 दिन</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="109"/>
-        <location filename="../base/utils/misc.cpp" line="121"/>
+        <location filename="../base/utils/misc.cpp" line="112"/>
+        <location filename="../base/utils/misc.cpp" line="124"/>
         <source>Unknown</source>
         <comment>Unknown (size)</comment>
         <translation>अज्ञात</translation>
@@ -15302,673 +15483,10 @@ Please choose a different name and try again.</source>
         <translation>सबै डाउनलोडहरू पूरा भएकाले qBittorrent ले अब कम्प्युटर रिबुट गर्नेछ।</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="237"/>
+        <location filename="../base/utils/misc.cpp" line="240"/>
         <source>&lt; 1m</source>
         <comment>&lt; 1 minute</comment>
         <translation>&lt; 1 मिनेट</translation>
-    </message>
-</context>
-<context>
-    <name>UpdateInstaller</name>
-    <message>
-        <source>Kettle Edition update</source>
-        <translation>Kettle Edition अपडेट</translation>
-    </message>
-    <message>
-        <source>Kettle Edition was updated to %1.</source>
-        <translation>Kettle Edition %1 मा अपडेट गरियो।</translation>
-    </message>
-    <message>
-        <source>Kettle Edition updated</source>
-        <translation>Kettle Edition अपडेट भयो</translation>
-    </message>
-    <message>
-        <source>Downloading Kettle Edition %1 (%2 changed files).</source>
-        <translation>Kettle Edition %1 डाउनलोड हुँदैछ (%2 फाइल परिवर्तित)।</translation>
-    </message>
-    <message>
-        <source>Kettle Edition %1 is downloaded and ready to install.</source>
-        <translation>Kettle Edition %1 डाउनलोड भयो र स्थापनाका लागि तयार छ।</translation>
-    </message>
-    <message>
-        <source>Kettle Edition update</source>
-        <translation>Kettle Edition अपडेट</translation>
-    </message>
-    <message>
-        <source>Kettle Edition was updated to %1.</source>
-        <translation>Kettle Edition %1 मा अपडेट गरियो।</translation>
-    </message>
-    <message>
-        <source>Kettle Edition updated</source>
-        <translation>Kettle Edition अपडेट भयो</translation>
-    </message>
-    <message>
-        <source>Downloading Kettle Edition %1 (%2 changed files).</source>
-        <translation>Kettle Edition %1 डाउनलोड हुँदैछ (%2 फाइल परिवर्तित)।</translation>
-    </message>
-    <message>
-        <source>Kettle Edition %1 is downloaded and ready to install.</source>
-        <translation>Kettle Edition %1 डाउनलोड भयो र स्थापनाका लागि तयार छ।</translation>
-    </message>
-</context>
-<context>
-    <name>UserAccountDialog</name>
-    <message>
-        <source>User</source>
-        <translation>प्रयोगकर्ता</translation>
-    </message>
-    <message>
-        <source>Username:</source>
-        <translation>प्रयोगकर्ता नाम:</translation>
-    </message>
-    <message>
-        <source>Role:</source>
-        <translation>भूमिका:</translation>
-    </message>
-    <message>
-        <source>Password:</source>
-        <translation>पासवर्ड:</translation>
-    </message>
-    <message>
-        <source>Confirm password:</source>
-        <translation>पासवर्ड पुष्टि गर्नुहोस्:</translation>
-    </message>
-    <message>
-        <source>Disable this account</source>
-        <translation>यो खाता निष्क्रिय गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Edit User</source>
-        <translation>प्रयोगकर्ता सम्पादन गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Leave empty to keep the current password</source>
-        <translation>हालको पासवर्ड राख्न खाली छोड्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Add User</source>
-        <translation>प्रयोगकर्ता थप्नुहोस्</translation>
-    </message>
-    <message>
-        <source>At least %1 characters</source>
-        <translation>कम्तीमा %1 वर्ण</translation>
-    </message>
-    <message>
-        <source>Enter a username.</source>
-        <translation>प्रयोगकर्ता नाम राख्नुहोस्।</translation>
-    </message>
-    <message>
-        <source>The password must be at least %1 characters long.</source>
-        <translation>पासवर्ड कम्तीमा %1 वर्णको हुनुपर्छ।</translation>
-    </message>
-    <message>
-        <source>The passwords don&apos;t match.</source>
-        <translation>पासवर्ड मिलेन।</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>प्रयोगकर्ता</translation>
-    </message>
-    <message>
-        <source>Username:</source>
-        <translation>प्रयोगकर्ता नाम:</translation>
-    </message>
-    <message>
-        <source>Role:</source>
-        <translation>भूमिका:</translation>
-    </message>
-    <message>
-        <source>Password:</source>
-        <translation>पासवर्ड:</translation>
-    </message>
-    <message>
-        <source>Confirm password:</source>
-        <translation>पासवर्ड पुष्टि गर्नुहोस्:</translation>
-    </message>
-    <message>
-        <source>Disable this account</source>
-        <translation>यो खाता निष्क्रिय गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Edit User</source>
-        <translation>प्रयोगकर्ता सम्पादन गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Leave empty to keep the current password</source>
-        <translation>हालको पासवर्ड राख्न खाली छोड्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Add User</source>
-        <translation>प्रयोगकर्ता थप्नुहोस्</translation>
-    </message>
-    <message>
-        <source>At least %1 characters</source>
-        <translation>कम्तीमा %1 वर्ण</translation>
-    </message>
-    <message>
-        <source>Enter a username.</source>
-        <translation>प्रयोगकर्ता नाम राख्नुहोस्।</translation>
-    </message>
-    <message>
-        <source>The password must be at least %1 characters long.</source>
-        <translation>पासवर्ड कम्तीमा %1 वर्णको हुनुपर्छ।</translation>
-    </message>
-    <message>
-        <source>The passwords don&apos;t match.</source>
-        <translation>पासवर्ड मिलेन।</translation>
-    </message>
-</context>
-<context>
-    <name>UserAccountsWidget</name>
-    <message>
-        <source>User Accounts</source>
-        <translation>प्रयोगकर्ता खाताहरू</translation>
-    </message>
-    <message>
-        <source>Users</source>
-        <translation>प्रयोगकर्ताहरू</translation>
-    </message>
-    <message>
-        <source>People who can log in to the WebUI with their own username and password.</source>
-        <translation>आफ्नै प्रयोगकर्ता नाम र पासवर्डले WebUI मा लगइन गर्न सक्ने मानिसहरू।</translation>
-    </message>
-    <message>
-        <source>Add User...</source>
-        <translation>प्रयोगकर्ता थप्नुहोस्...</translation>
-    </message>
-    <message>
-        <source>Edit...</source>
-        <translation>सम्पादन गर्नुहोस्...</translation>
-    </message>
-    <message>
-        <source>Remove</source>
-        <translation>हटाउनुहोस्</translation>
-    </message>
-    <message>
-        <source>Roles</source>
-        <translation>भूमिकाहरू</translation>
-    </message>
-    <message>
-        <source>A role decides what its users are allowed to do.</source>
-        <translation>भूमिकाले यसका प्रयोगकर्ताले के गर्न पाउँछन् भन्ने तय गर्छ।</translation>
-    </message>
-    <message>
-        <source>Add Role...</source>
-        <translation>भूमिका थप्नुहोस्...</translation>
-    </message>
-    <message>
-        <source>Logged In</source>
-        <translation>लगइन भएका</translation>
-    </message>
-    <message>
-        <source>Browsers and devices where someone is logged in with a user account.</source>
-        <translation>प्रयोगकर्ता खाताबाट कसैले लगइन गरेका ब्राउजर र उपकरणहरू।</translation>
-    </message>
-    <message>
-        <source>Log Out</source>
-        <translation>लग आउट</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation>प्रयोगकर्ता नाम</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>भूमिका</translation>
-    </message>
-    <message>
-        <source>Status</source>
-        <translation>स्थिति</translation>
-    </message>
-    <message>
-        <source>Last login</source>
-        <translation>पछिल्लो लगइन</translation>
-    </message>
-    <message>
-        <source>Created</source>
-        <translation>बनाइएको</translation>
-    </message>
-    <message>
-        <source>Name</source>
-        <translation>नाम</translation>
-    </message>
-    <message>
-        <source>Description</source>
-        <translation>विवरण</translation>
-    </message>
-    <message>
-        <source>Permissions</source>
-        <translation>अनुमति</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>प्रयोगकर्ता</translation>
-    </message>
-    <message>
-        <source>Browser</source>
-        <translation>ब्राउजर</translation>
-    </message>
-    <message>
-        <source>Logged in</source>
-        <translation>लगइन गरेको</translation>
-    </message>
-    <message>
-        <source>Last active</source>
-        <translation>पछिल्लो सक्रियता</translation>
-    </message>
-    <message>
-        <source>Expires</source>
-        <translation>म्याद सकिन्छ</translation>
-    </message>
-    <message>
-        <source>The user database could not be opened. See the Execution Log for details.</source>
-        <translation>प्रयोगकर्ता डाटाबेस खोल्न सकिएन। विवरणका लागि कार्यान्वयन लग हेर्नुहोस्।</translation>
-    </message>
-    <message>
-        <source>Disabled</source>
-        <translation>निष्क्रिय</translation>
-    </message>
-    <message>
-        <source>Enabled</source>
-        <translation>सक्रिय</translation>
-    </message>
-    <message>
-        <source>Never</source>
-        <translation>कहिल्यै होइन</translation>
-    </message>
-    <message>
-        <source>No accounts yet, so everyone still uses the shared WebUI login. Add an Admin account first.</source>
-        <translation>अहिलेसम्म कुनै खाता छैन, त्यसैले सबैले अझै साझा WebUI लगइन प्रयोग गर्छन्। पहिले Admin खाता थप्नुहोस्।</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t read the user database. %1</source>
-        <translation>प्रयोगकर्ता डाटाबेस पढ्न सकिएन। %1</translation>
-    </message>
-    <message>
-        <source>Remove user</source>
-        <translation>प्रयोगकर्ता हटाउनुहोस्</translation>
-    </message>
-    <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>के तपाईं प्रयोगकर्ता &apos;%1&apos; लाई हटाउन चाहनुहुन्छ?</translation>
-    </message>
-    <message>
-        <source>Remove role</source>
-        <translation>भूमिका हटाउनुहोस्</translation>
-    </message>
-    <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>के तपाईं भूमिका &apos;%1&apos; लाई हटाउन चाहनुहुन्छ?</translation>
-    </message>
-    <message>
-        <source>Enable</source>
-        <translation>सक्रिय गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Disable</source>
-        <translation>निष्क्रिय गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Log Out Everywhere</source>
-        <translation>सबै ठाउँबाट लग आउट</translation>
-    </message>
-    <message>
-        <source>User Accounts</source>
-        <translation>प्रयोगकर्ता खाताहरू</translation>
-    </message>
-    <message>
-        <source>Users</source>
-        <translation>प्रयोगकर्ताहरू</translation>
-    </message>
-    <message>
-        <source>People who can log in to the WebUI with their own username and password.</source>
-        <translation>आफ्नै प्रयोगकर्ता नाम र पासवर्डले WebUI मा लगइन गर्न सक्ने मानिसहरू।</translation>
-    </message>
-    <message>
-        <source>Add User...</source>
-        <translation>प्रयोगकर्ता थप्नुहोस्...</translation>
-    </message>
-    <message>
-        <source>Edit...</source>
-        <translation>सम्पादन गर्नुहोस्...</translation>
-    </message>
-    <message>
-        <source>Remove</source>
-        <translation>हटाउनुहोस्</translation>
-    </message>
-    <message>
-        <source>Roles</source>
-        <translation>भूमिकाहरू</translation>
-    </message>
-    <message>
-        <source>A role decides what its users are allowed to do.</source>
-        <translation>भूमिकाले यसका प्रयोगकर्ताले के गर्न पाउँछन् भन्ने तय गर्छ।</translation>
-    </message>
-    <message>
-        <source>Add Role...</source>
-        <translation>भूमिका थप्नुहोस्...</translation>
-    </message>
-    <message>
-        <source>Logged In</source>
-        <translation>लगइन भएका</translation>
-    </message>
-    <message>
-        <source>Browsers and devices where someone is logged in with a user account.</source>
-        <translation>प्रयोगकर्ता खाताबाट कसैले लगइन गरेका ब्राउजर र उपकरणहरू।</translation>
-    </message>
-    <message>
-        <source>Log Out</source>
-        <translation>लग आउट</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation>प्रयोगकर्ता नाम</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>भूमिका</translation>
-    </message>
-    <message>
-        <source>Status</source>
-        <translation>स्थिति</translation>
-    </message>
-    <message>
-        <source>Last login</source>
-        <translation>पछिल्लो लगइन</translation>
-    </message>
-    <message>
-        <source>Created</source>
-        <translation>बनाइएको</translation>
-    </message>
-    <message>
-        <source>Name</source>
-        <translation>नाम</translation>
-    </message>
-    <message>
-        <source>Description</source>
-        <translation>विवरण</translation>
-    </message>
-    <message>
-        <source>Permissions</source>
-        <translation>अनुमति</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>प्रयोगकर्ता</translation>
-    </message>
-    <message>
-        <source>Browser</source>
-        <translation>ब्राउजर</translation>
-    </message>
-    <message>
-        <source>Logged in</source>
-        <translation>लगइन गरेको</translation>
-    </message>
-    <message>
-        <source>Last active</source>
-        <translation>पछिल्लो सक्रियता</translation>
-    </message>
-    <message>
-        <source>Expires</source>
-        <translation>म्याद सकिन्छ</translation>
-    </message>
-    <message>
-        <source>The user database could not be opened. See the Execution Log for details.</source>
-        <translation>प्रयोगकर्ता डाटाबेस खोल्न सकिएन। विवरणका लागि कार्यान्वयन लग हेर्नुहोस्।</translation>
-    </message>
-    <message>
-        <source>Disabled</source>
-        <translation>निष्क्रिय</translation>
-    </message>
-    <message>
-        <source>Enabled</source>
-        <translation>सक्रिय</translation>
-    </message>
-    <message>
-        <source>Never</source>
-        <translation>कहिल्यै होइन</translation>
-    </message>
-    <message>
-        <source>No accounts yet, so everyone still uses the shared WebUI login. Add an Admin account first.</source>
-        <translation>अहिलेसम्म कुनै खाता छैन, त्यसैले सबैले अझै साझा WebUI लगइन प्रयोग गर्छन्। पहिले Admin खाता थप्नुहोस्।</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t read the user database. %1</source>
-        <translation>प्रयोगकर्ता डाटाबेस पढ्न सकिएन। %1</translation>
-    </message>
-    <message>
-        <source>Remove user</source>
-        <translation>प्रयोगकर्ता हटाउनुहोस्</translation>
-    </message>
-    <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>के तपाईं प्रयोगकर्ता &apos;%1&apos; लाई हटाउन चाहनुहुन्छ?</translation>
-    </message>
-    <message>
-        <source>Remove role</source>
-        <translation>भूमिका हटाउनुहोस्</translation>
-    </message>
-    <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>के तपाईं भूमिका &apos;%1&apos; लाई हटाउन चाहनुहुन्छ?</translation>
-    </message>
-    <message>
-        <source>Enable</source>
-        <translation>सक्रिय गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Disable</source>
-        <translation>निष्क्रिय गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Log Out Everywhere</source>
-        <translation>सबै ठाउँबाट लग आउट</translation>
-    </message>
-</context>
-<context>
-    <name>UserRoleDialog</name>
-    <message>
-        <source>Role</source>
-        <translation>भूमिका</translation>
-    </message>
-    <message>
-        <source>Name:</source>
-        <translation>नाम:</translation>
-    </message>
-    <message>
-        <source>Description:</source>
-        <translation>विवरण:</translation>
-    </message>
-    <message>
-        <source>Gives control over the PC or qBittorrent itself.</source>
-        <translation>PC वा qBittorrent आफैँमाथि नियन्त्रण दिन्छ।</translation>
-    </message>
-    <message>
-        <source>Add Role</source>
-        <translation>भूमिका थप्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Edit Role</source>
-        <translation>भूमिका सम्पादन गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Enter a role name.</source>
-        <translation>भूमिकाको नाम राख्नुहोस्।</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>भूमिका</translation>
-    </message>
-    <message>
-        <source>Name:</source>
-        <translation>नाम:</translation>
-    </message>
-    <message>
-        <source>Description:</source>
-        <translation>विवरण:</translation>
-    </message>
-    <message>
-        <source>Gives control over the PC or qBittorrent itself.</source>
-        <translation>PC वा qBittorrent आफैँमाथि नियन्त्रण दिन्छ।</translation>
-    </message>
-    <message>
-        <source>Add Role</source>
-        <translation>भूमिका थप्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Edit Role</source>
-        <translation>भूमिका सम्पादन गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Enter a role name.</source>
-        <translation>भूमिकाको नाम राख्नुहोस्।</translation>
-    </message>
-</context>
-<context>
-    <name>WebUIActivityWidget</name>
-    <message>
-        <source>All</source>
-        <translation>सबै</translation>
-    </message>
-    <message>
-        <source>Filter activity</source>
-        <translation>गतिविधि फिल्टर गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Export...</source>
-        <translation>निर्यात गर्नुहोस्...</translation>
-    </message>
-    <message>
-        <source>User:</source>
-        <translation>प्रयोगकर्ता:</translation>
-    </message>
-    <message>
-        <source>Category:</source>
-        <translation>वर्ग:</translation>
-    </message>
-    <message>
-        <source>Result:</source>
-        <translation>नतिजा:</translation>
-    </message>
-    <message>
-        <source>Time</source>
-        <translation>समय</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>प्रयोगकर्ता</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>भूमिका</translation>
-    </message>
-    <message>
-        <source>Category</source>
-        <translation>वर्ग</translation>
-    </message>
-    <message>
-        <source>Action</source>
-        <translation>कार्य</translation>
-    </message>
-    <message>
-        <source>Result</source>
-        <translation>नतिजा</translation>
-    </message>
-    <message>
-        <source>The user database could not be opened. See the General tab for details.</source>
-        <translation>प्रयोगकर्ता डाटाबेस खोल्न सकिएन। विवरणका लागि सामान्य ट्याब हेर्नुहोस्।</translation>
-    </message>
-    <message>
-        <source>Results (showing %1 out of %2)</source>
-        <translation>नतिजा (%2 मध्ये %1 देखाइयो)</translation>
-    </message>
-    <message>
-        <source>Copy</source>
-        <translation>कपी गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Export WebUI activity</source>
-        <translation>WebUI गतिविधि निर्यात गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>CSV files</source>
-        <translation>CSV फाइलहरू</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t save the file. Reason: %1</source>
-        <translation>फाइल सेभ गर्न सकिएन। कारण: %1</translation>
-    </message>
-    <message>
-        <source>All</source>
-        <translation>सबै</translation>
-    </message>
-    <message>
-        <source>Filter activity</source>
-        <translation>गतिविधि फिल्टर गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Export...</source>
-        <translation>निर्यात गर्नुहोस्...</translation>
-    </message>
-    <message>
-        <source>User:</source>
-        <translation>प्रयोगकर्ता:</translation>
-    </message>
-    <message>
-        <source>Category:</source>
-        <translation>वर्ग:</translation>
-    </message>
-    <message>
-        <source>Result:</source>
-        <translation>नतिजा:</translation>
-    </message>
-    <message>
-        <source>Time</source>
-        <translation>समय</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>प्रयोगकर्ता</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>भूमिका</translation>
-    </message>
-    <message>
-        <source>Category</source>
-        <translation>वर्ग</translation>
-    </message>
-    <message>
-        <source>Action</source>
-        <translation>कार्य</translation>
-    </message>
-    <message>
-        <source>Result</source>
-        <translation>नतिजा</translation>
-    </message>
-    <message>
-        <source>The user database could not be opened. See the General tab for details.</source>
-        <translation>प्रयोगकर्ता डाटाबेस खोल्न सकिएन। विवरणका लागि सामान्य ट्याब हेर्नुहोस्।</translation>
-    </message>
-    <message>
-        <source>Results (showing %1 out of %2)</source>
-        <translation>नतिजा (%2 मध्ये %1 देखाइयो)</translation>
-    </message>
-    <message>
-        <source>Copy</source>
-        <translation>कपी गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Export WebUI activity</source>
-        <translation>WebUI गतिविधि निर्यात गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>CSV files</source>
-        <translation>CSV फाइलहरू</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t save the file. Reason: %1</source>
-        <translation>फाइल सेभ गर्न सकिएन। कारण: %1</translation>
     </message>
 </context>
 </TS>

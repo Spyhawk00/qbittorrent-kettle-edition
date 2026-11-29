@@ -1,11 +1,11 @@
 Kettle Edition
 --------------
 
-Kettle Edition is an unofficial build of [qBittorrent](https://www.qbittorrent.org) 5.3.0 for Windows, made for
+Kettle Edition is an unofficial build of [qBittorrent](https://www.qbittorrent.org) 5.3.1 for Windows, made for
 sharing one qBittorrent between several people. It is not affiliated with or endorsed by the qBittorrent project.
 A kettle is a group of hawks soaring together.
 
-### What is different from qBittorrent 5.3.0
+### What is different from qBittorrent 5.3.1
 
 * **User accounts and roles in the WebUI.** Each person signs in with their own account. Roles decide what they may do
   (view, add, start/stop, edit, choose save locations, delete, delete files, change settings, and so on).
@@ -18,7 +18,7 @@ A kettle is a group of hawks soaring together.
   signature and file hashes, installs at 4:00 AM or at the next start, and goes back to the previous version by itself
   if the new one doesn't run well.
 
-The qBittorrent version stays `v5.3.0`, and the WebUI API is the same one, so tools such as Sonarr and Radarr keep
+The qBittorrent version stays `v5.3.1`, and the WebUI API is the same one, so tools such as Sonarr and Radarr keep
 working. Kettle Edition has its own version number (see About).
 
 ### Installing
@@ -44,7 +44,7 @@ Your torrents, categories and settings are kept, and the official program reads 
   the official program ignores (it is not deleted). The WebUI goes back to the single administrator login from
   Options, Web UI. If no password was ever set there, the official program shows a temporary one in its log
   at each start.
-* **Go back to 5.3.0 or newer, not to 5.2.x.** Kettle Edition is based on 5.3.0, which stores the WebUI settings under
+* **Go back to 5.3.0 or newer, not to 5.2.x.** Kettle Edition is based on 5.3.1. Since 5.3.0, qBittorrent stores the WebUI settings under
   new names in `qBittorrent.ini`. An older official version can't read them and starts the WebUI with default settings.
 * Settings that only Kettle Edition has are ignored by the official program.
 

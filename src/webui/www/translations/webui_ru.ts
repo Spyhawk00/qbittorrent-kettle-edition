@@ -19,10 +19,6 @@
         <translation>Запустить торрент</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Пропустить проверку хеша</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Режим управления торрентом:</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>Загрузить последовательно</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">Размер:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>Путь сохранения</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Настройки торрента</translation>
+        <translation type="vanished">Настройки торрента</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -137,10 +129,6 @@
     <message>
         <source>Filter files...</source>
         <translation>Фильтр файлов…</translation>
-    </message>
-    <message>
-        <source>Add Torrent</source>
-        <translation type="vanished">Добавить торрент</translation>
     </message>
     <message>
         <source>Use another path for incomplete torrent</source>
@@ -192,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Файлы</translation>
+        <translation type="vanished">Файлы</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>Ограничение скорости загрузки</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (свободно на диске: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -209,27 +193,24 @@
     <message>
         <source>If set, qBittorrent will assume that all files are present for this torrent and that they all match the hashes in the torrent file. The use case for this mode is if a torrent is created and seeded, or if the user already knows that all the files are complete, this is a way to perform only basic file checks and skip initial hash checks.
 The piece hash will be checked when it is requested for the first time by a peer. If a hash check fails, all files in this torrent will be rechecked.</source>
-        <translation type="unfinished" />
+        <translation>Если включено, qBittorrent будет считать, что все файлы этого торрента присутствуют и совпадают с хешами в торрент-файле. Этот режим предназначен для случаев, когда торрент создан и раздаётся, или когда пользователь уже знает, что все файлы полны; так выполняется только базовая проверка файлов с пропуском начальной проверки хешей.
+Хеш части будет проверен при первом запросе от пира. Если проверка хеша не удалась, все файлы этого торрента будут перепроверены.</translation>
     </message>
     <message>
         <source>Seed mode</source>
-        <translation type="unfinished" />
+        <translation>Режим раздачи</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Загрузить</translation>
     </message>
     <message>
         <source>%1 free</source>
-        <translation type="unfinished" />
+        <translation type="vanished">%1 свободно</translation>
     </message>
     <message>
         <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Не создавать подпапку</translation>
+        <translation type="vanished">%1 требуется · %2 свободно</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -247,64 +228,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>Ваша роль сохраняет торренты в папки по умолчанию.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>Главный</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Сеть</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Хранилище</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Пиры и трекеры</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Поведение программы</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>Отображение и уведомления</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Сетевое соединение</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Безопасность и конфиденциальность</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Настройка соединений</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Сохранение и торрент-файлы</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Диск и память</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Трекеры</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Пиры и раздача</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT и I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -358,7 +300,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Запустить торренты принудительно</translation>
     </message>
 </context>
 <context>
@@ -504,7 +446,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>Управление сохранением</translation>
+        <translation type="vanished">Управление сохранением</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -568,7 +510,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Запомнить выбор</translation>
+        <translation type="vanished">Запомнить выбор</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -683,28 +625,24 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Ошибка:</translation>
     </message>
     <message>
-        <source>Could not contact qBittorrent.</source>
-        <translation type="vanished">Не удалось связаться с qBittorrent.</translation>
-    </message>
-    <message>
         <source>BitTorrent session shutdown timeout must be between -1 and 2147483647.</source>
-        <translation type="unfinished" />
+        <translation>Тайм-аут завершения сеанса БитТоррента должен быть в диапазоне от -1 до 2147483647.</translation>
     </message>
     <message>
         <source>Unable to resume the session.</source>
-        <translation type="unfinished" />
+        <translation>Не удалось возобновить сеанс.</translation>
     </message>
     <message>
         <source>Unable to force start torrents.</source>
-        <translation type="unfinished" />
+        <translation>Не удалось принудительно запустить торренты.</translation>
     </message>
     <message>
         <source>Invalid path to Python executable. Path contains unnecessary leading and trailing quotes.</source>
-        <translation type="unfinished" />
+        <translation>Недопустимый путь к исполняемому файлу Python. Путь содержит лишние начальные и конечные кавычки.</translation>
     </message>
     <message>
         <source>Unable to pause the session.</source>
-        <translation type="unfinished" />
+        <translation>Не удалось приостановить сеанс.</translation>
     </message>
     <message>
         <source>More</source>
@@ -717,6 +655,10 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Signed in as</source>
         <translation>Вы вошли как</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -790,20 +732,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Нет</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Ограничение скорости отдачи</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Ограничение скорости загрузки</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>Уверены, что хотите выйти из qBittorrent?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>Особые ограничения скорости</translation>
+        <translation type="vanished">Особые ограничения скорости</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -991,11 +925,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remove torrent and content</source>
-        <translation>Удалить торрент и содержимое</translation>
+        <translation type="vanished">Удалить торрент и содержимое</translation>
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation>Удалить торрент</translation>
+        <translation type="vanished">Удалить торрент</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -1003,38 +937,22 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Возобновить сеанс</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[ПРИОСТАНОВЛЕНО]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>Общие ограничения скорости</translation>
     </message>
     <message>
-        <source>Pause Session</source>
+        <source>Pause session</source>
         <translation>Приостановить сеанс</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>Приостановить сеанс</translation>
     </message>
     <message>
@@ -1042,16 +960,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Возобновить сеанс</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Возобновить сеанс</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>Ваша учётная запись не может добавлять торренты.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[ПРИОСТАНОВЛЕНО]</translation>
     </message>
 </context>
 <context>
@@ -1119,18 +1029,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>Обновлять моё динамическое доменное имя</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Хранить неполные торренты в:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Копировать торрент-файлы в:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">По завершении копировать торрент-файлы в:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1404,7 +1302,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., "%N")</source>
-        <translation>Подсказка: Включите параметр в кавычки для защиты от обрезки на пробелах (пример, "%N")</translation>
+        <translation>Подсказка: включите параметр в кавычки для защиты от обрезки на пробелах (пример, "%N")</translation>
     </message>
     <message>
         <source>minutes</source>
@@ -1424,7 +1322,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>Удалять торрент-файл после добавления</translation>
+        <translation type="vanished">Удалять торрент-файл после добавления</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1476,7 +1374,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>По смене пути сохранения по умолчанию:</translation>
+        <translation type="vanished">По смене пути сохранения по умолчанию:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1668,7 +1566,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>Период записи данных возобновления:</translation>
+        <translation type="vanished">Период записи данных возобновления:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1772,7 +1670,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>Проверять сертификаты трекеров HTTPS:</translation>
+        <translation type="vanished">Проверять сертификаты трекеров HTTPS:</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1852,7 +1750,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Max active checking torrents:</source>
-        <translation>Предел активных проверок торрентов:</translation>
+        <translation type="vanished">Предел активных проверок торрентов:</translation>
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -2144,7 +2042,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>I2P (Experimental)</source>
-        <translation>Сеть I2P (экспериментально)</translation>
+        <translation type="vanished">Сеть I2P (экспериментально)</translation>
     </message>
     <message>
         <source>Disk IO type (requires restart):</source>
@@ -2195,10 +2093,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Цветовая схема:</translation>
     </message>
     <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">Показывать внешний адрес IP в строке состояния</translation>
-    </message>
-    <message>
         <source>Fetched trackers</source>
         <translation>Извлечённые трекеры</translation>
     </message>
@@ -2233,10 +2127,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>URL:</source>
         <translation>Адрес:</translation>
-    </message>
-    <message>
-        <source>Transfer list</source>
-        <translation type="vanished">Список торрентов</translation>
     </message>
     <message>
         <source>The announce port must be between 0 and 65535.</source>
@@ -2276,7 +2166,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Save statistics interval:</source>
-        <translation>Период записи статистики:</translation>
+        <translation type="vanished">Период записи статистики:</translation>
     </message>
     <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
@@ -2320,7 +2210,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>User interface language:</source>
-        <translation>Язык интерфейса:</translation>
+        <translation type="vanished">Язык интерфейса:</translation>
     </message>
     <message>
         <source>Merge trackers to existing torrent</source>
@@ -2451,10 +2341,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Шифрование SMTP:</translation>
     </message>
     <message>
-        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
-        <translation type="vanished">Попытка отправить электронное письмо.\nПроверьте свой почтовый ящик для подтверждения успешности.\nПроверьте журнал работы на наличие ошибок.</translation>
-    </message>
-    <message>
         <source>Default port</source>
         <translation>Стандартный порт</translation>
     </message>
@@ -2504,7 +2390,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Localization</source>
-        <translation>Локализация</translation>
+        <translation type="vanished">Локализация</translation>
     </message>
     <message>
         <source>(best choice if supported)</source>
@@ -2512,143 +2398,139 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Provide the sending email address.</source>
-        <translation type="unfinished" />
+        <translation>Укажите адрес электронной почты отправителя.</translation>
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
+        <translation>Включить обмен пирами I2P (I2P PeX) для поиска пиров (требует перезапуска)</translation>
     </message>
     <message>
         <source>Status bar</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Строка состояния</translation>
     </message>
     <message>
         <source>Notification</source>
-        <translation type="unfinished" />
+        <translation>Уведомление</translation>
     </message>
     <message>
         <source>Could not contact qBittorrent.</source>
-        <translation type="unfinished" />
+        <translation>Не удалось связаться с qBittorrent.</translation>
     </message>
     <message>
         <source>Separate multiple emails with a semicolon.</source>
-        <translation type="unfinished" />
+        <translation>Разделяйте несколько адресов электронной почты точкой с запятой.</translation>
     </message>
     <message>
         <source>Allow multiple connections from the same Peer ID:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
+        <translation>Разрешать несколько соединений с одним ИД пира:</translation>
     </message>
     <message>
         <source>Sessions count limit:</source>
-        <translation type="unfinished" />
+        <translation>Предел числа сеансов:</translation>
     </message>
     <message>
         <source>I2P outbound length variance:</source>
-        <translation type="unfinished" />
+        <translation>Разброс длины исходящего туннеля I2P:</translation>
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Список торрентов</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
-        <translation type="unfinished" />
+        <translation>Запускать сеанс БитТоррента в приостановленном состоянии:</translation>
     </message>
     <message>
         <source>Store backup in:</source>
-        <translation type="unfinished" />
+        <translation>Хранить резервную копию в:</translation>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Сохранять вкладки поиска</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
-        <translation type="unfinished" />
+        <translation>Сохранять резервный .torrent-файл</translation>
     </message>
     <message>
         <source>Note: b@y.com &amp; c@z.com will both see each other's email addresses, whereas a@x.com will not see them nor be seen.</source>
-        <translation type="unfinished" />
+        <translation>Примечание: b@y.com и c@z.com увидят адреса электронной почты друг друга, тогда как a@x.com не увидит их и не будет виден им.</translation>
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>Отображать содержимое торрента и дополнительные настройки</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
-        <translation type="unfinished" />
+        <translation>Разделяйте несколько адресов электронной почты в каждом письме запятой.</translation>
     </message>
     <message>
         <source>Provide the recipient email address or addresses.</source>
-        <translation type="unfinished" />
+        <translation>Укажите адрес или адреса электронной почты получателя.</translation>
     </message>
     <message>
         <source>Show external IP</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Показывать внешний IP</translation>
     </message>
     <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Поиск</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
-        <translation type="unfinished" />
+        <translation>Тайм-аут завершения сеанса БитТоррента [-1: без ограничений]:</translation>
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Пример:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
-        <translation type="unfinished" />
+        <translation>Укажите адрес SMTP-сервера для отправки уведомлений по электронной почте.</translation>
     </message>
     <message>
         <source>smtp.example.com:465 - connect to server smtp.example.com on port 465</source>
-        <translation type="unfinished" />
+        <translation>smtp.example.com:465 — подключиться к серверу smtp.example.com через порт 465</translation>
     </message>
     <message>
         <source>Maximum outstanding block requests from a peer:</source>
-        <translation type="unfinished" />
+        <translation>Максимум нерешённых запросов блоков от пира:</translation>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Также сохранять результаты поиска</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
-        <translation type="unfinished" />
+        <translation>Разброс длины входящего туннеля I2P:</translation>
     </message>
     <message>
         <source>To manually specify the server port, add a colon and then the port number to the end.</source>
-        <translation type="unfinished" />
+        <translation>Чтобы вручную указать порт сервера, добавьте в конце двоеточие и номер порта.</translation>
     </message>
     <message>
         <source>Remove backup when removing torrent</source>
-        <translation type="unfinished" />
+        <translation>Удалять резервную копию при удалении торрента</translation>
     </message>
     <message>
         <source>When torrent finished move backup to:</source>
-        <translation type="unfinished" />
+        <translation>По завершении торрента переместить резервную копию в:</translation>
     </message>
     <message>
         <source>STUN server for WebTorrent NAT traversal:</source>
-        <translation type="unfinished" />
+        <translation>STUN-сервер для обхода NAT в WebTorrent:</translation>
     </message>
     <message>
         <source>The server address can be entered either as a DNS name or an IP address (DNS name recommended).</source>
-        <translation type="unfinished" />
+        <translation>Адрес сервера можно ввести как DNS-имя или IP-адрес (рекомендуется DNS-имя).</translation>
     </message>
     <message>
         <source>Allow outgoing connections when seeding:</source>
-        <translation type="unfinished" />
+        <translation>Разрешать исходящие соединения при раздаче:</translation>
     </message>
     <message>
         <source>a@x.com;b@y.com,c@z.com - send two emails: the first to just a@x.com, the second to both b@y.com and c@z.com</source>
-        <translation type="unfinished" />
+        <translation>a@x.com;b@y.com,c@z.com — отправить два письма: первое только на a@x.com, второе сразу на b@y.com и c@z.com</translation>
     </message>
     <message>
         <source>0 means users are logged out after the session timeout.</source>
@@ -2659,20 +2541,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Доступ</translation>
     </message>
     <message>
-        <source>All the above</source>
-        <translation>Все из вышеуказанных</translation>
-    </message>
-    <message>
-        <source>Allow this login when user accounts exist</source>
-        <translation>Разрешить этот вход, когда есть учётные записи</translation>
-    </message>
-    <message>
-        <source>Also save search results</source>
-        <translation>Сохранять также результаты поиска</translation>
-    </message>
-    <message>
-        <source>Also when addition is cancelled</source>
-        <translation>Удалять торрент-файл при отмене добавления</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation>Подтверждать удаление трекера из всех торрентов:</translation>
     </message>
     <message>
         <source>Any of the above</source>
@@ -2687,24 +2557,12 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Изменения пользователей, ролей и входов применяются сразу.</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Не создавать подпапку</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Пример:</translation>
-    </message>
-    <message>
         <source>I2P (experimental)</source>
         <translation>Сеть I2P (экспериментально)</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
         <translation>Хранить журнал действий WebUI:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>Помещать невыбранные файлы в папку «.unwanted»</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2743,10 +2601,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Приоритет памяти процесса:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Сохранять вкладки поиска</translation>
-    </message>
-    <message>
         <source>Search UI</source>
         <translation>Интерфейс поиска</translation>
     </message>
@@ -2767,10 +2621,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Показывать окно при добавлении торрента</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>Укажите IP-адреса (или подсети, напр., 0.0.0.0/24) обратных прокси-серверов, чтобы использовать перенаправленный адрес клиента (заголовок X-Forwarded-For). Используйте «;» для разделения нескольких записей.</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>Строка состояния и журнал</translation>
     </message>
@@ -2781,14 +2631,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>The settings below apply with OK or Apply.</source>
         <translation>Настройки ниже применяются кнопкой «ОК» или «Применить».</translation>
-    </message>
-    <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Подсказка: включите параметр в кавычки для защиты от обрезки на пробелах (пример, &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Список торрентов</translation>
     </message>
     <message>
         <source>Until the first user account is created, this login always works.</source>
@@ -2815,24 +2657,80 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>По смене стандартного пути сохранения/неполных:</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>Белый список фильтра заголовков HTTP-хоста.
-С целью защиты от атаки DNS вы должны указать
-доменные имена для сервера веб-интерфейса.
-
-Используйте «;» для разделения имён. Допустимы шаблоны типа «*».</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>Вы изменили адрес, порт или настройку HTTPS для WebUI. При сохранении WebUI переезжает, поэтому Настройки сохранятся, закроются и перезагрузят страницу, как при «ОК». Если страница не вернётся, откройте WebUI по новому адресу.\n\nВсё равно сохранить?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>блокировать на:</translation>
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation>Все из вышеуказанных</translation>
+    </message>
+    <message>
+        <source>Allow this login when user accounts exist</source>
+        <translation>Разрешить этот вход, когда есть учётные записи</translation>
+    </message>
+    <message>
+        <source>Also when addition is cancelled</source>
+        <translation>Удалять торрент-файл при отмене добавления</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">Удалять торрент-файл, добавление которого было отменено</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>Отдельный путь для неполных торрентов:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation>Подтверждать удаление всех меток:</translation>
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation>Попытка отправить электронное письмо.\nПроверьте свой почтовый ящик для подтверждения успешности.\nПроверьте журнал работы на наличие ошибок.</translation>
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -2919,7 +2817,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Contribution</source>
-        <translation type="unfinished" />
+        <translation>Вклад</translation>
     </message>
 </context>
 <context>
@@ -3252,19 +3150,15 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Copy path</source>
-        <translation type="unfinished" />
+        <translation>Копировать путь</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Загрузить</translation>
     </message>
     <message>
         <source>Copy download URL</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Copy path</source>
-        <translation>Копировать путь</translation>
+        <translation>Копировать адрес загрузки</translation>
     </message>
 </context>
 <context>
@@ -3305,15 +3199,15 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Статистика пользователя</translation>
+        <translation type="vanished">Статистика пользователя</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Статистика кэша</translation>
+        <translation type="vanished">Статистика кэша</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Попаданий в кэш чтения:</translation>
+        <translation type="vanished">Попаданий в кэш чтения:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3325,19 +3219,19 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>Общий рейтинг раздачи:</translation>
+        <translation type="vanished">Общий рейтинг раздачи:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>Всего загружено:</translation>
+        <translation type="vanished">Всего загружено:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>Потеряно за сеанс:</translation>
+        <translation type="vanished">Потеряно за сеанс:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>Всего отдано:</translation>
+        <translation type="vanished">Всего отдано:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3345,7 +3239,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Статистика быстродействия</translation>
+        <translation type="vanished">Статистика быстродействия</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3353,11 +3247,11 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Перегрузка кэша записи:</translation>
+        <translation type="vanished">Перегрузка кэша записи:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Перегрузка кэша чтения:</translation>
+        <translation type="vanished">Перегрузка кэша чтения:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
@@ -3365,7 +3259,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation>Статистика трекера</translation>
+        <translation type="vanished">Статистика трекера</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3373,11 +3267,11 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Задержка запроса:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Время от получения запроса от пира до отправки ответа обратно через сокет</translation>
     </message>
     <message>
         <source>Activity</source>
@@ -3460,10 +3354,6 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
         <translation>Период</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>Задержка запроса:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>Работает:</translation>
     </message>
@@ -3514,6 +3404,34 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>Загрузки, добавленные через WebUI, в этом месяце</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3652,7 +3570,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Запустить торренты принудительно</translation>
     </message>
 </context>
 <context>
@@ -4117,7 +4035,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Limit share ratio...</source>
-        <translation>Ограничить рейтинг…</translation>
+        <translation>Ограничить рейтинг раздачи…</translation>
     </message>
     <message>
         <source>Limit upload rate...</source>
@@ -4361,6 +4279,14 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
         <translation>Действие по достижении ограничения</translation>
     </message>
     <message>
+        <source>Mode</source>
+        <translation>Режим</translation>
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation>Стандартный (соответствовать любому ограничению)</translation>
+    </message>
+    <message>
         <source>Match all the limits</source>
         <translation>Соответствовать всем ограничениям</translation>
     </message>
@@ -4536,7 +4462,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Filter</source>
-        <translation>Фильтр</translation>
+        <translation type="vanished">Фильтр</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4548,7 +4474,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>out of</source>
-        <translation>из</translation>
+        <translation type="vanished">из</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4556,11 +4482,11 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Warning</source>
-        <translation>Предупреждение</translation>
+        <translation type="vanished">Предупреждение</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>Увеличить ширину окна, чтобы отобразить дополнительные фильтры</translation>
+        <translation type="vanished">Увеличить ширину окна, чтобы отобразить дополнительные фильтры</translation>
     </message>
     <message>
         <source>to</source>
@@ -4568,15 +4494,15 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Results</source>
-        <translation>Результаты</translation>
+        <translation type="vanished">Результаты</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>показаны</translation>
+        <translation type="vanished">показаны</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>Нажмите кнопку «Поисковые плагины…» в правой нижней части окна для их установки.</translation>
+        <translation type="vanished">Нажмите кнопку «Поисковые плагины…» в правой нижней части окна для их установки.</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4592,7 +4518,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Start a search above.</source>
-        <translation>Начните поиск выше.</translation>
+        <translation type="vanished">Начните поиск выше.</translation>
     </message>
     <message>
         <source>Max size prefix</source>
@@ -4629,6 +4555,18 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Введите запрос выше и нажмите Enter.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4668,10 +4606,6 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Search plugins</source>
         <translation>Поисковые плагины</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Предупреждение: Обязательно соблюдайте законы об авторских правах вашей страны при загрузке торрентов из этих поисковых систем.</translation>
     </message>
 </context>
 <context>
@@ -4713,7 +4647,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Url</source>
-        <translation>Ссылка</translation>
+        <translation>Адрес</translation>
     </message>
     <message>
         <source>Enabled</source>
@@ -4795,7 +4729,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Запустить торренты принудительно</translation>
     </message>
 </context>
 <context>
@@ -4821,7 +4755,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Форум:</translation>
+        <translation type="vanished">Форум:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4865,7 +4799,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>Эта сборка qBittorrent использует следующие библиотеки:</translation>
+        <translation type="vanished">Эта сборка qBittorrent использует следующие библиотеки:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4919,6 +4853,14 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
         <source>qBittorrent project:</source>
         <translation>Проект qBittorrent:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4971,7 +4913,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Close tab</source>
-        <translation>Закрыть вкладку</translation>
+        <translation type="vanished">Закрыть вкладку</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4983,11 +4925,11 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>Закрыть все вкладки</translation>
+        <translation type="vanished">Закрыть все вкладки</translation>
     </message>
     <message>
         <source>Refresh tab</source>
-        <translation>Обновить вкладку</translation>
+        <translation type="vanished">Обновить вкладку</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5003,23 +4945,23 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Blocked opening search result description page URL. Only http:// and https:// links can be opened.</source>
-        <translation type="unfinished" />
+        <translation>Открытие адреса страницы описания результата поиска заблокировано. Можно открывать только ссылки http:// и https://.</translation>
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>Добавить торренты: %1</translation>
     </message>
     <message>
         <source>Search results are no longer available</source>
-        <translation type="unfinished" />
+        <translation>Результаты поиска больше недоступны</translation>
     </message>
     <message>
         <source>Open separate download windows</source>
-        <translation type="unfinished" />
+        <translation>Открывать отдельные окна загрузки</translation>
     </message>
     <message>
         <source>Open shared download window</source>
-        <translation type="unfinished" />
+        <translation>Открывать общее окно загрузки</translation>
     </message>
     <message>
         <source>%1 of %2 shown</source>
@@ -5060,6 +5002,10 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Searching: %1</source>
         <translation>Поиск: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5197,11 +5143,23 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Blocked opening RSS article URL. Only http:// and https:// links can be opened.</source>
-        <translation type="unfinished" />
+        <translation>Открытие адреса статьи RSS заблокировано. Можно открывать только ссылки http:// и https://.</translation>
     </message>
     <message>
         <source>Details</source>
         <translation>Подробности</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation>Добавить торренты: %1</translation>
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation>Открывать общее окно загрузки</translation>
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation>Открывать отдельные окна загрузки</translation>
     </message>
 </context>
 <context>
@@ -5474,15 +5432,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Export</source>
-        <translation type="unfinished" />
+        <translation>Экспорт</translation>
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Не создавать подпапку</translation>
+        <translation>Импорт</translation>
     </message>
 </context>
 <context>
@@ -5525,7 +5479,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Запустить торренты принудительно</translation>
     </message>
 </context>
 <context>
@@ -5693,6 +5647,10 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <source>WebUI Activity</source>
         <translation>Активность WebUI</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5758,10 +5716,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Category does not exist</source>
         <translation>Категория не существует</translation>
-    </message>
-    <message>
-        <source>Torrent share limits</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Torrent share limits</source>
@@ -5833,7 +5787,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>Закрыть вкладку</translation>
+        <translation type="vanished">Закрыть вкладку</translation>
     </message>
 </context>
 <context>
@@ -5898,12 +5852,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Невозможно создать торрент.</translation>
     </message>
     <message>
-        <source>Private
-                torrent (Won't distribute on DHT network)</source>
-        <translation type="vanished">Частный
-                торрент (не раздаётся по децентрализованной сети DHT)</translation>
-    </message>
-    <message>
         <source>Unable to export torrent file</source>
         <translation>Не удалось экспортировать торрент-файл</translation>
     </message>
@@ -5952,12 +5900,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Состояние</translation>
     </message>
     <message>
-        <source>Align to piece boundary for files larger
-                than:</source>
-        <translation type="vanished">Выравнивать по размеру частей файлы больше
-                чем:</translation>
-    </message>
-    <message>
         <source>Select file/folder to share:</source>
         <translation>Выберите файл или папку для раздачи:</translation>
     </message>
@@ -5980,12 +5922,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Unable to load torrent creation tasks</source>
         <translation>Не удаётся загрузить задачи создания торрента</translation>
-    </message>
-    <message>
-        <source>Optimize
-                    alignment</source>
-        <translation type="vanished">Оптимизировать
-                    выравнивание</translation>
     </message>
     <message>
         <source>N/A</source>
@@ -6018,14 +5954,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Web Seeds</source>
         <translation>Веб-сиды</translation>
-    </message>
-    <message>
-        <source>Start
-                seeding
-                immediately</source>
-        <translation type="vanished">Запустить
-                раздачу
-                сразу</translation>
     </message>
     <message>
         <source>Format</source>
@@ -6069,7 +5997,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Remove Task</source>
-        <translation>Удалить задачу</translation>
+        <translation>Убрать задачу</translation>
     </message>
     <message>
         <source>Export Torrent</source>
@@ -6077,63 +6005,43 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Да</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Ignore Dotfiles</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
+        <translation>Игнорировать скрытые файлы</translation>
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
         <translation>Выравнивать по размеру частей файлы больше чем:</translation>
     </message>
     <message>
-        <source>Optimize alignment</source>
-        <translation>Оптимизировать выравнивание</translation>
+        <source>Private torrent (Won't distribute on DHT network)</source>
+        <translation>Частный торрент (не раздаётся по децентрализованной сети DHT)</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Частный торрент (не раздаётся по децентрализованной сети DHT)</translation>
+        <source>Ignore Dotfiles</source>
+        <translation>Игнорировать скрытые файлы</translation>
     </message>
     <message>
         <source>Start seeding immediately</source>
         <translation>Запустить раздачу сразу</translation>
     </message>
+    <message>
+        <source>Optimize alignment</source>
+        <translation>Оптимизировать выравнивание</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>Нет</translation>
+    </message>
+    <message>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation>Если отмечено, имена файлов, начинающиеся с точки `.`, не будут добавлены в создаваемый торрент.</translation>
+    </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Загрузить</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Магнит-ссылку</translation>
@@ -6156,23 +6064,23 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>Добавить торренты: %1</translation>
     </message>
     <message>
         <source>Open separate dialog for each torrent</source>
-        <translation type="unfinished" />
+        <translation>Открывать отдельное окно для каждого торрента</translation>
     </message>
     <message>
         <source>Add Torrents</source>
-        <translation type="unfinished" />
+        <translation>Добавить торренты</translation>
     </message>
     <message>
         <source>Continue</source>
-        <translation type="unfinished" />
+        <translation>Продолжить</translation>
     </message>
     <message>
         <source>All torrents will use a single options dialog. Check below to configure each one separately.</source>
-        <translation type="unfinished" />
+        <translation>Для всех торрентов будет использоваться одно окно настроек. Отметьте ниже, чтобы настроить каждый отдельно.</translation>
     </message>
 </context>
 <context>
@@ -6199,47 +6107,43 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Upload speed</source>
-        <translation type="unfinished" />
+        <translation>Скорость отдачи</translation>
     </message>
     <message>
         <source>Download speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative download speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative upload speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Apply</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Upload:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative speed limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Download:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Failed to set speed limits</source>
-        <translation type="unfinished" />
+        <translation>Скорость загрузки</translation>
     </message>
     <message>
         <source>Speed limits</source>
         <translation>Ограничения скорости</translation>
+    </message>
+    <message>
+        <source>Alternative download speed</source>
+        <translation>Особая скорость загрузки</translation>
+    </message>
+    <message>
+        <source>Alternative upload speed</source>
+        <translation>Особая скорость отдачи</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>Применить</translation>
+    </message>
+    <message>
+        <source>Upload:</source>
+        <translation>Отдача:</translation>
+    </message>
+    <message>
+        <source>Alternative speed limits</source>
+        <translation>Особые ограничения скорости</translation>
+    </message>
+    <message>
+        <source>Download:</source>
+        <translation>Загрузка:</translation>
+    </message>
+    <message>
+        <source>Failed to set speed limits</source>
+        <translation>Не удалось задать ограничения скорости</translation>
     </message>
 </context>
 <context>
@@ -6270,10 +6174,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
         <translation>Сменить этот ключ API? Текущий ключ сразу перестанет работать, и будет создан новый ключ.</translation>
-    </message>
-    <message>
-        <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
-        <translation>Создать ключ API? Этот ключ можно использовать для взаимодействия с API qBittorrent.</translation>
     </message>
 </context>
 <context>
@@ -6315,95 +6215,15 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>мин</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Стандартно</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Inactive seeding time:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Match all the limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Ratio:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Match any limit</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Share limit values cannot be empty or invalid.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>From category (%1)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Set to</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>From category</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Default (%1)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Seeding time:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Unlimited</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Stop torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation>Действие по достижении ограничения:</translation>
-    </message>
-    <message>
-        <source>Default (%1)</source>
-        <translation>Стандартно (%1)</translation>
-    </message>
-    <message>
-        <source>From category</source>
-        <translation>Из категории</translation>
-    </message>
-    <message>
-        <source>From category (%1)</source>
-        <translation>Из категории (%1)</translation>
+        <translation>Включить режим суперсида для торрента</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
@@ -6414,39 +6234,130 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Соответствовать всем ограничениям</translation>
     </message>
     <message>
-        <source>Match any limit</source>
-        <translation>Соответствовать любому ограничению</translation>
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation>Режим:</translation>
-    </message>
-    <message>
         <source>Ratio:</source>
         <translation>Рейтинг:</translation>
     </message>
     <message>
-        <source>Seeding time:</source>
-        <translation>Время раздачи:</translation>
+        <source>Match any limit</source>
+        <translation>Соответствовать любому ограничению</translation>
+    </message>
+    <message>
+        <source>Remove torrent and its content</source>
+        <translation>Удалить торрент и его содержимое</translation>
+    </message>
+    <message>
+        <source>Share limit values cannot be empty or invalid.</source>
+        <translation>Значения ограничений раздачи не могут быть пустыми или недопустимыми.</translation>
+    </message>
+    <message>
+        <source>Action when the limit is reached:</source>
+        <translation>Действие по достижении ограничения:</translation>
+    </message>
+    <message>
+        <source>From category (%1)</source>
+        <translation>Из категории (%1)</translation>
     </message>
     <message>
         <source>Set to</source>
         <translation>Установить на</translation>
     </message>
     <message>
+        <source>From category</source>
+        <translation>Из категории</translation>
+    </message>
+    <message>
+        <source>Default (%1)</source>
+        <translation>Стандартно (%1)</translation>
+    </message>
+    <message>
+        <source>Seeding time:</source>
+        <translation>Время раздачи:</translation>
+    </message>
+    <message>
         <source>Unlimited</source>
         <translation>Без ограничений</translation>
+    </message>
+    <message>
+        <source>Stop torrent</source>
+        <translation>Остановить торрент</translation>
+    </message>
+    <message>
+        <source>Mode:</source>
+        <translation>Режим:</translation>
+    </message>
+    <message>
+        <source>Remove torrent</source>
+        <translation>Удалить торрент</translation>
     </message>
 </context>
 <context>
     <name>TorrentContent</name>
     <message>
         <source>Unavailable until all selected files are downloaded</source>
-        <translation type="unfinished" />
+        <translation>Недоступно, пока не загружены все выбранные файлы</translation>
     </message>
     <message>
         <source>Not available for folders</source>
-        <translation type="unfinished" />
+        <translation>Недоступно для папок</translation>
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>Главный</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Сеть</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Хранилище</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Пиры и трекеры</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Поведение программы</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Отображение и уведомления</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Сетевое соединение</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Безопасность и конфиденциальность</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Настройка соединений</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Сохранение и торрент-файлы</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Диск и память</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Трекеры</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Пиры и раздача</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT и I2P</translation>
     </message>
 </context>
 <context>
@@ -6476,11 +6387,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Добавить пользователя...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the role '%1'?</source>
         <translation>Вы действительно хотите удалить роль «%1»?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the user '%1'?</source>
         <translation>Вы действительно хотите удалить пользователя «%1»?</translation>
     </message>
     <message>
@@ -6620,7 +6531,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Пароль должен содержать не менее %1 символов.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>Пароли не совпадают.</translation>
     </message>
     <message>
@@ -6630,6 +6541,58 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>Ваш пароль изменён. Другие браузеры и устройства, где вы вошли, выполнили выход.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6649,6 +6612,18 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Time</source>
         <translation>Время</translation>
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

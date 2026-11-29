@@ -19,10 +19,6 @@
         <translation>Komenci la torenton</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Preterpasi la haketan kontrolon</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Modo de Torenta Administrado</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>Elŝuti en sinsekva ordo</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">Grando:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>Konservi ĉe</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Torentaj agordoj</translation>
+        <translation type="vanished">Torentaj agordoj</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -188,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Dosieroj</translation>
+        <translation type="vanished">Dosieroj</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (Libera spaco surdiske: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -209,23 +197,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Seed mode</source>
-        <translation type="unfinished" />
+        <translation>Fontsenda reĝimo</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ne krei subdosierujon</translation>
+        <translation type="vanished">Elŝuti</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -239,64 +215,29 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>Via rolo konservas torentojn en la defaŭltaj dosierujoj.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>Ĝenerala</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Reto</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Konservado</translation>
+        <source>Torrent options</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Samtavolanoj kaj spuriloj</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Konduto de la programo</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Display and notifications</source>
-        <translation>Montrado kaj sciigoj</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Reta konekto</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Sekureco kaj privateco</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Agordo de la konekto</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Konservado kaj torentdosieroj</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Disko kaj memoro</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Spuriloj</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Samtavolanoj kaj semado</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT kaj I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -495,10 +436,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Saving Management</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Download rate threshold must be greater than 0.</source>
         <translation type="unfinished" />
     </message>
@@ -560,7 +497,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Memori elekton</translation>
+        <translation type="vanished">Memori elekton</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -706,6 +643,10 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Signed in as</source>
         <translation>Ensalutinta kiel</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -778,19 +719,7 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Ne</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Malloka Alŝutrapidlimo</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Malloka Elŝutrapidlimo</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative speed limits</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -978,12 +907,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Elekti cion</translation>
     </message>
     <message>
-        <source>Remove torrent and content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Remove torrent</source>
-        <translation>Forigi torenton</translation>
+        <translation type="vanished">Forigi torenton</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -991,11 +916,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Daŭrigi seancon</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
+        <translation>[PAŬZITA]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
@@ -1003,22 +928,10 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
         <translation>Paŭzigi seancon</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>Paŭzigi seancon</translation>
     </message>
     <message>
@@ -1026,16 +939,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Daŭrigi seancon</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Daŭrigi seancon</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>Via konto ne povas aldoni torentojn.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[PAŬZITA]</translation>
     </message>
 </context>
 <context>
@@ -1103,14 +1008,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Enmemorigi malfinitajn torentojn en:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Kopii .torrent-dosierojn al:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1403,10 +1300,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Delete .torrent files afterwards</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Download rate threshold:</source>
         <translation type="unfinished" />
     </message>
@@ -1452,10 +1345,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Relocate torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>When Default Save Path changed:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -1564,7 +1453,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>qBittorrent Section</source>
-        <translation type="unfinished" />
+        <translation>Sekcio qBittorrent</translation>
     </message>
     <message>
         <source>Send buffer watermark factor:</source>
@@ -1572,7 +1461,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>libtorrent Section</source>
-        <translation type="unfinished" />
+        <translation>Sekcio libtorrent</translation>
     </message>
     <message>
         <source>Recheck torrents on completion:</source>
@@ -1644,10 +1533,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Send buffer low watermark:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Save resume data interval:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -1751,10 +1636,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Validate HTTPS tracker certificate:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Peer connection protocol:</source>
         <translation type="unfinished" />
     </message>
@@ -1831,10 +1712,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Max active checking torrents:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Memory mapped files</source>
         <translation type="unfinished" />
     </message>
@@ -1844,7 +1721,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>POSIX-compliant</source>
-        <translation type="unfinished" />
+        <translation>POSIX-konformema</translation>
     </message>
     <message>
         <source>It controls the internal state update interval which in turn will affect UI updates</source>
@@ -1944,7 +1821,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>SQLite database (experimental)</source>
-        <translation type="unfinished" />
+        <translation>SQLite-datumbazo (eksperimenta)</translation>
     </message>
     <message>
         <source>Resume data storage type (requires restart):</source>
@@ -2119,10 +1996,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>I2P (Experimental)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Disk IO type (requires restart):</source>
         <translation type="unfinished" />
     </message>
@@ -2188,7 +2061,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Delete files permanently</source>
-        <translation type="unfinished" />
+        <translation>Forigi dosierojn porĉiame</translation>
     </message>
     <message>
         <source>Auto</source>
@@ -2243,10 +2116,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Duoble-klaka ago</translation>
     </message>
     <message>
-        <source>Save statistics interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
         <translation type="unfinished" />
     </message>
@@ -2264,7 +2133,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Move files to trash (if possible)</source>
-        <translation type="unfinished" />
+        <translation>Movi dosierojn rubujen (se eble)</translation>
     </message>
     <message>
         <source>Stop torrent</source>
@@ -2284,10 +2153,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Port reported to trackers (requires restart) [0: listening port]:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>User interface language:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2372,7 +2237,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>User</source>
-        <translation type="unfinished" />
+        <translation>Uzanto</translation>
     </message>
     <message>
         <source>Reset filter selection</source>
@@ -2436,7 +2301,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>It appends the text to the window title to help distinguish qBittorrent instances</source>
-        <translation type="unfinished" />
+        <translation>Tio aldonas la tekston al la fenestra titolo por helpi distingi qBittorent-aperaĵojn</translation>
     </message>
     <message>
         <source>(last choice if no other option)</source>
@@ -2467,10 +2332,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Localization</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>(best choice if supported)</source>
         <translation type="unfinished" />
     </message>
@@ -2480,10 +2341,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Status bar</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2503,10 +2360,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Sessions count limit:</source>
         <translation type="unfinished" />
     </message>
@@ -2516,7 +2369,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Transmetlisto</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2528,7 +2381,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Konservi serĉajn langetojn</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2551,12 +2404,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Serĉi</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2580,7 +2429,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Ankaŭ konservi serĉrezultojn</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2627,20 +2476,12 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Permesi ĉi tiun ensaluton kiam uzantkontoj ekzistas</translation>
     </message>
     <message>
-        <source>Also save search results</source>
-        <translation>Ankaŭ konservi serĉrezultojn</translation>
-    </message>
-    <message>
         <source>Below normal</source>
         <translation>Sub normala</translation>
     </message>
     <message>
         <source>Changes to users, roles and logins apply at once.</source>
         <translation>Ŝanĝoj de uzantoj, roloj kaj ensalutoj aplikiĝas tuj.</translation>
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ne krei subdosierujon</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
@@ -2679,10 +2520,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Prioritato de procezmemoro:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Konservi serĉajn langetojn</translation>
-    </message>
-    <message>
         <source>Search settings</source>
         <translation>Serĉi agordojn</translation>
     </message>
@@ -2707,16 +2544,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>La agordoj sube aplikiĝas per Bone aŭ Apliki.</translation>
     </message>
     <message>
-        <source>Transfer List</source>
-        <translation>Transmetlisto</translation>
-    </message>
-    <message>
         <source>Until the first user account is created, this login always works.</source>
         <translation>Ĝis la unua uzantkonto estas kreita, ĉi tiu ensaluto ĉiam funkcias.</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>Uzanto</translation>
     </message>
     <message>
         <source>User Accounts</source>
@@ -2731,12 +2560,104 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Tre Malalta</translation>
     </message>
     <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>Vi ŝanĝis la adreson, pordon aŭ HTTPS-agordon de la WebUI. Konservado movas la WebUI, do Agordoj konservos, fermos kaj reŝargos la paĝon, kiel per Bone. Se la paĝo ne revenas, malfermu la WebUI ĉe ĝia nova adreso.\n\nTamen konservi?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>ŝlosi dum:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Also when addition is cancelled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>Uzi alian indikon por nekompletaj torentoj:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Search UI</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Maximum active checking torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Warning! Data loss possible!</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show console window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>I2P (experimental)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>When Default Save/Incomplete Path changed:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3160,7 +3081,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Elŝuti</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3205,15 +3126,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Uzantaj statistikoj</translation>
+        <translation type="vanished">Uzantaj statistikoj</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Kaŝmemoraj statistikoj</translation>
-    </message>
-    <message>
-        <source>Read cache hits:</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Kaŝmemoraj statistikoj</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3225,26 +3142,10 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>All-time download:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Session waste:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>All-time upload:</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Ĉiama kunhigava proporcio:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Performance statistics</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -3252,20 +3153,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Enviciĝitaj eneligaj taskoj:</translation>
     </message>
     <message>
-        <source>Write cache overload:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Read cache overload:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Total queued size:</source>
         <translation>Tuta enviciĝit-grando:</translation>
-    </message>
-    <message>
-        <source>Tracker statistics</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3273,7 +3162,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Prokrasto de peto:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3360,10 +3249,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Periodo</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>Prokrasto de peto:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>Funkcias dum:</translation>
     </message>
@@ -3414,6 +3299,34 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>WebUI-elŝutoj aldonitaj, ĉi tiu monato</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4260,6 +4173,22 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <source>Action when the limit is reached</source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>about</name>
@@ -4427,10 +4356,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Filter</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Torrent names only</source>
         <translation type="unfinished" />
     </message>
@@ -4439,20 +4364,12 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>out of</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Everywhere</source>
         <translation type="unfinished" />
     </message>
     <message>
         <source>Warning</source>
-        <translation>Averto</translation>
-    </message>
-    <message>
-        <source>Increase window width to display additional filters</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Averto</translation>
     </message>
     <message>
         <source>to</source>
@@ -4460,15 +4377,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Results</source>
-        <translation>Rezultoj</translation>
-    </message>
-    <message>
-        <source>showing</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Rezultoj</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4480,10 +4389,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Min size prefix</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start a search above.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -4521,6 +4426,18 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Tajpu serĉon supre kaj premu Enter.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4709,7 +4626,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Forumo:</translation>
+        <translation type="vanished">Forumo:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4753,7 +4670,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent konstruiĝis kun la sekvaj bibliotekoj:</translation>
+        <translation type="vanished">qBittorrent konstruiĝis kun la sekvaj bibliotekoj:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4807,6 +4724,14 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <source>qBittorrent project:</source>
         <translation>Projekto qBittorrent:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4858,24 +4783,12 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Eraro okazis dum la serĉo...</translation>
     </message>
     <message>
-        <source>Close tab</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Searching...</source>
         <translation>Serĉante...</translation>
     </message>
     <message>
         <source>Search aborted</source>
         <translation>Serĉo ĉesiĝis</translation>
-    </message>
-    <message>
-        <source>Close all tabs</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Refresh tab</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Stop search</source>
@@ -4944,6 +4857,14 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Searching: %1</source>
         <translation>Serĉado: %1</translation>
+    </message>
+    <message>
+        <source>Filter search results...</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5086,6 +5007,18 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Details</source>
         <translation>Detaloj</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5361,11 +5294,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ne krei subdosierujon</translation>
+        <translation>Enporti</translation>
     </message>
 </context>
 <context>
@@ -5576,6 +5505,10 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <source>WebUI Activity</source>
         <translation>WebUI-agado</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5644,7 +5577,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Torrent share limits</source>
-        <translation type="unfinished" />
+        <translation>Limigoj de torenta kunhavigo</translation>
     </message>
     <message>
         <source>Your role saves torrents in the default folders.</source>
@@ -5710,10 +5643,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 </context>
 <context>
     <name>SearchWidget</name>
-    <message>
-        <source>Close tab</source>
-        <translation type="unfinished" />
-    </message>
 </context>
 <context>
     <name>Login</name>
@@ -5743,7 +5672,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Username</source>
-        <translation type="unfinished" />
+        <translation>Uzantnomo</translation>
     </message>
     <message>
         <source>Invalid Username or Password.</source>
@@ -5756,10 +5685,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Sign in</source>
         <translation>Ensaluti</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation>Uzantnomo</translation>
     </message>
 </context>
 <context>
@@ -5934,7 +5859,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Jes</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -5962,7 +5887,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>No</source>
-        <translation type="unfinished" />
+        <translation>Ne</translation>
     </message>
     <message>
         <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
@@ -5971,10 +5896,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Elŝuti</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Magnet-ligilo</translation>
@@ -6060,11 +5981,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>Apliki</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>Alŝuta:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
@@ -6072,7 +5993,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>Elŝuti</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
@@ -6152,7 +6073,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Defaŭlto</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
@@ -6220,7 +6141,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation type="unfinished" />
+        <translation>Forigi torenton</translation>
     </message>
 </context>
 <context>
@@ -6232,6 +6153,65 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>Ĝenerala</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Reto</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Konservado</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Samtavolanoj kaj spuriloj</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Konduto de la programo</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Montrado kaj sciigoj</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Reta konekto</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Sekureco kaj privateco</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Agordo de la konekto</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Konservado kaj torentdosieroj</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Disko kaj memoro</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Spuriloj</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Samtavolanoj kaj semado</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT kaj I2P</translation>
     </message>
 </context>
 <context>
@@ -6261,12 +6241,12 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Aldoni uzanton...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>Ĉu vi certas, ke vi volas forigi la rolon &apos;%1&apos;?</translation>
+        <source>Are you sure you want to remove the role '%1'?</source>
+        <translation>Ĉu vi certas, ke vi volas forigi la rolon '%1'?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>Ĉu vi certas, ke vi volas forigi la uzanton &apos;%1&apos;?</translation>
+        <source>Are you sure you want to remove the user '%1'?</source>
+        <translation>Ĉu vi certas, ke vi volas forigi la uzanton '%1'?</translation>
     </message>
     <message>
         <source>At least %1 characters</source>
@@ -6405,7 +6385,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>La pasvorto devas havi almenaŭ %1 signojn.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>La pasvortoj ne kongruas.</translation>
     </message>
     <message>
@@ -6423,6 +6403,50 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>Via pasvorto estis ŝanĝita. Aliaj retumiloj kaj aparatoj, kie vi estis ensalutinta, estis elsalutigitaj.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6446,6 +6470,14 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>User</source>
         <translation>Uzanto</translation>
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

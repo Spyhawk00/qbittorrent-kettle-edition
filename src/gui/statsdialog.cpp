@@ -533,11 +533,11 @@ void StatsDialog::updateTechnical()
     m_writeStarve->setText(percentText(ss.diskWriteQueue, ss.peersCount));
     m_readStarve->setText(percentText(ss.diskReadQueue, ss.peersCount));
 
-    const QString msSuffix = tr("%1 ms");
+    const QString usSuffix = tr("%1 μs");
     m_queuedJobs->setText(QString::number(cs.jobQueueLength));
-    m_jobsTime->setText(msSuffix.arg(cs.averageJobTime));
+    m_jobsTime->setText(usSuffix.arg(cs.averageJobTime));
     m_queuedBytes->setText(Utils::Misc::friendlyUnit(cs.queuedBytes));
-    m_requestLatency->setText(msSuffix.arg(cs.requestLatency));
+    m_requestLatency->setText(usSuffix.arg(cs.requestLatency));
     m_totalBuffers->setText(Utils::Misc::friendlyUnit(cs.totalUsedBuffers * 16 * 1024));
 #ifndef QBT_USES_LIBTORRENT2
     const qreal readRatio = cs.readRatio;

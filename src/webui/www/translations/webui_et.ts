@@ -19,10 +19,6 @@
         <translation>Käivita torrent</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Jäta vahele räsi kontroll</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Torrenti Haldamise Režiim:</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>Järjestikuses allalaadimine</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">Suurus:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>Salvesta asukohta</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Torrenti seaded</translation>
+        <translation type="vanished">Torrenti seaded</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -137,10 +129,6 @@
     <message>
         <source>Filter files...</source>
         <translation>Filtreeri failid...</translation>
-    </message>
-    <message>
-        <source>Add Torrent</source>
-        <translation type="vanished">Lisa Torrent</translation>
     </message>
     <message>
         <source>Use another path for incomplete torrent</source>
@@ -192,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Failid</translation>
+        <translation type="vanished">Failid</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>Piira allalaadimise kiirust</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (Vaba ruum kettal: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -217,19 +201,15 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Lae alla</translation>
     </message>
     <message>
         <source>%1 free</source>
-        <translation type="unfinished" />
+        <translation type="vanished">%1 vaba</translation>
     </message>
     <message>
         <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ära loo alamkausta</translation>
+        <translation type="vanished">%1 vaja · %2 vaba</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -247,64 +227,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>Sinu roll salvestab torrentid vaikekaustadesse.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>Üldine</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Võrk</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Salvestus</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Partnerid ja jälitajad</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Programmi käitumine</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>Kuva ja teavitused</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Võrguühendus</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Turvalisus ja privaatsus</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Ühenduse häälestus</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Salvestamine ja torrentfailid</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Ketas ja mälu</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Jälitajad</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Partnerid ja külvamine</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT ja I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -504,7 +445,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>Salvestamise Haldamine</translation>
+        <translation type="vanished">Salvestamise Haldamine</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -568,7 +509,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Mäleta valik</translation>
+        <translation type="vanished">Mäleta valik</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -714,6 +655,10 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Signed in as</source>
         <translation>Sisse logitud kui</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -786,20 +731,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Ei</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Üleüldine Üleslaadimise Kiiruse Limiit</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Üleüldine Allalaadimise Kiiruse Limiit</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>Oled kindel, et soovid täielikult sulgeda qBittorrenti?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>Alternatiivsed kiiruse limiidid</translation>
+        <translation type="vanished">Alternatiivsed kiiruse limiidid</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -986,12 +923,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Vali kõik</translation>
     </message>
     <message>
-        <source>Remove torrent and content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Remove torrent</source>
-        <translation>Eemalda torrent</translation>
+        <translation type="vanished">Eemalda torrent</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -999,38 +932,22 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Jätka seanssi</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[PEATATUD]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>Üldine kiiruse limiidid</translation>
     </message>
     <message>
-        <source>Pause Session</source>
+        <source>Pause session</source>
         <translation>Peata seanss</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>Peata seanss</translation>
     </message>
     <message>
@@ -1038,16 +955,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Jätka seanssi</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Jätka seanssi</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>Sinu konto ei saa torrenteid lisada.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[PEATATUD]</translation>
     </message>
 </context>
 <context>
@@ -1115,18 +1024,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>Uuenda minu dünaamilise domeeni nime</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Hoia poolikud torrentid asukohas:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Kopeeri .torrent failid asukohta:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">Kopeeri .torrent failid lõpetanud allalaadimistel hiljem asukohta:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1420,7 +1317,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>Kustuta pärast .torrent failid</translation>
+        <translation type="vanished">Kustuta pärast .torrent failid</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1472,7 +1369,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>Kui muutus Tava Salvestamise Asukoht:</translation>
+        <translation type="vanished">Kui muutus Tava Salvestamise Asukoht:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1664,7 +1561,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>Jätkamise andmete salvestamise intervall:</translation>
+        <translation type="vanished">Jätkamise andmete salvestamise intervall:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1768,7 +1665,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>Valideeri HTTPS jälitaja sertifikaati:</translation>
+        <translation type="vanished">Valideeri HTTPS jälitaja sertifikaati:</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1848,7 +1745,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Max active checking torrents:</source>
-        <translation>Maksimum samaaegselt kontrollitavaid torrenteid:</translation>
+        <translation type="vanished">Maksimum samaaegselt kontrollitavaid torrenteid:</translation>
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -2135,10 +2032,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>I2P (Experimental)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Disk IO type (requires restart):</source>
         <translation type="unfinished" />
     </message>
@@ -2223,10 +2116,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>URL</translation>
     </message>
     <message>
-        <source>Transfer list</source>
-        <translation type="vanished">Ülekandeloend</translation>
-    </message>
-    <message>
         <source>The announce port must be between 0 and 65535.</source>
         <translation type="unfinished" />
     </message>
@@ -2264,7 +2153,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Save statistics interval:</source>
-        <translation>Statistika salvestamise intervall:</translation>
+        <translation type="vanished">Statistika salvestamise intervall:</translation>
     </message>
     <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
@@ -2308,7 +2197,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>User interface language:</source>
-        <translation>Kasutajaliidese keel:</translation>
+        <translation type="vanished">Kasutajaliidese keel:</translation>
     </message>
     <message>
         <source>Merge trackers to existing torrent</source>
@@ -2487,10 +2376,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Localization</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>(best choice if supported)</source>
         <translation type="unfinished" />
     </message>
@@ -2500,10 +2385,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Status bar</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2523,10 +2404,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Sessions count limit:</source>
         <translation type="unfinished" />
     </message>
@@ -2536,7 +2413,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Ülekandeloend</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2548,7 +2425,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Salvesta otsinguvahekaardid</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2571,12 +2448,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Otsi</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2584,7 +2457,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Näidis:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2600,7 +2473,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Salvesta ka otsingutulemused</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2647,8 +2520,16 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Luba see sisselogimine, kui kasutajakontod on olemas</translation>
     </message>
     <message>
-        <source>Also save search results</source>
-        <translation>Salvesta ka otsingutulemused</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <source>Also when addition is cancelled</source>
@@ -2663,24 +2544,12 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Kasutajate, rollide ja sisselogimiste muudatused rakenduvad kohe.</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ära loo alamkausta</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Näidis:</translation>
-    </message>
-    <message>
         <source>I2P (experimental)</source>
         <translation>I2P (eksperimentaalne)</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
         <translation>Hoia WebUI tegevuslogi:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>Hoia mittevalitud failid &quot;.unwanted&quot; kaustas</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2719,10 +2588,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Protsessi mälu prioriteet:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Salvesta otsinguvahekaardid</translation>
-    </message>
-    <message>
         <source>Search settings</source>
         <translation>Otsi sätteid</translation>
     </message>
@@ -2751,14 +2616,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Allolevad sätted rakenduvad nupuga OK või Rakenda.</translation>
     </message>
     <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Vihje: ümbritsege parameeter jutumärkidega, et vältida teksti katkestamist tühimikes (nt &quot;%N&quot;).</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Ülekandeloend</translation>
-    </message>
-    <message>
         <source>Until the first user account is created, this login always works.</source>
         <translation>Kuni esimene kasutajakonto on loodud, see sisselogimine alati töötab.</translation>
     </message>
@@ -2783,12 +2640,72 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Kui muudetakse tava salvestuste/poolikute asukohta:</translation>
     </message>
     <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>Muutsid WebUI aadressi, porti või HTTPS-sätet. Salvestamine liigutab WebUI, seega Valikud salvestavad, sulgevad ja laadivad lehe uuesti, nagu OK puhul. Kui leht ei tule tagasi, ava WebUI uuel aadressil.\n\nSalvesta ikkagi?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>lukusta:</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">Kustuta ka .torrent failid, mille lisamine tühistati</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>Kasuta muud asukohta poolikutel torrentitel:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Search UI</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3212,7 +3129,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Lae alla</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3257,15 +3174,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Kasutaja statistika</translation>
+        <translation type="vanished">Kasutaja statistika</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Puhvri statistika</translation>
+        <translation type="vanished">Puhvri statistika</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Lugemise puhvri tabamusi:</translation>
+        <translation type="vanished">Lugemise puhvri tabamusi:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3276,28 +3193,12 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Ühenduses partnerid:</translation>
     </message>
     <message>
-        <source>All-time share ratio:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>All-time download:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Session waste:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>All-time upload:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Total buffer size:</source>
         <translation>Kogu puhvri suurus:</translation>
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Jõudluse statistika</translation>
+        <translation type="vanished">Jõudluse statistika</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3305,18 +3206,14 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Kirjutamise vahemälu ülekoormus:</translation>
+        <translation type="vanished">Kirjutamise vahemälu ülekoormus:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Lugemise vahemälu ülekoormus:</translation>
+        <translation type="vanished">Lugemise vahemälu ülekoormus:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Tracker statistics</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -3325,7 +3222,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Päringu viivitus:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3412,10 +3309,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Periood</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>Päringu viivitus:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>Töötanud:</translation>
     </message>
@@ -3466,6 +3359,34 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>WebUI kaudu lisatud allalaadimised, see kuu</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4312,6 +4233,22 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <source>Action when the limit is reached</source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>about</name>
@@ -4480,7 +4417,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Filter</source>
-        <translation>Filter</translation>
+        <translation type="vanished">Filter</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4491,20 +4428,16 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Ainult lubatud</translation>
     </message>
     <message>
-        <source>out of</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Everywhere</source>
         <translation>Kõikjal</translation>
     </message>
     <message>
         <source>Warning</source>
-        <translation>Hoiatus</translation>
+        <translation type="vanished">Hoiatus</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>Suurenda akna laiust, et kuvataks lisa filtreid</translation>
+        <translation type="vanished">Suurenda akna laiust, et kuvataks lisa filtreid</translation>
     </message>
     <message>
         <source>to</source>
@@ -4512,15 +4445,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Results</source>
-        <translation>Tulemusi</translation>
+        <translation type="vanished">Tulemusi</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>kuvatakse</translation>
-    </message>
-    <message>
-        <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation type="unfinished" />
+        <translation type="vanished">kuvatakse</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4532,10 +4461,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Min size prefix</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start a search above.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -4573,6 +4498,18 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Sisesta ülal otsing ja vajuta Enter.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4612,10 +4549,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Search plugins</source>
         <translation>Otsi pistikprogramme</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Hoiatus: Veenduge, et järgite oma riigi autoriõiguste seadusi, enne torrentite allalaadimist siit otsingu mootorite abil.</translation>
     </message>
 </context>
 <context>
@@ -4765,7 +4698,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Forum:</translation>
+        <translation type="vanished">Forum:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4809,7 +4742,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent ehitati järgnevate teekidega:</translation>
+        <translation type="vanished">qBittorrent ehitati järgnevate teekidega:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4863,6 +4796,14 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <source>qBittorrent project:</source>
         <translation>qBittorrenti projekt:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4915,7 +4856,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Close tab</source>
-        <translation>Sulge sakk</translation>
+        <translation type="vanished">Sulge sakk</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4927,11 +4868,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>Sulge kõik sakid</translation>
-    </message>
-    <message>
-        <source>Refresh tab</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Sulge kõik sakid</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -4951,7 +4888,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>Lisa %1 torrentit</translation>
     </message>
     <message>
         <source>Search results are no longer available</source>
@@ -5004,6 +4941,10 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Searching: %1</source>
         <translation>Otsimine: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5146,6 +5087,18 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Details</source>
         <translation>Üksikasjad</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation>Lisa %1 torrentit</translation>
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5424,10 +5377,6 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
         <source>Import</source>
         <translation type="unfinished" />
     </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ära loo alamkausta</translation>
-    </message>
 </context>
 <context>
     <name>TrackerFiltersList</name>
@@ -5637,6 +5586,10 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
         <source>WebUI Activity</source>
         <translation>WebUI tegevus</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5701,10 +5654,6 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     </message>
     <message>
         <source>Category does not exist</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Torrent share limits</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -5777,7 +5726,7 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>Sulge sakk</translation>
+        <translation type="vanished">Sulge sakk</translation>
     </message>
 </context>
 <context>
@@ -5995,7 +5944,7 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Jah</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -6007,7 +5956,7 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     </message>
     <message>
         <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
+        <translation>Privaatne torrent (ei edastata DHT võrgustikus)</translation>
     </message>
     <message>
         <source>Ignore Dotfiles</source>
@@ -6015,39 +5964,23 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     </message>
     <message>
         <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
+        <translation>Alusta koheselt jagamisega</translation>
     </message>
     <message>
         <source>Optimize alignment</source>
         <translation>Optimeeri paigutust</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Privaatne torrent (ei edastata DHT võrgustikus)</translation>
+        <source>No</source>
+        <translation>Ei</translation>
     </message>
     <message>
-        <source>Start seeding immediately</source>
-        <translation>Alusta koheselt jagamisega</translation>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Laadi alla</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Magneti link</translation>
@@ -6070,7 +6003,7 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>Lisa %1 torrentit</translation>
     </message>
     <message>
         <source>Open separate dialog for each torrent</source>
@@ -6078,11 +6011,11 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     </message>
     <message>
         <source>Add Torrents</source>
-        <translation type="unfinished" />
+        <translation>Lisa Torrentid</translation>
     </message>
     <message>
         <source>Continue</source>
-        <translation type="unfinished" />
+        <translation>Jätka</translation>
     </message>
     <message>
         <source>All torrents will use a single options dialog. Check below to configure each one separately.</source>
@@ -6121,7 +6054,7 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     </message>
     <message>
         <source>Speed limits</source>
-        <translation type="unfinished" />
+        <translation>Kiiruse limiidid</translation>
     </message>
     <message>
         <source>Alternative download speed</source>
@@ -6133,27 +6066,23 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>Rakenda</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>Üleslaadimine:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation type="unfinished" />
+        <translation>Alternatiivsed kiiruse limiidid</translation>
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>Allalaadimine:</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation>Kiiruse limiidid</translation>
     </message>
 </context>
 <context>
@@ -6225,15 +6154,15 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>min</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Vaikimisi</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
+        <translation>Luba super jagamise režiim torrentile</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
@@ -6245,7 +6174,7 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     </message>
     <message>
         <source>Ratio:</source>
-        <translation type="unfinished" />
+        <translation>Suhe:</translation>
     </message>
     <message>
         <source>Match any limit</source>
@@ -6253,7 +6182,7 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     </message>
     <message>
         <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
+        <translation>Eemalda torrent ja selle sisu</translation>
     </message>
     <message>
         <source>Share limit values cannot be empty or invalid.</source>
@@ -6285,11 +6214,11 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     </message>
     <message>
         <source>Unlimited</source>
-        <translation type="unfinished" />
+        <translation>Piiramatu</translation>
     </message>
     <message>
         <source>Stop torrent</source>
-        <translation type="unfinished" />
+        <translation>Peata torrent</translation>
     </message>
     <message>
         <source>Mode:</source>
@@ -6297,15 +6226,7 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Ratio:</source>
-        <translation>Suhe:</translation>
-    </message>
-    <message>
-        <source>Unlimited</source>
-        <translation>Piiramatu</translation>
+        <translation>Eemalda torrent</translation>
     </message>
 </context>
 <context>
@@ -6317,6 +6238,65 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>Üldine</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Võrk</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Salvestus</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Partnerid ja jälitajad</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Programmi käitumine</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Kuva ja teavitused</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Võrguühendus</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Turvalisus ja privaatsus</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Ühenduse häälestus</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Salvestamine ja torrentfailid</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Ketas ja mälu</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Jälitajad</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Partnerid ja külvamine</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT ja I2P</translation>
     </message>
 </context>
 <context>
@@ -6346,11 +6326,11 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
         <translation>Lisa kasutaja...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the role '%1'?</source>
         <translation>Kas oled kindel, et soovid rolli „%1“ eemaldada?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the user '%1'?</source>
         <translation>Kas oled kindel, et soovid kasutaja „%1“ eemaldada?</translation>
     </message>
     <message>
@@ -6490,7 +6470,7 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
         <translation>Parool peab olema vähemalt %1 märki pikk.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>Paroolid ei klapi.</translation>
     </message>
     <message>
@@ -6500,6 +6480,58 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>Sinu parool muudeti. Teised brauserid ja seadmed, kus olid sisse logitud, logiti välja.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6519,6 +6551,18 @@ Toetab formaate: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (kuupäevade formaate toe
     <message>
         <source>Time</source>
         <translation>Aeg</translation>
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

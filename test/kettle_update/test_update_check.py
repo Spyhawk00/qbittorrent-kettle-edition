@@ -520,7 +520,7 @@ class InstallTests(UpdateCheckTestCase):
         self.assertEqual((self.data / "marker.txt").read_text(encoding="utf-8"), "original")
 
         # the program that is running now is the new one; Sonarr and Radarr see the same plain version, without a login
-        self.assertEqual(self.wait_for_api(), "v5.3.0")
+        self.assertEqual(self.wait_for_api(), "v5.3.1")
         # this test's "new" exe is the real build, which reports 1.0.0 and not the 99.1.0 of the release info: it is not offered again
         self.wait_for_log("was installed but reports itself as")
         self.assertIn("99.1.0", (self.update_root / "skipped.txt").read_text(encoding="utf-8").split())
@@ -547,7 +547,7 @@ class InstallTests(UpdateCheckTestCase):
         self.launch(install_in=6, KETTLE_UPDATE_HEALTHY_SECONDS="300")
         self.qbt.wait_ready()
         self.wait_for_update_log("Starting the new version.")
-        self.assertEqual(self.wait_for_api(), "v5.3.0")
+        self.assertEqual(self.wait_for_api(), "v5.3.1")
         time.sleep(3)
         self.stop_program()  # the user quits the new version well before the 300 seconds are over
         self.wait_for_update_log("Update installed.")
@@ -575,7 +575,7 @@ class InstallTests(UpdateCheckTestCase):
         self.launch()
         self.wait_for_update_log("Update installed.")
         self.assertEqual((self.program / "qbittorrent-ke.exe").read_bytes(), self.real_exe)
-        self.assertEqual(self.wait_for_api(), "v5.3.0")
+        self.assertEqual(self.wait_for_api(), "v5.3.1")
 
     def test_damaged_download_is_discarded_and_the_old_version_starts_again(self):
         self.publish({"qbittorrent-ke.exe": self.real_exe})
@@ -622,7 +622,7 @@ class InstallTests(UpdateCheckTestCase):
         self.assertIn("the new version stopped (exit code 3)", self.update_log())
         self.assert_old_version_is_back()
         # the old version runs again, tells why, and does not try that version again
-        self.assertEqual(self.wait_for_api(), "v5.3.0")
+        self.assertEqual(self.wait_for_api(), "v5.3.1")
         self.wait_for_log("failed and was undone")
         self.wait_for_log("installing it failed earlier")
 
@@ -630,13 +630,13 @@ class InstallTests(UpdateCheckTestCase):
         self.failed_update("crash:2", KETTLE_UPDATE_HEALTHY_SECONDS="60")
         self.assertIn("the new version stopped (exit code 1)", self.update_log())
         self.assert_old_version_is_back()
-        self.assertEqual(self.wait_for_api(), "v5.3.0")
+        self.assertEqual(self.wait_for_api(), "v5.3.1")
 
     def test_new_version_that_never_reports_is_stopped_and_undone(self):
         self.failed_update("hang", KETTLE_UPDATE_HEALTHY_TIMEOUT="10")
         self.assertIn("did not start properly within 10 seconds", self.update_log())
         self.assert_old_version_is_back()
-        self.assertEqual(self.wait_for_api(), "v5.3.0")
+        self.assertEqual(self.wait_for_api(), "v5.3.1")
 
     def test_locked_file_undoes_everything_and_the_old_version_runs(self):
         (self.program / "locked.bin").write_bytes(b"old locked file")
@@ -651,7 +651,7 @@ class InstallTests(UpdateCheckTestCase):
         self.assert_old_version_is_back(skipped=False)
         self.assertEqual((self.update_root / "failures.txt").read_text(encoding="utf-8").split(), ["99.1.0", "1"])
         self.assertEqual((self.program / "locked.bin").read_bytes(), b"old locked file")
-        self.assertEqual(self.wait_for_api(), "v5.3.0")
+        self.assertEqual(self.wait_for_api(), "v5.3.1")
 
     def test_version_that_keeps_failing_to_install_is_skipped_the_third_time(self):
         (self.program / "locked.bin").write_bytes(b"old locked file")
@@ -664,7 +664,7 @@ class InstallTests(UpdateCheckTestCase):
             self.qbt.wait_ready()
             self.wait_for_update_log("program files could not be replaced", timeout=150)
         self.assert_old_version_is_back(skipped=True)
-        self.assertEqual(self.wait_for_api(), "v5.3.0")
+        self.assertEqual(self.wait_for_api(), "v5.3.1")
 
 
 class HelperStateTests(unittest.TestCase):

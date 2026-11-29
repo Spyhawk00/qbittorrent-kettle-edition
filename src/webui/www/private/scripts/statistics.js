@@ -323,9 +323,9 @@ window.qBittorrent.Statistics ??= (() => {
         setText("WriteCacheOverload", `${statistics.writeCacheOverload}%`);
         setText("ReadCacheOverload", `${statistics.readCacheOverload}%`);
         setText("QueuedIOJobs", statistics.queuedIOJobs);
-        setText("AverageTimeInQueue", `${statistics.averageTimeInQueue} ms`);
+        setText("AverageTimeInQueue", `${statistics.averageTimeInQueue} μs`);
         setText("TotalQueuedSize", unitText(statistics.totalQueuedSize));
-        setText("RequestLatency", `${statistics.requestLatency} ms`);
+        setText("RequestLatency", `${statistics.requestLatency} μs`);
         setText("TotalBuffersSize", unitText(statistics.totalBuffersSize));
         setText("DHTNodesCount", statistics.dhtEnabled ? statistics.dhtNodes : "QBT_TR(Off)QBT_TR[CONTEXT=StatsDialog]");
         // Tracker statistics

@@ -19,10 +19,6 @@
         <translation>Start torrent</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Hopp over sjekksummering</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Torrentbehandlingsmodus:</translation>
     </message>
@@ -40,7 +36,7 @@
     </message>
     <message>
         <source>Don't create subfolder</source>
-        <translation>Ikke lag undermappe</translation>
+        <translation>Ikke opprett undermappe</translation>
     </message>
     <message>
         <source>Manual</source>
@@ -73,10 +69,6 @@
     <message>
         <source>Download in sequential order</source>
         <translation>Last ned i rekkefølge</translation>
-    </message>
-    <message>
-        <source>Size:</source>
-        <translation type="vanished">Størrelse:</translation>
     </message>
     <message>
         <source>Save at</source>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Torrentinnstillinger</translation>
+        <translation type="vanished">Torrentinnstillinger</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -188,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Filer</translation>
+        <translation type="vanished">Filer</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>Begrens nedlastingshastighet</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (Ledig diskplass: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -213,19 +201,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ikke opprett undermappe</translation>
+        <translation type="vanished">Last ned</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -243,64 +219,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>Rollen din lagrer torrents i standardmappene.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>Generelt</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Nettverk</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Lagring</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Likemenn og sporere</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Programoppførsel</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>Visning og varsler</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Nettverkstilkobling</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Sikkerhet og personvern</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Justering av tilkobling</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Lagring og torrentfiler</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Disk og minne</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Sporere</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Likemenn og deling</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT og I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -500,7 +437,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>Lagringsbehandling</translation>
+        <translation type="vanished">Lagringsbehandling</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -564,7 +501,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Husk valg</translation>
+        <translation type="vanished">Husk valg</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -710,6 +647,10 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Signed in as</source>
         <translation>Pålogget som</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -782,20 +723,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Nei</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Global grense for opplastingshastighet</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Global grense for nedlastingshastighet</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>Er du sikker på at du vil avslutte qBittorrent?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>Alternative hastighetsgrenser</translation>
+        <translation type="vanished">Alternative hastighetsgrenser</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -982,12 +915,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Velg alle</translation>
     </message>
     <message>
-        <source>Remove torrent and content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Remove torrent</source>
-        <translation>Fjern torrent</translation>
+        <translation type="vanished">Fjern torrent</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -995,38 +924,22 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Gjenoppta økten</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[PAUSET]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>Globale hastighetsgrenser</translation>
     </message>
     <message>
-        <source>Pause Session</source>
+        <source>Pause session</source>
         <translation>Sett økten på pause</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>Sett økten på pause</translation>
     </message>
     <message>
@@ -1034,16 +947,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Gjenoppta økten</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Gjenoppta økten</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>Kontoen din kan ikke legge til torrents.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[PAUSET]</translation>
     </message>
 </context>
 <context>
@@ -1111,18 +1016,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>Oppdater mitt dynamiske domenenavn</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Behold ufullstendige torrenter i:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Kopier .torrent-filer til:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">Kopier .torrent-filer for fullførte nedlastinger til:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1416,7 +1309,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>Slett .torrentfiler etterpå</translation>
+        <translation type="vanished">Slett .torrentfiler etterpå</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1468,7 +1361,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>Når forvalgt lagringsmappe endres:</translation>
+        <translation type="vanished">Når forvalgt lagringsmappe endres:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1660,7 +1553,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>Intervall for lagring av gjenopptakelsesdata:</translation>
+        <translation type="vanished">Intervall for lagring av gjenopptakelsesdata:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1764,7 +1657,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>Valider sertifikat til HTTPS-sporer:</translation>
+        <translation type="vanished">Valider sertifikat til HTTPS-sporer:</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1784,7 +1677,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Don't create subfolder</source>
-        <translation>Ikke lag undermappe</translation>
+        <translation>Ikke opprett undermappe</translation>
     </message>
     <message>
         <source>Outgoing connections per second:</source>
@@ -1844,7 +1737,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Max active checking torrents:</source>
-        <translation>Største antall aktive kontroller av torrenter:</translation>
+        <translation type="vanished">Største antall aktive kontroller av torrenter:</translation>
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -2136,7 +2029,7 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
     </message>
     <message>
         <source>I2P (Experimental)</source>
-        <translation>I2P (eksperimentell)</translation>
+        <translation type="vanished">I2P (eksperimentell)</translation>
     </message>
     <message>
         <source>Disk IO type (requires restart):</source>
@@ -2187,10 +2080,6 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
         <translation>Palett:</translation>
     </message>
     <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">Vis ekstern IP i statuslinja</translation>
-    </message>
-    <message>
         <source>Fetched trackers</source>
         <translation>Hentet sporere</translation>
     </message>
@@ -2225,10 +2114,6 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
     <message>
         <source>URL:</source>
         <translation>URL:</translation>
-    </message>
-    <message>
-        <source>Transfer list</source>
-        <translation type="vanished">Overføringsliste</translation>
     </message>
     <message>
         <source>The announce port must be between 0 and 65535.</source>
@@ -2268,7 +2153,7 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
     </message>
     <message>
         <source>Save statistics interval:</source>
-        <translation>Intervall for lagring av statistikk:</translation>
+        <translation type="vanished">Intervall for lagring av statistikk:</translation>
     </message>
     <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
@@ -2312,7 +2197,7 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
     </message>
     <message>
         <source>User interface language:</source>
-        <translation>Brukergrensesnittets språk:</translation>
+        <translation type="vanished">Brukergrensesnittets språk:</translation>
     </message>
     <message>
         <source>Merge trackers to existing torrent</source>
@@ -2396,7 +2281,7 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
     </message>
     <message>
         <source>User</source>
-        <translation type="unfinished" />
+        <translation>Bruker</translation>
     </message>
     <message>
         <source>Reset filter selection</source>
@@ -2491,10 +2376,6 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Localization</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>(best choice if supported)</source>
         <translation type="unfinished" />
     </message>
@@ -2504,10 +2385,6 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Status bar</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2527,10 +2404,6 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Sessions count limit:</source>
         <translation type="unfinished" />
     </message>
@@ -2540,7 +2413,7 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Overføringsliste</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2552,7 +2425,7 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Lagre søkefaner</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2564,7 +2437,7 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>Vis torrentinnhold og noen alternativer</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
@@ -2575,12 +2448,8 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Søk</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2588,7 +2457,7 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Eksempel:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2604,7 +2473,7 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Lagre også søkeresultater</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2651,8 +2520,16 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
         <translation>Tillat denne påloggingen når det finnes brukerkontoer</translation>
     </message>
     <message>
-        <source>Also save search results</source>
-        <translation>Lagre også søkeresultater</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <source>Also when addition is cancelled</source>
@@ -2667,24 +2544,12 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
         <translation>Endringer i brukere, roller og pålogginger trer i kraft med en gang.</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ikke opprett undermappe</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Eksempel:</translation>
-    </message>
-    <message>
         <source>I2P (experimental)</source>
         <translation>I2P (eksperimentell)</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
         <translation>Behold WebUI-aktivitetsloggen i:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>Behold fravalgte filer i mappa «.unwanted»</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2723,10 +2588,6 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
         <translation>Prosessens minneprioritet:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Lagre søkefaner</translation>
-    </message>
-    <message>
         <source>Search UI</source>
         <translation>Søkegrensesnitt</translation>
     </message>
@@ -2747,10 +2608,6 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
         <translation>Vis vinduet når en torrent legges til</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>Angi IP-er til reverserte mellomtjenere (f.eks. 0.0.0.0/24 for subnett) for å bruke videresendte klientaddresser (attributtet X-Forwarded-For). Bruk «;» for å adskille flere oppføringer.</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>Statuslinje og logg</translation>
     </message>
@@ -2763,20 +2620,8 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
         <translation>Innstillingene under trer i kraft med OK eller Bruk.</translation>
     </message>
     <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Tips: Innkapsle parameter med anførselstegn for å unngå at teksten blir avskåret ved mellomrom (f.eks., &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Overføringsliste</translation>
-    </message>
-    <message>
         <source>Until the first user account is created, this login always works.</source>
         <translation>Til den første brukerkontoen er opprettet, fungerer denne påloggingen alltid.</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>Bruker</translation>
     </message>
     <message>
         <source>User Accounts</source>
@@ -2799,24 +2644,68 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
         <translation>Når forvalgt lagringssti/ufullstendig sti endres:</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>Hviteliste for filtrering av HTTP-vertshodeverdier.
-For å kunne beskytte mot DNS-ombindingsangrep,
-burde du skrive inn domenenavn brukt av vevgrensesnittjeneren.
-
-Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&quot; kan brukes.</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>Du endret adressen, porten eller HTTPS-innstillingen til WebUI. Lagring flytter WebUI, så Valg lagrer, lukkes og laster siden på nytt, som med OK. Hvis siden ikke kommer tilbake, åpne WebUI på den nye adressen.\n\nLagre likevel?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>lås i:</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">Slett .torrent-filer som hvis tillegg i listen ble avbrutt samtidig</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>Bruk en annen sti for ufullstendige torrenter:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3240,7 +3129,7 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Last ned</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3285,15 +3174,15 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Brukerstatistikk</translation>
+        <translation type="vanished">Brukerstatistikk</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Hurtiglager-statistikk</translation>
+        <translation type="vanished">Hurtiglager-statistikk</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Treff i lesehurtiglager:</translation>
+        <translation type="vanished">Treff i lesehurtiglager:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3305,19 +3194,19 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>Totalt deleforhold:</translation>
+        <translation type="vanished">Totalt deleforhold:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>Totalt nedlastet:</translation>
+        <translation type="vanished">Totalt nedlastet:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>Økts-ødsling:</translation>
+        <translation type="vanished">Økts-ødsling:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>Totalt opplastet:</translation>
+        <translation type="vanished">Totalt opplastet:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3325,7 +3214,7 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Ytelesesstatistikk</translation>
+        <translation type="vanished">Ytelesesstatistikk</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3333,19 +3222,15 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Overlast i skrivingshurtiglager:</translation>
+        <translation type="vanished">Overlast i skrivingshurtiglager:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Overlast i lesingshurtiglager:</translation>
+        <translation type="vanished">Overlast i lesingshurtiglager:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
         <translation>Total køstørrelse:</translation>
-    </message>
-    <message>
-        <source>Tracker statistics</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3353,7 +3238,7 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Forespørselsforsinkelse:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3440,10 +3325,6 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
         <translation>Periode</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>Forespørselsforsinkelse:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>Kjørt i:</translation>
     </message>
@@ -3494,6 +3375,34 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>Nedlastinger lagt til via WebUI, denne måneden</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4340,6 +4249,22 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
         <source>Action when the limit is reached</source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>about</name>
@@ -4508,7 +4433,7 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>Filter</source>
-        <translation>Filter</translation>
+        <translation type="vanished">Filter</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4520,7 +4445,7 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>out of</source>
-        <translation>av</translation>
+        <translation type="vanished">av</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4528,11 +4453,11 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>Warning</source>
-        <translation>Advarsel</translation>
+        <translation type="vanished">Advarsel</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>Øk vindusbredde for å vise flere filtre</translation>
+        <translation type="vanished">Øk vindusbredde for å vise flere filtre</translation>
     </message>
     <message>
         <source>to</source>
@@ -4540,15 +4465,15 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>Results</source>
-        <translation>Resultater</translation>
+        <translation type="vanished">Resultater</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>viser</translation>
+        <translation type="vanished">viser</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>Klikk knappen «Søk etter programtillegg …» nederst til høyre i vinduet for å installere det.</translation>
+        <translation type="vanished">Klikk knappen «Søk etter programtillegg …» nederst til høyre i vinduet for å installere det.</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4564,7 +4489,7 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>Start a search above.</source>
-        <translation>Start et søk over.</translation>
+        <translation type="vanished">Start et søk over.</translation>
     </message>
     <message>
         <source>Max size prefix</source>
@@ -4602,6 +4527,18 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
         <source>Type a search above and press Enter.</source>
         <translation>Skriv et søk ovenfor og trykk Enter.</translation>
     </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>PluginSelectDlg</name>
@@ -4631,7 +4568,7 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>Warning: Be sure to comply with your country's copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Advarsel: Sørg for å overholde ditt lands opphavsrettslovgivning når du laster ned torrenter fra noen av disse søkemotorene.</translation>
+        <translation>Advarsel: Pass på å overholde landets opphavsrettslover når du laster ned torrenter fra noen av disse søkemotorene.</translation>
     </message>
     <message>
         <source>Check for updates</source>
@@ -4640,10 +4577,6 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     <message>
         <source>Search plugins</source>
         <translation>Søketillegg</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Advarsel: Pass på å overholde landets opphavsrettslover når du laster ned torrenter fra noen av disse søkemotorene.</translation>
     </message>
 </context>
 <context>
@@ -4793,7 +4726,7 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Forum:</translation>
+        <translation type="vanished">Forum:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4837,7 +4770,7 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent ble bygd med følgende biblioteker:</translation>
+        <translation type="vanished">qBittorrent ble bygd med følgende biblioteker:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4891,6 +4824,14 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
         <source>qBittorrent project:</source>
         <translation>qBittorrent-prosjektet:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4943,7 +4884,7 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>Close tab</source>
-        <translation>Lukk fane</translation>
+        <translation type="vanished">Lukk fane</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4955,11 +4896,7 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>Lukk alle faner</translation>
-    </message>
-    <message>
-        <source>Refresh tab</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Lukk alle faner</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5032,6 +4969,10 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     <message>
         <source>Searching: %1</source>
         <translation>Søker: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5174,6 +5115,18 @@ Bruk &quot;;&quot; for å splitte flerfoldige oppføringer. Jokertegnet &quot;*&
     <message>
         <source>Details</source>
         <translation>Detaljer</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5414,7 +5367,7 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     </message>
     <message>
         <source>Don't create subfolder</source>
-        <translation>Ikke lag undermappe</translation>
+        <translation>Ikke opprett undermappe</translation>
     </message>
     <message>
         <source>Add Tags:</source>
@@ -5450,11 +5403,7 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ikke opprett undermappe</translation>
+        <translation>Importer</translation>
     </message>
 </context>
 <context>
@@ -5665,6 +5614,10 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
         <source>WebUI Activity</source>
         <translation>WebUI-aktivitet</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5729,10 +5682,6 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     </message>
     <message>
         <source>Category does not exist</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Torrent share limits</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -5805,7 +5754,7 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>Lukk fane</translation>
+        <translation type="vanished">Lukk fane</translation>
     </message>
 </context>
 <context>
@@ -5870,12 +5819,6 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
         <translation>Klarte ikke opprette torrent.</translation>
     </message>
     <message>
-        <source>Private
-                torrent (Won't distribute on DHT network)</source>
-        <translation type="vanished">Privat
-                torrent (vil ikke distribueres på DHT-nettverk)</translation>
-    </message>
-    <message>
         <source>Unable to export torrent file</source>
         <translation>Klarte ikke eksportere torrentfil</translation>
     </message>
@@ -5924,12 +5867,6 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
         <translation>Status</translation>
     </message>
     <message>
-        <source>Align to piece boundary for files larger
-                than:</source>
-        <translation type="vanished">Juster til delgrense for filer større
-                enn:</translation>
-    </message>
-    <message>
         <source>Select file/folder to share:</source>
         <translation>Velg en fil/mappe å dele:</translation>
     </message>
@@ -5952,12 +5889,6 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     <message>
         <source>Unable to load torrent creation tasks</source>
         <translation>Klarte ikke laste oppgaver for opprettelse av torrent</translation>
-    </message>
-    <message>
-        <source>Optimize
-                    alignment</source>
-        <translation type="vanished">Optimaliser
-                    justering</translation>
     </message>
     <message>
         <source>N/A</source>
@@ -5990,14 +5921,6 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     <message>
         <source>Web Seeds</source>
         <translation>Nettdelere</translation>
-    </message>
-    <message>
-        <source>Start
-                seeding
-                immediately</source>
-        <translation type="vanished">Start
-                deler
-                umiddelbart</translation>
     </message>
     <message>
         <source>Format</source>
@@ -6049,7 +5972,7 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Ja</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -6057,11 +5980,11 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
+        <translation>Juster til delgrense for filer større enn:</translation>
     </message>
     <message>
         <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
+        <translation>Privat torrent (vil ikke distribueres på DHT-nettverk)</translation>
     </message>
     <message>
         <source>Ignore Dotfiles</source>
@@ -6069,43 +5992,23 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     </message>
     <message>
         <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation>Juster til delgrense for filer større enn:</translation>
+        <translation>Begynn deling umiddelbart</translation>
     </message>
     <message>
         <source>Optimize alignment</source>
         <translation>Optimaliser fildatajusteringen</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Privat torrent (vil ikke distribueres på DHT-nettverk)</translation>
+        <source>No</source>
+        <translation>Nei</translation>
     </message>
     <message>
-        <source>Start seeding immediately</source>
-        <translation>Begynn deling umiddelbart</translation>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Last ned</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Magnetlenke</translation>
@@ -6179,7 +6082,7 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     </message>
     <message>
         <source>Speed limits</source>
-        <translation type="unfinished" />
+        <translation>Hastighetsgrenser</translation>
     </message>
     <message>
         <source>Alternative download speed</source>
@@ -6191,27 +6094,23 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>Bruk</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>Opplasting:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation type="unfinished" />
+        <translation>Alternative hastighetsgrenser</translation>
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>Nedlasting:</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation>Hastighetsgrenser</translation>
     </message>
 </context>
 <context>
@@ -6283,19 +6182,19 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation> min</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Forvalgt</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
+        <translation>Skru på superdeling av torrent</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
-        <translation type="unfinished" />
+        <translation>Inaktiv delingstid:</translation>
     </message>
     <message>
         <source>Match all the limits</source>
@@ -6303,7 +6202,7 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     </message>
     <message>
         <source>Ratio:</source>
-        <translation type="unfinished" />
+        <translation>Forhold:</translation>
     </message>
     <message>
         <source>Match any limit</source>
@@ -6311,7 +6210,7 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     </message>
     <message>
         <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
+        <translation>Fjern torrenten og innholdet</translation>
     </message>
     <message>
         <source>Share limit values cannot be empty or invalid.</source>
@@ -6319,7 +6218,7 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     </message>
     <message>
         <source>Action when the limit is reached:</source>
-        <translation type="unfinished" />
+        <translation>Handling når grensen er nådd:</translation>
     </message>
     <message>
         <source>From category (%1)</source>
@@ -6327,7 +6226,7 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     </message>
     <message>
         <source>Set to</source>
-        <translation type="unfinished" />
+        <translation>Velg</translation>
     </message>
     <message>
         <source>From category</source>
@@ -6339,15 +6238,15 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     </message>
     <message>
         <source>Seeding time:</source>
-        <translation type="unfinished" />
+        <translation>Delingstid:</translation>
     </message>
     <message>
         <source>Unlimited</source>
-        <translation type="unfinished" />
+        <translation>Ubegrenset</translation>
     </message>
     <message>
         <source>Stop torrent</source>
-        <translation type="unfinished" />
+        <translation>Stopp torrent</translation>
     </message>
     <message>
         <source>Mode:</source>
@@ -6355,31 +6254,7 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation>Handling når grensen er nådd:</translation>
-    </message>
-    <message>
-        <source>Inactive seeding time:</source>
-        <translation>Inaktiv delingstid:</translation>
-    </message>
-    <message>
-        <source>Ratio:</source>
-        <translation>Forhold:</translation>
-    </message>
-    <message>
-        <source>Seeding time:</source>
-        <translation>Delingstid:</translation>
-    </message>
-    <message>
-        <source>Set to</source>
-        <translation>Velg</translation>
-    </message>
-    <message>
-        <source>Unlimited</source>
-        <translation>Ubegrenset</translation>
+        <translation>Fjern torrent</translation>
     </message>
 </context>
 <context>
@@ -6391,6 +6266,65 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>Generelt</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Nettverk</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Lagring</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Likemenn og sporere</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Programoppførsel</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Visning og varsler</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Nettverkstilkobling</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Sikkerhet og personvern</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Justering av tilkobling</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Lagring og torrentfiler</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Disk og minne</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Sporere</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Likemenn og deling</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT og I2P</translation>
     </message>
 </context>
 <context>
@@ -6420,11 +6354,11 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
         <translation>Legg til bruker...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the role '%1'?</source>
         <translation>Er du sikker på at du vil fjerne rollen «%1»?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the user '%1'?</source>
         <translation>Er du sikker på at du vil fjerne brukeren «%1»?</translation>
     </message>
     <message>
@@ -6564,7 +6498,7 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
         <translation>Passordet må være minst %1 tegn langt.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>Passordene er ikke like.</translation>
     </message>
     <message>
@@ -6578,6 +6512,54 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>Passordet ditt ble endret. Andre nettlesere og enheter der du var pålogget, er logget ut.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6601,6 +6583,14 @@ Støtter de følgende formatene: S01E01, 1x1, 2017.12.31, og 31.12.2017 (Datofor
     <message>
         <source>User</source>
         <translation>Bruker</translation>
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

@@ -17,183 +17,166 @@
 <context>
     <name>AboutDialog</name>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="15"/>
+        <location filename="../gui/aboutdialog.ui" line="21"/>
         <source>About qBittorrent</source>
         <translation>qBittorrentについて</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="55"/>
+        <location filename="../gui/aboutdialog.ui" line="61"/>
         <source>About</source>
         <translation>qBittorrentについて</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="87"/>
+        <location filename="../gui/aboutdialog.ui" line="100"/>
         <source>Authors</source>
         <translation>オーサー</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="93"/>
+        <location filename="../gui/aboutdialog.ui" line="187"/>
         <source>Current maintainer</source>
         <translation>現在のメンテナー</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="120"/>
+        <location filename="../gui/aboutdialog.ui" line="214"/>
         <source>Greece</source>
         <translation>ギリシャ</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="113"/>
-        <location filename="../gui/aboutdialog.ui" line="183"/>
+        <location filename="../gui/aboutdialog.ui" line="207"/>
+        <location filename="../gui/aboutdialog.ui" line="277"/>
         <source>Nationality:</source>
         <translation>国籍:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="127"/>
-        <location filename="../gui/aboutdialog.ui" line="197"/>
+        <location filename="../gui/aboutdialog.ui" line="221"/>
+        <location filename="../gui/aboutdialog.ui" line="291"/>
         <source>E-mail:</source>
         <translation>メール:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="99"/>
-        <location filename="../gui/aboutdialog.ui" line="169"/>
+        <location filename="../gui/aboutdialog.ui" line="115"/>
+        <location filename="../gui/aboutdialog.ui" line="193"/>
+        <location filename="../gui/aboutdialog.ui" line="263"/>
         <source>Name:</source>
         <translation>名前:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="163"/>
+        <location filename="../gui/aboutdialog.ui" line="257"/>
         <source>Original author</source>
         <translation>オリジナルオーサー</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="190"/>
+        <location filename="../gui/aboutdialog.ui" line="284"/>
         <source>France</source>
         <translation>フランス</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="247"/>
+        <location filename="../gui/aboutdialog.ui" line="341"/>
         <source>Special Thanks</source>
         <translation>謝辞</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="273"/>
+        <location filename="../gui/aboutdialog.ui" line="367"/>
         <source>Translators</source>
         <translation>翻訳者</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="302"/>
+        <location filename="../gui/aboutdialog.ui" line="396"/>
         <source>License</source>
         <translation>ライセンス</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="328"/>
+        <location filename="../gui/aboutdialog.ui" line="422"/>
         <source>Software Used</source>
         <translation>使用ソフトウェア</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="336"/>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrentは以下のライブラリを使用してビルドされています:</translation>
+        <location filename="../gui/aboutdialog.ui" line="430"/>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="356"/>
+        <source>qBittorrent was built with the following libraries:</source>
+        <translation type="vanished">qBittorrentは以下のライブラリを使用してビルドされています:</translation>
+    </message>
+    <message>
+        <location filename="../gui/aboutdialog.ui" line="450"/>
         <source>Copy to clipboard</source>
         <translation>クリップボードにコピー</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="74"/>
+        <location filename="../gui/aboutdialog.cpp" line="79"/>
         <source>An advanced BitTorrent client programmed in C++, based on Qt toolkit and libtorrent-rasterbar.</source>
         <translation>Qtツールキットとlibtorrent-rasterbarを使用してC++で書かれた先進的なBitTorrentクライアントです。</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="76"/>
+        <location filename="../gui/aboutdialog.cpp" line="81"/>
         <source>Copyright %1 2006-2026 The qBittorrent project</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="77"/>
+        <location filename="../gui/aboutdialog.cpp" line="82"/>
         <source>Home Page:</source>
         <translation>ホームページ:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="78"/>
         <source>Forum:</source>
-        <translation>フォーラム:</translation>
+        <translation type="vanished">フォーラム:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="79"/>
+        <location filename="../gui/aboutdialog.cpp" line="84"/>
         <source>Bug Tracker:</source>
         <translation>バグトラッカー:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="117"/>
-        <location filename="../gui/aboutdialog.cpp" line="172"/>
+        <location filename="../gui/aboutdialog.cpp" line="132"/>
+        <location filename="../gui/aboutdialog.cpp" line="188"/>
         <source>Lua:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="129"/>
-        <location filename="../gui/aboutdialog.cpp" line="173"/>
+        <location filename="../gui/aboutdialog.cpp" line="144"/>
+        <location filename="../gui/aboutdialog.cpp" line="189"/>
         <source>LuaBridge:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="143"/>
+        <location filename="../gui/aboutdialog.cpp" line="158"/>
         <source>The free IP to Country Lite database by DB-IP is used for resolving the countries of peers. The database is licensed under the Creative Commons Attribution 4.0 International License</source>
         <translation>DB-IPが提供するフリーの「IP to Country Lite」データベースは、ピアの国名を解決するために使用されています。このデータベースは、クリエイティブ・コモンズの「表示 4.0 国際」に基づきライセンスされています。</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.ui" line="109"/>
         <source>This edition</source>
         <translation>このエディション</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.ui" line="129"/>
         <source>Edition version:</source>
         <translation>エディションのバージョン:</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.ui" line="143"/>
         <source>Based on:</source>
         <translation>ベース:</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.ui" line="157"/>
         <source>Maintainer:</source>
         <translation>メンテナー:</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.cpp" line="83"/>
         <source>qBittorrent project:</source>
         <translation>qBittorrent プロジェクト:</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.cpp" line="85"/>
         <source>Kettle Edition is a personal build of qBittorrent that adds user accounts with roles for the WebUI and the desktop app, an activity log, and an installable WebUI with a phone layout. A kettle is a group of hawks soaring together. This is an unofficial build, not affiliated with the qBittorrent project.</source>
         <translation>Kettle Edition は qBittorrent の個人用ビルドで、WebUI とデスクトップアプリ向けのロール付きユーザーアカウント、アクティビティログ、スマートフォン向けレイアウトのインストール可能な WebUI を追加します。Kettle とは、一緒に舞い上がるタカの群れのことです。これは非公式ビルドであり、qBittorrent プロジェクトとは関係ありません。</translation>
     </message>
     <message>
-        <source>N/A</source>
-        <translation>なし</translation>
-    </message>
-    <message>
-        <source>This edition</source>
-        <translation>このエディション</translation>
-    </message>
-    <message>
-        <source>Edition version:</source>
-        <translation>エディションのバージョン:</translation>
-    </message>
-    <message>
-        <source>Based on:</source>
-        <translation>ベース:</translation>
-    </message>
-    <message>
-        <source>Maintainer:</source>
-        <translation>メンテナー:</translation>
-    </message>
-    <message>
-        <source>qBittorrent project:</source>
-        <translation>qBittorrent プロジェクト:</translation>
-    </message>
-    <message>
-        <source>Kettle Edition is a personal build of qBittorrent that adds user accounts with roles for the WebUI and the desktop app, an activity log, and an installable WebUI with a phone layout. A kettle is a group of hawks soaring together. This is an unofficial build, not affiliated with the qBittorrent project.</source>
-        <translation>Kettle Edition は qBittorrent の個人用ビルドで、WebUI とデスクトップアプリ向けのロール付きユーザーアカウント、アクティビティログ、スマートフォン向けレイアウトのインストール可能な WebUI を追加します。Kettle とは、一緒に舞い上がるタカの群れのことです。これは非公式ビルドであり、qBittorrent プロジェクトとは関係ありません。</translation>
-    </message>
-    <message>
+        <location filename="../gui/aboutdialog.cpp" line="122"/>
         <source>N/A</source>
         <translation>なし</translation>
     </message>
@@ -230,6 +213,29 @@
     </message>
 </context>
 <context>
+    <name>Access::AccessStore</name>
+    <message>
+        <location filename="../base/access/accessstore.cpp" line="220"/>
+        <source>WebUI access: couldn&apos;t open the user database &quot;%1&quot;. Error: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/access/accessstore.cpp" line="234"/>
+        <source>WebUI access: the user database &quot;%1&quot; was made by a newer version and is not used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/access/accessstore.cpp" line="242"/>
+        <source>WebUI access: couldn&apos;t prepare the user database. Error: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/access/accessstore.cpp" line="947"/>
+        <source>WebUI access: housekeeping failed. %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>AddNewTorrentDialog</name>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="113"/>
@@ -260,10 +266,6 @@
         <location filename="../gui/addnewtorrentdialog.ui" line="381"/>
         <source>Torrent information</source>
         <translation>Torrentの情報</translation>
-    </message>
-    <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">ハッシュチェックを省略する</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="122"/>
@@ -301,25 +303,25 @@
         <translation>停止条件:</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="213"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="218"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="228"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="233"/>
         <source>None</source>
         <translation>なし</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="214"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="391"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="229"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="425"/>
         <source>Metadata received</source>
         <translation>メタデータを受信後</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="215"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="230"/>
         <source>Torrents that have metadata initially will be added as stopped.</source>
         <translation>最初からメタデータを持つTorrentは、停止状態で追加されます。</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="216"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="219"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="231"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="234"/>
         <source>Files checked</source>
         <translation>ファイルのチェック後</translation>
     </message>
@@ -444,122 +446,132 @@
         <translation>&quot;.torrent&quot;ファイルとして保存...</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="597"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="631"/>
         <source>I/O Error</source>
         <translation>I/Oエラー</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="419"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="453"/>
         <source>Not Available</source>
         <comment>This comment is unavailable</comment>
         <translation>取得できません</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="420"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="454"/>
         <source>Not Available</source>
         <comment>This date is unavailable</comment>
         <translation>取得できません</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="820"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="854"/>
         <source>Not available</source>
         <translation>取得できません</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="418"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="452"/>
         <source>Magnet link</source>
         <translation>マグネットリンク</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="422"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="456"/>
         <source>Retrieving metadata...</source>
         <translation>メタデータを取得しています...</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="205"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="209"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="220"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="224"/>
         <source>Choose save path</source>
         <translation>保存パスの選択</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="213"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="228"/>
         <source>No stop condition is set.</source>
         <translation>停止条件は設定されていません。</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="214"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="229"/>
         <source>Torrent will stop after metadata is received.</source>
         <translation>メタデータの受信後、Torrentは停止します。</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="216"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="231"/>
         <source>Torrent will stop after files are initially checked.</source>
         <translation>ファイルの初期チェック後、Torrentは停止します。</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="217"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="232"/>
         <source>This will also download metadata if it wasn&apos;t there initially.</source>
         <translation>また、メタデータが存在しない場合は、メタデータもダウンロードされます。</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="404"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="405"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="355"/>
+        <source>Windows kept the Add torrent window behind other windows. It was brought to the front.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="357"/>
+        <source>Windows kept the keyboard on another window. The Add torrent window was placed above it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="438"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="439"/>
         <source>N/A</source>
         <translation>N/A</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="507"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="541"/>
         <source>%1 (Free space on disk: %2)</source>
         <translation>%1 (ディスクの空き容量: %2)</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="508"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="542"/>
         <source>Not available</source>
         <comment>This size is unavailable.</comment>
         <translation>取得できません</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="584"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="618"/>
         <source>Torrent file (*%1)</source>
         <translation>Torrentファイル (*%1)</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="586"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="620"/>
         <source>Save as torrent file</source>
         <translation>&quot;.torrent&quot;ファイルとして保存</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="598"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="632"/>
         <source>Couldn&apos;t export torrent metadata file &apos;%1&apos;. Reason: %2.</source>
         <translation>Torrentのメタデータファイル(%1)をエクスポートできませんでした。理由: %2。</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="708"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="742"/>
         <source>Invalid save path</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="709"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="743"/>
         <source>The &quot;Save at&quot; path contains invalid characters.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="790"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="824"/>
         <source>Cannot create v2 torrent until its data is fully downloaded.</source>
         <translation>v2のデータが完全にダウンロードされるまではv2のTorrentを作成できません。</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="225"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="240"/>
         <source>Filter files...</source>
         <translation>ファイルを絞り込む...</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="769"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="803"/>
         <source>Parsing metadata...</source>
         <translation>メタデータを解析しています...</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="773"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="807"/>
         <source>Metadata retrieval complete</source>
         <translation>メタデータの取得が完了しました</translation>
     </message>
@@ -685,10 +697,6 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">ハッシュチェックを省略する</translation>
-    </message>
-    <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="357"/>
         <source>Torrent share limits</source>
         <translation>Torrentの共有制限</translation>
@@ -767,808 +775,817 @@
 <context>
     <name>AdvancedSettings</name>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="424"/>
-        <location filename="../gui/advancedsettings.cpp" line="531"/>
-        <location filename="../gui/advancedsettings.cpp" line="592"/>
-        <location filename="../gui/advancedsettings.cpp" line="736"/>
+        <location filename="../gui/advancedsettings.cpp" line="439"/>
+        <location filename="../gui/advancedsettings.cpp" line="536"/>
+        <location filename="../gui/advancedsettings.cpp" line="597"/>
+        <location filename="../gui/advancedsettings.cpp" line="741"/>
         <source> MiB</source>
         <translation> MiB</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="815"/>
+        <location filename="../gui/advancedsettings.cpp" line="820"/>
         <source>Recheck torrents on completion</source>
         <translation>Torrentの完了時に再チェックする</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="436"/>
-        <location filename="../gui/advancedsettings.cpp" line="824"/>
+        <location filename="../gui/advancedsettings.cpp" line="451"/>
+        <location filename="../gui/advancedsettings.cpp" line="829"/>
         <source> ms</source>
         <comment> milliseconds</comment>
         <translation> ミリ秒</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="205"/>
         <source>Setting</source>
-        <translation>設定</translation>
+        <translation type="vanished">設定</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="205"/>
         <source>Value</source>
         <comment>Value set for this setting</comment>
-        <translation>値</translation>
+        <translation type="vanished">値</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="420"/>
+        <location filename="../gui/advancedsettings.cpp" line="435"/>
         <source> (disabled)</source>
         <translation> (無効)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="422"/>
+        <location filename="../gui/advancedsettings.cpp" line="437"/>
         <source> (auto)</source>
         <translation> (自動)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="722"/>
-        <location filename="../gui/advancedsettings.cpp" line="729"/>
+        <location filename="../gui/advancedsettings.cpp" line="727"/>
+        <location filename="../gui/advancedsettings.cpp" line="734"/>
         <source> min</source>
         <comment> minutes</comment>
         <translation> 分</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="458"/>
+        <location filename="../gui/advancedsettings.cpp" line="473"/>
         <source>All addresses</source>
         <translation>すべてのアドレス</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="506"/>
         <source>qBittorrent Section</source>
-        <translation>qBittorrentセクション</translation>
+        <translation type="vanished">qBittorrentセクション</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="503"/>
-        <location filename="../gui/advancedsettings.cpp" line="511"/>
+        <location filename="../gui/advancedsettings.cpp" line="516"/>
         <source>Open documentation</source>
         <translation>ドキュメントを開く</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="459"/>
+        <location filename="../gui/advancedsettings.cpp" line="474"/>
         <source>All IPv4 addresses</source>
         <translation>すべてのIPv4アドレス</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="460"/>
+        <location filename="../gui/advancedsettings.cpp" line="475"/>
         <source>All IPv6 addresses</source>
         <translation>すべてのIPv6アドレス</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="514"/>
         <source>libtorrent Section</source>
-        <translation>libtorrentセクション</translation>
+        <translation type="vanished">libtorrentセクション</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="517"/>
+        <location filename="../gui/advancedsettings.cpp" line="522"/>
         <source>Fastresume files</source>
         <translation>Fastresumeファイル</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="518"/>
+        <location filename="../gui/advancedsettings.cpp" line="523"/>
         <source>SQLite database (experimental)</source>
         <translation>SQLiteデータベース(実験的)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="520"/>
+        <location filename="../gui/advancedsettings.cpp" line="525"/>
         <source>Resume data storage type (requires restart)</source>
         <translation>再開データのストレージタイプ(再起動が必要)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="537"/>
+        <location filename="../gui/advancedsettings.cpp" line="542"/>
         <source>Normal</source>
         <translation>標準</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="538"/>
+        <location filename="../gui/advancedsettings.cpp" line="543"/>
         <source>Below normal</source>
         <translation>標準以下</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="539"/>
+        <location filename="../gui/advancedsettings.cpp" line="544"/>
         <source>Medium</source>
         <translation>中</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="540"/>
+        <location filename="../gui/advancedsettings.cpp" line="545"/>
         <source>Low</source>
         <translation>低</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="541"/>
+        <location filename="../gui/advancedsettings.cpp" line="546"/>
         <source>Very low</source>
         <translation>最低</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="533"/>
+        <location filename="../gui/advancedsettings.cpp" line="538"/>
         <source>Physical memory (RAM) usage limit</source>
         <translation>物理メモリ(RAM)の使用限度</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="563"/>
+        <location filename="../gui/advancedsettings.cpp" line="568"/>
         <source>Asynchronous I/O threads</source>
         <translation>非同期I/Oスレッド数</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="571"/>
+        <location filename="../gui/advancedsettings.cpp" line="576"/>
         <source>Hashing threads</source>
         <translation>スレッドのハッシュ化</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="579"/>
+        <location filename="../gui/advancedsettings.cpp" line="584"/>
         <source>File pool size</source>
         <translation>ファイルプールサイズ</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="593"/>
+        <location filename="../gui/advancedsettings.cpp" line="598"/>
         <source>Outstanding memory when checking torrents</source>
         <translation>Torrentのチェックに使用するメモリー量</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="609"/>
+        <location filename="../gui/advancedsettings.cpp" line="614"/>
         <source>Disk cache</source>
         <translation>ディスクキャッシュ</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="615"/>
-        <location filename="../gui/advancedsettings.cpp" line="758"/>
-        <location filename="../gui/advancedsettings.cpp" line="779"/>
-        <location filename="../gui/advancedsettings.cpp" line="877"/>
-        <location filename="../gui/advancedsettings.cpp" line="1012"/>
+        <location filename="../gui/advancedsettings.cpp" line="620"/>
+        <location filename="../gui/advancedsettings.cpp" line="763"/>
+        <location filename="../gui/advancedsettings.cpp" line="784"/>
+        <location filename="../gui/advancedsettings.cpp" line="882"/>
+        <location filename="../gui/advancedsettings.cpp" line="1017"/>
         <source> s</source>
         <comment> seconds</comment>
         <translation> 秒</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="616"/>
+        <location filename="../gui/advancedsettings.cpp" line="621"/>
         <source>Disk cache expiry interval</source>
         <translation>ディスクキャッシュの書き込み間隔</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="624"/>
+        <location filename="../gui/advancedsettings.cpp" line="629"/>
         <source>Disk queue size</source>
         <translation>ディスクキューサイズ</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="641"/>
-        <location filename="../gui/advancedsettings.cpp" line="647"/>
+        <location filename="../gui/advancedsettings.cpp" line="646"/>
+        <location filename="../gui/advancedsettings.cpp" line="652"/>
         <source>Enable OS cache</source>
         <translation>OSのキャッシュを有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="657"/>
+        <location filename="../gui/advancedsettings.cpp" line="662"/>
         <source>Coalesce reads &amp; writes</source>
         <translation>コアレス読み込み／書き込み</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="662"/>
+        <location filename="../gui/advancedsettings.cpp" line="667"/>
         <source>Use piece extent affinity</source>
         <translation>ピースのエクステントアフィニティを使用する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="665"/>
+        <location filename="../gui/advancedsettings.cpp" line="670"/>
         <source>Send upload piece suggestions</source>
         <translation>アップロードピースの提案を送信する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="723"/>
-        <location filename="../gui/advancedsettings.cpp" line="730"/>
-        <location filename="../gui/advancedsettings.cpp" line="742"/>
-        <location filename="../gui/advancedsettings.cpp" line="750"/>
-        <location filename="../gui/advancedsettings.cpp" line="878"/>
+        <location filename="../gui/advancedsettings.cpp" line="728"/>
+        <location filename="../gui/advancedsettings.cpp" line="735"/>
+        <location filename="../gui/advancedsettings.cpp" line="747"/>
+        <location filename="../gui/advancedsettings.cpp" line="755"/>
+        <location filename="../gui/advancedsettings.cpp" line="883"/>
         <source>0 (disabled)</source>
         <translation>0 (無効)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="724"/>
+        <location filename="../gui/advancedsettings.cpp" line="729"/>
         <source>Save resume data interval [0: disabled]</source>
         <comment>How often the fastresume file is saved.</comment>
         <translation>再開データ保存間隔 [0: 無効]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="743"/>
+        <location filename="../gui/advancedsettings.cpp" line="748"/>
         <source>Outgoing ports (Min) [0: disabled]</source>
         <translation>送信ポート(最小) [0: 無効]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="751"/>
+        <location filename="../gui/advancedsettings.cpp" line="756"/>
         <source>Outgoing ports (Max) [0: disabled]</source>
         <translation>送信ポート(最大) [0: 無効]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="759"/>
+        <location filename="../gui/advancedsettings.cpp" line="764"/>
         <source>0 (permanent lease)</source>
         <translation>0 (永続リース)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="760"/>
+        <location filename="../gui/advancedsettings.cpp" line="765"/>
         <source>UPnP lease duration [0: permanent lease]</source>
         <translation>UPnPのリース期間 [0: 永続リース]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="766"/>
+        <location filename="../gui/advancedsettings.cpp" line="771"/>
         <source>Differentiated Services Code Point (DSCP) for connections to peers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="818"/>
+        <location filename="../gui/advancedsettings.cpp" line="823"/>
         <source>It appends the text to the window title to help distinguish qBittorrent instances</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="879"/>
+        <location filename="../gui/advancedsettings.cpp" line="884"/>
         <source>Stop tracker timeout [0: disabled]</source>
         <translation>停止トラッカーのタイムアウト [0: 無効]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="895"/>
+        <location filename="../gui/advancedsettings.cpp" line="900"/>
         <source>Notification timeout [0: infinite, -1: system default]</source>
         <translation>通知のタイムアウト [0: 無限, -1: システムデフォルト]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1020"/>
+        <location filename="../gui/advancedsettings.cpp" line="1025"/>
         <source>Maximum outstanding requests to a single peer</source>
         <translation>1つのピアへ送信する未処理リクエストの最大数</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="623"/>
-        <location filename="../gui/advancedsettings.cpp" line="670"/>
-        <location filename="../gui/advancedsettings.cpp" line="676"/>
-        <location filename="../gui/advancedsettings.cpp" line="700"/>
-        <location filename="../gui/advancedsettings.cpp" line="708"/>
+        <location filename="../gui/advancedsettings.cpp" line="628"/>
+        <location filename="../gui/advancedsettings.cpp" line="675"/>
+        <location filename="../gui/advancedsettings.cpp" line="681"/>
+        <location filename="../gui/advancedsettings.cpp" line="705"/>
+        <location filename="../gui/advancedsettings.cpp" line="713"/>
         <source> KiB</source>
         <translation> KiB</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="432"/>
+        <location filename="../gui/advancedsettings.cpp" line="447"/>
         <source> (infinite)</source>
         <translation>(無限)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="434"/>
+        <location filename="../gui/advancedsettings.cpp" line="449"/>
         <source> (system default)</source>
         <translation>(システムデフォルト)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="522"/>
+        <location filename="../gui/advancedsettings.cpp" line="527"/>
         <source>Delete files permanently</source>
         <translation>ファイルを完全に削除する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="523"/>
+        <location filename="../gui/advancedsettings.cpp" line="528"/>
         <source>Move files to trash (if possible)</source>
         <translation>ファイルをゴミ箱に移動する (可能な場合)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="525"/>
+        <location filename="../gui/advancedsettings.cpp" line="530"/>
         <source>Torrent content removing mode</source>
         <translation>Torrentコンテンツ削除モード</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="543"/>
+        <location filename="../gui/advancedsettings.cpp" line="548"/>
         <source>Process memory priority</source>
         <translation>プロセスのメモリー優先度</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="551"/>
+        <location filename="../gui/advancedsettings.cpp" line="556"/>
         <source>Bdecode depth limit</source>
         <translation>Bdecodeの深度制限</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="557"/>
+        <location filename="../gui/advancedsettings.cpp" line="562"/>
         <source>Bdecode token limit</source>
         <translation>Bdecodeのトークン制限</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="628"/>
+        <location filename="../gui/advancedsettings.cpp" line="633"/>
         <source>Default</source>
         <translation>デフォルト</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="629"/>
+        <location filename="../gui/advancedsettings.cpp" line="634"/>
         <source>Memory mapped files</source>
         <translation>メモリーマップドファイル</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="630"/>
+        <location filename="../gui/advancedsettings.cpp" line="635"/>
         <source>POSIX-compliant</source>
         <translation>POSIX準拠</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="631"/>
+        <location filename="../gui/advancedsettings.cpp" line="636"/>
         <source>Simple pread/pwrite</source>
         <translation>シンプルなpread/pwrite</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="633"/>
+        <location filename="../gui/advancedsettings.cpp" line="638"/>
         <source>Pread/pwrite</source>
-        <translation type="unfinished"></translation>
+        <translation>Pread/pwrite</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="636"/>
+        <location filename="../gui/advancedsettings.cpp" line="641"/>
         <source>Disk IO type (requires restart)</source>
         <translation>Disk IOタイプ(再起動が必要)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="640"/>
-        <location filename="../gui/advancedsettings.cpp" line="646"/>
+        <location filename="../gui/advancedsettings.cpp" line="645"/>
+        <location filename="../gui/advancedsettings.cpp" line="651"/>
         <source>Disable OS cache</source>
         <translation>OSのキャッシュを無効にする</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="643"/>
+        <location filename="../gui/advancedsettings.cpp" line="648"/>
         <source>Disk IO read mode</source>
         <translation>ディスクI/O読み込みモード</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="649"/>
+        <location filename="../gui/advancedsettings.cpp" line="654"/>
         <source>Write-through</source>
         <translation>ライトスルー</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="652"/>
+        <location filename="../gui/advancedsettings.cpp" line="657"/>
         <source>Disk IO write mode</source>
         <translation>ディスクI/O書き込みモード</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="672"/>
+        <location filename="../gui/advancedsettings.cpp" line="677"/>
         <source>Send buffer watermark</source>
         <translation>送信バッファーのウォーターマーク</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="678"/>
+        <location filename="../gui/advancedsettings.cpp" line="683"/>
         <source>Send buffer low watermark</source>
         <translation>送信バッファーのウォーターマーク最小値</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="684"/>
+        <location filename="../gui/advancedsettings.cpp" line="689"/>
         <source>Send buffer watermark factor</source>
         <translation>送信バッファーのウォーターマーク係数</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="690"/>
+        <location filename="../gui/advancedsettings.cpp" line="695"/>
         <source>Outgoing connections per second</source>
         <translation>1秒あたりの外部接続数</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="694"/>
+        <location filename="../gui/advancedsettings.cpp" line="699"/>
         <source>Allow outgoing connections when seeding</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="701"/>
-        <location filename="../gui/advancedsettings.cpp" line="709"/>
+        <location filename="../gui/advancedsettings.cpp" line="706"/>
+        <location filename="../gui/advancedsettings.cpp" line="714"/>
         <source>0 (system default)</source>
         <translation>0 (システムデフォルト)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="702"/>
+        <location filename="../gui/advancedsettings.cpp" line="707"/>
         <source>Socket send buffer size [0: system default]</source>
         <translation>ソケットの送信バッファサイズ [0: システムデフォルト]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="710"/>
+        <location filename="../gui/advancedsettings.cpp" line="715"/>
         <source>Socket receive buffer size [0: system default]</source>
         <translation>ソケットの受信バッファサイズ [0: システムデフォルト]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="716"/>
+        <location filename="../gui/advancedsettings.cpp" line="721"/>
         <source>Socket backlog size</source>
         <translation>ソケットで保留にできる接続待ちの数</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="731"/>
+        <location filename="../gui/advancedsettings.cpp" line="736"/>
         <source>Save statistics interval [0: disabled]</source>
         <comment>How often the statistics file is saved.</comment>
         <translation>統計保存間隔 [0: 無効]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="737"/>
+        <location filename="../gui/advancedsettings.cpp" line="742"/>
         <source>.torrent file size limit</source>
         <translation>&quot;.torrent&quot;ファイルのサイズ制限</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="769"/>
+        <location filename="../gui/advancedsettings.cpp" line="774"/>
         <source>Prefer TCP</source>
         <translation>TCPを優先</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="770"/>
+        <location filename="../gui/advancedsettings.cpp" line="775"/>
         <source>Peer proportional (throttles TCP)</source>
         <translation>ピアに比例(TCPをスロットル)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="780"/>
+        <location filename="../gui/advancedsettings.cpp" line="785"/>
         <source>Internal hostname resolver cache expiry interval</source>
         <translation>内部ホスト名リゾルバキャッシュの有効期限間隔</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="785"/>
+        <location filename="../gui/advancedsettings.cpp" line="790"/>
         <source>Support internationalized domain name (IDN)</source>
         <translation>国際化ドメイン名(IDN)に対応する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="790"/>
+        <location filename="../gui/advancedsettings.cpp" line="795"/>
         <source>Allow multiple connections from the same IP address</source>
         <translation>同じIPアドレスから複数の接続を許可する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="796"/>
+        <location filename="../gui/advancedsettings.cpp" line="801"/>
         <source>Allow multiple connections from the same Peer ID</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="802"/>
+        <location filename="../gui/advancedsettings.cpp" line="807"/>
         <source>Validate HTTPS tracker certificates</source>
         <translation>HTTPSトラッカーの証明書を検証する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="807"/>
+        <location filename="../gui/advancedsettings.cpp" line="812"/>
         <source>Server-side request forgery (SSRF) mitigation</source>
         <translation>サーバーサイドリクエストフォージェリ(SSRF)の軽減</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="812"/>
+        <location filename="../gui/advancedsettings.cpp" line="817"/>
         <source>Disallow connection to peers on privileged ports</source>
         <translation>特権ポートでのピアへの接続を許可しない</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="819"/>
+        <location filename="../gui/advancedsettings.cpp" line="824"/>
         <source>Customize application instance name</source>
         <translation>アプリケーションインスタンスのカスタマイズ</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="825"/>
+        <location filename="../gui/advancedsettings.cpp" line="830"/>
         <source>It controls the internal state update interval which in turn will affect UI updates</source>
         <translation>UIの更新に影響を与える内部状態の更新間隔をコントロールします。</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="826"/>
+        <location filename="../gui/advancedsettings.cpp" line="831"/>
         <source>Refresh interval</source>
         <translation>更新間隔</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="832"/>
+        <location filename="../gui/advancedsettings.cpp" line="837"/>
         <source>Resolve peer host names</source>
         <translation>ピアのホスト名を解決する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="859"/>
+        <location filename="../gui/advancedsettings.cpp" line="864"/>
         <source>IP address reported to trackers (requires restart)</source>
         <translation>トラッカーに報告するIPアドレス(再起動が必要)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="866"/>
+        <location filename="../gui/advancedsettings.cpp" line="871"/>
         <source>Port reported to trackers (requires restart) [0: listening port]</source>
         <translation>トラッカーに報告されるポート(再起動が必要) [0: 接続待ちポート]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="899"/>
+        <location filename="../gui/advancedsettings.cpp" line="904"/>
         <source>Reannounce to all trackers when IP or port changed</source>
         <translation>IPまたはポートに変更があったとき、すべてのトラッカーに再アナウンスする</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="913"/>
+        <location filename="../gui/advancedsettings.cpp" line="918"/>
         <source>Enable icons in menus</source>
         <translation>メニューのアイコン表示を有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="916"/>
+        <location filename="../gui/advancedsettings.cpp" line="921"/>
         <source>Attach &quot;Add new torrent&quot; dialog to main window</source>
         <translation>「新しいTorrernの追加」ダイアログをメインウィンドウに追加します</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="928"/>
+        <location filename="../gui/advancedsettings.cpp" line="933"/>
         <source>Enable port forwarding for embedded tracker</source>
         <translation>組み込みトラッカーのポート転送を有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="932"/>
+        <location filename="../gui/advancedsettings.cpp" line="937"/>
         <source>Enable quarantine for downloaded files</source>
         <translation>ダウンロードされたファイルの隔離を有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="934"/>
+        <location filename="../gui/advancedsettings.cpp" line="939"/>
         <source>Enable Mark-of-the-Web (MOTW) for downloaded files</source>
         <translation>ダウンロードされたファイルのMark-of-the-Web (MOTW)を有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="941"/>
+        <location filename="../gui/advancedsettings.cpp" line="946"/>
         <source>Affects certificate validation and non-torrent protocol activities (e.g. RSS feeds, program updates, torrent files, geoip db, etc)</source>
         <translation>証明書の検証とtorrentプロトコル以外のアクティビティ (RSSフィード、プログラムの更新、torrentファイル、geoip dbなど) に影響します。</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="942"/>
+        <location filename="../gui/advancedsettings.cpp" line="947"/>
         <source>Ignore SSL errors</source>
         <translation>SSLエラーを無視する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="945"/>
+        <location filename="../gui/advancedsettings.cpp" line="950"/>
         <source>Select Python Executable</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="946"/>
+        <location filename="../gui/advancedsettings.cpp" line="951"/>
         <source>(Auto detect if empty)</source>
         <translation>(空欄の場合は自動検出)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="948"/>
+        <location filename="../gui/advancedsettings.cpp" line="953"/>
         <source>Python executable path (may require restart)</source>
         <translation>Pythonの実行パス(再起動が必要)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="951"/>
+        <location filename="../gui/advancedsettings.cpp" line="956"/>
         <source>Start BitTorrent session in paused state</source>
         <translation>BitTorrentセッションを一時停止状態で開始する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="956"/>
+        <location filename="../gui/advancedsettings.cpp" line="961"/>
         <source> sec</source>
         <comment> seconds</comment>
         <translation> 秒</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="957"/>
+        <location filename="../gui/advancedsettings.cpp" line="962"/>
         <source>-1 (unlimited)</source>
         <translation>-1 (無制限)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="959"/>
+        <location filename="../gui/advancedsettings.cpp" line="964"/>
         <source>BitTorrent session shutdown timeout [-1: unlimited]</source>
         <translation>BitTorrentセッションのシャットダウンのタイムアウト [-1: 無制限]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="984"/>
+        <location filename="../gui/advancedsettings.cpp" line="989"/>
         <source>Confirm removal of tracker from all torrents</source>
         <translation>すべてのTorrentからトラッカーを削除するときは確認する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1002"/>
+        <location filename="../gui/advancedsettings.cpp" line="1007"/>
         <source>Peer turnover disconnect percentage</source>
         <translation>ピアターンオーバーの切断の割合</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1008"/>
+        <location filename="../gui/advancedsettings.cpp" line="1013"/>
         <source>Peer turnover threshold percentage</source>
         <translation>ピアターンオーバーのしきい値の割合</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1014"/>
+        <location filename="../gui/advancedsettings.cpp" line="1019"/>
         <source>Peer turnover disconnect interval</source>
         <translation>ピアターンオーバーの切断の間隔</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1026"/>
+        <location filename="../gui/advancedsettings.cpp" line="1031"/>
         <source>Maximum outstanding block requests from a peer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1029"/>
+        <location filename="../gui/advancedsettings.cpp" line="1034"/>
         <source>Resets to default if empty</source>
         <translation>空欄の場合はデフォルトにリセット</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1031"/>
+        <location filename="../gui/advancedsettings.cpp" line="1036"/>
         <source>DHT bootstrap nodes</source>
         <translation>DHTブートストラップノード</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1036"/>
+        <location filename="../gui/advancedsettings.cpp" line="1041"/>
         <source>STUN server for WebTorrent NAT traversal</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1044"/>
+        <location filename="../gui/advancedsettings.cpp" line="1049"/>
         <source>I2P inbound quantity</source>
         <translation>I2Pインバウンド量</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1049"/>
+        <location filename="../gui/advancedsettings.cpp" line="1054"/>
         <source>I2P outbound quantity</source>
         <translation>I2Pアウトバウンド量</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1054"/>
+        <location filename="../gui/advancedsettings.cpp" line="1059"/>
         <source>I2P inbound length</source>
         <translation>I2Pインバウンド長</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1059"/>
+        <location filename="../gui/advancedsettings.cpp" line="1064"/>
         <source>I2P outbound length</source>
         <translation>I2Pアウトバウンド長</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1065"/>
+        <location filename="../gui/advancedsettings.cpp" line="1070"/>
         <source>I2P inbound length variance</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1070"/>
+        <location filename="../gui/advancedsettings.cpp" line="1075"/>
         <source>I2P outbound length variance</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="883"/>
+        <location filename="../gui/advancedsettings.cpp" line="888"/>
         <source>Display notifications</source>
         <translation>通知を表示する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="886"/>
+        <location filename="../gui/advancedsettings.cpp" line="891"/>
         <source>Display notifications for added torrents</source>
         <translation>追加されたTorrentの通知を表示する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="902"/>
+        <location filename="../gui/advancedsettings.cpp" line="907"/>
         <source>Download tracker&apos;s favicon</source>
         <translation>トラッカーのファビコンをダウンロードする</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="906"/>
+        <location filename="../gui/advancedsettings.cpp" line="911"/>
         <source>Save path history length</source>
         <translation>保存パスの履歴数</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="909"/>
+        <location filename="../gui/advancedsettings.cpp" line="914"/>
         <source>Enable speed graphs</source>
         <translation>速度グラフを有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="961"/>
+        <location filename="../gui/advancedsettings.cpp" line="966"/>
         <source>Fixed slots</source>
         <translation>固定スロット数</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="962"/>
+        <location filename="../gui/advancedsettings.cpp" line="967"/>
         <source>Upload rate based</source>
         <translation>アップロード速度基準</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="964"/>
+        <location filename="../gui/advancedsettings.cpp" line="969"/>
         <source>Upload slots behavior</source>
         <translation>アップロードスロットの動作</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="967"/>
+        <location filename="../gui/advancedsettings.cpp" line="972"/>
         <source>Round-robin</source>
         <translation>ラウンドロビン</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="968"/>
+        <location filename="../gui/advancedsettings.cpp" line="973"/>
         <source>Fastest upload</source>
         <translation>最速アップロード</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="969"/>
+        <location filename="../gui/advancedsettings.cpp" line="974"/>
         <source>Anti-leech</source>
         <translation>アンチリーチ</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="971"/>
+        <location filename="../gui/advancedsettings.cpp" line="976"/>
         <source>Upload choking algorithm</source>
         <translation>アップロードのチョークアルゴリズム</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="976"/>
+        <location filename="../gui/advancedsettings.cpp" line="981"/>
         <source>Confirm torrent recheck</source>
         <translation>Torrentを再チェックするときは確認する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="980"/>
+        <location filename="../gui/advancedsettings.cpp" line="985"/>
         <source>Confirm removal of all tags</source>
         <translation>すべてのタグを削除するときは確認する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="988"/>
+        <location filename="../gui/advancedsettings.cpp" line="993"/>
         <source>Always announce to all trackers in a tier</source>
         <translation>常にティア内のすべてのトラッカーにアナウンスする</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="994"/>
+        <location filename="../gui/advancedsettings.cpp" line="999"/>
         <source>Always announce to all tiers</source>
         <translation>常にすべてのティアにアナウンスする</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="834"/>
+        <location filename="../gui/advancedsettings.cpp" line="839"/>
         <source>Any interface</source>
         <comment>i.e. Any network interface</comment>
         <translation>すべてのインターフェース</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="772"/>
+        <location filename="../gui/advancedsettings.cpp" line="777"/>
         <source>%1-TCP mixed mode algorithm</source>
         <comment>uTP-TCP mixed mode algorithm</comment>
         <translation>%1-TCP混合モードのアルゴリズム</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="829"/>
+        <location filename="../gui/advancedsettings.cpp" line="834"/>
         <source>Resolve peer countries</source>
         <translation>ピアの国籍を解決する</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="853"/>
+        <location filename="../gui/advancedsettings.cpp" line="858"/>
         <source>Network interface</source>
         <translation>ネットワークインターフェース</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="856"/>
+        <location filename="../gui/advancedsettings.cpp" line="861"/>
         <source>Optional IP address to bind to</source>
         <translation>バインドする任意のIPアドレス</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="872"/>
+        <location filename="../gui/advancedsettings.cpp" line="877"/>
         <source>Max concurrent HTTP announces</source>
         <translation>HTTPアナウンスの最大同時接続数</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="920"/>
+        <location filename="../gui/advancedsettings.cpp" line="925"/>
         <source>Enable embedded tracker</source>
         <translation>組み込みトラッカーを有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="925"/>
+        <location filename="../gui/advancedsettings.cpp" line="930"/>
         <source>Embedded tracker port</source>
         <translation>組み込みトラッカーのポート</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1112"/>
         <source>Network</source>
         <translation>ネットワーク</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1132"/>
         <source>Storage</source>
         <translation>ストレージ</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1161"/>
         <source>Peers and trackers</source>
         <translation>ピアとトラッカー</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1099"/>
         <source>Program behavior</source>
         <translation>プログラムの動作</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1102"/>
         <source>Display and notifications</source>
         <translation>表示と通知</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1114"/>
         <source>Network connection</source>
         <translation>ネットワーク接続</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1120"/>
         <source>Security and privacy</source>
         <translation>セキュリティとプライバシー</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1129"/>
         <source>Connection tuning</source>
         <translation>接続の調整</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1134"/>
         <source>Saving and torrent files</source>
         <translation>保存とトレントファイル</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1136"/>
         <source>Disk and memory</source>
         <translation>ディスクとメモリ</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1165"/>
         <source>Peers and seeding</source>
         <translation>ピアとシード</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1167"/>
         <source>DHT and I2P</source>
         <translation>DHT と I2P</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1097"/>
         <source>General</source>
         <translation>全般</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1163"/>
         <source>Trackers</source>
         <translation>トラッカー</translation>
     </message>
@@ -1576,38 +1593,38 @@
 <context>
     <name>AppController</name>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="948"/>
+        <location filename="../webui/api/appcontroller.cpp" line="978"/>
         <source>WebUI username must be at least 3 characters long</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="950"/>
+        <location filename="../webui/api/appcontroller.cpp" line="980"/>
         <source>WebUI username cannot contain a colon</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="957"/>
+        <location filename="../webui/api/appcontroller.cpp" line="987"/>
         <source>WebUI password must be at least 6 characters long</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="1287"/>
-        <location filename="../webui/api/appcontroller.cpp" line="1291"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1339"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1343"/>
         <source>Invalid directory path</source>
         <translation>無効なディレクトリーパスです</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="1293"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1345"/>
         <source>Directory does not exist</source>
         <translation>ディレクトリーが存在しません</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="1305"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1357"/>
         <source>Invalid mode, allowed values: %1</source>
         <translation>無効なモードです。使用できる値: %1</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="1390"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1433"/>
         <source>cookies must be array</source>
         <translation>クッキーは配列でなければなりません</translation>
     </message>
@@ -1615,121 +1632,121 @@
 <context>
     <name>Application</name>
     <message>
-        <location filename="../app/application.cpp" line="365"/>
+        <location filename="../app/application.cpp" line="396"/>
         <source>Running in portable mode. Auto detected profile folder at: %1</source>
         <translation>ポータブルモードで実行中です。自動検出されたプロファイルフォルダー: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="367"/>
+        <location filename="../app/application.cpp" line="398"/>
         <source>Redundant command line flag detected: &quot;%1&quot;. Portable mode implies relative fastresume.</source>
         <translation>不要なコマンドラインオプションを検出しました: &quot;%1&quot; 。 ポータブルモードには、&quot;relative fastresume&quot;機能が含まれています。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="371"/>
+        <location filename="../app/application.cpp" line="402"/>
         <source>Using config directory: %1</source>
         <translation>次の設定ディレクトリーを使用します: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="745"/>
+        <location filename="../app/application.cpp" line="776"/>
         <source>Torrent name: %1</source>
         <translation>Torrent名: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="746"/>
+        <location filename="../app/application.cpp" line="777"/>
         <source>Torrent size: %1</source>
         <translation>Torrentサイズ: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="747"/>
+        <location filename="../app/application.cpp" line="778"/>
         <source>Save path: %1</source>
         <translation>保存パス: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="748"/>
+        <location filename="../app/application.cpp" line="779"/>
         <source>The torrent was downloaded in %1.</source>
         <comment>The torrent was downloaded in 1 hour and 20 seconds</comment>
         <translation>Torrentは%1にダウンロードされました。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="750"/>
-        <location filename="../app/application.cpp" line="765"/>
+        <location filename="../app/application.cpp" line="781"/>
+        <location filename="../app/application.cpp" line="796"/>
         <source>Thank you for using qBittorrent.</source>
         <translation>qBittorrentをご利用いただきありがとうございます。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="793"/>
+        <location filename="../app/application.cpp" line="824"/>
         <source>Torrent: %1, sending mail notification</source>
         <translation>Torrent: %1で通知メールが送信されました</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="989"/>
+        <location filename="../app/application.cpp" line="1040"/>
         <source>Add torrent failed</source>
         <translation>Torrentが追加できませんでした</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="990"/>
+        <location filename="../app/application.cpp" line="1041"/>
         <source>Couldn&apos;t add torrent &apos;%1&apos;, reason: %2.</source>
         <translation>Torrent(%1)を追加できませんでした。理由: %2</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1039"/>
+        <location filename="../app/application.cpp" line="1090"/>
         <source>The WebUI administrator username is: %1</source>
         <translation>WebUI管理者のユーザー名: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1040"/>
+        <location filename="../app/application.cpp" line="1091"/>
         <source>The WebUI administrator password was not set. A temporary password is provided for this session: %1</source>
         <translation>WebUI管理者のパスワードが設定されていません。このセッションは、一時的なパスワードが与えられます: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1041"/>
+        <location filename="../app/application.cpp" line="1092"/>
         <source>You should set your own password in program preferences.</source>
         <translation>プログラムの設定で独自のパスワードを設定する必要があります。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1047"/>
+        <location filename="../app/application.cpp" line="1098"/>
         <source>The WebUI is disabled! To enable the WebUI, edit the config file manually.</source>
         <translation>WebUIが無効です。WebUIを有効にするには設定ファイルを手動で編集します。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="652"/>
+        <location filename="../app/application.cpp" line="683"/>
         <source>Running external program. Torrent: &quot;%1&quot;. Command: `%2`</source>
         <translation>外部プログラムを実行中。 Torrent: &quot;%1&quot;. コマンド: `%2`</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="653"/>
+        <location filename="../app/application.cpp" line="684"/>
         <source>Failed to run external program. Torrent: &quot;%1&quot;. Command: `%2`</source>
         <translation>外部プログラムが実行できませんでした。Torrent: &quot;%1.&quot; コマンド: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="755"/>
+        <location filename="../app/application.cpp" line="786"/>
         <source>Torrent &quot;%1&quot; has finished downloading</source>
         <translation>Torrent(%1)のダウンロードが完了しました</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="891"/>
+        <location filename="../app/application.cpp" line="931"/>
         <source>WebUI will be started shortly after internal preparations. Please wait...</source>
         <translation>準備ができ次第、WebUIが開始されます。しばらくお待ちください...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="916"/>
-        <location filename="../app/application.cpp" line="1078"/>
+        <location filename="../app/application.cpp" line="967"/>
+        <location filename="../app/application.cpp" line="1129"/>
         <source>Loading torrents...</source>
         <translation>Torrentを読み込み中...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="919"/>
+        <location filename="../app/application.cpp" line="970"/>
         <source>E&amp;xit</source>
         <translation>終了(&amp;X)</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="971"/>
+        <location filename="../app/application.cpp" line="1022"/>
         <source>I/O Error</source>
         <comment>i.e: Input/Output Error</comment>
         <translation>I/Oエラー</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="972"/>
+        <location filename="../app/application.cpp" line="1023"/>
         <source>An I/O error occurred for torrent &apos;%1&apos;.
  Reason: %2</source>
         <comment>e.g: An error occurred for torrent &apos;xxx.avi&apos;.
@@ -1738,130 +1755,130 @@
  理由: %2</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="984"/>
+        <location filename="../app/application.cpp" line="1035"/>
         <source>Torrent added</source>
         <translation>Torrentが追加されました</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="984"/>
+        <location filename="../app/application.cpp" line="1035"/>
         <source>&apos;%1&apos; was added.</source>
         <comment>e.g: xxx.avi was added.</comment>
         <translation>&apos;%1&apos;が追加されました。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="978"/>
+        <location filename="../app/application.cpp" line="1029"/>
         <source>Download completed</source>
         <translation>ダウンロードが完了しました</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="361"/>
+        <location filename="../app/application.cpp" line="392"/>
         <source>qBittorrent %1 started. Process ID: %2</source>
         <comment>qBittorrent v3.2.0alpha started</comment>
         <translation>qBittorrent %1 が開始されました。プロセスID: %2</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="764"/>
+        <location filename="../app/application.cpp" line="795"/>
         <source>This is a test email.</source>
         <translation>これはテストメールです。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="769"/>
+        <location filename="../app/application.cpp" line="800"/>
         <source>Test email</source>
         <translation>テストメール</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="978"/>
+        <location filename="../app/application.cpp" line="1029"/>
         <source>&apos;%1&apos; has finished downloading.</source>
         <comment>e.g: xxx.avi has finished downloading.</comment>
         <translation>&apos;%1&apos;のダウンロードが完了しました。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1021"/>
+        <location filename="../app/application.cpp" line="1072"/>
         <source>Information</source>
         <translation>情報</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1026"/>
+        <location filename="../app/application.cpp" line="1077"/>
         <source>To fix the error, you may need to edit the config file manually.</source>
         <translation>エラーを修正するには、設定ファイルを手動で編集する必要があります。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1035"/>
+        <location filename="../app/application.cpp" line="1086"/>
         <source>To control qBittorrent, access the WebUI at: %1</source>
         <translation>qBittorrentを操作するには、Web UI(%1)にアクセスしてください</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1078"/>
+        <location filename="../app/application.cpp" line="1129"/>
         <source>Exit</source>
         <translation>終了</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1124"/>
+        <location filename="../app/application.cpp" line="1175"/>
         <source>Recursive download confirmation</source>
         <translation>再帰的なダウンロードの確認</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1125"/>
+        <location filename="../app/application.cpp" line="1176"/>
         <source>The torrent &apos;%1&apos; contains .torrent files, do you want to proceed with their downloads?</source>
         <translation>Torrent(%1)は&quot;.torrent&quot;ファイルを含んでいます。これらのダウンロードを行いますか？</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1131"/>
+        <location filename="../app/application.cpp" line="1182"/>
         <source>Never</source>
         <translation>しない</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1160"/>
+        <location filename="../app/application.cpp" line="1211"/>
         <source>Recursive download .torrent file within torrent. Source torrent: &quot;%1&quot;. File: &quot;%2&quot;</source>
         <translation>Torrent内の&quot;.torrent&quot;ファイルが再帰的にダウンロードされます。ソースTorrent: &quot;%1&quot;. ファイル: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1251"/>
+        <location filename="../app/application.cpp" line="1302"/>
         <source>Failed to set physical memory (RAM) usage limit. Error code: %1. Error message: &quot;%2&quot;</source>
         <translation>物理メモリー(RAM)の使用限度を設定できませんでした。エラーコード: %1. エラーメッセージ: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1286"/>
+        <location filename="../app/application.cpp" line="1337"/>
         <source>Failed to set physical memory (RAM) usage hard limit. Requested size: %1. System hard limit: %2. Error code: %3. Error message: &quot;%4&quot;</source>
         <translation>物理メモリー(RAM)の絶対的な使用量を設定できませんでした。要求サイズ: %1. システムの絶対制限: %2. エラーコード: %3. エラーメッセージ: &quot;%4&quot;</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1389"/>
+        <location filename="../app/application.cpp" line="1440"/>
         <source>Load Qt translation successful. Locale: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1393"/>
+        <location filename="../app/application.cpp" line="1444"/>
         <source>Load Qt translation failed. Temporarily falling back to English. Locale not found: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1401"/>
+        <location filename="../app/application.cpp" line="1452"/>
         <source>Load qBittorrent translation successful. Locale: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1405"/>
+        <location filename="../app/application.cpp" line="1456"/>
         <source>Load qBittorrent translation failed. Temporarily falling back to English. Locale not found: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1423"/>
+        <location filename="../app/application.cpp" line="1474"/>
         <source>qBittorrent termination initiated</source>
         <translation>qBittorrentの終了を開始しました</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1429"/>
+        <location filename="../app/application.cpp" line="1480"/>
         <source>qBittorrent is shutting down...</source>
         <translation>qBittorrentはシャットダウンしています...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1457"/>
+        <location filename="../app/application.cpp" line="1508"/>
         <source>Saving torrent progress...</source>
         <translation>Torrentの進捗状況を保存しています...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1498"/>
+        <location filename="../app/application.cpp" line="1550"/>
         <source>qBittorrent is now ready to exit</source>
         <translation>qBittorrentは終了準備ができました</translation>
     </message>
@@ -1975,290 +1992,290 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>エクスポート(&amp;E)...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="114"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="117"/>
         <source>Matches articles based on episode filter.</source>
         <translation>エピソードフィルターを使用して記事をマッチします。</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="114"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="117"/>
         <source>Example: </source>
         <translation>例: </translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="115"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="118"/>
         <source> will match 2, 5, 8 through 15, 30 and onward episodes of season one</source>
         <comment>example X will match</comment>
         <translation> シーズン1の2、5、8から15、30以降の各エピソードにマッチします</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="116"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="119"/>
         <source>Episode filter rules: </source>
         <translation>エピソードフィルターのルール: </translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="116"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="119"/>
         <source>Season number is a mandatory non-zero value</source>
         <translation>シーズン番号は、0以外の値(必須)です</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="118"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="121"/>
         <source>Filter must end with semicolon</source>
         <translation>フィルターはセミコロンで終わる必要があります</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="119"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="122"/>
         <source>Three range types for episodes are supported: </source>
         <translation>エピソードの範囲指定は3種類あります: </translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="120"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="123"/>
         <source>Single number: &lt;b&gt;1x25;&lt;/b&gt; matches episode 25 of season one</source>
         <translation>単数: &lt;b&gt;1x25;&lt;/b&gt; は、シーズン1のエピソード25にマッチします</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="121"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="124"/>
         <source>Normal range: &lt;b&gt;1x25-40;&lt;/b&gt; matches episodes 25 through 40 of season one</source>
         <translation>標準範囲: &lt;b&gt;1x25-40;&lt;/b&gt; は、シーズン1のエピソード25から40にマッチします</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="117"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="120"/>
         <source>Episode number is a mandatory positive value</source>
         <translation>エピソード番号は、整数値(必須)です</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="66"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="67"/>
         <source>Rules</source>
         <translation>ルール</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="67"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="68"/>
         <source>Rules (legacy)</source>
         <translation>ルール(レガシー)</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="97"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="100"/>
         <source>Clone selected rule to a new rule.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="98"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="101"/>
         <source>The cloned rule will be set as disabled and the downloaded episodes history will be cleared.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="122"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="125"/>
         <source>Infinite range: &lt;b&gt;1x25-;&lt;/b&gt; matches episodes 25 and upward of season one, and all episodes of later seasons</source>
         <translation>無限範囲: &lt;b&gt;1x25-;&lt;/b&gt; は、シーズン1のエピソード25以降と、それ以降のすべてのシーズンのすべてのエピソードにマッチします</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="325"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="331"/>
         <source>Last Match: %1 days ago</source>
         <translation>前回のマッチ: %1日前</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="327"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="333"/>
         <source>Last Match: Unknown</source>
         <translation>前回のマッチ: 不明</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="394"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="400"/>
         <source>New rule name</source>
         <translation>新しいルール名</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="394"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="400"/>
         <source>Please type the name of the new download rule.</source>
         <translation>新しいダウンロードルールの名前を入力してください。</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="400"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="576"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="597"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="406"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="582"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="603"/>
         <source>Rule name conflict</source>
         <translation>ルール名の競合</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="401"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="577"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="598"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="407"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="583"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="604"/>
         <source>A rule with this name already exists, please choose another name.</source>
         <translation>入力された名前のルールはすでに存在しています。別の名前を選んでください。</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="418"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="424"/>
         <source>Are you sure you want to remove the download rule named &apos;%1&apos;?</source>
         <translation>ダウンロードルール&apos;%1&apos;を削除しますか？</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="420"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="426"/>
         <source>Are you sure you want to remove the selected download rules?</source>
         <translation>選択したダウンロードルールを削除しますか？</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="421"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="427"/>
         <source>Rule deletion confirmation</source>
         <translation>ルール削除の確認</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="437"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="443"/>
         <source>Invalid action</source>
         <translation>無効な操作</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="438"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="444"/>
         <source>The list is empty, there is nothing to export.</source>
         <translation>リストが空のため、エクスポートするものがありません。</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="444"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="450"/>
         <source>Export RSS rules</source>
         <translation>RSSルールのエクスポート</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="471"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="477"/>
         <source>I/O Error</source>
         <translation>I/Oエラー</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="472"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="478"/>
         <source>Failed to create the destination file. Reason: %1</source>
         <translation>出力ファイルを作成できませんでした。理由: %1</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="480"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="486"/>
         <source>Import RSS rules</source>
         <translation>RSSルールのインポート</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="509"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="515"/>
         <source>Failed to import the selected rules file. Reason: %1</source>
         <translation>選択したルールファイルをインポートできませんでした。理由: %1</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="518"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="524"/>
         <source>Add new rule...</source>
         <translation>新しいルールを追加...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="527"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="533"/>
         <source>Delete rule</source>
         <translation>ルールを削除</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="530"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="536"/>
         <source>Rename rule...</source>
         <translation>ルール名を変更...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="533"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="539"/>
         <source>Clone rule...</source>
-        <translation type="unfinished"></translation>
+        <translation>ルール名を複製...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="538"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="544"/>
         <source>Delete selected rules</source>
         <translation>選択したルールを削除</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="543"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="549"/>
         <source>Clear downloaded episodes...</source>
         <translation>ダウンロードしたエピソードをクリア...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="561"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="567"/>
         <source>Rule cloning</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="561"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="567"/>
         <source>Please type the name for the clone of the download rule.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="590"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="596"/>
         <source>Rule renaming</source>
         <translation>ルール名の変更</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="590"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="596"/>
         <source>Please type the new rule name</source>
         <translation>新しいルール名を入力してください</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="618"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="624"/>
         <source>Clear downloaded episodes</source>
         <translation>ダウンロードしたエピソードのクリア</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="619"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="625"/>
         <source>Are you sure you want to clear the list of downloaded episodes for the selected rule?</source>
         <translation>選択されたルールのダウンロード済みエピソードのリストをクリアしますか？</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="733"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="739"/>
         <source>Regex mode: use Perl-compatible regular expressions</source>
         <translation>正規表現モード: Perl互換の正規表現を使用します</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="783"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="830"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="789"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="836"/>
         <source>Position %1: %2</source>
         <translation>位置 %1: %2</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="737"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="743"/>
         <source>Wildcard mode: you can use</source>
         <translation>ワイルドカードモード: 以下の文字が使用できます</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="490"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="508"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="496"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="514"/>
         <source>Import error</source>
         <translation>インポートエラー</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="491"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="497"/>
         <source>Failed to read the file. %1</source>
         <translation>ファイル(%1)を読み込めませんでした。</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="738"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="744"/>
         <source>? to match any single character</source>
         <translation>&quot;?&quot;は任意の1文字にマッチします</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="739"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="745"/>
         <source>* to match zero or more of any characters</source>
         <translation>&quot;*&quot;は任意の0文字以上の文字列にマッチします</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="740"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="746"/>
         <source>Whitespaces count as AND operators (all words, any order)</source>
         <translation>空白は&quot;AND&quot;演算子とみなされます(すべての単語、語順は任意)</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="741"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="747"/>
         <source>| is used as OR operator</source>
         <translation>&quot;|&quot;は&quot;OR&quot;演算子として使用します</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="742"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="748"/>
         <source>If word order is important use * instead of whitespace.</source>
         <translation>語順が重要な場合は、空白ではなく&apos;&quot;*&quot;を使用します。</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="749"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="755"/>
         <source>An expression with an empty %1 clause (e.g. %2)</source>
         <comment>We talk about regex/wildcards in the RSS filters section here. So a valid sentence would be: An expression with an empty | clause (e.g. expr|)</comment>
         <translation>空の&quot;%1&quot;を指定した場合(例: %2)は、</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="753"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="759"/>
         <source> will match all articles.</source>
         <translation> すべての記事にマッチします。</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="754"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="760"/>
         <source> will exclude all articles.</source>
         <translation>すべての記事にマッチしません。</translation>
     </message>
@@ -2300,72 +2317,69 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 <context>
     <name>BitTorrent::BencodeResumeDataStorage</name>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="119"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="175"/>
         <source>Cannot create torrent resume folder: &quot;%1&quot;</source>
         <translation>Torrentの再開フォルダー(%1)を作成できません。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="240"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="300"/>
         <source>Cannot parse resume data: invalid format</source>
         <translation>再開データの解析ができませんでした:  無効なフォーマット</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="318"/>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="330"/>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="339"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="378"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="390"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="399"/>
         <source>Cannot parse torrent info: %1</source>
         <translation>Torrent情報の解析ができませんでした: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="321"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="381"/>
         <source>Cannot parse torrent info: invalid format</source>
         <translation>Torrent情報の解析ができませんでした: 無効なフォーマット</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="351"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="411"/>
         <source>Mismatching info-hash detected in resume data</source>
         <translation>再開データでinfoハッシュの不一致が検出されました</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="358"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="418"/>
         <source>Corrupted resume data: %1</source>
         <translation>破損した再開データ: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="358"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="418"/>
         <source>save_path is invalid</source>
         <translation>save_pathが無効です</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="449"/>
         <source>Couldn&apos;t save torrent metadata to &apos;%1&apos;. Error: %2.</source>
-        <translation>%1にTorrentのメタデータを保存できませんでした。 エラー: %2.</translation>
+        <translation type="vanished">%1にTorrentのメタデータを保存できませんでした。 エラー: %2.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="487"/>
         <source>Couldn&apos;t save torrent resume data to &apos;%1&apos;. Error: %2.</source>
-        <translation>%1 にTorrentの再開データを保存できませんでした。 エラー: %2。</translation>
+        <translation type="vanished">%1 にTorrentの再開データを保存できませんでした。 エラー: %2。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="194"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="254"/>
         <source>Couldn&apos;t load torrents queue: %1</source>
         <translation>Torrentキューを読み込めませんでした: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="237"/>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="311"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="297"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="371"/>
         <source>Cannot parse resume data: %1</source>
         <translation>再開データの解析ができませんでした:  %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="372"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="432"/>
         <source>Resume data is invalid: neither metadata nor info-hash was found</source>
         <translation>再開データが無効です。メタデータもinfoハッシュも見つかりませんでした。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="512"/>
         <source>Couldn&apos;t save data to &apos;%1&apos;. Error: %2</source>
-        <translation>%1 にデータを保存できませんでした。 エラー: %2</translation>
+        <translation type="vanished">%1 にデータを保存できませんでした。 エラー: %2</translation>
     </message>
 </context>
 <context>
@@ -2425,617 +2439,616 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>save_pathが無効です</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="774"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="777"/>
         <source>Save resume data transaction failed. Error: %1</source>
         <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t begin transaction. Error: %1</source>
-        <translation type="vanished">トランザクションを開始できませんでした。エラー: %1</translation>
     </message>
 </context>
 <context>
     <name>BitTorrent::ResumeDataStorage</name>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="906"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="908"/>
         <source>Couldn&apos;t save torrent metadata. Error: %1.</source>
         <translation>Torrentのメタデータを保存できませんでした。 エラー: %1。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="967"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="969"/>
         <source>Couldn&apos;t store resume data for torrent &apos;%1&apos;. Error: %2</source>
         <translation>Torrent(%1)の再開データを保存できませんでした。 エラー: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="995"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="997"/>
         <source>Couldn&apos;t delete resume data of torrent &apos;%1&apos;. Error: %2</source>
         <translation>Torrent(%1)の再開データを削除できませんでした。 エラー: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="1029"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="1031"/>
         <source>Couldn&apos;t store torrents queue positions. Error: %1</source>
         <translation>Torrentキューの位置を保存できませんでした。エラー: %1</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="566"/>
+        <source>Couldn&apos;t save torrent metadata to &apos;%1&apos;. Error: %2.</source>
+        <translation type="unfinished">%1にTorrentのメタデータを保存できませんでした。 エラー: %2.</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="604"/>
+        <source>Couldn&apos;t save torrent resume data to &apos;%1&apos;. Error: %2.</source>
+        <translation type="unfinished">%1 にTorrentの再開データを保存できませんでした。 エラー: %2。</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="639"/>
+        <source>Couldn&apos;t save data to &apos;%1&apos;. Error: %2</source>
+        <translation type="unfinished">%1 にデータを保存できませんでした。 エラー: %2</translation>
     </message>
 </context>
 <context>
     <name>BitTorrent::SessionImpl</name>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="855"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1864"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
         <source>Distributed Hash Table (DHT) support: %1</source>
         <translation>分散ハッシュテーブル(DHT)サポート: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="855"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1864"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1865"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1866"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3936"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4947"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
         <source>ON</source>
         <translation>ON</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="855"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1864"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1865"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1866"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3936"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4947"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
         <source>OFF</source>
         <translation>OFF</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1865"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
         <source>Local Peer Discovery support: %1</source>
         <translation>ローカルピア検出サポート: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="884"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="889"/>
         <source>Restart is required to toggle Peer Exchange (PeX) support</source>
         <translation>ピア交換(PeX)サポートに切り換えるには再起動が必要です</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1576"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1581"/>
         <source>Failed to resume torrent. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>Torrent(%1)が再開できませんでした。理由: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1627"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1634"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1632"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1639"/>
         <source>Failed to resume torrent: inconsistent torrent ID is detected. Torrent: &quot;%1&quot;</source>
         <translation>Torrentが再開できませんでした:  不整合なTorrent IDが検出されました。 Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1668"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1673"/>
         <source>Detected inconsistent data: category is missing from the configuration file. Category will be recovered but its settings will be reset to default. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>不整合なデータが検出されました: 設定ファイルからカテゴリーが欠落しています。カテゴリーは復元されますが、設定はデフォルトにリセットされます。 Torrent: &quot;%1&quot;. カテゴリー: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1675"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1680"/>
         <source>Detected inconsistent data: invalid category. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>不整合なデータが検出されました: 無効なカテゴリーです。 Torrent: &quot;%1&quot;. カテゴリー: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1690"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1695"/>
         <source>Detected mismatch between the save paths of the recovered category and the current save path of the torrent. Torrent is now switched to Manual mode. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>復元されたカテゴリーの保存パスとTorrentの現在の保存パスの不一致が検出されました。Torrentは手動モードに切り替わりました。 Torrent: &quot;%1&quot;. カテゴリー: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1704"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1709"/>
         <source>Detected inconsistent data: tag is missing from the configuration file. Tag will be recovered. Torrent: &quot;%1&quot;. Tag: &quot;%2&quot;</source>
         <translation>不整合なデータが検出されました: 設定ファイルからタグが欠落しています。タグは復元されます。 Torrent: &quot;%1&quot;. タグ: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1710"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1715"/>
         <source>Detected inconsistent data: invalid tag. Torrent: &quot;%1&quot;. Tag: &quot;%2&quot;</source>
         <translation>不整合なデータが検出されました: 無効なタグです。 Torrent: &quot;%1&quot;. タグ: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1788"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1793"/>
         <source>System wake-up event detected. Re-announcing to all the trackers...</source>
         <translation>システムのウェイクアップイベントが検出されました。すべてのトラッカーに再アナウンス中です...</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1862"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
         <source>Peer ID: &quot;%1&quot;</source>
         <translation>ピアID: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1863"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
         <source>HTTP User-Agent: &quot;%1&quot;</source>
         <translation>HTTP User-Agent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1866"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
         <source>Peer Exchange (PeX) support: %1</source>
         <translation>ピア交換(PeX)サポート: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4947"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
         <source>Anonymous mode: %1</source>
         <translation>匿名モード: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3935"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3940"/>
         <source>Encryption support: %1</source>
         <translation>暗号化サポート: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3936"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
         <source>FORCED</source>
         <translation>強制</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2346"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2351"/>
         <source>Could not find GUID of network interface. Interface: &quot;%1&quot;</source>
         <translation>ネットワークインターフェースのGUIDが見つかりませんでした。インターフェース: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2363"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2368"/>
         <source>Trying to listen on the following list of IP addresses: &quot;%1&quot;</source>
         <translation>次のIPアドレスリストで接続待ちを試行しています: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2518"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2523"/>
         <source>Torrent reached the share ratio limit.</source>
         <translation>Torrentが共有比制限に達しました。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2536"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2541"/>
         <source>Torrent reached the share limit(s).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2557"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2562"/>
         <source>Torrent: &quot;%1&quot;.</source>
         <translation>Torrent: &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2577"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2582"/>
         <source>Super seeding enabled.</source>
         <translation>スーパーシードが有効になりました。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2710"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2715"/>
         <source>Could not remove .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: %3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5509"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5532"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5514"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5537"/>
         <source>Failed to backup .torrent file. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5538"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5543"/>
         <source>Could not parse backup Magnet URI. Torrent: &quot;%1&quot;. URI: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5681"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5686"/>
         <source>Could not move .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6407"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6419"/>
         <source>Port forwarding failed. Protocol: %1. Local address: &quot;%2&quot;. Message: &quot;%3&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6411"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6423"/>
         <source>Port forwarding failed. Protocol: %1. Message: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6420"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6432"/>
         <source>Port forwarding succeeded. Protocol: %1. Local address: &quot;%2&quot;. External port: %3. Message: &quot;%4&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6424"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6436"/>
         <source>Port forwarding succeeded. Protocol: %1. External port: %2. Message: &quot;%3&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6861"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6873"/>
         <source>IP banned by libtorrent. IP: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7057"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7149"/>
         <source>Failed to load additional trackers from file. Reason: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2524"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2529"/>
         <source>Torrent reached the seeding time limit.</source>
         <translation>Torrentがシード時間制限に達しました。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2530"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2535"/>
         <source>Torrent reached the inactive seeding time limit.</source>
         <translation>Torrentが非稼働シードの時間制限に達しました。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1727"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1732"/>
         <source>Failed to load torrent. Reason: &quot;%1&quot;</source>
         <translation>Torrentが読み込めませんでした。 理由: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6760"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6772"/>
         <source>I2P error. Message: &quot;%1&quot;.</source>
         <translation>I2Pエラー。 メッセージ: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3207"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3212"/>
         <source>UPnP/NAT-PMP support: ON</source>
         <translation>UPnP/NAT-PMPサポート: ON</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="799"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="804"/>
         <source>Saving resume data completed.</source>
         <translation>再開データが保存されました。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="810"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="815"/>
         <source>BitTorrent session successfully finished.</source>
         <translation>BitTorrentセッションが正常に終了しました。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="812"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="817"/>
         <source>Session shutdown timed out.</source>
         <translation>セッションのシャットダウンがタイムアウトしました。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2561"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2566"/>
         <source>Removing torrent.</source>
         <translation>Torrentを削除しています。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2566"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2571"/>
         <source>Removing torrent and deleting its content.</source>
         <translation>Torrentとそのコンテンツを削除しています。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2572"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2577"/>
         <source>Torrent stopped.</source>
         <translation>Torrentが停止されました。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2586"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2591"/>
         <source>Torrent content removed. Torrent: &quot;%1&quot;</source>
         <translation>Torrent(%1)のコンテンツが削除されました。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2590"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2595"/>
         <source>Failed to remove torrent content. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Torrent(%1)のコンテンツが削除できませんでした。理由: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2718"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2723"/>
         <source>Torrent removed. Torrent: &quot;%1&quot;</source>
         <translation>Torrent(%1)が削除されました。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2910"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2915"/>
         <source>Merging of trackers is disabled</source>
         <translation>トラッカーのマージは無効です</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2920"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2925"/>
         <source>Trackers cannot be merged because it is a private torrent</source>
         <translation>プライベートTorrentのため、トラッカーはマージできません。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2931"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2936"/>
         <source>Trackers are merged from new source</source>
         <translation>トラッカーは新しいソースからマージされます。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3153"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3158"/>
         <source>Failed to add torrent. Reason: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3226"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3231"/>
         <source>UPnP/NAT-PMP support: OFF</source>
         <translation>UPnP/NAT-PMPサポート: OFF</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3333"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3338"/>
         <source>Failed to download torrent metadata. Reason: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Failed to export torrent. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
-        <translation type="vanished">Torrentがエクスポートできませんでした。 Torrent: &quot;%1&quot;. 保存先: &quot;%2&quot;. 理由: &quot;%3&quot;</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3397"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3402"/>
         <source>Aborted saving resume data. Number of outstanding torrents: %1</source>
         <translation>再開データの保存が中断されました。未処理Torrent数: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3533"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3538"/>
         <source>The configured network address is invalid. Address: &quot;%1&quot;</source>
         <translation>構成されたネットワークアドレスが無効です。 アドレス: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3574"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3608"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3579"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3613"/>
         <source>Failed to find the configured network address to listen on. Address: &quot;%1&quot;</source>
         <translation>接続待ちをする構成されたネットワークアドレスが見つかりませんでした。アドレス: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3587"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3592"/>
         <source>The configured network interface is invalid. Interface: &quot;%1&quot;</source>
         <translation>構成されたネットワークインターフェースが無効です。 インターフェース: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4246"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4251"/>
         <source>Tracker list updated</source>
         <translation>トラッカーリストが更新されました</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4250"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4255"/>
         <source>Failed to update tracker list. Reason: &quot;%1&quot;</source>
         <translation>トラッカーリストが更新できませんでした。 理由: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5581"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5586"/>
         <source>Added tracker to torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
         <translation>Torrentにトラッカーが追加されました。 Torrent: &quot;%1&quot;. トラッカー: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5588"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5593"/>
         <source>Removed tracker from torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
         <translation>Torrentからトラッカーが削除されました。 Torrent: &quot;%1&quot;. トラッカー: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5600"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5605"/>
         <source>Added URL seed to torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
         <translation>TorrentにURLシードが追加されました。 Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5606"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5611"/>
         <source>Removed URL seed from torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
         <translation>TorrentからURLシードが削除されました。 Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6889"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6901"/>
         <source>Generate resume data failed. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>Torrent(%1)の再開データを生成できませんでした。エラー: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6905"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6917"/>
         <source>Failed to restore torrent. Files were probably moved or storage isn&apos;t accessible. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>Torrentが復元できませんでした。ファイルが移動されたか、ストレージにアクセスできない可能性があります。Torrent: &quot;%1&quot;. 理由: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6932"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6944"/>
         <source>File rename failed. Torrent: &quot;%1&quot;, file: &quot;%2&quot;, reason: &quot;%3&quot;</source>
         <translation>Torrent(%1)のファイル(%2)のファイル名を変更できませんでした。 理由: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6949"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6961"/>
         <source>Performance alert: %1. More info: %2</source>
         <translation>パフォーマンスアラート: %1. 詳細: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7026"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7118"/>
         <source>Failed to remove partfile. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;.</source>
         <translation>Torrent(%1)の部分ファイルが削除できませんでした。理由: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5639"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5644"/>
         <source>Torrent resumed. Torrent: &quot;%1&quot;</source>
         <translation>Torrentが再開されました。 Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5853"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5860"/>
         <source>Torrent download finished. Torrent: &quot;%1&quot;</source>
         <translation>Torrentのダウンロードが完了しました。Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5756"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5763"/>
         <source>Torrent move canceled. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
         <translation>Torrentの移動がキャンセルされました。 Torrent: &quot;%1&quot;. 移動元: &quot;%2&quot;. 移動先: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2911"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2921"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2932"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3147"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2916"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2926"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2937"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3152"/>
         <source>Detected an attempt to add a duplicate torrent. Existing torrent: &quot;%1&quot;. Torrent infohash: %2. Result: %3</source>
         <translation>重複したTorrentの追加が検出されました。既存Torrent: %1. infoハッシュ: %2. 結果: %3.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5633"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5638"/>
         <source>Torrent stopped. Torrent: &quot;%1&quot;</source>
         <translation>Torrent(%1)が停止されました。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5767"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5774"/>
         <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: torrent is currently moving to the destination</source>
         <translation>Torrentの移動準備ができませんでした。Torrent: &quot;%1&quot;. 移動元: &quot;%2&quot;. 移動先: &quot;%3&quot;. 理由: Torrentは現在移動先に移動中です。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5776"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5783"/>
         <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot; Destination: &quot;%3&quot;. Reason: both paths point to the same location</source>
         <translation>Torrentの移動準備ができませんでした。Torrent: &quot;%1&quot;. 移動元: &quot;%2&quot;. 移動先: &quot;%3&quot;. 理由: 両方のパスが同じ場所を指定しています</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5784"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5791"/>
         <source>Enqueued torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
         <translation>Torrentの移動が実行待ちになりました。 Torrent: &quot;%1&quot;. 移動元: &quot;%2&quot;. 移動先: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5811"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5818"/>
         <source>Start moving torrent. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
         <translation>Torrentの移動が開始されました。 Torrent: &quot;%1&quot;. 保存先: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5884"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5891"/>
         <source>Failed to save Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>カテゴリー設定が保存できませんでした。 ファイル: &quot;%1&quot;. エラー: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5931"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5938"/>
         <source>Failed to parse Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>カテゴリー設定が解析できませんでした。 ファイル: &quot;%1&quot;. エラー: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6036"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6048"/>
         <source>Successfully parsed the IP filter file. Number of rules applied: %1</source>
         <translation>IPフィルターファイルが正常に解析されました。適用されたルール数: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6046"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6058"/>
         <source>Failed to parse the IP filter file</source>
         <translation>IPフィルターファイルが解析できませんでした</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1734"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1739"/>
         <source>Restored torrent. Torrent: &quot;%1&quot;</source>
         <translation>Torrentが復元されました。 Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3167"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3172"/>
         <source>Added new torrent. Torrent: &quot;%1&quot;</source>
         <translation>Torrentが追加されました。 Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4381"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4386"/>
         <source>Rejected invalid IP address range while applying the list of banned IP addresses. IP range: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6276"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6288"/>
         <source>Torrent errored. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Torrentのエラーです。Torrent: &quot;%1&quot;. エラー: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6332"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6344"/>
         <source>Torrent is missing SSL parameters. Torrent: &quot;%1&quot;. Message: &quot;%2&quot;</source>
         <translation>TorrentにSSLパラメーターがありません。 Torrent: &quot;%1&quot;. メッセージ: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6395"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6407"/>
         <source>File error alert. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation>ファイルエラーアラート。 理由: %3. Torrent: &quot;%1&quot;. ファイル: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <source>UPnP/NAT-PMP port mapping failed. Message: &quot;%1&quot;</source>
-        <translation type="vanished">UPnP/NAT-PMPポートをマッピングできませんでした。メッセージ: %1</translation>
-    </message>
-    <message>
-        <source>UPnP/NAT-PMP port mapping succeeded. Message: &quot;%1&quot;</source>
-        <translation type="vanished">UPnP/NAT-PMPポートのマッピングに成功しました。メッセージ: %1</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6445"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6457"/>
         <source>IP filter</source>
         <comment>this peer was blocked. Reason: IP filter.</comment>
         <translation>IPフィルター</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6448"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6460"/>
         <source>filtered port (%1)</source>
         <comment>this peer was blocked. Reason: filtered port (8899).</comment>
         <translation>フィルター適用ポート(%1)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6454"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6466"/>
         <source>privileged port (%1)</source>
         <comment>this peer was blocked. Reason: privileged port (80).</comment>
         <translation>特権ポート(%1)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6493"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6505"/>
         <source>URL seed connection failed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Error: &quot;%3&quot;</source>
         <translation>URLシードに接続できませんでした。Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. エラー: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6548"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6560"/>
         <source>BitTorrent session encountered a serious error. Reason: &quot;%1&quot;</source>
         <translation>BitTorrentセッションで深刻なエラーが発生しました。理由: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6746"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6758"/>
         <source>SOCKS5 proxy error. Address: %1. Message: &quot;%2&quot;.</source>
         <translation>SOCKS5プロキシエラー。アドレス: %1。メッセージ: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6451"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6463"/>
         <source>%1 mixed mode restrictions</source>
         <comment>this peer was blocked. Reason: I2P mixed mode restrictions.</comment>
         <translation>%1 混在モード制限</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5923"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5930"/>
         <source>Failed to load Categories. %1</source>
         <translation>カテゴリー(%1)を読み込めませんでした。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5938"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5945"/>
         <source>Failed to load Categories configuration. File: &quot;%1&quot;. Error: &quot;Invalid data format&quot;</source>
         <translation>カテゴリー設定が読み込めませんでした。 ファイル: &quot;%1&quot;. エラー: 無効なデータ形式</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6457"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6469"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: uTP is disabled.</comment>
         <translation>%1が無効</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6460"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6472"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: TCP is disabled.</comment>
         <translation>%1が無効</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6499"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6511"/>
         <source>Received error message from URL seed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Message: &quot;%3&quot;</source>
         <translation>URLシードからエラーメッセージを受け取りました。 Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. メッセージ: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6508"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6520"/>
         <source>Successfully listening on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;</source>
         <translation>接続待ちに成功しました。IP: &quot;%1&quot;. ポート: &quot;%2/%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6515"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6527"/>
         <source>Failed to listen on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;. Reason: &quot;%4&quot;</source>
         <translation>接続待ちに失敗しました。IP: &quot;%1&quot;. ポート: &quot;%2/%3&quot;. 理由: &quot;%4&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6527"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6539"/>
         <source>Detected external IP. IP: &quot;%1&quot;</source>
         <translation>外部IPを検出しました。 IP: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6673"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6685"/>
         <source>Error: Internal alert queue is full and alerts are dropped, you might see degraded performance. Dropped alert type: &quot;%1&quot;. Message: &quot;%2&quot;</source>
         <translation>エラー: 内部のアラートキューが一杯でアラートがドロップしているため、パフォーマンスが低下する可能性があります。ドロップしたアラートのタイプ: &quot;%1&quot;. メッセージ: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6689"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6701"/>
         <source>Moved torrent successfully. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
         <translation>Torrentが正常に移動されました。 Torrent: &quot;%1&quot;. 保存先: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6706"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6718"/>
         <source>Failed to move torrent. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: &quot;%4&quot;</source>
         <translation>Torrentが移動できませんでした。 Torrent: &quot;%1&quot;. 保存元: &quot;%2&quot;. 保存先: &quot;%3&quot;. 理由: &quot;%4&quot;</translation>
     </message>
@@ -3046,39 +3059,39 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="41"/>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="67"/>
         <source>The old path is invalid: &apos;%1&apos;.</source>
-        <translation type="unfinished">古いパスが無効です: &apos;%1&apos;</translation>
+        <translation>古いパスが無効です: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="43"/>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="69"/>
         <source>The new path is invalid: &apos;%1&apos;.</source>
-        <translation type="unfinished">新しいパスが無効です: &apos;%1&apos;</translation>
+        <translation>新しいパスが無効です: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="45"/>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="71"/>
         <source>Absolute path isn&apos;t allowed: &apos;%1&apos;.</source>
-        <translation type="unfinished">絶対パスは許可されていません: &apos;%1&apos;</translation>
+        <translation>絶対パスは許可されていません: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="55"/>
         <source>The file already exists: &apos;%1&apos;.</source>
-        <translation type="unfinished">ファイルはすでに存在します: &apos;%1&apos;</translation>
+        <translation>ファイルはすでに存在します: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="59"/>
         <source>No such file: &apos;%1&apos;.</source>
-        <translation type="unfinished">ファイルが見つかりません: &apos;%1&apos;</translation>
+        <translation>ファイルが見つかりません: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="80"/>
         <source>The folder already exists: &apos;%1&apos;.</source>
-        <translation type="unfinished">フォルダーはすでに存在します: &apos;%1&apos;</translation>
+        <translation>フォルダーはすでに存在します: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="87"/>
         <source>No such folder: &apos;%1&apos;.</source>
-        <translation type="unfinished">フォルダーが見つかりません: &apos;%1&apos;</translation>
+        <translation>フォルダーが見つかりません: &apos;%1&apos;</translation>
     </message>
 </context>
 <context>
@@ -3152,7 +3165,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Torrent(%1)がリロードできませんでした。理由: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/torrentimpl.cpp" line="2867"/>
+        <location filename="../base/bittorrent/torrentimpl.cpp" line="2868"/>
         <source>Missing metadata</source>
         <translation>メタデータ不足</translation>
     </message>
@@ -3325,10 +3338,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Torrentを実行中または停止中で追加する</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">ハッシュチェックを省略する</translation>
-    </message>
-    <message>
         <location filename="../app/cmdoptions.cpp" line="403"/>
         <source>Assign torrents to category. If the category doesn&apos;t exist, it will be created.</source>
         <translation>Torrentにカテゴリーを割り当てます。存在しないカテゴリーは作成されます。</translation>
@@ -3451,27 +3460,28 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 <context>
     <name>ClientDataStorage</name>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="53"/>
+        <location filename="../webui/clientdatastorage.cpp" line="55"/>
         <source>Failed to load web client data. %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="61"/>
+        <location filename="../webui/clientdatastorage.cpp" line="63"/>
         <source>Failed to parse web client data. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="68"/>
+        <location filename="../webui/clientdatastorage.cpp" line="70"/>
         <source>Failed to load web client data. File: &quot;%1&quot;. Error: &quot;Invalid data format&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="113"/>
+        <location filename="../webui/clientdatastorage.cpp" line="124"/>
         <source>Total web client data must not be larger than %1 bytes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="116"/>
+        <location filename="../webui/clientdatastorage.cpp" line="133"/>
+        <location filename="../webui/clientdatastorage.cpp" line="140"/>
         <source>Failed to save web client data. Error: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3559,52 +3569,37 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Torrentを削除</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.ui" line="67"/>
         <source>Remember choice</source>
-        <translation>選択状態を保存</translation>
+        <translation type="vanished">選択状態を保存</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.ui" line="91"/>
+        <location filename="../gui/deletionconfirmationdialog.ui" line="77"/>
         <source>Also remove the content files</source>
         <translation>コンテンツファイルも削除する</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="48"/>
+        <location filename="../gui/deletionconfirmationdialog.cpp" line="50"/>
         <source>Are you sure you want to remove &apos;%1&apos; from the transfer list?</source>
         <comment>Are you sure you want to remove &apos;ubuntu-linux-iso&apos; from the transfer list?</comment>
         <translation>&apos;%1&apos;を転送リストから削除してもよろしいですか？</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="50"/>
+        <location filename="../gui/deletionconfirmationdialog.cpp" line="52"/>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
         <comment>Are you sure you want to remove these 5 torrents from the transfer list?</comment>
         <translation>これらのTorrent(%1)を転送リストから削除してもよろしいですか？</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="70"/>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="72"/>
-        <source>Remove torrent and content</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="70"/>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="72"/>
         <source>Remove torrent</source>
-        <translation>Torrentを削除</translation>
+        <translation type="vanished">Torrentを削除</translation>
     </message>
     <message>
+        <location filename="../gui/deletionconfirmationdialog.ui" line="87"/>
         <source>This choice is remembered for the next removal.</source>
         <translation>この選択は次回の削除でも記憶されます。</translation>
     </message>
     <message>
-        <source>Remove</source>
-        <translation>削除</translation>
-    </message>
-    <message>
-        <source>This choice is remembered for the next removal.</source>
-        <translation>この選択は次回の削除でも記憶されます。</translation>
-    </message>
-    <message>
+        <location filename="../gui/deletionconfirmationdialog.cpp" line="74"/>
         <source>Remove</source>
         <translation>削除</translation>
     </message>
@@ -3673,20 +3668,17 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>ブロックされたIP</translation>
     </message>
     <message>
-        <location filename="../gui/executionlogwidget.cpp" line="95"/>
+        <location filename="../gui/executionlogwidget.cpp" line="98"/>
         <source>Copy</source>
         <translation>コピー</translation>
     </message>
     <message>
-        <location filename="../gui/executionlogwidget.cpp" line="99"/>
+        <location filename="../gui/executionlogwidget.cpp" line="102"/>
         <source>Clear</source>
         <translation>クリア</translation>
     </message>
     <message>
-        <source>WebUI Activity</source>
-        <translation>WebUI アクティビティ</translation>
-    </message>
-    <message>
+        <location filename="../gui/executionlogwidget.ui" line="48"/>
         <source>WebUI Activity</source>
         <translation>WebUI アクティビティ</translation>
     </message>
@@ -4011,32 +4003,32 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 <context>
     <name>KeyValueDataStorage</name>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="110"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="111"/>
         <source>Inserting (updating) database record failed. Database: %1. Error: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="155"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="156"/>
         <source>Fetching database record failed. Database: %1. Error: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="192"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="193"/>
         <source>Deleting database record failed. Database: %1. Error: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="406"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="411"/>
         <source>Opening database failed. Database: %1. Error: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="413"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="418"/>
         <source>Starting database transaction failed. Database: %1. Error: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="424"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="429"/>
         <source>Creating database table failed. Database: %1. Error: %2</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4087,54 +4079,54 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 <context>
     <name>Main</name>
     <message>
-        <location filename="../app/main.cpp" line="226"/>
+        <location filename="../app/main.cpp" line="230"/>
         <source>%1 is an unknown command line parameter.</source>
         <comment>--random-parameter is an unknown command line parameter.</comment>
         <translation>%1 は不明なコマンドライン引数です。</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="94"/>
+        <location filename="../app/main.cpp" line="93"/>
         <source>Run application with -h option to read about command line parameters.</source>
         <translation>-h オプションを指定して起動するとコマンドラインパラメーターを表示します。</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="96"/>
+        <location filename="../app/main.cpp" line="95"/>
         <source>Bad command line</source>
         <translation>不正なコマンドライン</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="102"/>
+        <location filename="../app/main.cpp" line="101"/>
         <source>Bad command line: </source>
         <translation>不正なコマンドライン: </translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="116"/>
+        <location filename="../app/main.cpp" line="115"/>
         <source>An unrecoverable error occurred.</source>
         <translation>回復不能なエラーが発生しました。</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="124"/>
-        <location filename="../app/main.cpp" line="128"/>
+        <location filename="../app/main.cpp" line="123"/>
+        <location filename="../app/main.cpp" line="127"/>
         <source>qBittorrent has encountered an unrecoverable error.</source>
         <translation>qBittorrentで回復不能なエラーが発生しました。</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="237"/>
+        <location filename="../app/main.cpp" line="241"/>
         <source>You cannot use %1: qBittorrent is already running.</source>
         <translation>%1を使用できません:  qBittorrentはすでに実行中です。</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="244"/>
+        <location filename="../app/main.cpp" line="248"/>
         <source>Another qBittorrent instance is already running.</source>
         <translation>別のqBittorrentインスタンスがすでに実行されています。</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="300"/>
+        <location filename="../app/main.cpp" line="303"/>
         <source>Found unexpected qBittorrent instance. Exiting this instance. Current process ID: %1.</source>
         <translation>予期せぬqBittorrentインスタンスが見つかりました。このインスタンスを終了します。現在のプロセスID: %1.</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="309"/>
+        <location filename="../app/main.cpp" line="312"/>
         <source>Error when daemonizing. Reason: &quot;%1&quot;. Error code: %2.</source>
         <translation>デーモン化時のエラー。 理由: &quot;%1&quot;. エラーコード: %2.</translation>
     </message>
@@ -4170,11 +4162,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <location filename="../gui/mainwindow.ui" line="101"/>
         <source>&amp;View</source>
         <translation>表示(&amp;V)</translation>
-    </message>
-    <message>
-        <location filename="../gui/mainwindow.ui" line="130"/>
-        <source>Plugins</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="194"/>
@@ -4255,7 +4242,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <location filename="../gui/mainwindow.ui" line="415"/>
         <source>&amp;Reboot System</source>
-        <translation type="unfinished"></translation>
+        <translation>システムを再起動(&amp;R)</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="423"/>
@@ -4321,6 +4308,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <location filename="../gui/mainwindow.ui" line="105"/>
         <source>&amp;Log</source>
         <translation>ログ(&amp;L)</translation>
+    </message>
+    <message>
+        <location filename="../gui/mainwindow.ui" line="130"/>
+        <source>&amp;Plugins</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="204"/>
@@ -4455,12 +4447,12 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <location filename="../gui/mainwindow.ui" line="428"/>
         <location filename="../gui/mainwindow.ui" line="462"/>
-        <location filename="../gui/mainwindow.cpp" line="1541"/>
+        <location filename="../gui/mainwindow.cpp" line="1625"/>
         <source>Show</source>
         <translation>表示</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1699"/>
+        <location filename="../gui/mainwindow.cpp" line="1783"/>
         <source>Check for program updates</source>
         <translation>プログラムのアップデートを確認する</translation>
     </message>
@@ -4475,431 +4467,409 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>qBittorrentを気に入っていただけたら、ぜひ寄付をお願いします。</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1779"/>
-        <location filename="../gui/mainwindow.cpp" line="1781"/>
+        <location filename="../gui/mainwindow.cpp" line="1867"/>
+        <location filename="../gui/mainwindow.cpp" line="1869"/>
         <source>Execution Log</source>
         <translation>実行ログ</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="707"/>
+        <location filename="../gui/mainwindow.cpp" line="783"/>
         <source>Clear the password</source>
         <translation>パスワードのクリア</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="221"/>
+        <location filename="../gui/mainwindow.cpp" line="271"/>
         <source>&amp;Set Password</source>
         <translation>パスワードの設定(&amp;S)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="171"/>
+        <location filename="../gui/mainwindow.cpp" line="219"/>
         <source>Preferences</source>
         <translation>設定</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="222"/>
+        <location filename="../gui/mainwindow.cpp" line="272"/>
         <source>&amp;Clear Password</source>
         <translation>パスワードのクリア(&amp;C)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="279"/>
+        <location filename="../gui/mainwindow.cpp" line="352"/>
         <source>Transfers</source>
         <translation>転送</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="360"/>
+        <location filename="../gui/mainwindow.cpp" line="436"/>
         <source>&amp;Window</source>
-        <translation type="unfinished"></translation>
+        <translation>ウィンドウ(&amp;W)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="492"/>
-        <location filename="../gui/mainwindow.cpp" line="1312"/>
+        <location filename="../gui/mainwindow.cpp" line="568"/>
+        <location filename="../gui/mainwindow.cpp" line="1393"/>
         <source>qBittorrent is minimized to tray</source>
         <translation>qBittorrentはシステムトレイに最小化されました</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="492"/>
-        <location filename="../gui/mainwindow.cpp" line="1219"/>
-        <location filename="../gui/mainwindow.cpp" line="1312"/>
+        <location filename="../gui/mainwindow.cpp" line="568"/>
+        <location filename="../gui/mainwindow.cpp" line="1300"/>
+        <location filename="../gui/mainwindow.cpp" line="1393"/>
         <source>This behavior can be changed in the settings. You won&apos;t be reminded again.</source>
         <translation>この動作は設定から変更できます。この通知は次回からは表示されません。</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="605"/>
+        <location filename="../gui/mainwindow.cpp" line="681"/>
         <source>Icons Only</source>
         <translation>アイコンのみ</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="606"/>
+        <location filename="../gui/mainwindow.cpp" line="682"/>
         <source>Text Only</source>
         <translation>文字のみ</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="607"/>
+        <location filename="../gui/mainwindow.cpp" line="683"/>
         <source>Text Alongside Icons</source>
         <translation>アイコンの横に文字</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="608"/>
+        <location filename="../gui/mainwindow.cpp" line="684"/>
         <source>Text Under Icons</source>
         <translation>アイコンの下に文字</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="609"/>
+        <location filename="../gui/mainwindow.cpp" line="685"/>
         <source>Follow System Style</source>
         <translation>システムのスタイルに従う</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="690"/>
-        <location filename="../gui/mainwindow.cpp" line="1060"/>
+        <location filename="../gui/mainwindow.cpp" line="766"/>
+        <location filename="../gui/mainwindow.cpp" line="1141"/>
         <source>UI lock password</source>
         <translation>UIのロックに使用するパスワード</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="691"/>
-        <location filename="../gui/mainwindow.cpp" line="1061"/>
+        <location filename="../gui/mainwindow.cpp" line="767"/>
+        <location filename="../gui/mainwindow.cpp" line="1142"/>
         <source>Please type the UI lock password:</source>
         <translation>UIのロックに使用するパスワードを入力してください:</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="708"/>
+        <location filename="../gui/mainwindow.cpp" line="784"/>
         <source>Are you sure you want to clear the password?</source>
         <translation>パスワードをクリアしてもよろしいですか？</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="767"/>
+        <location filename="../gui/mainwindow.cpp" line="848"/>
         <source>Use regular expressions</source>
         <translation>正規表現を使用</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="790"/>
-        <location filename="../gui/mainwindow.cpp" line="792"/>
+        <location filename="../gui/mainwindow.cpp" line="871"/>
+        <location filename="../gui/mainwindow.cpp" line="873"/>
         <source>Search Engine</source>
         <translation>検索エンジン</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="790"/>
+        <location filename="../gui/mainwindow.cpp" line="871"/>
         <source>Search has failed</source>
         <translation>検索に失敗しました</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="792"/>
+        <location filename="../gui/mainwindow.cpp" line="873"/>
         <source>Search has finished</source>
         <translation>検索完了</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="799"/>
+        <location filename="../gui/mainwindow.cpp" line="308"/>
+        <location filename="../gui/mainwindow.cpp" line="880"/>
         <source>Search</source>
         <translation>検索</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="824"/>
+        <location filename="../gui/mainwindow.cpp" line="905"/>
         <source>Transfers (%1)</source>
         <translation>転送 (%1)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1083"/>
+        <location filename="../gui/mainwindow.cpp" line="1164"/>
         <source>qBittorrent was just updated and needs to be restarted for the changes to be effective.</source>
         <translation>qBittorrentがアップデートされました。反映には再起動が必要です。</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1219"/>
+        <location filename="../gui/mainwindow.cpp" line="1300"/>
         <source>qBittorrent is closed to tray</source>
         <translation>qBittorrentはシステムトレイに最小化されました。</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1239"/>
+        <location filename="../gui/mainwindow.cpp" line="1320"/>
         <source>Some files are currently transferring.</source>
         <translation>いくつかのファイルが現在転送中です。</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1239"/>
+        <location filename="../gui/mainwindow.cpp" line="1320"/>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>qBittorrentを終了しますか？</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1241"/>
+        <location filename="../gui/mainwindow.cpp" line="1322"/>
         <source>&amp;No</source>
         <translation>いいえ(&amp;N)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1242"/>
+        <location filename="../gui/mainwindow.cpp" line="1323"/>
         <source>&amp;Yes</source>
         <translation>はい(&amp;Y)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1243"/>
+        <location filename="../gui/mainwindow.cpp" line="1324"/>
         <source>&amp;Always Yes</source>
         <translation>常に「はい」(&amp;A)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1372"/>
+        <location filename="../gui/mainwindow.cpp" line="1453"/>
         <source>Options saved.</source>
         <translation>オプションは保存されました。</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1890"/>
+        <location filename="../gui/mainwindow.cpp" line="1825"/>
+        <source>qBittorrent Kettle Edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/mainwindow.cpp" line="1978"/>
         <source>[PAUSED] %1</source>
         <comment>%1 is the rest of the window title</comment>
         <translation>[一時停止] %1</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1897"/>
+        <location filename="../gui/mainwindow.cpp" line="1985"/>
         <source>[D: %1, U: %2] %3</source>
         <comment>D = Download; U = Upload; %3 is the rest of the window title</comment>
         <translation>[D: %1, U: %2] %3</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1972"/>
+        <location filename="../gui/mainwindow.cpp" line="2060"/>
         <source>Failed SHA2-256 hash check for Python installer. File: &quot;%1&quot;. Result hash: &quot;%2&quot;. Expected hash: &quot;%3&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1994"/>
+        <location filename="../gui/mainwindow.cpp" line="2082"/>
         <source>Python installer could not be downloaded. Error: %1.
 Please install it manually.</source>
         <translation>Pythonインストーラーをダウンロードできませんでした。エラー: %1。
 手動でインストールしてください。</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2002"/>
+        <location filename="../gui/mainwindow.cpp" line="2090"/>
         <source>Rename Python installer failed. Source: &quot;%1&quot;. Destination: &quot;%2&quot;.</source>
         <translation>Pythonインストーラーの名前を変更できませんでした。変更前: &quot;%1&quot;. 変更後: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2019"/>
+        <location filename="../gui/mainwindow.cpp" line="2107"/>
         <source>Python installation success.</source>
         <translation>Pythonのインストールに成功しました。</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2034"/>
+        <location filename="../gui/mainwindow.cpp" line="2122"/>
         <source>Exit code: %1.</source>
         <translation>終了コード: %1.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2035"/>
+        <location filename="../gui/mainwindow.cpp" line="2123"/>
         <source>Reason: installer crashed.</source>
         <translation>理由: インストーラーがクラッシュしました。</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2036"/>
+        <location filename="../gui/mainwindow.cpp" line="2124"/>
         <source>Python installation failed.</source>
         <translation>Pythonをインストールできませんでした。</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2039"/>
+        <location filename="../gui/mainwindow.cpp" line="2127"/>
         <source>Launching Python installer. File: &quot;%1&quot;.</source>
         <translation>Pythonインストーラーを起動中。ファイル: &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1641"/>
-        <location filename="../gui/mainwindow.cpp" line="1647"/>
+        <location filename="../gui/mainwindow.cpp" line="1725"/>
+        <location filename="../gui/mainwindow.cpp" line="1731"/>
         <source>Missing Python Runtime</source>
         <translation>Pythonのランタイムが見つかりません</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1714"/>
         <source>qBittorrent Update Available</source>
-        <translation>qBittorrentのアップデートがあります</translation>
+        <translation type="vanished">qBittorrentのアップデートがあります</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1642"/>
+        <location filename="../gui/mainwindow.cpp" line="1726"/>
         <source>Python is required to use the search engine but it does not seem to be installed.
 Do you want to install it now?</source>
         <translation>検索エンジンを使用するために必要なPythonがインストールされていません。
 今すぐインストールしますか？</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1648"/>
+        <location filename="../gui/mainwindow.cpp" line="1732"/>
         <source>Python is required to use the search engine but it does not seem to be installed.</source>
         <translation>検索エンジンを使用するために必要なPythonがインストールされていません。</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1660"/>
-        <location filename="../gui/mainwindow.cpp" line="1667"/>
+        <location filename="../gui/mainwindow.cpp" line="1744"/>
+        <location filename="../gui/mainwindow.cpp" line="1751"/>
         <source>Old Python Runtime</source>
         <translation>古いPythonのランタイム</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1711"/>
         <source>A new version is available.</source>
-        <translation>最新版が利用可能です。</translation>
+        <translation type="vanished">最新版が利用可能です。</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1712"/>
         <source>Do you want to download %1?</source>
-        <translation>%1をダウンロードしますか？</translation>
+        <translation type="vanished">%1をダウンロードしますか？</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1713"/>
         <source>Open changelog...</source>
-        <translation>変更履歴を開く...</translation>
+        <translation type="vanished">変更履歴を開く...</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1735"/>
         <source>No updates available.
 You are already using the latest version.</source>
-        <translation>アップデートはありません。
+        <translation type="vanished">アップデートはありません。
 すでに最新バージョンを使用しています。</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1698"/>
+        <location filename="../gui/mainwindow.cpp" line="1782"/>
         <source>&amp;Check for Updates</source>
         <translation>アップデートの確認(&amp;C)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1661"/>
+        <location filename="../gui/mainwindow.cpp" line="1745"/>
         <source>Your Python version (%1) is outdated. Minimum requirement: %2.
 Do you want to install a newer version now?</source>
         <translation>Python(%1)が最低要件の%2より古いバージョンです。
 今すぐ新しいバージョンをインストールしますか？</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1668"/>
+        <location filename="../gui/mainwindow.cpp" line="1752"/>
         <source>Your Python version (%1) is outdated. Please upgrade to latest version for search engines to work.
 Minimum requirement: %2.</source>
         <translation>使用中のPythonバージョン(%1)が古すぎます。検索エンジンを使用するには、最新バージョンにアップグレードしてください。
 最低要件: %2</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1920"/>
+        <location filename="../gui/mainwindow.cpp" line="2008"/>
         <source>Paused</source>
         <translation>停止</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1931"/>
+        <location filename="../gui/mainwindow.cpp" line="2019"/>
         <source>Checking for Updates...</source>
         <translation>アップデートを確認中...</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1932"/>
+        <location filename="../gui/mainwindow.cpp" line="2020"/>
         <source>Already checking for program updates in the background</source>
         <translation>すでにバックグラウンドでプログラムのアップデートをチェックしています</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1948"/>
+        <location filename="../gui/mainwindow.cpp" line="2036"/>
         <source>Python installation in progress...</source>
         <translation>Pythonをインストール中...</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1964"/>
+        <location filename="../gui/mainwindow.cpp" line="2052"/>
         <source>Failed to open Python installer. File: &quot;%1&quot;.</source>
         <translation>Pythonインストーラーを開けませんでした。ファイル: &quot;%1&quot;.</translation>
     </message>
     <message>
-        <source>Failed MD5 hash check for Python installer. File: &quot;%1&quot;. Result hash: &quot;%2&quot;. Expected hash: &quot;%3&quot;.</source>
-        <translation type="vanished">PythonインストーラーのMD5ハッシュのチェックが失敗しました。 ファイル: &quot;%1&quot;. 結果のハッシュ: &quot;%2&quot;. 正しいハッシュ: &quot;%3&quot;.</translation>
-    </message>
-    <message>
-        <source>Failed SHA3-512 hash check for Python installer. File: &quot;%1&quot;. Result hash: &quot;%2&quot;. Expected hash: &quot;%3&quot;.</source>
-        <translation type="vanished">PythonインストーラーのSHA3-512ハッシュのチェックが失敗しました。 ファイル: &quot;%1&quot;. 結果のハッシュ: &quot;%2&quot;. 正しいハッシュ: &quot;%3&quot;.</translation>
-    </message>
-    <message>
-        <location filename="../gui/mainwindow.cpp" line="1993"/>
+        <location filename="../gui/mainwindow.cpp" line="2081"/>
         <source>Download error</source>
         <translation>ダウンロードエラー</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="697"/>
-        <location filename="../gui/mainwindow.cpp" line="1069"/>
+        <location filename="../gui/mainwindow.cpp" line="773"/>
+        <location filename="../gui/mainwindow.cpp" line="1150"/>
         <source>Invalid password</source>
         <translation>無効なパスワード</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="246"/>
+        <location filename="../gui/mainwindow.cpp" line="299"/>
         <source>Filter torrents...</source>
         <translation>Torrentをフィルター...</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="256"/>
+        <location filename="../gui/mainwindow.cpp" line="324"/>
         <source>Filter by:</source>
         <translation>フィルター:</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="697"/>
+        <location filename="../gui/mainwindow.cpp" line="773"/>
         <source>The password must be at least 3 characters long</source>
         <translation>パスワードは、最低でも3文字以上が必要です</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="733"/>
-        <location filename="../gui/mainwindow.cpp" line="746"/>
-        <location filename="../gui/mainwindow.cpp" line="748"/>
+        <location filename="../gui/mainwindow.cpp" line="809"/>
+        <location filename="../gui/mainwindow.cpp" line="827"/>
+        <location filename="../gui/mainwindow.cpp" line="829"/>
         <source>RSS (%1)</source>
         <translation>RSS (%1)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1069"/>
+        <location filename="../gui/mainwindow.cpp" line="1150"/>
         <source>The password is invalid</source>
         <translation>パスワードが無効です</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1914"/>
+        <location filename="../gui/mainwindow.cpp" line="2002"/>
         <source>DL speed: %1</source>
         <comment>e.g: Download speed: 10 KiB/s</comment>
         <translation>ダウン速度: %1</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1915"/>
+        <location filename="../gui/mainwindow.cpp" line="2003"/>
         <source>UP speed: %1</source>
         <comment>e.g: Upload speed: 10 KiB/s</comment>
         <translation>アップ速度: %1</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1541"/>
+        <location filename="../gui/mainwindow.cpp" line="1625"/>
         <source>Hide</source>
         <translation>非表示</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1237"/>
+        <location filename="../gui/mainwindow.cpp" line="1318"/>
         <source>Exiting qBittorrent</source>
         <translation>qBittorrentの終了</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1345"/>
+        <location filename="../gui/mainwindow.cpp" line="1426"/>
         <source>Open Torrent Files</source>
         <translation>Torrentファイルを開く</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1346"/>
+        <location filename="../gui/mainwindow.cpp" line="1427"/>
         <source>Torrent Files</source>
         <translation>Torrentファイル</translation>
     </message>
     <message>
+        <location filename="../gui/mainwindow.cpp" line="1796"/>
         <source>Kettle Edition %1 is available.</source>
         <translation>Kettle Edition %1 が利用可能です。</translation>
     </message>
     <message>
+        <location filename="../gui/mainwindow.cpp" line="1809"/>
         <source>qBittorrent Kettle Edition %1 is available. It is downloaded now and installed at 4:00 AM, or when qBittorrent starts next.</source>
         <translation>qBittorrent Kettle Edition %1 が利用可能です。今ダウンロードし、午前 4:00 または次回 qBittorrent 起動時にインストールします。</translation>
     </message>
     <message>
+        <location filename="../gui/mainwindow.cpp" line="1811"/>
         <source>qBittorrent Kettle Edition %1 is available. It is downloaded now. Turn on &quot;Automatically install Kettle Edition updates&quot; in Options to install it.</source>
         <translation>qBittorrent Kettle Edition %1 が利用可能です。今ダウンロードします。インストールするにはオプションで「Kettle Edition の更新を自動的にインストールする」をオンにしてください。</translation>
     </message>
     <message>
+        <location filename="../gui/mainwindow.cpp" line="1816"/>
         <source>You have the latest qBittorrent Kettle Edition (%1).</source>
         <translation>qBittorrent Kettle Edition は最新です (%1)。</translation>
     </message>
     <message>
-        <source>Could not check for qBittorrent Kettle Edition updates. See the Execution Log for details.</source>
-        <translation>qBittorrent Kettle Edition の更新を確認できませんでした。詳細は実行ログを参照してください。</translation>
-    </message>
-    <message>
-        <source>Kettle Edition %1 is available.</source>
-        <translation>Kettle Edition %1 が利用可能です。</translation>
-    </message>
-    <message>
-        <source>qBittorrent Kettle Edition %1 is available. It is downloaded now and installed at 4:00 AM, or when qBittorrent starts next.</source>
-        <translation>qBittorrent Kettle Edition %1 が利用可能です。今ダウンロードし、午前 4:00 または次回 qBittorrent 起動時にインストールします。</translation>
-    </message>
-    <message>
-        <source>qBittorrent Kettle Edition %1 is available. It is downloaded now. Turn on &quot;Automatically install Kettle Edition updates&quot; in Options to install it.</source>
-        <translation>qBittorrent Kettle Edition %1 が利用可能です。今ダウンロードします。インストールするにはオプションで「Kettle Edition の更新を自動的にインストールする」をオンにしてください。</translation>
-    </message>
-    <message>
-        <source>You have the latest qBittorrent Kettle Edition (%1).</source>
-        <translation>qBittorrent Kettle Edition は最新です (%1)。</translation>
-    </message>
-    <message>
+        <location filename="../gui/mainwindow.cpp" line="1820"/>
         <source>Could not check for qBittorrent Kettle Edition updates. See the Execution Log for details.</source>
         <translation>qBittorrent Kettle Edition の更新を確認できませんでした。詳細は実行ログを参照してください。</translation>
     </message>
@@ -5104,12 +5074,12 @@ Minimum requirement: %2.</source>
 <context>
     <name>Net::DownloadManager</name>
     <message>
-        <location filename="../base/net/downloadmanager.cpp" line="155"/>
+        <location filename="../base/net/downloadmanager.cpp" line="156"/>
         <source>SSL error, URL: &quot;%1&quot;, errors: &quot;%2&quot;</source>
         <translation>SSLエラー, URL: &quot;%1&quot;, エラ＝: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/net/downloadmanager.cpp" line="159"/>
+        <location filename="../base/net/downloadmanager.cpp" line="160"/>
         <source>Ignoring SSL error, URL: &quot;%1&quot;, errors: &quot;%2&quot;</source>
         <translation>SSLエラーを無視: URL: &quot;%1&quot;, エラー: &quot;%2&quot;</translation>
     </message>
@@ -5802,7 +5772,7 @@ Minimum requirement: %2.</source>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="296"/>
         <source>North Macedonia</source>
-        <translation type="unfinished"></translation>
+        <translation>北マケドニア</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="297"/>
@@ -6405,7 +6375,7 @@ Minimum requirement: %2.</source>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="293"/>
         <source>Connection failed, unrecognized reply: %1</source>
-        <translation type="unfinished">接続できませんでした。認識できない応答: %1</translation>
+        <translation>接続できませんでした。認識できない応答: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="319"/>
@@ -6415,7 +6385,7 @@ Minimum requirement: %2.</source>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="345"/>
         <source>Authentication failed, msg: %1</source>
-        <translation type="unfinished">認証に失敗しました。メッセージ: %1</translation>
+        <translation>認証に失敗しました。メッセージ: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="364"/>
@@ -6426,22 +6396,22 @@ Minimum requirement: %2.</source>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="366"/>
         <source>&lt;mail from&gt; was rejected by server, msg: %1</source>
-        <translation type="unfinished">&lt;mail from&gt; がサーバに拒否されました。メッセージ: %1</translation>
+        <translation>&lt;mail from&gt; がサーバに拒否されました。メッセージ: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="392"/>
         <source>&lt;data&gt; was rejected by server, msg: %1</source>
-        <translation type="unfinished">&lt;data&gt; がサーバに拒否されました。メッセージ: %1</translation>
+        <translation>&lt;data&gt; がサーバに拒否されました。メッセージ: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="406"/>
         <source>Message was rejected by the server, error: %1</source>
-        <translation type="unfinished">メッセージがサーバに拒否されました。エラー: %1</translation>
+        <translation>メッセージがサーバに拒否されました。エラー: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="450"/>
         <source>Both EHLO and HELO failed, msg: %1</source>
-        <translation type="unfinished">EHLOとHELOの両方が失敗しました。メッセージ: %1</translation>
+        <translation>EHLOとHELOの両方が失敗しました。メッセージ: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="491"/>
@@ -6451,12 +6421,12 @@ Minimum requirement: %2.</source>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="537"/>
         <source>The SMTP server does not seem to support any of the authentications modes we support [CRAM-MD5|PLAIN|LOGIN], skipping authentication, knowing it is likely to fail... Server Auth Modes: %1</source>
-        <translation type="unfinished">SMTPサーバーが[CRAM-MD5|PLAIN|LOGIN]のいずれもサポートしていないようです。おそらく失敗しますが、認証をスキップしています... サーバー認証モード: %1</translation>
+        <translation>SMTPサーバーが[CRAM-MD5|PLAIN|LOGIN]のいずれもサポートしていないようです。おそらく失敗しますが、認証をスキップしています... サーバー認証モード: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="622"/>
         <source>Email Notification Error: %1</source>
-        <translation type="unfinished">メール通知エラー: %1</translation>
+        <translation>メール通知エラー: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="634"/>
@@ -6511,366 +6481,368 @@ Minimum requirement: %2.</source>
         <translation>オプション</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="52"/>
+        <location filename="../gui/optionsdialog.ui" line="34"/>
         <source>Behavior</source>
         <translation>動作</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="57"/>
+        <location filename="../gui/optionsdialog.ui" line="39"/>
         <source>Downloads</source>
         <translation>ダウンロード</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="62"/>
+        <location filename="../gui/optionsdialog.ui" line="44"/>
         <source>Connection</source>
         <translation>接続</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="67"/>
+        <location filename="../gui/optionsdialog.ui" line="49"/>
         <source>Speed</source>
         <translation>速度</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="72"/>
+        <location filename="../gui/optionsdialog.ui" line="54"/>
         <source>BitTorrent</source>
         <translation>BitTorrent</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="82"/>
+        <location filename="../gui/optionsdialog.ui" line="59"/>
         <source>RSS</source>
         <translation>RSS</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="92"/>
+        <location filename="../gui/optionsdialog.ui" line="74"/>
         <source>Advanced</source>
         <translation>高度</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="264"/>
+        <location filename="../gui/optionsdialog.ui" line="249"/>
         <source>Customize UI Theme...</source>
         <translation>UIテーマをカスタマイズ...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="274"/>
+        <location filename="../gui/optionsdialog.ui" line="259"/>
         <source>Transfer List</source>
         <translation>転送リスト</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="283"/>
+        <location filename="../gui/optionsdialog.ui" line="268"/>
         <source>Confirm when deleting torrents</source>
         <translation>Torrentを削除するときは確認する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="293"/>
+        <location filename="../gui/optionsdialog.ui" line="278"/>
         <source>Use alternating row colors</source>
         <extracomment>In table elements, every other row will have a grey background.</extracomment>
         <translation>1行おきに色をつける</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="322"/>
+        <location filename="../gui/optionsdialog.ui" line="307"/>
         <source>Hide zero and infinity values</source>
         <translation>ゼロまたは無限の値を表示しない</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="330"/>
+        <location filename="../gui/optionsdialog.ui" line="315"/>
         <source>Always</source>
         <translation>常に</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="358"/>
+        <location filename="../gui/optionsdialog.ui" line="343"/>
         <source>Action on double-click</source>
         <translation>ダブルクリック時の動作</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="364"/>
+        <location filename="../gui/optionsdialog.ui" line="349"/>
         <source>Downloading torrents:</source>
         <translation>ダウンロード中のTorrent:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="380"/>
-        <location filename="../gui/optionsdialog.ui" line="429"/>
+        <location filename="../gui/optionsdialog.ui" line="365"/>
+        <location filename="../gui/optionsdialog.ui" line="414"/>
         <source>Open destination folder</source>
         <translation>保存先のフォルダーを開く</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="395"/>
-        <location filename="../gui/optionsdialog.ui" line="444"/>
+        <location filename="../gui/optionsdialog.ui" line="380"/>
+        <location filename="../gui/optionsdialog.ui" line="429"/>
         <source>No action</source>
         <translation>何もしない</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="416"/>
+        <location filename="../gui/optionsdialog.ui" line="401"/>
         <source>Completed torrents:</source>
         <translation>完了したTorrent:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="455"/>
+        <location filename="../gui/optionsdialog.ui" line="440"/>
         <source>Auto hide zero status filters</source>
         <translation>状況がゼロのフィルターを自動的に非表示にする</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="462"/>
+        <location filename="../gui/optionsdialog.ui" line="447"/>
         <source>Use separate &quot;Tracker status&quot; filter. Otherwise it gets merged with &quot;Trackers&quot; filter.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="465"/>
+        <location filename="../gui/optionsdialog.ui" line="450"/>
         <source>Use separate &quot;Tracker status&quot; filter</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="517"/>
+        <location filename="../gui/optionsdialog.ui" line="479"/>
         <source>Desktop</source>
         <translation>デスクトップ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="523"/>
+        <location filename="../gui/optionsdialog.ui" line="485"/>
         <source>Start qBittorrent on Windows start up</source>
         <translation>Windowsの起動時にqBittorrentを起動する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="530"/>
+        <location filename="../gui/optionsdialog.ui" line="492"/>
         <source>Show splash screen on start up</source>
         <translation>起動時にスプラッシュスクリーンを表示する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="574"/>
+        <location filename="../gui/optionsdialog.ui" line="536"/>
         <source>Confirmation on exit when torrents are active</source>
         <translation>Torrentが稼働中のときは終了時に確認する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="584"/>
+        <location filename="../gui/optionsdialog.ui" line="546"/>
         <source>Confirmation on auto-exit when downloads finish</source>
         <translation>ダウンロード完了のときに自動終了を確認する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="641"/>
+        <location filename="../gui/optionsdialog.ui" line="603"/>
         <source>Monochrome</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;To set qBittorrent as default program for .torrent files and/or Magnet links&lt;br/&gt;you can use &lt;span style=&quot; font-weight:600;&quot;&gt;Default Programs&lt;/span&gt; dialog from &lt;span style=&quot; font-weight:600;&quot;&gt;Control Panel&lt;/span&gt;.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;.torrentファイルやマグネットリンクの規定のプログラムをqBittorrentに設定するには、&lt;br/&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;コントロールパネル&lt;/span&gt;の&lt;/span&gt;規定のプログラム&lt;span style=&quot; font-weight:600;&quot;&gt;ダイアログを使用します。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="756"/>
+        <location filename="../gui/optionsdialog.ui" line="718"/>
         <source>Show speed in Dock</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="763"/>
+        <location filename="../gui/optionsdialog.ui" line="725"/>
         <source>Show qBittorrent in menu bar</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="840"/>
+        <location filename="../gui/optionsdialog.ui" line="871"/>
         <source> KiB</source>
         <translation> KiB</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="964"/>
         <source>Show free disk space in status bar</source>
-        <translation type="vanished">ステータスバーにディスクの空き容量を表示する</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1018"/>
+        <location filename="../gui/optionsdialog.ui" line="971"/>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.ui" line="1063"/>
         <source>Torrent content layout:</source>
         <translation>Torrentのコンテンツのレイアウト:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1029"/>
+        <location filename="../gui/optionsdialog.ui" line="1074"/>
         <source>Original</source>
         <translation>オリジナル</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1034"/>
+        <location filename="../gui/optionsdialog.ui" line="1079"/>
         <source>Create subfolder</source>
         <translation>サブフォルダーを作成する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1039"/>
+        <location filename="../gui/optionsdialog.ui" line="1084"/>
         <source>Don&apos;t create subfolder</source>
         <translation>サブフォルダーを作成しない</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1062"/>
+        <location filename="../gui/optionsdialog.ui" line="1107"/>
         <source>The torrent will be added to the top of the download queue</source>
         <translation>Torrentはダウンロードキューの先頭に追加されます</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1065"/>
+        <location filename="../gui/optionsdialog.ui" line="1110"/>
         <source>Add to top of queue</source>
         <extracomment>The torrent will be added to the top of the download queue</extracomment>
         <translation>キューの先頭に追加する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1134"/>
+        <location filename="../gui/optionsdialog.ui" line="1179"/>
         <source>Merge trackers to existing torrent</source>
         <translation>既存のTorrentにトラッカーをマージする</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1157"/>
+        <location filename="../gui/optionsdialog.ui" line="1202"/>
         <source>Store backup .torrent file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1163"/>
+        <location filename="../gui/optionsdialog.ui" line="1208"/>
         <source>Store backup in:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1173"/>
+        <location filename="../gui/optionsdialog.ui" line="1218"/>
         <source>When torrent finished move backup to:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1183"/>
+        <location filename="../gui/optionsdialog.ui" line="1228"/>
         <source>Remove backup when removing torrent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1196"/>
+        <location filename="../gui/optionsdialog.ui" line="1241"/>
         <source>De&amp;lete .torrent file afterwards </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1265"/>
+        <location filename="../gui/optionsdialog.ui" line="1310"/>
         <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
         <translation>選択されていないファイルを&quot;.unwanted&quot;フォルダーに保存する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1541"/>
+        <location filename="../gui/optionsdialog.ui" line="1586"/>
         <source>Add...</source>
         <translation>追加...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1551"/>
+        <location filename="../gui/optionsdialog.ui" line="1596"/>
         <source>Options..</source>
         <translation>オプション...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1561"/>
+        <location filename="../gui/optionsdialog.ui" line="1606"/>
         <source>Remove</source>
         <translation>削除</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1628"/>
+        <location filename="../gui/optionsdialog.ui" line="1673"/>
         <source>Email notification &amp;upon download completion</source>
         <translation>ダウンロード完了時にメールで通知する(&amp;U)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1686"/>
+        <location filename="../gui/optionsdialog.ui" line="1731"/>
         <source>SMTP encryption:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1698"/>
+        <location filename="../gui/optionsdialog.ui" line="1743"/>
         <source>Default port: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1767"/>
+        <location filename="../gui/optionsdialog.ui" line="1812"/>
         <source>Send test email</source>
         <translation>テストメールを送信</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1783"/>
+        <location filename="../gui/optionsdialog.ui" line="1828"/>
         <source>Run on torrent added:</source>
         <translation>Torrentの追加時に実行:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1801"/>
+        <location filename="../gui/optionsdialog.ui" line="1846"/>
         <source>Run on torrent finished:</source>
         <translation>Torrentの完了時に実行:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1873"/>
+        <location filename="../gui/optionsdialog.ui" line="1918"/>
         <source>Peer connection protocol:</source>
         <translation>ピア接続プロトコル:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1932"/>
+        <location filename="../gui/optionsdialog.ui" line="1977"/>
         <source>Any</source>
         <translation>すべて</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2082"/>
+        <location filename="../gui/optionsdialog.ui" line="2127"/>
         <source>I2P (experimental)</source>
         <translation>I2P (実験的)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2144"/>
+        <location filename="../gui/optionsdialog.ui" line="2189"/>
         <source>Mixed mode</source>
         <translation>混合モード</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2151"/>
+        <location filename="../gui/optionsdialog.ui" line="2196"/>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2239"/>
+        <location filename="../gui/optionsdialog.ui" line="2284"/>
         <source>If checked, hostname lookups are done via the proxy</source>
         <translation>チェックを入れると、ホスト名の名前解決はプロキシ経由で行われます</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2242"/>
+        <location filename="../gui/optionsdialog.ui" line="2287"/>
         <source>Perform hostname lookup via proxy</source>
         <translation>プロキシー経由でホスト名の名前解決を行う</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2302"/>
+        <location filename="../gui/optionsdialog.ui" line="2347"/>
         <source>Use proxy for BitTorrent purposes</source>
         <translation>BitTorrentにプロキシを使用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2327"/>
+        <location filename="../gui/optionsdialog.ui" line="2372"/>
         <source>RSS feeds will use proxy</source>
         <translation>RSSフィードでプロキシを使用します</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2330"/>
+        <location filename="../gui/optionsdialog.ui" line="2375"/>
         <source>Use proxy for RSS purposes</source>
         <translation>RSSにプロキシを使用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2340"/>
+        <location filename="../gui/optionsdialog.ui" line="2385"/>
         <source>Search engine, software updates or anything else will use proxy</source>
         <translation>検索エンジン、ソフトウェアの更新、その他にプロキシを使用します</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2343"/>
+        <location filename="../gui/optionsdialog.ui" line="2388"/>
         <source>Use proxy for general purposes</source>
         <translation>全般にプロキシを使用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2356"/>
+        <location filename="../gui/optionsdialog.ui" line="2401"/>
         <source>IP Fi&amp;ltering</source>
         <translation>IPフィルタリング(&amp;L)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2605"/>
+        <location filename="../gui/optionsdialog.ui" line="2650"/>
         <source>Schedule &amp;the use of alternative rate limits</source>
         <translation>代替速度制限を使用するスケジュール(&amp;T)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2620"/>
+        <location filename="../gui/optionsdialog.ui" line="2665"/>
         <source>From:</source>
         <comment>From start time</comment>
         <translation>開始:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2650"/>
+        <location filename="../gui/optionsdialog.ui" line="2695"/>
         <source>To:</source>
         <comment>To end time</comment>
         <translation>終了:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2809"/>
+        <location filename="../gui/optionsdialog.ui" line="2854"/>
         <source>Find peers on the DHT network</source>
         <translation>DHTネットワーク上のピアを検出します</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2857"/>
+        <location filename="../gui/optionsdialog.ui" line="2902"/>
         <source>Allow encryption: Connect to peers regardless of setting
 Require encryption: Only connect to peers with protocol encryption
 Disable encryption: Only connect to peers without protocol encryption</source>
@@ -6879,230 +6851,219 @@ Disable encryption: Only connect to peers without protocol encryption</source>
 暗号化を無効にする: プロトコルの暗号化がされていないピアにだけ接続します</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2863"/>
+        <location filename="../gui/optionsdialog.ui" line="2908"/>
         <source>Allow encryption</source>
         <translation>暗号化を許可する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2908"/>
+        <location filename="../gui/optionsdialog.ui" line="2953"/>
         <source>(&lt;a href=&quot;https://github.com/qbittorrent/qBittorrent/wiki/Anonymous-Mode&quot;&gt;More information&lt;/a&gt;)</source>
         <translation>(&lt;a href=&quot;https://github.com/qbittorrent/qBittorrent/wiki/Anonymous-Mode&quot;&gt;詳細情報&lt;/a&gt;)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2941"/>
+        <location filename="../gui/optionsdialog.ui" line="2986"/>
         <source>Maximum active checking torrents:</source>
         <translation>Torrentをチェックする最大アクティブ数</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2976"/>
+        <location filename="../gui/optionsdialog.ui" line="3021"/>
         <source>&amp;Torrent Queueing</source>
         <translation>Torrentキュー(&amp;T)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3200"/>
+        <location filename="../gui/optionsdialog.ui" line="3245"/>
         <source>When total seeding time reaches</source>
         <translation>合計シード時間に達したとき</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3223"/>
+        <location filename="../gui/optionsdialog.ui" line="3268"/>
         <source>When inactive seeding time reaches</source>
         <translation>非稼働シード時間に達したとき</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3248"/>
+        <location filename="../gui/optionsdialog.ui" line="3293"/>
         <source>Any of the above</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3258"/>
+        <location filename="../gui/optionsdialog.ui" line="3303"/>
         <source>All the above</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3492"/>
+        <location filename="../gui/optionsdialog.ui" line="817"/>
         <source>Allow closing tabs with middle-click</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3550"/>
+        <location filename="../gui/optionsdialog.ui" line="3478"/>
         <source>RSS Reader</source>
         <translation>RSSリーダー</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3556"/>
+        <location filename="../gui/optionsdialog.ui" line="3484"/>
         <source>Enable fetching RSS feeds</source>
         <translation>RSSフィードの取得を有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3565"/>
+        <location filename="../gui/optionsdialog.ui" line="3493"/>
         <source>Feeds refresh interval:</source>
         <translation>フィードの更新間隔:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3601"/>
+        <location filename="../gui/optionsdialog.ui" line="3529"/>
         <source>Same host request delay:</source>
         <translation>同じホストへのリクエストの遅延:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3621"/>
+        <location filename="../gui/optionsdialog.ui" line="3549"/>
         <source>Maximum number of articles per feed:</source>
         <translation>フィードごとの記事数の上限:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3210"/>
-        <location filename="../gui/optionsdialog.ui" line="3233"/>
-        <location filename="../gui/optionsdialog.ui" line="3572"/>
+        <location filename="../gui/optionsdialog.ui" line="3255"/>
+        <location filename="../gui/optionsdialog.ui" line="3278"/>
+        <location filename="../gui/optionsdialog.ui" line="3500"/>
         <source> min</source>
         <extracomment>minutes</extracomment>
         <translation> 分</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3161"/>
+        <location filename="../gui/optionsdialog.ui" line="3206"/>
         <source>Seeding Limits</source>
         <translation>シードの制限</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3299"/>
+        <location filename="../gui/optionsdialog.ui" line="3344"/>
         <source>Remove torrent</source>
         <translation>Torrentを削除</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3304"/>
+        <location filename="../gui/optionsdialog.ui" line="3349"/>
         <source>Remove torrent and its files</source>
         <translation>Torrentとそのファイルを削除</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3309"/>
+        <location filename="../gui/optionsdialog.ui" line="3354"/>
         <source>Enable super seeding for torrent</source>
         <translation>Torrentをスーパーシードにする</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3167"/>
+        <location filename="../gui/optionsdialog.ui" line="3212"/>
         <source>When ratio reaches</source>
         <translation>次の比率に達したとき</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="494"/>
         <source>Status Bar</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">ステータスバー</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="500"/>
-        <source>Show free disk space</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="507"/>
-        <source>Show external IP</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="720"/>
+        <location filename="../gui/optionsdialog.ui" line="682"/>
         <source>To set qBittorrent as the default program for .torrent files and Magnet links, click the button below and add them manually:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="736"/>
+        <location filename="../gui/optionsdialog.ui" line="698"/>
         <source>Open Windows Default Apps settings page</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2232"/>
+        <location filename="../gui/optionsdialog.ui" line="2277"/>
         <source>Some functions are unavailable with the chosen proxy type!</source>
         <translation>選択されたプロキシタイプでは一部の機能は利用できません。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2292"/>
+        <location filename="../gui/optionsdialog.ui" line="2337"/>
         <source>Note: The password is saved unencrypted</source>
         <translation>注意: パスワードは暗号化せずに保存されます</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3294"/>
+        <location filename="../gui/optionsdialog.ui" line="3339"/>
         <source>Stop torrent</source>
         <translation>Torrentを停止する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3320"/>
+        <location filename="../gui/optionsdialog.ui" line="3365"/>
         <source>A&amp;utomatically append these trackers to new downloads:</source>
         <translation>新しいダウンロードに以下のトラッカーを自動的に付加する(&amp;U):</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3342"/>
+        <location filename="../gui/optionsdialog.ui" line="3387"/>
         <source>Automatically append trackers from URL to new downloads:</source>
         <translation>新しいダウンロードにURLから自動的にトラッカーを追加する:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3356"/>
+        <location filename="../gui/optionsdialog.ui" line="3401"/>
         <source>URL:</source>
         <translation>URL:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3368"/>
+        <location filename="../gui/optionsdialog.ui" line="3413"/>
         <source>Fetched trackers</source>
         <translation>取得されたトラッカー</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3433"/>
+        <location filename="../gui/optionsdialog.ui" line="758"/>
         <source>Search UI</source>
         <translation>検索UI</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3439"/>
+        <location filename="../gui/optionsdialog.ui" line="764"/>
         <source>Store opened tabs</source>
         <translation>開いたタブを保存する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3451"/>
+        <location filename="../gui/optionsdialog.ui" line="776"/>
         <source>Also store search results</source>
         <translation>検索結果も保存する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3463"/>
+        <location filename="../gui/optionsdialog.ui" line="788"/>
         <source>History length</source>
         <translation>履歴数</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3643"/>
+        <location filename="../gui/optionsdialog.ui" line="3571"/>
         <source>RSS Torrent Auto Downloader</source>
         <translation>RSS Torrent自動ダウンローダー</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3649"/>
+        <location filename="../gui/optionsdialog.ui" line="3577"/>
         <source>Enable auto downloading of RSS torrents</source>
         <translation>RSS Torrentの自動ダウンロードを有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3656"/>
+        <location filename="../gui/optionsdialog.ui" line="3584"/>
         <source>Edit auto downloading rules...</source>
         <translation>自動ダウンロードルールを編集...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3666"/>
+        <location filename="../gui/optionsdialog.ui" line="3594"/>
         <source>RSS Smart Episode Filter</source>
         <translation>RSSスマートエピソードフィルター</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3672"/>
+        <location filename="../gui/optionsdialog.ui" line="3600"/>
         <source>Download REPACK/PROPER episodes</source>
         <translation>REPACK/PROPERエピソードをダウンロードする</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3679"/>
+        <location filename="../gui/optionsdialog.ui" line="3607"/>
         <source>Filters:</source>
         <translation>フィルター:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3744"/>
+        <location filename="../gui/optionsdialog.ui" line="3672"/>
         <source>Web User Interface (Remote control)</source>
         <translation>ウェブユーザーインターフェース(遠隔操作)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3770"/>
+        <location filename="../gui/optionsdialog.ui" line="3698"/>
         <source>IP address:</source>
         <translation>IPアドレス:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3777"/>
+        <location filename="../gui/optionsdialog.ui" line="3705"/>
         <source>IP address that the Web UI will bind to.
 Specify an IPv4 or IPv6 address. You can specify &quot;0.0.0.0&quot; for any IPv4 address,
 &quot;::&quot; for any IPv6 address, or &quot;*&quot; for both IPv4 and IPv6.</source>
@@ -7112,80 +7073,81 @@ IPv4、またはIPv6アドレスを指定します。
 &quot;*&quot;でIPv4とIPv6のすべてのアドレスが指定できます。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3878"/>
+        <location filename="../gui/optionsdialog.ui" line="3806"/>
         <source>User</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">ユーザー</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3914"/>
+        <location filename="../gui/optionsdialog.ui" line="3852"/>
         <source>API Key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3932"/>
+        <location filename="../gui/optionsdialog.ui" line="3870"/>
         <source>Generate a key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3942"/>
+        <location filename="../gui/optionsdialog.ui" line="3880"/>
         <source>Copy API key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3953"/>
-        <location filename="../gui/optionsdialog.cpp" line="1585"/>
-        <location filename="../gui/optionsdialog.cpp" line="1638"/>
+        <location filename="../gui/optionsdialog.ui" line="3891"/>
+        <location filename="../gui/optionsdialog.cpp" line="1847"/>
+        <location filename="../gui/optionsdialog.cpp" line="1900"/>
         <source>Generate API key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3964"/>
-        <location filename="../gui/optionsdialog.cpp" line="1607"/>
+        <location filename="../gui/optionsdialog.ui" line="3902"/>
+        <location filename="../gui/optionsdialog.cpp" line="1869"/>
         <source>Delete API key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4009"/>
+        <location filename="../gui/optionsdialog.ui" line="3947"/>
         <source>Ban client after consecutive failures:</source>
         <translation>続けて失敗した場合、クライアントをアクセス禁止:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4016"/>
+        <location filename="../gui/optionsdialog.ui" line="3967"/>
+        <location filename="../gui/optionsdialog.ui" line="4449"/>
         <source>Never</source>
         <translation>しない</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4039"/>
+        <location filename="../gui/optionsdialog.ui" line="3977"/>
         <source>ban for:</source>
         <translation>アクセス禁止時間:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4066"/>
+        <location filename="../gui/optionsdialog.ui" line="4001"/>
         <source>Session timeout:</source>
         <translation>セッションのタイムアウト</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4073"/>
+        <location filename="../gui/optionsdialog.ui" line="4008"/>
         <source>Disabled</source>
         <translation>無効</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4103"/>
+        <location filename="../gui/optionsdialog.ui" line="4038"/>
         <source>Sessions count limit:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4110"/>
+        <location filename="../gui/optionsdialog.ui" line="4045"/>
         <source>Unlimited</source>
-        <translation type="unfinished">無制限</translation>
+        <translation>無制限</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4218"/>
+        <location filename="../gui/optionsdialog.ui" line="4153"/>
         <source>Server domains:</source>
         <translation>サーバードメイン:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4225"/>
+        <location filename="../gui/optionsdialog.ui" line="4160"/>
         <source>Whitelist for filtering HTTP Host header values.
 In order to defend against DNS rebinding attack,
 you should put in domain names used by WebUI server.
@@ -7198,497 +7160,479 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
 複数のエントリに分けるには&apos;;&apos;を使用します。ワイルドカード&apos;*&apos;を使用できます。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3818"/>
+        <location filename="../gui/optionsdialog.ui" line="3746"/>
         <source>&amp;Use HTTPS instead of HTTP</source>
         <translation>HTTPの代わりにHTTPSを使用する(&amp;U)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3980"/>
+        <location filename="../gui/optionsdialog.ui" line="3918"/>
         <source>Bypass authentication for clients on localhost</source>
         <translation>ローカルホストではクライアントの認証を行わない</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3987"/>
+        <location filename="../gui/optionsdialog.ui" line="3925"/>
         <source>Bypass authentication for clients in whitelisted IP subnets</source>
         <translation>ホワイトリストに登録されたIPサブネット内のクライアントは認証を行わない</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4000"/>
+        <location filename="../gui/optionsdialog.ui" line="3938"/>
         <source>IP subnet whitelist...</source>
         <translation>IPサブネットのホワイトリスト...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4138"/>
+        <location filename="../gui/optionsdialog.ui" line="4073"/>
         <source>Use alternative WebUI</source>
         <translation>別のWebUIを使用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4287"/>
+        <location filename="../gui/optionsdialog.ui" line="4222"/>
         <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
         <translation> 転送クライアントアドレス(X-Forwarded-For ヘッダー)を使用するためのリバースプロキシのIP(または 0.0.0.0/24 などのサブネット)を指定します。複数項目は&apos;;&apos;で区切ります。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4312"/>
+        <location filename="../gui/optionsdialog.ui" line="4247"/>
         <source>Upda&amp;te my dynamic domain name</source>
         <translation>使用中のダイナミックドメイン名を更新する(&amp;T)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="606"/>
+        <location filename="../gui/optionsdialog.ui" line="568"/>
         <source>Minimize qBittorrent to notification area</source>
         <translation>qBittorrentを最小化したときは通知エリアに入れる</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="77"/>
         <source>Search</source>
-        <translation>検索</translation>
+        <translation type="vanished">検索</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="87"/>
+        <location filename="../gui/optionsdialog.ui" line="64"/>
         <source>WebUI</source>
         <translation>WebUI</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="138"/>
+        <location filename="../gui/optionsdialog.ui" line="120"/>
         <source>Interface</source>
         <translation>インターフェース</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="158"/>
+        <location filename="../gui/optionsdialog.ui" line="140"/>
         <source>Language:</source>
         <translation>言語:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="185"/>
+        <location filename="../gui/optionsdialog.ui" line="167"/>
         <source>Style:</source>
         <translation>スタイル:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="204"/>
+        <location filename="../gui/optionsdialog.ui" line="189"/>
         <source>Color scheme:</source>
         <translation>配色:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="303"/>
+        <location filename="../gui/optionsdialog.ui" line="288"/>
         <source>Use different text colors by torrent states</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="313"/>
+        <location filename="../gui/optionsdialog.ui" line="298"/>
         <source>Make progress bars follow text colors</source>
         <extracomment>Progress bar color is based on text color.</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="335"/>
+        <location filename="../gui/optionsdialog.ui" line="320"/>
         <source>Stopped torrents only</source>
         <translation>停止中のTorrentのみ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="375"/>
-        <location filename="../gui/optionsdialog.ui" line="424"/>
+        <location filename="../gui/optionsdialog.ui" line="360"/>
+        <location filename="../gui/optionsdialog.ui" line="409"/>
         <source>Start / stop torrent</source>
         <translation>Torrentの開始/停止</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="390"/>
-        <location filename="../gui/optionsdialog.ui" line="439"/>
+        <location filename="../gui/optionsdialog.ui" line="375"/>
+        <location filename="../gui/optionsdialog.ui" line="424"/>
         <source>Open torrent options dialog</source>
         <translation>Torrentオプションのダイアログを開く</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="475"/>
+        <location filename="../gui/optionsdialog.ui" line="460"/>
         <source>Torrent Content View</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="481"/>
+        <location filename="../gui/optionsdialog.ui" line="466"/>
         <source>Replaces multi-selection (hold Alt key to invert)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="484"/>
+        <location filename="../gui/optionsdialog.ui" line="469"/>
         <source>Drag content from qBittorrent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="628"/>
+        <location filename="../gui/optionsdialog.ui" line="590"/>
         <source>Tray icon style:</source>
         <translation>トレイアイコンのスタイル:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="636"/>
-        <location filename="../gui/optionsdialog.cpp" line="322"/>
+        <location filename="../gui/optionsdialog.ui" line="598"/>
+        <location filename="../gui/optionsdialog.cpp" line="565"/>
         <source>Normal</source>
         <translation>標準</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="667"/>
+        <location filename="../gui/optionsdialog.ui" line="629"/>
         <source>File association</source>
         <translation>ファイルの関連付け</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="688"/>
+        <location filename="../gui/optionsdialog.ui" line="650"/>
         <source>Use qBittorrent for .torrent files</source>
         <translation>&quot;.torrent&quot;ファイルにqBittorrentを使用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="695"/>
+        <location filename="../gui/optionsdialog.ui" line="657"/>
         <source>Use qBittorrent for magnet links</source>
         <translation>マグネットリンクにqBittorrentを使用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="749"/>
         <source>Check for program updates</source>
-        <translation>プログラムのアップデートを確認する</translation>
+        <translation type="vanished">プログラムのアップデートを確認する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="773"/>
+        <location filename="../gui/optionsdialog.ui" line="735"/>
         <source>Power Management</source>
         <translation>電源管理</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="796"/>
+        <location filename="../gui/optionsdialog.ui" line="827"/>
         <source>&amp;Log Files</source>
         <translation>ログファイル(&amp;L)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="816"/>
+        <location filename="../gui/optionsdialog.ui" line="847"/>
         <source>Save path:</source>
         <translation>保存パス:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="833"/>
+        <location filename="../gui/optionsdialog.ui" line="864"/>
         <source>Backup the log file after:</source>
         <translation>次のサイズでログをバックアップする:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="873"/>
+        <location filename="../gui/optionsdialog.ui" line="904"/>
         <source>Delete backup logs older than:</source>
         <translation>次の期間を超えたバックアップログを削除する:</translation>
     </message>
     <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">ステータスバーに外部IPを表示する</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="988"/>
+        <location filename="../gui/optionsdialog.ui" line="1033"/>
         <source>When adding a torrent</source>
         <translation>Torrentの追加時</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1003"/>
+        <location filename="../gui/optionsdialog.ui" line="1048"/>
         <source>Bring torrent dialog to the front</source>
         <translation>Torrentダイアログを前面に表示</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1072"/>
+        <location filename="../gui/optionsdialog.ui" line="1117"/>
         <source>The torrent will be added to download list in a stopped state</source>
         <translation>Torrentは停止状態でダウンロードリストに追加されます</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1128"/>
+        <location filename="../gui/optionsdialog.ui" line="1173"/>
         <source>When adding a duplicate torrent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1144"/>
+        <location filename="../gui/optionsdialog.ui" line="1189"/>
         <source>Ask to merge trackers for manually added torrent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1208"/>
+        <location filename="../gui/optionsdialog.ui" line="1253"/>
         <source>Also delete .torrent files whose addition was cancelled</source>
         <translation>追加をキャンセルした場合でも&quot;.torrent&quot;ファイルが削除されます</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1211"/>
+        <location filename="../gui/optionsdialog.ui" line="1256"/>
         <source>Also when addition is cancelled</source>
         <translation>追加がキャンセルされた場合でも削除する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1233"/>
+        <location filename="../gui/optionsdialog.ui" line="1278"/>
         <source>Warning! Data loss possible!</source>
         <translation>注意: データが失われる可能性があります。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1282"/>
+        <location filename="../gui/optionsdialog.ui" line="1327"/>
         <source>Saving Management</source>
         <translation>保存管理</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1290"/>
+        <location filename="../gui/optionsdialog.ui" line="1335"/>
         <source>Default Torrent Management Mode:</source>
         <translation>デフォルトのTorrent管理モード:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1307"/>
+        <location filename="../gui/optionsdialog.ui" line="1352"/>
         <source>Manual</source>
         <translation>手動</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1312"/>
+        <location filename="../gui/optionsdialog.ui" line="1357"/>
         <source>Automatic</source>
         <translation>自動</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1335"/>
+        <location filename="../gui/optionsdialog.ui" line="1380"/>
         <source>When Torrent Category changed:</source>
         <translation>Torrentのカテゴリーが変更されたとき:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1345"/>
+        <location filename="../gui/optionsdialog.ui" line="1390"/>
         <source>Relocate torrent</source>
         <translation>Torrentを再配置する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1350"/>
+        <location filename="../gui/optionsdialog.ui" line="1395"/>
         <source>Switch torrent to Manual Mode</source>
         <translation>Torrentを手動モードに切り換える</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1386"/>
-        <location filename="../gui/optionsdialog.ui" line="1427"/>
+        <location filename="../gui/optionsdialog.ui" line="1431"/>
+        <location filename="../gui/optionsdialog.ui" line="1472"/>
         <source>Relocate affected torrents</source>
         <translation>影響を受けるTorrentを再配置する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1391"/>
-        <location filename="../gui/optionsdialog.ui" line="1432"/>
+        <location filename="../gui/optionsdialog.ui" line="1436"/>
+        <location filename="../gui/optionsdialog.ui" line="1477"/>
         <source>Switch affected torrents to Manual Mode</source>
         <translation>影響を受けるTorrentを手動モードに切り換える</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1469"/>
+        <location filename="../gui/optionsdialog.ui" line="1514"/>
         <source>Default Save Path:</source>
         <translation>デフォルトの保存パス:</translation>
     </message>
     <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">&quot;.torrent&quot;ファイルを次のパスにコピーする:</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="594"/>
+        <location filename="../gui/optionsdialog.ui" line="556"/>
         <source>Show &amp;qBittorrent in notification area</source>
         <translation>qBittorrentを通知エリアに表示する(&amp;Q)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="994"/>
+        <location filename="../gui/optionsdialog.ui" line="1039"/>
         <source>Display &amp;torrent content and some options</source>
         <translation>Torrentのコンテンツといくつかのオプションを表示する(&amp;T)</translation>
     </message>
     <message>
-        <source>De&amp;lete .torrent files afterwards </source>
-        <translation type="vanished">追加後に&quot;.torrent&quot;ファイルを削除する(&amp;L) </translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">完了した&quot;.torrent&quot;ファイルを次のパスにコピーする:</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="1251"/>
+        <location filename="../gui/optionsdialog.ui" line="1296"/>
         <source>Pre-allocate disk space for all files</source>
         <translation>すべてのファイルにディスク領域を事前に割り当てる</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="229"/>
+        <location filename="../gui/optionsdialog.ui" line="214"/>
         <source>Use custom UI Theme</source>
         <translation>カスタムUIテーマを使用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="238"/>
+        <location filename="../gui/optionsdialog.ui" line="223"/>
         <source>UI Theme file:</source>
         <translation>UIテーマファイル:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="149"/>
+        <location filename="../gui/optionsdialog.ui" line="131"/>
         <source>Changing Interface settings requires application restart</source>
         <translation>インターフェースの設定を変更するには、アプリケーションの再起動が必要です</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="280"/>
+        <location filename="../gui/optionsdialog.ui" line="265"/>
         <source>Shows a confirmation dialog upon torrent deletion</source>
         <translation>Torrentの削除時に確認ダイアログを表示します</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="385"/>
-        <location filename="../gui/optionsdialog.ui" line="434"/>
+        <location filename="../gui/optionsdialog.ui" line="370"/>
+        <location filename="../gui/optionsdialog.ui" line="419"/>
         <source>Preview file, otherwise open destination folder</source>
         <translation>ファイルをプレビューするか保存先フォルダーを開く</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="571"/>
+        <location filename="../gui/optionsdialog.ui" line="533"/>
         <source>Shows a confirmation dialog when exiting with active torrents</source>
         <translation>稼働中のTorrentがあるときに終了する場合、確認ダイアログを表示します</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="603"/>
+        <location filename="../gui/optionsdialog.ui" line="565"/>
         <source>When minimizing, the main window is closed and must be reopened from the systray icon</source>
         <translation>最小化するとメインウィンドウが閉じますので、システムトレイのアイコンから開き直す必要があります</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="616"/>
+        <location filename="../gui/optionsdialog.ui" line="578"/>
         <source>The systray icon will still be visible when closing the main window</source>
         <translation>メインウィンドウを閉じてもシステムトレイにアイコンが表示されます</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="619"/>
+        <location filename="../gui/optionsdialog.ui" line="581"/>
         <source>Close qBittorrent to notification area</source>
         <extracomment>The systray icon will still be visible when closing the main window</extracomment>
         <translation>qBittorrentを閉じたときは通知エリアに入れる</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="779"/>
+        <location filename="../gui/optionsdialog.ui" line="741"/>
         <source>Inhibit system sleep when torrents are downloading</source>
         <translation>Torrentのダウンロード中はシステムのスリープを禁止する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="786"/>
+        <location filename="../gui/optionsdialog.ui" line="748"/>
         <source>Inhibit system sleep when torrents are seeding</source>
         <translation>Torrentのシード中はシステムのスリープを禁止する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="830"/>
+        <location filename="../gui/optionsdialog.ui" line="861"/>
         <source>Creates an additional log file after the log file reaches the specified file size</source>
         <translation>ログファイルが指定したファイルサイズに達した後、追加のログファイルを作成します</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="897"/>
+        <location filename="../gui/optionsdialog.ui" line="928"/>
         <source>days</source>
         <extracomment>Delete backup logs older than 10 days</extracomment>
         <translation>日</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="902"/>
+        <location filename="../gui/optionsdialog.ui" line="933"/>
         <source>months</source>
         <extracomment>Delete backup logs older than 10 months</extracomment>
         <translation>ヶ月</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="907"/>
+        <location filename="../gui/optionsdialog.ui" line="938"/>
         <source>years</source>
         <extracomment>Delete backup logs older than 10 years</extracomment>
         <translation>年</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="933"/>
+        <location filename="../gui/optionsdialog.ui" line="978"/>
         <source>Log performance warnings</source>
         <translation>パフォーマンス警告を記録する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1075"/>
+        <location filename="../gui/optionsdialog.ui" line="1120"/>
         <source>Do not start the download automatically</source>
         <extracomment>The torrent will be added to download list in a stopped state</extracomment>
         <translation>ダウンロードを自動的に開始しない</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1193"/>
+        <location filename="../gui/optionsdialog.ui" line="1238"/>
         <source>Whether the .torrent file should be deleted after adding it</source>
         <translation>&quot;.torrent&quot;ファイルを追加後に削除するかどうか</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1248"/>
+        <location filename="../gui/optionsdialog.ui" line="1293"/>
         <source>Allocate full file sizes on disk before starting downloads, to minimize fragmentation. Only useful for HDDs.</source>
         <translation>ダウンロードを開始する前にディスクに総ファイルサイズを割り当て、断片化を最小限に抑えます。これはHDDだけに役立ちます。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1258"/>
+        <location filename="../gui/optionsdialog.ui" line="1303"/>
         <source>Append .!qB extension to incomplete files</source>
         <translation>完了していないファイルに拡張子(.!qB)を付加する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1272"/>
+        <location filename="../gui/optionsdialog.ui" line="1317"/>
         <source>When a torrent is downloaded, offer to add torrents from any .torrent files found inside it</source>
         <translation>Torrentがダウンロードされたとき、その中にある&quot;.torrent&quot;ファイルからTorrentを追加することを提案します</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1275"/>
+        <location filename="../gui/optionsdialog.ui" line="1320"/>
         <source>Enable recursive download dialog</source>
         <translation>「再帰的ダウンロード」ダイアログを有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1302"/>
+        <location filename="../gui/optionsdialog.ui" line="1347"/>
         <source>Automatic: Various torrent properties (e.g. save path) will be decided by the associated category
 Manual: Various torrent properties (e.g. save path) must be assigned manually</source>
         <translation>自動: Torrentの各種プロパティー(保存先など)は、関連付けられたカテゴリーに応じて決定されます
 手動: Torrentの各種プロパティー(保存先など)は、手作業で割り当てる必要があります</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1373"/>
+        <location filename="../gui/optionsdialog.ui" line="1418"/>
         <source>When Default Save/Incomplete Path changed:</source>
         <translation>デフォルトの保存/未完了パスが変更されたとき:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1414"/>
+        <location filename="../gui/optionsdialog.ui" line="1459"/>
         <source>When Category Save Path changed:</source>
         <translation>カテゴリーの保存パスが変更されたとき:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1460"/>
+        <location filename="../gui/optionsdialog.ui" line="1505"/>
         <source>Use Category paths in Manual Mode</source>
         <translation>手動モードでカテゴリーのパスを使用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1457"/>
+        <location filename="../gui/optionsdialog.ui" line="1502"/>
         <source>Resolve relative Save Path against appropriate Category path instead of Default one</source>
         <translation>相対的な保存パスを、デフォルトのパスではなく適切なカテゴリーのパスで解決します</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="251"/>
+        <location filename="../gui/optionsdialog.ui" line="236"/>
         <source>Use icons from system theme</source>
         <translation>システムテーマのアイコンを使用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="542"/>
+        <location filename="../gui/optionsdialog.ui" line="504"/>
         <source>Window state on start up:</source>
         <translation>起動時のウィンドウ状態:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="549"/>
+        <location filename="../gui/optionsdialog.ui" line="511"/>
         <source>qBittorrent window state on start up</source>
         <translation>起動時のqBittorrentのウィンドウ状態</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1084"/>
+        <location filename="../gui/optionsdialog.ui" line="1129"/>
         <source>Torrent stop condition:</source>
         <translation>Torrentの停止条件:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1095"/>
-        <location filename="../gui/optionsdialog.cpp" line="586"/>
-        <location filename="../gui/optionsdialog.cpp" line="700"/>
-        <location filename="../gui/optionsdialog.cpp" line="712"/>
+        <location filename="../gui/optionsdialog.ui" line="1140"/>
+        <location filename="../gui/optionsdialog.cpp" line="830"/>
+        <location filename="../gui/optionsdialog.cpp" line="944"/>
+        <location filename="../gui/optionsdialog.cpp" line="956"/>
         <source>None</source>
         <translation>なし</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1100"/>
-        <location filename="../gui/optionsdialog.cpp" line="587"/>
+        <location filename="../gui/optionsdialog.ui" line="1145"/>
+        <location filename="../gui/optionsdialog.cpp" line="831"/>
         <source>Metadata received</source>
         <translation>メタデータを受信後</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1105"/>
-        <location filename="../gui/optionsdialog.cpp" line="589"/>
+        <location filename="../gui/optionsdialog.ui" line="1150"/>
+        <location filename="../gui/optionsdialog.cpp" line="833"/>
         <source>Files checked</source>
         <translation>ファイルのチェック後</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1479"/>
+        <location filename="../gui/optionsdialog.ui" line="1524"/>
         <source>Use another path for incomplete torrents:</source>
         <translation>未完了のTorrentは別のパスを使用する:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1494"/>
+        <location filename="../gui/optionsdialog.ui" line="1539"/>
         <source>Automatically add torrents from:</source>
         <translation>次のフォルダーからTorrentを自動的に追加する:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1588"/>
+        <location filename="../gui/optionsdialog.ui" line="1633"/>
         <source>Excluded file names</source>
         <translation>除外ファイル名</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1600"/>
+        <location filename="../gui/optionsdialog.ui" line="1645"/>
         <source>Blacklist filtered file names from being downloaded from torrent(s).
 Files matching any of the filters in this list will have their priority automatically set to &quot;Do not download&quot;.
 
@@ -7717,1145 +7661,1092 @@ readme.txt: 正確なファイル名をフィルタリングします。
 readme[0-9].txt: &apos;readme1.txt&apos;, &apos;readme2.txt&apos;をフィルタリングしますが、&apos;readme10.txt&apos;はフィルタリングしません。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1659"/>
+        <location filename="../gui/optionsdialog.ui" line="1704"/>
         <source>Receiver</source>
         <translation>受信者</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1662"/>
+        <location filename="../gui/optionsdialog.ui" line="1707"/>
         <source>To:</source>
         <comment>To receiver</comment>
         <translation>宛先(To):</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1672"/>
+        <location filename="../gui/optionsdialog.ui" line="1717"/>
         <source>SMTP server:</source>
         <translation>SMTPサーバー:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1642"/>
+        <location filename="../gui/optionsdialog.ui" line="1687"/>
         <source>Sender</source>
         <translation>送信者</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1645"/>
+        <location filename="../gui/optionsdialog.ui" line="1690"/>
         <source>From:</source>
         <comment>From sender</comment>
         <translation>差出人(From):</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1722"/>
-        <location filename="../gui/optionsdialog.ui" line="3872"/>
+        <location filename="../gui/optionsdialog.ui" line="1767"/>
+        <location filename="../gui/optionsdialog.ui" line="3800"/>
         <source>Authentication</source>
         <translation>認証</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1734"/>
-        <location filename="../gui/optionsdialog.ui" line="2266"/>
-        <location filename="../gui/optionsdialog.ui" line="3884"/>
-        <location filename="../gui/optionsdialog.ui" line="4370"/>
+        <location filename="../gui/optionsdialog.ui" line="1779"/>
+        <location filename="../gui/optionsdialog.ui" line="2311"/>
+        <location filename="../gui/optionsdialog.ui" line="3812"/>
+        <location filename="../gui/optionsdialog.ui" line="4305"/>
         <source>Username:</source>
         <translation>ユーザー名:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1744"/>
-        <location filename="../gui/optionsdialog.ui" line="2276"/>
-        <location filename="../gui/optionsdialog.ui" line="3894"/>
-        <location filename="../gui/optionsdialog.ui" line="4380"/>
+        <location filename="../gui/optionsdialog.ui" line="1789"/>
+        <location filename="../gui/optionsdialog.ui" line="2321"/>
+        <location filename="../gui/optionsdialog.ui" line="3822"/>
+        <location filename="../gui/optionsdialog.ui" line="4315"/>
         <source>Password:</source>
         <translation>パスワード:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1777"/>
+        <location filename="../gui/optionsdialog.ui" line="1822"/>
         <source>Run external program</source>
         <translation>外部プログラムの実行</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1819"/>
+        <location filename="../gui/optionsdialog.ui" line="1864"/>
         <source>Show console window</source>
         <translation>コンソールウィンドウを表示する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1881"/>
+        <location filename="../gui/optionsdialog.ui" line="1926"/>
         <source>TCP and μTP</source>
         <translation>TCPとμTP</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1914"/>
+        <location filename="../gui/optionsdialog.ui" line="1959"/>
         <source>Listening Port</source>
         <translation>接続待ちポート</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1922"/>
+        <location filename="../gui/optionsdialog.ui" line="1967"/>
         <source>Port used for incoming connections:</source>
         <translation>受信接続に使用するポート:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1929"/>
+        <location filename="../gui/optionsdialog.ui" line="1974"/>
         <source>Set to 0 to let your system pick an unused port</source>
         <translation>0に設定すると、システムが未使用のポートを選択します</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1942"/>
+        <location filename="../gui/optionsdialog.ui" line="1987"/>
         <source>Random</source>
         <translation>ランダム</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1964"/>
+        <location filename="../gui/optionsdialog.ui" line="2009"/>
         <source>Use UPnP / NAT-PMP port forwarding from my router</source>
         <translation>ルーターからのポート転送にUPnP/NAT-PMPを使用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1977"/>
+        <location filename="../gui/optionsdialog.ui" line="2022"/>
         <source>Connections Limits</source>
         <translation>接続制限</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2022"/>
+        <location filename="../gui/optionsdialog.ui" line="2067"/>
         <source>Maximum number of connections per torrent:</source>
         <translation>Torrentごとの接続数の上限:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1983"/>
+        <location filename="../gui/optionsdialog.ui" line="2028"/>
         <source>Global maximum number of connections:</source>
         <translation>グローバルの最大接続数:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2062"/>
+        <location filename="../gui/optionsdialog.ui" line="2107"/>
         <source>Maximum number of upload slots per torrent:</source>
         <translation>Torrentごとのアップロードスロット数の上限:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2045"/>
+        <location filename="../gui/optionsdialog.ui" line="2090"/>
         <source>Global maximum number of upload slots:</source>
         <translation>グローバルの最大アップロードスロット数:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2164"/>
+        <location filename="../gui/optionsdialog.ui" line="2209"/>
         <source>Proxy Server</source>
         <translation>プロキシサーバー</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2172"/>
+        <location filename="../gui/optionsdialog.ui" line="2217"/>
         <source>Type:</source>
         <translation>タイプ:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="974"/>
+        <location filename="../gui/optionsdialog.cpp" line="1218"/>
         <source>SOCKS4</source>
         <translation>SOCKS4</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="975"/>
+        <location filename="../gui/optionsdialog.cpp" line="1219"/>
         <source>SOCKS5</source>
         <translation>SOCKS5</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="976"/>
+        <location filename="../gui/optionsdialog.cpp" line="1220"/>
         <source>HTTP</source>
         <translation>HTTP</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2096"/>
-        <location filename="../gui/optionsdialog.ui" line="2182"/>
+        <location filename="../gui/optionsdialog.ui" line="2141"/>
+        <location filename="../gui/optionsdialog.ui" line="2227"/>
         <source>Host:</source>
         <translation>ホスト:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2106"/>
-        <location filename="../gui/optionsdialog.ui" line="2192"/>
-        <location filename="../gui/optionsdialog.ui" line="3786"/>
+        <location filename="../gui/optionsdialog.ui" line="2151"/>
+        <location filename="../gui/optionsdialog.ui" line="2237"/>
+        <location filename="../gui/optionsdialog.ui" line="3714"/>
         <source>Port:</source>
         <translation>ポート:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2314"/>
+        <location filename="../gui/optionsdialog.ui" line="2359"/>
         <source>Otherwise, the proxy server is only used for tracker connections</source>
         <translation>無効の場合、プロキシサーバーはトラッカー接続だけに使用されます</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2317"/>
+        <location filename="../gui/optionsdialog.ui" line="2362"/>
         <source>Use proxy for peer connections</source>
         <translation>ピア接続にプロキシを使用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2252"/>
+        <location filename="../gui/optionsdialog.ui" line="2297"/>
         <source>A&amp;uthentication</source>
         <translation>認証(&amp;U)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2364"/>
+        <location filename="../gui/optionsdialog.ui" line="2409"/>
         <source>Filter path (.dat, .p2p, .p2b):</source>
         <translation>フィルターのパス(.dat, .p2p, .p2b):</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2374"/>
+        <location filename="../gui/optionsdialog.ui" line="2419"/>
         <source>Reload the filter</source>
         <translation>フィルターの再読み込み</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2389"/>
+        <location filename="../gui/optionsdialog.ui" line="2434"/>
         <source>Manually banned IP addresses...</source>
         <translation>手動でアクセス禁止にしたIPアドレス...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2396"/>
+        <location filename="../gui/optionsdialog.ui" line="2441"/>
         <source>Apply to trackers</source>
         <translation>トラッカーに適用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2454"/>
+        <location filename="../gui/optionsdialog.ui" line="2499"/>
         <source>Global Rate Limits</source>
         <translation>グローバルの速度制限</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2470"/>
-        <location filename="../gui/optionsdialog.ui" line="2509"/>
-        <location filename="../gui/optionsdialog.ui" line="2547"/>
-        <location filename="../gui/optionsdialog.ui" line="2586"/>
-        <location filename="../gui/optionsdialog.ui" line="2995"/>
-        <location filename="../gui/optionsdialog.ui" line="3028"/>
-        <location filename="../gui/optionsdialog.ui" line="3048"/>
+        <location filename="../gui/optionsdialog.ui" line="2515"/>
+        <location filename="../gui/optionsdialog.ui" line="2554"/>
+        <location filename="../gui/optionsdialog.ui" line="2592"/>
+        <location filename="../gui/optionsdialog.ui" line="2631"/>
+        <location filename="../gui/optionsdialog.ui" line="3040"/>
+        <location filename="../gui/optionsdialog.ui" line="3073"/>
+        <location filename="../gui/optionsdialog.ui" line="3093"/>
         <source>∞</source>
         <translation>∞</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2473"/>
-        <location filename="../gui/optionsdialog.ui" line="2512"/>
-        <location filename="../gui/optionsdialog.ui" line="2550"/>
-        <location filename="../gui/optionsdialog.ui" line="2589"/>
-        <location filename="../gui/optionsdialog.ui" line="3080"/>
-        <location filename="../gui/optionsdialog.ui" line="3116"/>
+        <location filename="../gui/optionsdialog.ui" line="2518"/>
+        <location filename="../gui/optionsdialog.ui" line="2557"/>
+        <location filename="../gui/optionsdialog.ui" line="2595"/>
+        <location filename="../gui/optionsdialog.ui" line="2634"/>
+        <location filename="../gui/optionsdialog.ui" line="3125"/>
+        <location filename="../gui/optionsdialog.ui" line="3161"/>
         <source> KiB/s</source>
         <translation> KiB/秒</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2463"/>
-        <location filename="../gui/optionsdialog.ui" line="2540"/>
+        <location filename="../gui/optionsdialog.ui" line="2508"/>
+        <location filename="../gui/optionsdialog.ui" line="2585"/>
         <source>Upload:</source>
         <translation>アップロード:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2502"/>
-        <location filename="../gui/optionsdialog.ui" line="2579"/>
+        <location filename="../gui/optionsdialog.ui" line="2547"/>
+        <location filename="../gui/optionsdialog.ui" line="2624"/>
         <source>Download:</source>
         <translation>ダウンロード:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2531"/>
+        <location filename="../gui/optionsdialog.ui" line="2576"/>
         <source>Alternative Rate Limits</source>
         <translation>代替速度制限</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2617"/>
+        <location filename="../gui/optionsdialog.ui" line="2662"/>
         <source>Start time</source>
         <translation>開始時刻</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2647"/>
+        <location filename="../gui/optionsdialog.ui" line="2692"/>
         <source>End time</source>
         <translation>終了時刻</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2687"/>
+        <location filename="../gui/optionsdialog.ui" line="2732"/>
         <source>When:</source>
         <translation>日:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2701"/>
+        <location filename="../gui/optionsdialog.ui" line="2746"/>
         <source>Every day</source>
         <translation>毎日</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2706"/>
+        <location filename="../gui/optionsdialog.ui" line="2751"/>
         <source>Weekdays</source>
         <translation>平日</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2711"/>
+        <location filename="../gui/optionsdialog.ui" line="2756"/>
         <source>Weekends</source>
         <translation>週末</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2725"/>
+        <location filename="../gui/optionsdialog.ui" line="2770"/>
         <source>Rate Limits Settings</source>
         <translation>速度制限の設定</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2745"/>
+        <location filename="../gui/optionsdialog.ui" line="2790"/>
         <source>Apply rate limit to peers on LAN</source>
         <translation>LAN上のピアに速度制限を適用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2738"/>
+        <location filename="../gui/optionsdialog.ui" line="2783"/>
         <source>Apply rate limit to transport overhead</source>
         <translation>トランスポートオーバーヘッドに制限を適用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2141"/>
+        <location filename="../gui/optionsdialog.ui" line="2186"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If &quot;mixed mode&quot; is enabled I2P torrents are allowed to also get peers from other sources than the tracker, and connect to regular IPs, not providing any anonymization. This may be useful if the user is not interested in the anonymization of I2P, but still wants to be able to connect to I2P peers.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt; &quot;混合モード&quot;を有効にすると、I2P Torrentはトラッカー以外のソースからピアを取得し、通常のIPに接続し、匿名化を提供しません。これは、I2Pの匿名化には興味はないが、I2Pピアに接続できるようにしたい場合に便利です。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2731"/>
+        <location filename="../gui/optionsdialog.ui" line="2776"/>
         <source>Apply rate limit to µTP protocol</source>
         <translation>µTPプロトコルに速度制限を適用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2803"/>
+        <location filename="../gui/optionsdialog.ui" line="2848"/>
         <source>Privacy</source>
         <translation>プライバシー</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2812"/>
+        <location filename="../gui/optionsdialog.ui" line="2857"/>
         <source>Enable DHT (decentralized network) to find more peers</source>
         <translation>DHT(分散ネットワーク)を有効にする(ピア検出数の向上)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2822"/>
+        <location filename="../gui/optionsdialog.ui" line="2867"/>
         <source>Exchange peers with compatible Bittorrent clients (µTorrent, Vuze, ...)</source>
         <translation>BitTorrentの互換クライアント(µTorrentやVuzeなど)とピアを交換します</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2825"/>
+        <location filename="../gui/optionsdialog.ui" line="2870"/>
         <source>Enable Peer Exchange (PeX) to find more peers</source>
         <translation>ピア交換(PeX)を有効にする(ピア検出数の向上)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2835"/>
+        <location filename="../gui/optionsdialog.ui" line="2880"/>
         <source>Look for peers on your local network</source>
         <translation>ローカルネットワーク内のピアを探します</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2838"/>
+        <location filename="../gui/optionsdialog.ui" line="2883"/>
         <source>Enable Local Peer Discovery to find more peers</source>
         <translation>ローカルピア検出(LSD)を有効にする(ピア検出数の向上)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2850"/>
+        <location filename="../gui/optionsdialog.ui" line="2895"/>
         <source>Encryption mode:</source>
         <translation>暗号化モード:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2868"/>
+        <location filename="../gui/optionsdialog.ui" line="2913"/>
         <source>Require encryption</source>
         <translation>暗号化を必須にする</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2873"/>
+        <location filename="../gui/optionsdialog.ui" line="2918"/>
         <source>Disable encryption</source>
         <translation>暗号化を無効にする</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2898"/>
+        <location filename="../gui/optionsdialog.ui" line="2943"/>
         <source>Enable when using a proxy or a VPN connection</source>
         <translation>プロキシやVPN接続を使用する場合は有効にします</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2901"/>
+        <location filename="../gui/optionsdialog.ui" line="2946"/>
         <source>Enable anonymous mode</source>
         <translation>匿名モードを有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2988"/>
+        <location filename="../gui/optionsdialog.ui" line="3033"/>
         <source>Maximum active downloads:</source>
         <translation>稼働中ダウンロード数の上限:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3021"/>
+        <location filename="../gui/optionsdialog.ui" line="3066"/>
         <source>Maximum active uploads:</source>
         <translation>稼働中アップロード数の上限:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3041"/>
+        <location filename="../gui/optionsdialog.ui" line="3086"/>
         <source>Maximum active torrents:</source>
         <translation>稼働中Torrent数の上限:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3061"/>
+        <location filename="../gui/optionsdialog.ui" line="3106"/>
         <source>Do not count slow torrents in these limits</source>
         <translation>これらの制限で遅いTorrentは数に含めない</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3109"/>
+        <location filename="../gui/optionsdialog.ui" line="3154"/>
         <source>Upload rate threshold:</source>
         <translation>アップロード速度のしきい値:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3073"/>
+        <location filename="../gui/optionsdialog.ui" line="3118"/>
         <source>Download rate threshold:</source>
         <translation>ダウンロード速度のしきい値:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3139"/>
-        <location filename="../gui/optionsdialog.ui" line="3608"/>
-        <location filename="../gui/optionsdialog.ui" line="4049"/>
-        <location filename="../gui/optionsdialog.ui" line="4076"/>
+        <location filename="../gui/optionsdialog.ui" line="3184"/>
+        <location filename="../gui/optionsdialog.ui" line="3536"/>
+        <location filename="../gui/optionsdialog.ui" line="3984"/>
+        <location filename="../gui/optionsdialog.ui" line="4011"/>
+        <location filename="../gui/optionsdialog.ui" line="4466"/>
         <source> sec</source>
         <extracomment>seconds</extracomment>
         <translation> 秒</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3132"/>
+        <location filename="../gui/optionsdialog.ui" line="3177"/>
         <source>Torrent inactivity timer:</source>
         <translation>Torrent非稼働中タイマー:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3280"/>
+        <location filename="../gui/optionsdialog.ui" line="3325"/>
         <source>then</source>
         <translation>次の処理を行う</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3808"/>
+        <location filename="../gui/optionsdialog.ui" line="3736"/>
         <source>Use UPnP / NAT-PMP to forward the port from my router</source>
         <translation>ルーターからのポート転送にUPnP/NAT-PMPを使用する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3833"/>
+        <location filename="../gui/optionsdialog.ui" line="3761"/>
         <source>Certificate:</source>
         <translation>証明書:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3846"/>
-        <location filename="../gui/optionsdialog.ui" line="3920"/>
+        <location filename="../gui/optionsdialog.ui" line="3774"/>
+        <location filename="../gui/optionsdialog.ui" line="3858"/>
         <source>Key:</source>
         <translation>鍵:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3856"/>
+        <location filename="../gui/optionsdialog.ui" line="3784"/>
         <source>&lt;a href=https://httpd.apache.org/docs/current/ssl/ssl_faq.html#aboutcerts&gt;Information about certificates&lt;/a&gt;</source>
         <translation>&lt;a href=https://httpd.apache.org/docs/current/ssl/ssl_faq.html#aboutcerts&gt;証明書に関する情報&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3904"/>
+        <location filename="../gui/optionsdialog.ui" line="3832"/>
         <source>Change current password</source>
         <translation>現在のパスワードを変更</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4152"/>
+        <location filename="../gui/optionsdialog.ui" line="4087"/>
         <source>Files location:</source>
         <translation>ファイルの場所:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4164"/>
+        <location filename="../gui/optionsdialog.ui" line="4099"/>
         <source>&lt;a href=&quot;https://github.com/qbittorrent/qBittorrent/wiki/List-of-known-alternate-WebUIs&quot;&gt;List of alternative WebUI&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://github.com/qbittorrent/qBittorrent/wiki/List-of-known-alternate-WebUIs&quot;&gt;代替WebUIのリスト&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4180"/>
+        <location filename="../gui/optionsdialog.ui" line="4115"/>
         <source>Security</source>
         <translation>セキュリティー</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4186"/>
+        <location filename="../gui/optionsdialog.ui" line="4121"/>
         <source>Enable clickjacking protection</source>
         <translation>クリックジャッキング保護を有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4193"/>
+        <location filename="../gui/optionsdialog.ui" line="4128"/>
         <source>Enable Cross-Site Request Forgery (CSRF) protection</source>
         <translation>クロスサイトリクエストフォージェリ(CSRF)保護を有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4200"/>
+        <location filename="../gui/optionsdialog.ui" line="4135"/>
         <source>Enable cookie Secure flag (requires HTTPS or localhost connection)</source>
         <translation>クッキーのSecure属性を有効にする(HTTPSまたはローカルホスト接続が必要)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4207"/>
+        <location filename="../gui/optionsdialog.ui" line="4142"/>
         <source>Enable Host header validation</source>
         <translation>ホストヘッダー検証を有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4244"/>
+        <location filename="../gui/optionsdialog.ui" line="4179"/>
         <source>Add custom HTTP headers</source>
         <translation>カスタムHTTPヘッダーを追加する</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4259"/>
+        <location filename="../gui/optionsdialog.ui" line="4194"/>
         <source>Header: value pairs, one per line</source>
         <translation>ヘッダー: 値 の対を1行に1つ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4269"/>
+        <location filename="../gui/optionsdialog.ui" line="4204"/>
         <source>Enable reverse proxy support</source>
         <translation>リバースプロキシ対応を有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4280"/>
+        <location filename="../gui/optionsdialog.ui" line="4215"/>
         <source>Trusted proxies list:</source>
         <translation>信頼プロキシリスト</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4296"/>
+        <location filename="../gui/optionsdialog.ui" line="4231"/>
         <source>&lt;a href=https://github.com/qbittorrent/qBittorrent/wiki#reverse-proxy-setup-for-webui-access&gt;Reverse proxy setup examples&lt;/a&gt;</source>
         <translation>&lt;a href=https://github.com/qbittorrent/qBittorrent/wiki#reverse-proxy-setup-for-webui-access&gt;リバースプロキシの設定例&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4324"/>
+        <location filename="../gui/optionsdialog.ui" line="4259"/>
         <source>Service:</source>
         <translation>サービス:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4347"/>
+        <location filename="../gui/optionsdialog.ui" line="4282"/>
         <source>Register</source>
         <translation>登録</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4356"/>
+        <location filename="../gui/optionsdialog.ui" line="4291"/>
         <source>Domain name:</source>
         <translation>ドメイン名:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="628"/>
+        <location filename="../gui/optionsdialog.cpp" line="872"/>
         <source>By enabling these options, you can &lt;strong&gt;irrevocably lose&lt;/strong&gt; your .torrent files!</source>
         <translation>これらのオプションを有効にすると、&quot;.torrent&quot;ファイルが&lt;strong&gt;完全に削除&lt;/strong&gt;されます。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="635"/>
+        <location filename="../gui/optionsdialog.cpp" line="879"/>
         <source>If you enable the second option (&amp;ldquo;Also when addition is cancelled&amp;rdquo;) the .torrent file &lt;strong&gt;will be deleted&lt;/strong&gt; even if you press &amp;ldquo;&lt;strong&gt;Cancel&lt;/strong&gt;&amp;rdquo; in the &amp;ldquo;Add torrent&amp;rdquo; dialog</source>
         <translation>2番目のオプション(「追加がキャンセルされた場合でも削除する」)を有効にした場合、「Torrentの追加」ダイアログで&lt;strong&gt;キャンセル&lt;/strong&gt;を押したときでも&quot;.torrent&quot;ファイルが&lt;strong&gt;削除されます&lt;/strong&gt;。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="272"/>
+        <location filename="../gui/optionsdialog.cpp" line="515"/>
         <source>Select qBittorrent UI Theme file</source>
         <translation>qBittorrentのUIテーマファイルを選択</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1431"/>
+        <location filename="../gui/optionsdialog.cpp" line="1675"/>
         <source>Choose Alternative UI files location</source>
         <translation>別のUIファイルの場所の選択</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="731"/>
+        <location filename="../gui/optionsdialog.cpp" line="975"/>
         <source>Supported parameters (case sensitive):</source>
         <translation>使用できるパラメーター(大文字と小文字を区別):</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="323"/>
+        <location filename="../gui/optionsdialog.cpp" line="566"/>
         <source>Minimized</source>
         <translation>最小化</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="325"/>
+        <location filename="../gui/optionsdialog.cpp" line="568"/>
         <source>Hidden</source>
         <translation>非表示</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="340"/>
+        <location filename="../gui/optionsdialog.cpp" line="583"/>
         <source>Disabled due to failed to detect system tray presence</source>
         <translation>システムトレイが検出できなかったため、無効にされました</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="586"/>
+        <location filename="../gui/optionsdialog.cpp" line="830"/>
         <source>No stop condition is set.</source>
         <translation>停止条件は設定されていません。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="587"/>
+        <location filename="../gui/optionsdialog.cpp" line="831"/>
         <source>Torrent will stop after metadata is received.</source>
         <translation>メタデータの受信後、Torrentは停止します。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="589"/>
+        <location filename="../gui/optionsdialog.cpp" line="833"/>
         <source>Torrent will stop after files are initially checked.</source>
         <translation>ファイルの初期チェック後、Torrentは停止します。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="590"/>
+        <location filename="../gui/optionsdialog.cpp" line="834"/>
         <source>This will also download metadata if it wasn&apos;t there initially.</source>
         <translation>また、メタデータが存在しない場合は、メタデータもダウンロードされます。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="608"/>
-        <location filename="../gui/optionsdialog.cpp" line="614"/>
+        <location filename="../gui/optionsdialog.cpp" line="852"/>
+        <location filename="../gui/optionsdialog.cpp" line="858"/>
         <source>Choose backup directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="674"/>
+        <location filename="../gui/optionsdialog.cpp" line="918"/>
         <source>Provide the sending email address.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="676"/>
+        <location filename="../gui/optionsdialog.cpp" line="920"/>
         <source>Provide the recipient email address or addresses.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="678"/>
+        <location filename="../gui/optionsdialog.cpp" line="922"/>
         <source>Separate multiple emails with a semicolon.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="680"/>
+        <location filename="../gui/optionsdialog.cpp" line="924"/>
         <source>Separate multiple email addresses within each email with a comma.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="682"/>
-        <location filename="../gui/optionsdialog.cpp" line="694"/>
+        <location filename="../gui/optionsdialog.cpp" line="926"/>
+        <location filename="../gui/optionsdialog.cpp" line="938"/>
         <source>Example:</source>
-        <translation type="unfinished">例:</translation>
+        <translation>例:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="684"/>
+        <location filename="../gui/optionsdialog.cpp" line="928"/>
         <source>a@x.com;b@y.com,c@z.com - send two emails: the first to just a@x.com, the second to both b@y.com and c@z.com</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="686"/>
+        <location filename="../gui/optionsdialog.cpp" line="930"/>
         <source>Note: b@y.com &amp; c@z.com will both see each other&apos;s email addresses, whereas a@x.com will not see them nor be seen.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="688"/>
+        <location filename="../gui/optionsdialog.cpp" line="932"/>
         <source>Provide the SMTP server address for sending email notifications.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="690"/>
+        <location filename="../gui/optionsdialog.cpp" line="934"/>
         <source>The server address can be entered either as a DNS name or an IP address (DNS name recommended).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="692"/>
+        <location filename="../gui/optionsdialog.cpp" line="936"/>
         <source>To manually specify the server port, add a colon and then the port number to the end.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="696"/>
+        <location filename="../gui/optionsdialog.cpp" line="940"/>
         <source>smtp.example.com:465 - connect to server smtp.example.com on port 465</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="698"/>
+        <location filename="../gui/optionsdialog.cpp" line="942"/>
         <source>Select the encryption type used when sending SMTP emails</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="700"/>
+        <location filename="../gui/optionsdialog.cpp" line="944"/>
         <source>no encryption used when sending emails</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="701"/>
+        <location filename="../gui/optionsdialog.cpp" line="945"/>
         <source>(last choice if no other option)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="701"/>
-        <location filename="../gui/optionsdialog.cpp" line="705"/>
-        <location filename="../gui/optionsdialog.cpp" line="709"/>
+        <location filename="../gui/optionsdialog.cpp" line="945"/>
+        <location filename="../gui/optionsdialog.cpp" line="949"/>
+        <location filename="../gui/optionsdialog.cpp" line="953"/>
         <source>Default port</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="704"/>
-        <location filename="../gui/optionsdialog.cpp" line="713"/>
+        <location filename="../gui/optionsdialog.cpp" line="948"/>
+        <location filename="../gui/optionsdialog.cpp" line="957"/>
         <source>STARTTLS</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="704"/>
+        <location filename="../gui/optionsdialog.cpp" line="948"/>
         <source>use STARTTLS encryption when sending emails</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="705"/>
+        <location filename="../gui/optionsdialog.cpp" line="949"/>
         <source>(alternative choice if supported)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="708"/>
-        <location filename="../gui/optionsdialog.cpp" line="714"/>
+        <location filename="../gui/optionsdialog.cpp" line="952"/>
+        <location filename="../gui/optionsdialog.cpp" line="958"/>
         <source>SMTPS</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="708"/>
+        <location filename="../gui/optionsdialog.cpp" line="952"/>
         <source>use SMTPS encryption when sending emails</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="709"/>
+        <location filename="../gui/optionsdialog.cpp" line="953"/>
         <source>(best choice if supported)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="732"/>
+        <location filename="../gui/optionsdialog.cpp" line="976"/>
         <source>%N: Torrent name</source>
         <translation>%N: Torrent名</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="733"/>
+        <location filename="../gui/optionsdialog.cpp" line="977"/>
         <source>%L: Category</source>
         <translation>%L: カテゴリー</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="735"/>
+        <location filename="../gui/optionsdialog.cpp" line="979"/>
         <source>%F: Content path (same as root path for multifile torrent)</source>
         <translation>%F: コンテンツパス(複数ファイルTorrentのルートと同じ)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="736"/>
+        <location filename="../gui/optionsdialog.cpp" line="980"/>
         <source>%R: Root path (first torrent subdirectory path)</source>
         <translation>%R: ルートパス(最初のTorrentサブディレクトリーのパス)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="737"/>
+        <location filename="../gui/optionsdialog.cpp" line="981"/>
         <source>%D: Save path</source>
         <translation>%D: 保存パス</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="738"/>
+        <location filename="../gui/optionsdialog.cpp" line="982"/>
         <source>%C: Number of files</source>
         <translation>%C: ファイル数</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="739"/>
+        <location filename="../gui/optionsdialog.cpp" line="983"/>
         <source>%Z: Torrent size (bytes)</source>
         <translation>%Z: Torrentのサイズ(バイト)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="740"/>
+        <location filename="../gui/optionsdialog.cpp" line="984"/>
         <source>%T: Current tracker</source>
         <translation>%T: 現在のトラッカー</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="744"/>
+        <location filename="../gui/optionsdialog.cpp" line="988"/>
         <source>%M: Comment</source>
-        <translation type="unfinished"></translation>
+        <translation>%M: コメント</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="745"/>
+        <location filename="../gui/optionsdialog.cpp" line="989"/>
         <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
         <translation>ヒント: 空白文字でテキストが切れることを防ぐために、パラメーターはダブルクオーテーションで囲います(例: &quot;%N&quot;)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="813"/>
+        <location filename="../gui/optionsdialog.cpp" line="1057"/>
         <source>Test email</source>
         <translation>テストメール</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="973"/>
+        <location filename="../gui/optionsdialog.cpp" line="1217"/>
         <source>(None)</source>
         <translation>(なし)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1196"/>
+        <location filename="../gui/optionsdialog.cpp" line="1440"/>
         <source>A torrent will be considered slow if its download and upload rates stay below these values for &quot;Torrent inactivity timer&quot; seconds</source>
         <translation>「Torrent非稼働中タイマー」で指定された秒数の間、ダウンロードとアップロードの速度が指定されたしきい値を下回った場合に遅いTorrentとみなされます </translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1425"/>
+        <location filename="../gui/optionsdialog.cpp" line="1669"/>
         <source>Certificate</source>
         <translation>証明書</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1426"/>
+        <location filename="../gui/optionsdialog.cpp" line="1670"/>
         <source>Select certificate</source>
         <translation>証明書の選択</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1428"/>
+        <location filename="../gui/optionsdialog.cpp" line="1672"/>
         <source>Private key</source>
         <translation>秘密鍵</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1429"/>
+        <location filename="../gui/optionsdialog.cpp" line="1673"/>
         <source>Select private key</source>
         <translation>秘密鍵の選択</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1434"/>
+        <location filename="../gui/optionsdialog.cpp" line="1678"/>
         <source>WebUI configuration failed. Reason: %1</source>
         <translation>WebUIが設定できませんでした。理由: %1</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1586"/>
-        <location filename="../gui/optionsdialog.cpp" line="1630"/>
+        <location filename="../gui/optionsdialog.cpp" line="1848"/>
+        <location filename="../gui/optionsdialog.cpp" line="1892"/>
         <source>Rotate API key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1588"/>
+        <location filename="../gui/optionsdialog.cpp" line="1850"/>
         <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1589"/>
+        <location filename="../gui/optionsdialog.cpp" line="1851"/>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1608"/>
+        <location filename="../gui/optionsdialog.cpp" line="1870"/>
         <source>Delete this API key? The current key will immediately stop working.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1948"/>
+        <location filename="../gui/optionsdialog.cpp" line="2429"/>
         <source>Default port: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1959"/>
         <source>%1 is recommended for best compatibility with Windows dark mode</source>
         <comment>Fusion is recommended for best compatibility with Windows dark mode</comment>
-        <translation>Windowsのダークモードとの最高の相性のために %1 を推奨します。</translation>
+        <translation type="vanished">Windowsのダークモードとの最高の相性のために %1 を推奨します。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1966"/>
+        <location filename="../gui/optionsdialog.cpp" line="2447"/>
         <source>System</source>
         <comment>System default Qt style</comment>
         <translation>システム</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1967"/>
+        <location filename="../gui/optionsdialog.cpp" line="2448"/>
         <source>Let Qt decide the style for this system</source>
         <translation>Qtにこのシステムのスタイルを決めさせます</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1984"/>
+        <location filename="../gui/optionsdialog.cpp" line="2456"/>
+        <source>Windows 11</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2458"/>
+        <source>Windows Vista</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2460"/>
+        <source>Windows Classic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2475"/>
         <source>Dark</source>
         <comment>Dark color scheme</comment>
         <translation>ダーク</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1985"/>
+        <location filename="../gui/optionsdialog.cpp" line="2476"/>
         <source>Light</source>
         <comment>Light color scheme</comment>
         <translation> ライト</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1986"/>
+        <location filename="../gui/optionsdialog.cpp" line="2477"/>
         <source>System</source>
         <comment>System color scheme</comment>
         <translation>システム</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2097"/>
+        <location filename="../gui/optionsdialog.cpp" line="2588"/>
         <source>Select folder to monitor</source>
         <translation>監視するフォルダーを選択</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2119"/>
+        <location filename="../gui/optionsdialog.cpp" line="2610"/>
         <source>Adding entry failed</source>
         <translation>エントリーを追加できませんでした</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2219"/>
+        <location filename="../gui/optionsdialog.cpp" line="2710"/>
         <source>The WebUI username must be at least 3 characters long.</source>
         <translation>Web UIのユーザー名は、最低3文字が必要です。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2224"/>
+        <location filename="../gui/optionsdialog.cpp" line="2715"/>
         <source>Character Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2224"/>
+        <location filename="../gui/optionsdialog.cpp" line="2715"/>
         <source>The WebUI username must not contain a colon.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2231"/>
+        <location filename="../gui/optionsdialog.cpp" line="2722"/>
         <source>The WebUI password must be at least 6 characters long.</source>
         <translation>WebUIのパスワードは、最低6文字が必要です。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2241"/>
+        <location filename="../gui/optionsdialog.cpp" line="2732"/>
         <source>Location Error</source>
         <translation>場所エラー</translation>
     </message>
     <message>
-        <source>Choose export directory</source>
-        <translation type="vanished">エクスポートするディレクトリーの選択</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.cpp" line="630"/>
+        <location filename="../gui/optionsdialog.cpp" line="874"/>
         <source>When these options are enabled, qBittorrent will &lt;strong&gt;delete&lt;/strong&gt; .torrent files after they were successfully (the first option) or not (the second option) added to its download queue. This will be applied &lt;strong&gt;not only&lt;/strong&gt; to the files opened via &amp;ldquo;Add torrent&amp;rdquo; menu action but to those opened via &lt;strong&gt;file type association&lt;/strong&gt; as well</source>
         <translation>最初のオプションが有効の場合、ダウンロードキューに正常に追加された後に&quot;.torrent&quot;ファイルが&lt;strong&gt;削除されます&lt;/strong&gt;。2番目のオプションが有効の場合、キューに追加されなくても削除されます。
 これは、メニュー項目の「Torrentリンクの追加」から追加した場合&lt;strong&gt;だけでなく&lt;/strong&gt;、&lt;strong&gt;ファイルタイプの関連付け&lt;/strong&gt;で開いた場合も適用されます。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="273"/>
+        <location filename="../gui/optionsdialog.cpp" line="516"/>
         <source>qBittorrent UI Theme file (*.qbtheme config.json)</source>
         <translation>qBittorrentのUIテーマファイル(*.qbtheme config.json)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="734"/>
+        <location filename="../gui/optionsdialog.cpp" line="978"/>
         <source>%G: Tags (separated by comma)</source>
         <translation>%G: タグ(カンマ区切り)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="741"/>
+        <location filename="../gui/optionsdialog.cpp" line="985"/>
         <source>%I: Info hash v1 (or &apos;-&apos; if unavailable)</source>
         <translation>%I: Infoハッシュ v1(利用できない場合は&apos;-&apos;)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="742"/>
+        <location filename="../gui/optionsdialog.cpp" line="986"/>
         <source>%J: Info hash v2 (or &apos;-&apos; if unavailable)</source>
         <translation>%I: Infoハッシュ v2(利用できない場合は&apos;-&apos;)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="743"/>
+        <location filename="../gui/optionsdialog.cpp" line="987"/>
         <source>%K: Torrent ID (either sha-1 info hash for v1 torrent or truncated sha-256 info hash for v2/hybrid torrent)</source>
         <translation>%K: Torrent ID (v1 Torrentはsha-1 infoハッシュ、v2/ハイプリッドTorrentは省略したsha-256 infoハッシュ)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="373"/>
-        <location filename="../gui/optionsdialog.cpp" line="652"/>
-        <location filename="../gui/optionsdialog.cpp" line="657"/>
+        <location filename="../gui/optionsdialog.cpp" line="616"/>
+        <location filename="../gui/optionsdialog.cpp" line="896"/>
+        <location filename="../gui/optionsdialog.cpp" line="901"/>
         <source>Choose a save directory</source>
         <translation>保存するディレクトリーの選択</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="588"/>
+        <location filename="../gui/optionsdialog.cpp" line="832"/>
         <source>Torrents that have metadata initially will be added as stopped.</source>
         <translation>最初からメタデータを持つTorrentは、停止状態で追加されます。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="813"/>
+        <location filename="../gui/optionsdialog.cpp" line="1057"/>
         <source>Attempted to send test email.
 Check your inbox to confirm success.
 Check the Execution Log for errors.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="993"/>
+        <location filename="../gui/optionsdialog.cpp" line="1237"/>
         <source>Choose an IP filter file</source>
         <translation>IPフィルターファイルの選択</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="995"/>
+        <location filename="../gui/optionsdialog.cpp" line="1239"/>
         <source>All supported filters</source>
         <translation>すべての対応フィルター</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2241"/>
+        <location filename="../gui/optionsdialog.cpp" line="2440"/>
+        <source>%1 works best with Windows dark mode</source>
+        <comment>Fusion works best with Windows dark mode</comment>
+        <translation type="unfinished">%1 は Windows のダークモードで最も良く動作します</translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2732"/>
         <source>The alternative WebUI files location cannot be blank.</source>
         <translation>代替WebUIファイルの場所を空欄にすることはできません。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2278"/>
+        <location filename="../gui/optionsdialog.cpp" line="2795"/>
         <source>Parsing error</source>
         <translation>解析エラー</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2278"/>
+        <location filename="../gui/optionsdialog.cpp" line="2795"/>
         <source>Failed to parse the provided IP filter</source>
         <translation>指定されたIPフィルターを解析できませんでした</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2280"/>
+        <location filename="../gui/optionsdialog.cpp" line="2797"/>
         <source>Successfully refreshed</source>
         <translation>正常に再読み込みされました</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2280"/>
+        <location filename="../gui/optionsdialog.cpp" line="2797"/>
         <source>Successfully parsed the provided IP filter: %1 rules were applied.</source>
         <comment>%1 is a number</comment>
         <translation>指定されたIPフィルターは正常に解析され、ルール(%1)が適用されました。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="172"/>
+        <location filename="../gui/optionsdialog.cpp" line="391"/>
         <source>Preferences</source>
         <translation>設定</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2289"/>
+        <location filename="../gui/optionsdialog.cpp" line="2806"/>
         <source>Time Error</source>
         <translation>時刻エラー</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2289"/>
+        <location filename="../gui/optionsdialog.cpp" line="2806"/>
         <source>The start time and the end time can&apos;t be the same.</source>
         <translation>開始と終了の時刻を同じにすることはできません。</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2219"/>
-        <location filename="../gui/optionsdialog.cpp" line="2231"/>
+        <location filename="../gui/optionsdialog.cpp" line="2710"/>
+        <location filename="../gui/optionsdialog.cpp" line="2722"/>
         <source>Length Error</source>
         <translation>文字数エラー</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="25"/>
         <source>Search settings</source>
         <translation>設定を検索</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="25"/>
         <source>No settings match</source>
         <translation>一致する設定はありません</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="69"/>
         <source>User Accounts</source>
         <translation>ユーザーアカウント</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="711"/>
         <source>Automatically install Kettle Edition updates</source>
         <translation>Kettle Edition の更新を自動的にインストールする</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="961"/>
         <source>Status bar and log</source>
         <translation>ステータスバーとログ</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="1290"/>
         <source>Files</source>
         <translation>ファイル</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="2981"/>
         <source>Checking</source>
         <translation>チェック</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="3839"/>
         <source>Until the first user account is created, this login always works.</source>
         <translation>最初のユーザーアカウントを作成するまで、このログインは常に使えます。</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="3842"/>
         <source>Allow this login when user accounts exist</source>
         <translation>ユーザーアカウントがある場合もこのログインを許可する</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="3915"/>
         <source>Access</source>
         <translation>アクセス</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4368"/>
         <source>Changes to users, roles and logins apply at once. The settings below apply with OK or Apply.</source>
         <translation>ユーザー、ロール、ログインの変更はすぐに反映されます。以下の設定は OK または適用で反映されます。</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4378"/>
         <source>Logins and Activity Log</source>
         <translation>ログインとアクティビティログ</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4386"/>
         <source>0 means users are logged out after the session timeout.</source>
         <translation>0 にすると、セッションのタイムアウト後にユーザーがログアウトされます。</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4389"/>
         <source>Keep users logged in for:</source>
         <translation>ログイン状態を保つ期間:</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4396"/>
         <source>Until session timeout</source>
         <translation>セッションのタイムアウトまで</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4399"/>
+        <location filename="../gui/optionsdialog.ui" line="4436"/>
         <source> days</source>
         <translation> 日</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4422"/>
         <source>Lock account after consecutive failures:</source>
         <translation>連続失敗後にアカウントをロックする回数:</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4429"/>
         <source>Keep WebUI activity log for:</source>
         <translation>WebUI アクティビティログの保存期間:</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4459"/>
         <source>lock for:</source>
         <translation>ロック期間:</translation>
     </message>
     <message>
         <source>%1 works best with Windows dark mode</source>
-        <translation>%1 は Windows のダークモードで最も良く動作します</translation>
+        <translation type="vanished">%1 は Windows のダークモードで最も良く動作します</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.cpp" line="2747"/>
         <source>WebUI address</source>
         <translation>WebUI のアドレス</translation>
     </message>
     <message>
-        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.
-
-Save anyway?</source>
-        <translation>WebUI のアドレスが %1 の場合、この PC だけが WebUI にアクセスできます。別のマシン上のリバースプロキシ経由を含め、リモートアクセスはできなくなります。
-
-それでも保存しますか?</translation>
-    </message>
-    <message>
-        <source>Search settings</source>
-        <translation>設定を検索</translation>
-    </message>
-    <message>
-        <source>No settings match</source>
-        <translation>一致する設定はありません</translation>
-    </message>
-    <message>
-        <source>User Accounts</source>
-        <translation>ユーザーアカウント</translation>
-    </message>
-    <message>
-        <source>Automatically install Kettle Edition updates</source>
-        <translation>Kettle Edition の更新を自動的にインストールする</translation>
-    </message>
-    <message>
-        <source>Status bar and log</source>
-        <translation>ステータスバーとログ</translation>
-    </message>
-    <message>
-        <source>Files</source>
-        <translation>ファイル</translation>
-    </message>
-    <message>
-        <source>Checking</source>
-        <translation>チェック</translation>
-    </message>
-    <message>
-        <source>Until the first user account is created, this login always works.</source>
-        <translation>最初のユーザーアカウントを作成するまで、このログインは常に使えます。</translation>
-    </message>
-    <message>
-        <source>Allow this login when user accounts exist</source>
-        <translation>ユーザーアカウントがある場合もこのログインを許可する</translation>
-    </message>
-    <message>
-        <source>Access</source>
-        <translation>アクセス</translation>
-    </message>
-    <message>
-        <source>Changes to users, roles and logins apply at once. The settings below apply with OK or Apply.</source>
-        <translation>ユーザー、ロール、ログインの変更はすぐに反映されます。以下の設定は OK または適用で反映されます。</translation>
-    </message>
-    <message>
-        <source>Logins and Activity Log</source>
-        <translation>ログインとアクティビティログ</translation>
-    </message>
-    <message>
-        <source>0 means users are logged out after the session timeout.</source>
-        <translation>0 にすると、セッションのタイムアウト後にユーザーがログアウトされます。</translation>
-    </message>
-    <message>
-        <source>Keep users logged in for:</source>
-        <translation>ログイン状態を保つ期間:</translation>
-    </message>
-    <message>
-        <source>Until session timeout</source>
-        <translation>セッションのタイムアウトまで</translation>
-    </message>
-    <message>
-        <source> days</source>
-        <translation> 日</translation>
-    </message>
-    <message>
-        <source>Lock account after consecutive failures:</source>
-        <translation>連続失敗後にアカウントをロックする回数:</translation>
-    </message>
-    <message>
-        <source>Keep WebUI activity log for:</source>
-        <translation>WebUI アクティビティログの保存期間:</translation>
-    </message>
-    <message>
-        <source>lock for:</source>
-        <translation>ロック期間:</translation>
-    </message>
-    <message>
-        <source>%1 works best with Windows dark mode</source>
-        <translation>%1 は Windows のダークモードで最も良く動作します</translation>
-    </message>
-    <message>
-        <source>WebUI address</source>
-        <translation>WebUI のアドレス</translation>
-    </message>
-    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2748"/>
         <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.
 
 Save anyway?</source>
@@ -8950,185 +8841,179 @@ Save anyway?</source>
 <context>
     <name>PeerListWidget</name>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="114"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="115"/>
         <source>Country/Region</source>
         <translation>国/地域</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="115"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="116"/>
         <source>IP/Address</source>
         <translation>IP/アドレス</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="116"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="117"/>
         <source>Port</source>
         <translation>ポート</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="117"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="118"/>
         <source>Flags</source>
         <translation>フラグ</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="118"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="119"/>
         <source>Connection</source>
         <translation>接続</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="119"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="120"/>
         <source>Client</source>
         <comment>i.e.: Client application</comment>
         <translation>クライアント</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="120"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="121"/>
         <source>Peer ID Client</source>
         <comment>i.e.: Client resolved from Peer ID</comment>
         <translation>ピアIDのクライアント</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="121"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="122"/>
         <source>Progress</source>
         <comment>i.e: % downloaded</comment>
         <translation>進捗状況</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="122"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="123"/>
         <source>Down Speed</source>
         <comment>i.e: Download speed</comment>
         <translation>ダウン速度</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="123"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="124"/>
         <source>Up Speed</source>
         <comment>i.e: Upload speed</comment>
         <translation>アップ速度</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="124"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="125"/>
         <source>Downloaded</source>
         <comment>i.e: total data downloaded</comment>
         <translation>ダウン量</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="125"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="126"/>
         <source>Uploaded</source>
         <comment>i.e: total data uploaded</comment>
         <translation>アップ量</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="126"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="127"/>
         <source>Relevance</source>
         <comment>i.e: How relevant this peer is to us. How many pieces it has that we don&apos;t.</comment>
         <translation>適合性</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="127"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="128"/>
         <source>Contribution</source>
         <comment>i.e: How much of this peer&apos;s current progress was provided by us</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="128"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="129"/>
         <source>Files</source>
         <comment>i.e. files that are being downloaded right now</comment>
         <translation>ファイル</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="207"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="211"/>
         <source>Column visibility</source>
         <translation>表示する列</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="233"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="237"/>
         <source>Resize columns</source>
         <translation>列のリサイズ</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="242"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="246"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>非表示以外のすべての列をコンテンツのサイズにリサイズします</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="296"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="306"/>
         <source>Add peers...</source>
         <translation>ピアを追加...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="305"/>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="307"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="315"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="317"/>
         <source>Adding peers</source>
         <translation>ピアの追加</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="305"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="315"/>
         <source>Some peers cannot be added. Check the Log for details.</source>
         <translation>一部のピアを追加できません。詳細はログを参照してください。</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="307"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="317"/>
         <source>Peers are added to this torrent.</source>
         <translation>このTorrentにピアを追加しました。</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="312"/>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="355"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="322"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="365"/>
         <source>Ban peer permanently</source>
         <translation>恒久的にピアをアクセス禁止にする</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="323"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="333"/>
         <source>Cannot add peers to a private torrent</source>
         <translation>プライベートTorrentにはピアを追加できません</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="325"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="335"/>
         <source>Cannot add peers when the torrent is checking</source>
         <translation>チェック中のTorrentにはピアを追加できません</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="327"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="337"/>
         <source>Cannot add peers when the torrent is queued</source>
         <translation>待機中のTorrentにはピアを追加できません</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="331"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="341"/>
         <source>No peer was selected</source>
         <translation>ピアが選択されていません</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="356"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="366"/>
         <source>Are you sure you want to permanently ban the selected peers?</source>
         <translation>選択したピアを恒久的にアクセス禁止にしますか？</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="362"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="372"/>
         <source>Peer &quot;%1&quot; is manually banned</source>
         <translation>ピア %1 が手動でアクセス禁止にされました</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="453"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="463"/>
         <source>N/A</source>
         <translation>N/A</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="309"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="319"/>
         <source>Copy IP:port</source>
         <translation>IP:ポートをコピー</translation>
     </message>
     <message>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="247"/>
         <source>Reset auto width</source>
         <translation>自動幅をリセット</translation>
     </message>
     <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>表示中のすべての列を内容に合わせ直し、手動で設定した幅を忘れます</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>自動幅をリセット</translation>
-    </message>
-    <message>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="252"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>表示中のすべての列を内容に合わせ直し、手動で設定した幅を忘れます</translation>
     </message>
@@ -9187,27 +9072,27 @@ Save anyway?</source>
 <context>
     <name>PiecesBar</name>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="291"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="296"/>
         <source>Files in this piece:</source>
         <translation>このピースに含まれるファイル:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="293"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="298"/>
         <source>File in this piece:</source>
         <translation>このピースに含まれるファイル:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="295"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="300"/>
         <source>File in these pieces:</source>
         <translation>これらのピースに含まれるファイル:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="314"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="319"/>
         <source>Wait until metadata become available to see detailed information</source>
         <translation>詳細情報を表示するには、メタデータが取得できるまでお待ちください</translation>
     </message>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="316"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="321"/>
         <source>Hold Shift key for detailed information</source>
         <translation>Shiftキーを押したままホバーすると詳細情報を表示します</translation>
     </message>
@@ -9398,17 +9283,17 @@ Those plugins were disabled.</source>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="52"/>
         <source>ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="57"/>
         <source>Name</source>
-        <translation type="unfinished">名前</translation>
+        <translation>名前</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="62"/>
         <source>Version</source>
-        <translation type="unfinished">バージョン</translation>
+        <translation>バージョン</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="67"/>
@@ -9424,7 +9309,7 @@ Those plugins were disabled.</source>
         <location filename="../gui/plugins/pluginsdialog.ui" line="75"/>
         <location filename="../gui/plugins/pluginsdialog.ui" line="117"/>
         <source>Enabled</source>
-        <translation type="unfinished">有効</translation>
+        <translation>有効</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="98"/>
@@ -9434,12 +9319,12 @@ Those plugins were disabled.</source>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="105"/>
         <source>Close</source>
-        <translation type="unfinished">閉じる</translation>
+        <translation>閉じる</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="122"/>
         <source>Uninstall</source>
-        <translation type="unfinished">アンインストール</translation>
+        <translation>アンインストール</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="143"/>
@@ -9458,7 +9343,7 @@ Those plugins were disabled.</source>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="281"/>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="391"/>
         <source>Yes</source>
-        <translation type="unfinished">はい</translation>
+        <translation>はい</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="218"/>
@@ -9467,7 +9352,7 @@ Those plugins were disabled.</source>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="281"/>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="396"/>
         <source>No</source>
-        <translation type="unfinished">いいえ</translation>
+        <translation>いいえ</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="314"/>
@@ -9723,8 +9608,19 @@ Those plugins were disabled.</source>
 <context>
     <name>ProgramUpdater</name>
     <message>
-        <location filename="../gui/programupdater.cpp" line="111"/>
+        <location filename="../gui/programupdater.cpp" line="149"/>
+        <location filename="../gui/programupdater.cpp" line="159"/>
         <source>Failed to download the program update info. URL: &quot;%1&quot;. Error: &quot;%2&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/programupdater.cpp" line="160"/>
+        <source>The file is larger than expected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/programupdater.cpp" line="192"/>
+        <source>Ignored the Kettle Edition update info because its signature is not valid.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -9936,124 +9832,124 @@ Those plugins were disabled.</source>
         <translation>保存パス:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="461"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="462"/>
         <source>Never</source>
         <translation>なし</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="469"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="470"/>
         <source>%1 x %2 (have %3)</source>
         <comment>(torrent pieces) eg 152 x 4MB (have 25)</comment>
         <translation>%1 x %2 (保有%3)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="404"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="407"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="405"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="408"/>
         <source>%1 (%2 this session)</source>
         <translation>%1 (このセッション%2)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="319"/>
         <location filename="../gui/properties/propertieswidget.cpp" line="320"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="339"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="321"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="340"/>
         <source>N/A</source>
         <translation>N/A</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="335"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
         <source>Yes</source>
         <translation>はい</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="335"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
         <source>No</source>
         <translation>いいえ</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="417"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="418"/>
         <source>%1 (seeded for %2)</source>
         <comment>e.g. 4m39s (seeded for 3m10s)</comment>
         <translation>%1 (シードから%2)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="427"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="428"/>
         <source>%1 (%2 max)</source>
         <comment>%1 and %2 are numbers, e.g. 3 (10 max)</comment>
         <translation>%1 (最大%2)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="443"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="447"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="444"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="448"/>
         <source>%1 (%2 total)</source>
         <comment>%1 and %2 are numbers, e.g. 3 (10 total)</comment>
         <translation>%1 (合計%2)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="453"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="458"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="454"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="459"/>
         <source>%1 (%2 avg.)</source>
         <comment>%1 and %2 are speed rates, e.g. 200KiB/s (100KiB/s avg.)</comment>
         <translation>%1 (平均%2)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="610"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="612"/>
         <source>Add web seed</source>
         <comment>Add HTTP source</comment>
         <translation>ウェブシードの追加</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="611"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="613"/>
         <source>Add web seed:</source>
         <translation>ウェブシードの追加:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="617"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="670"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="619"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="672"/>
         <source>This web seed is already in the list.</source>
         <translation>このウェブシードはすでにリストにあります。</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="82"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="83"/>
         <source>Filter files...</source>
         <translation>ファイルを絞り込む...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="548"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="549"/>
         <source>Add web seed...</source>
         <translation>ウェブシードを追加...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="552"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="553"/>
         <source>Remove web seed</source>
         <translation>ウェブシードの削除</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="555"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="556"/>
         <source>Copy web seed URL</source>
         <translation>ウェブシードURLのコピー</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="557"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="558"/>
         <source>Edit web seed URL...</source>
         <translation>ウェブシードURLを編集...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="597"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="598"/>
         <source>Speed graphs are disabled</source>
         <translation>速度グラフが無効になっています</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="597"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="598"/>
         <source>You can enable it in Advanced Options</source>
         <translation>高度な設定で有効にできます</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="662"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="664"/>
         <source>Web seed editing</source>
         <translation>ウェブシードの編集</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="663"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="665"/>
         <source>Web seed URL:</source>
         <translation>ウェブシードURL:</translation>
     </message>
@@ -10325,31 +10221,31 @@ Those plugins were disabled.</source>
         <translation>検索</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="31"/>
-        <source>Fetching of RSS feeds is disabled now! You can enable it in application settings.</source>
-        <translation>RSSフィードの取得は現在無効になっています。設定から有効にできます。</translation>
-    </message>
-    <message>
-        <location filename="../gui/rss/rsswidget.ui" line="43"/>
+        <location filename="../gui/rss/rsswidget.ui" line="25"/>
         <source>New subscription</source>
         <translation>新規購読</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="50"/>
+        <location filename="../gui/rss/rsswidget.ui" line="32"/>
         <location filename="../gui/rss/rsswidget.ui" line="171"/>
         <location filename="../gui/rss/rsswidget.ui" line="174"/>
         <source>Mark items read</source>
         <translation>既読にする</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="57"/>
+        <location filename="../gui/rss/rsswidget.ui" line="39"/>
         <source>Refresh RSS streams</source>
         <translation>RSSストリームの更新</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="60"/>
+        <location filename="../gui/rss/rsswidget.ui" line="42"/>
         <source>Update all</source>
         <translation>すべて更新</translation>
+    </message>
+    <message>
+        <location filename="../gui/rss/rsswidget.ui" line="57"/>
+        <source>Fetching of RSS feeds is disabled now! You can enable it in application settings.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.ui" line="80"/>
@@ -10357,7 +10253,7 @@ Those plugins were disabled.</source>
         <translation>RSSダウンローダー...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="108"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="146"/>
         <source>Torrents: (double-click to download)</source>
         <translation>Torrent: (ダブルクリックしてダウンロード)</translation>
     </message>
@@ -10420,112 +10316,109 @@ Those plugins were disabled.</source>
         <translation>フィードのオプション...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="137"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="169"/>
         <source>Filter feed items...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="310"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="356"/>
         <source>Please choose a folder name</source>
         <translation>フォルダー名を選択してください</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="310"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="356"/>
         <source>Folder name:</source>
         <translation>フォルダー名:</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="311"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="357"/>
         <source>New folder</source>
         <translation>新しいフォルダー</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="404"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="450"/>
         <source>Deletion confirmation</source>
         <translation>削除の確認</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="404"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="450"/>
         <source>Are you sure you want to delete the selected RSS feeds?</source>
         <translation>選択したRSSフィードを削除しますか？</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="517"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="563"/>
         <source>Blocked opening RSS article URL. URL pointing to local file might be malicious behaviour. Article: &quot;%1&quot;. URL: &quot;%2&quot;.</source>
         <translation>RSS記事のURLを開くことがブロックされました。ローカルファイルを指すURLは、悪意のある動作の可能性があります。 記事: &quot;%1&quot;. URL: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="528"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="574"/>
         <source>Blocked opening RSS article URL. The following article URL is pointing to local file and it may be malicious behaviour:
 %1</source>
         <translation>RSS記事のURLを開くことがブロックされました。次の記事URLはローカルファイルを指しているため、悪意のある動作の可能性があります。
 %1</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="485"/>
-        <location filename="../gui/rss/rsswidget.cpp" line="530"/>
-        <location filename="../gui/rss/rsswidget.cpp" line="537"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="531"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="576"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="583"/>
         <source>There are %1 more articles with the same issue.</source>
         <translation>同じ内容の記事があと%1件あります。</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="471"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="517"/>
         <source>Blocked adding torrent from RSS article. Unsupported torrent URL. Only HTTP(S) URLs, magnet URIs and info hashes are supported. Article: &quot;%1&quot;. URL: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="483"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="529"/>
         <source>Blocked adding torrent from RSS article. The following article has an unsupported torrent URL and it may be malicious behaviour:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="535"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="581"/>
         <source>The following article has no news URL provided:
 %1</source>
         <translation>次の記事にはニュースURLがありません。
 %1</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="557"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="603"/>
         <source>Please choose a new name for this RSS feed</source>
         <translation>このRSSフィードの新しい名前を入力してください</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="557"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="603"/>
         <source>New feed name:</source>
         <translation>新しいフィード名:</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="565"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="611"/>
         <source>Rename failed</source>
         <translation>名前の変更に失敗</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="745"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="815"/>
         <source>Date: </source>
         <translation>日付: </translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="747"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="817"/>
         <source>Feed: </source>
         <translation>フィード:</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="749"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="819"/>
         <source>Author: </source>
         <translation>作者: </translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="751"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="821"/>
         <source>Open link</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Details</source>
-        <translation>詳細</translation>
-    </message>
-    <message>
+        <location filename="../gui/rss/rsswidget.cpp" line="147"/>
         <source>Details</source>
         <translation>詳細</translation>
     </message>
@@ -10538,32 +10431,28 @@ Those plugins were disabled.</source>
         <translation>検索エンジンを使用するには、Pythonをインストールする必要があります。</translation>
     </message>
     <message>
-        <source>Unable to create more than %1 concurrent searches.</source>
-        <translation type="vanished">%1を超える同時検索は作成できません。</translation>
-    </message>
-    <message>
         <location filename="../webui/api/searchcontroller.cpp" line="185"/>
         <location filename="../webui/api/searchcontroller.cpp" line="191"/>
         <source>Offset is out of range</source>
         <translation>オフセットが範囲外です</translation>
     </message>
     <message>
-        <location filename="../webui/api/searchcontroller.cpp" line="294"/>
+        <location filename="../webui/api/searchcontroller.cpp" line="296"/>
         <source>All plugins are already up to date.</source>
         <translation>すべてのプラグインはすでに最新です。</translation>
     </message>
     <message>
-        <location filename="../webui/api/searchcontroller.cpp" line="298"/>
+        <location filename="../webui/api/searchcontroller.cpp" line="300"/>
         <source>Updating %1 plugins</source>
         <translation>%1個のプラグインを更新しています</translation>
     </message>
     <message>
-        <location filename="../webui/api/searchcontroller.cpp" line="303"/>
+        <location filename="../webui/api/searchcontroller.cpp" line="305"/>
         <source>Updating plugin %1</source>
         <translation>プラグイン%1を更新しています</translation>
     </message>
     <message>
-        <location filename="../webui/api/searchcontroller.cpp" line="312"/>
+        <location filename="../webui/api/searchcontroller.cpp" line="314"/>
         <source>Failed to check for plugin updates: %1</source>
         <translation>プラグインの更新をチェックできませんでした: %1</translation>
     </message>
@@ -10624,7 +10513,7 @@ Those plugins were disabled.</source>
     <message>
         <location filename="../webui/searchjobmanager.cpp" line="135"/>
         <source>Unable to create more than %1 concurrent searches.</source>
-        <translation type="unfinished">%1を超える同時検索は作成できません。</translation>
+        <translation>%1を超える同時検索は作成できません。</translation>
     </message>
     <message>
         <location filename="../webui/searchjobmanager.cpp" line="250"/>
@@ -10650,300 +10539,292 @@ Those plugins were disabled.</source>
 <context>
     <name>SearchJobWidget</name>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="19"/>
         <source>Results(xxx)</source>
-        <translation>検索結果 (xxx)</translation>
+        <translation type="vanished">検索結果 (xxx)</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="39"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="40"/>
         <source>Search in:</source>
         <translation>検索対象:</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="46"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="47"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Some search engines search in torrent description and in torrent file names too. Whether such results will be shown in the list below is controlled by this mode.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Everywhere &lt;/span&gt;disables filtering and shows everything returned by the search engines.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Torrent names only&lt;/span&gt; shows only torrents whose names match the search query.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;一部の検索エンジンは、Torrentの説明やファイル名からも検索します。それらの結果を下のリストに表示するかどうかを指定します。&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;すべて &lt;/span&gt;検索エンジンか返したすべての結果を表示します。&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Torrent名のみ&lt;/span&gt;検索クエリと名前が一致したTorrentだけを表示します。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="69"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="72"/>
         <source>Set minimum and maximum allowed number of seeders</source>
         <translation>シーダー数の最小値と最大値を設定します</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="79"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="82"/>
         <source>Minimum number of seeds</source>
         <translation>シードの最小数</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="96"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="99"/>
         <source>Maximum number of seeds</source>
         <translation>シードの最大数</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="125"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="130"/>
         <source>Set minimum and maximum allowed size of a torrent</source>
         <translation>Torrentサイズの最小値と最大値を設定します</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="137"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="142"/>
         <source>Minimum torrent size</source>
         <translation>最小Torrentサイズ</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="161"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="166"/>
         <source>Maximum torrent size</source>
         <translation>最大Torrentサイズ</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="72"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="75"/>
         <source>Seeds:</source>
         <translation>シード数:</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="89"/>
-        <location filename="../gui/search/searchjobwidget.ui" line="152"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="92"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="157"/>
         <source>to</source>
         <translation>から</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="99"/>
-        <location filename="../gui/search/searchjobwidget.ui" line="164"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="102"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="169"/>
         <source>∞</source>
         <translation>∞</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="128"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="133"/>
         <source>Size:</source>
         <translation>サイズ:</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="108"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="135"/>
         <source>Name</source>
         <comment>i.e: file name</comment>
         <translation>名前</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="109"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="136"/>
         <source>Size</source>
         <comment>i.e: file size</comment>
         <translation>サイズ</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="110"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="137"/>
         <source>Seeders</source>
         <comment>i.e: Number of full sources</comment>
         <translation>シーダー</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="111"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="138"/>
         <source>Leechers</source>
         <comment>i.e: Number of partial sources</comment>
         <translation>リーチャー</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="169"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="201"/>
         <source>Filter search results...</source>
         <translation>検索結果を絞り込む...</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="350"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="398"/>
         <source>Blocked opening search result description page URL. URL pointing to local file might be malicious behaviour. Name: &quot;%1&quot;. URL: &quot;%2&quot;.</source>
         <translation>検索結果の説明ページURLを開くことがブロックされました。ローカルファイルを指すURLは、悪意のある動作の可能性があります。 名前: &quot;%1&quot;. URL: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="361"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="409"/>
         <source>Blocked opening search result description page URL. The following result URL is pointing to local file and it may be malicious behaviour:
 %1</source>
         <translation>検索結果の説明ページURLを開くことがブロックされました。次の結果URLはローカルファイルを指しているため、悪意のある動作の可能性があります。
 %1</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="363"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="411"/>
         <source>There are %1 more results with the same issue.</source>
         <translation>同じ内容の結果があと%1件あります。</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="368"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="416"/>
         <source>Entry &quot;%1&quot; has no description page URL provided.</source>
         <translation>エントリー&quot;%1&quot;には説明ページURLがありません。</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="370"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="418"/>
         <source>There are %1 more entries with the same issue.</source>
         <translation>同じ内容のエントリーがあと%1件あります。</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="451"/>
         <source>Results (showing &lt;i&gt;%1&lt;/i&gt; out of &lt;i&gt;%2&lt;/i&gt;):</source>
         <comment>i.e: Search results</comment>
-        <translation>検索結果 ( &lt;i&gt;%2&lt;/i&gt; 件中 &lt;i&gt;%1&lt;/i&gt; 件を表示):</translation>
+        <translation type="vanished">検索結果 ( &lt;i&gt;%2&lt;/i&gt; 件中 &lt;i&gt;%1&lt;/i&gt; 件を表示):</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="510"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="632"/>
         <source>Torrent names only</source>
         <translation>Torrent名だけ</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="511"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="633"/>
         <source>Everywhere</source>
         <translation>すべて</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="533"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="661"/>
         <source>Use regular expressions</source>
         <translation>正規表現を使用</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="548"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="676"/>
         <source>Open download window</source>
         <translation>ダウンロードウィンドウを開く</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="550"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="200"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="678"/>
         <source>Download</source>
         <translation>ダウンロード</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="552"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="210"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="680"/>
         <source>Open description page</source>
         <translation>説明ページを開く</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="556"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="684"/>
         <source>Copy</source>
         <translation>コピー</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="558"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="686"/>
         <source>Name</source>
         <translation>名前</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="560"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="688"/>
         <source>Download link</source>
         <translation>ダウンロードのリンク</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="562"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="690"/>
         <source>Description page URL</source>
         <translation>説明ページのURL</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="74"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="79"/>
         <source>Searching...</source>
         <translation>検索中...</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="76"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="81"/>
         <source>Search has finished</source>
         <translation>検索完了</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="78"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="83"/>
         <source>Search aborted</source>
         <translation>検索中止</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="80"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="85"/>
         <source>An error occurred during search...</source>
         <translation>検索中にエラーが発生しました...</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="82"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="87"/>
         <source>Search returned no results</source>
         <translation>検索結果は 0 件でした</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="112"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="139"/>
         <source>Engine</source>
         <translation>エンジン</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="113"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="140"/>
         <source>Engine URL</source>
         <translation>エンジンのURL</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="114"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="141"/>
         <source>Published On</source>
         <translation>公開日</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="594"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="512"/>
+        <source>%1 of %2 shown (%3 hidden)</source>
+        <comment>i.e: Search results</comment>
+        <translation type="unfinished">%2 件中 %1 件を表示 (%3 件非表示)</translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="513"/>
+        <source>%1 of %2 shown</source>
+        <comment>i.e: Search results</comment>
+        <translation type="unfinished">%2 件中 %1 件を表示</translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="534"/>
+        <source>%1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="722"/>
         <source>Column visibility</source>
         <translation>表示する列</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="617"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="745"/>
         <source>Resize columns</source>
         <translation>列のリサイズ</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="626"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="754"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>非表示以外のすべての列をコンテンツのサイズにリサイズします</translation>
     </message>
     <message>
         <source>%1 of %2 shown (%3 hidden)</source>
-        <translation>%2 件中 %1 件を表示 (%3 件非表示)</translation>
+        <translation type="vanished">%2 件中 %1 件を表示 (%3 件非表示)</translation>
     </message>
     <message>
         <source>%1 of %2 shown</source>
-        <translation>%2 件中 %1 件を表示</translation>
+        <translation type="vanished">%2 件中 %1 件を表示</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="522"/>
         <source>Searching: %1</source>
         <translation>検索中: %1</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="525"/>
         <source>Finished: %1</source>
         <translation>完了: %1</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="528"/>
         <source>Search aborted: %1</source>
         <translation>検索を中止しました: %1</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="755"/>
         <source>Reset auto width</source>
         <translation>自動幅をリセット</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="760"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>表示中のすべての列を内容に合わせ直し、手動で設定した幅を忘れます</translation>
     </message>
     <message>
-        <source>Unknown</source>
-        <translation>不明</translation>
-    </message>
-    <message>
-        <source>%1 of %2 shown (%3 hidden)</source>
-        <translation>%2 件中 %1 件を表示 (%3 件非表示)</translation>
-    </message>
-    <message>
-        <source>%1 of %2 shown</source>
-        <translation>%2 件中 %1 件を表示</translation>
-    </message>
-    <message>
-        <source>Searching: %1</source>
-        <translation>検索中: %1</translation>
-    </message>
-    <message>
-        <source>Finished: %1</source>
-        <translation>完了: %1</translation>
-    </message>
-    <message>
-        <source>Search aborted: %1</source>
-        <translation>検索を中止しました: %1</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>自動幅をリセット</translation>
-    </message>
-    <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>表示中のすべての列を内容に合わせ直し、手動で設定した幅を忘れます</translation>
-    </message>
-    <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="807"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="808"/>
         <source>Unknown</source>
         <translation>不明</translation>
     </message>
@@ -10956,26 +10837,14 @@ Those plugins were disabled.</source>
         <translation>不明な検索エンジンプラグインのファイル形式です。</translation>
     </message>
     <message>
-        <source>Plugin already at version %1, which is greater than %2</source>
-        <translation type="vanished">プラグインはすでに%1で、%2より新しくなっています</translation>
-    </message>
-    <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="252"/>
         <source>A more recent version of this plugin is already installed.</source>
         <translation>このプラグインの新しいバージョンがすでにインストールされています。</translation>
     </message>
     <message>
-        <source>Plugin %1 is not supported.</source>
-        <translation type="vanished">プラグイン&quot;%1&quot;は対応していません。</translation>
-    </message>
-    <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="329"/>
         <source>Plugin is not supported.</source>
         <translation>プラグインは対応していません。</translation>
-    </message>
-    <message>
-        <source>Plugin %1 has been successfully updated.</source>
-        <translation type="vanished">プラグイン&quot;%1&quot;は正常に更新されました。</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="405"/>
@@ -11069,7 +10938,7 @@ Those plugins were disabled.</source>
         <translation>%2のプラグインのうち%1から不正な更新情報を受信しました。</translation>
     </message>
     <message>
-        <location filename="../base/search/searchpluginmanager.cpp" line="750"/>
+        <location filename="../base/search/searchpluginmanager.cpp" line="751"/>
         <source>Search plugin &apos;%1&apos; contains invalid version string (&apos;%2&apos;)</source>
         <translation>検索プラグイン&apos;%1&apos;に無効なバージョン文字列(&apos;%2&apos;)が含まれています</translation>
     </message>
@@ -11079,176 +10948,173 @@ Those plugins were disabled.</source>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="17"/>
         <source>Search plugins</source>
-        <translation type="unfinished">検索プラグイン</translation>
+        <translation>検索プラグイン</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="29"/>
         <source>Installed search plugins:</source>
-        <translation type="unfinished">インストールされている検索プラグイン:</translation>
+        <translation>インストールされている検索プラグイン:</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="52"/>
         <source>Name</source>
-        <translation type="unfinished">名前</translation>
+        <translation>名前</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="57"/>
         <source>Version</source>
-        <translation type="unfinished">バージョン</translation>
+        <translation>バージョン</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="62"/>
         <source>Url</source>
-        <translation type="unfinished">URL</translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="67"/>
-        <location filename="../gui/search/searchpluginselectdialog.ui" line="133"/>
+        <location filename="../gui/search/searchpluginselectdialog.ui" line="140"/>
         <source>Enabled</source>
-        <translation type="unfinished">有効</translation>
+        <translation>有効</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="80"/>
         <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation type="unfinished">警告: これら検索エンジンからTorrentをダウンロードする際は、あなたの国の著作権法を必ず遵守してください。</translation>
+        <translation>警告: これら検索エンジンからTorrentをダウンロードする際は、あなたの国の法を遵守していることを必ず確認してください。</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="95"/>
         <source>You can get new search engine plugins here: &lt;a href=&quot;https://plugins.qbittorrent.org&quot;&gt;https://plugins.qbittorrent.org&lt;/a&gt;</source>
-        <translation type="unfinished">次のURLから新しい検索エンジンプラグインを入手できます: &lt;a href=&quot;https://plugins.qbittorrent.org&quot;&gt;https://plugins.qbittorrent.org&lt;/a&gt;</translation>
+        <translation>次のURLから新しい検索エンジンプラグインを入手できます: &lt;a href=&quot;https://plugins.qbittorrent.org&quot;&gt;https://plugins.qbittorrent.org&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="107"/>
         <source>Install a new one</source>
-        <translation type="unfinished">新しいものをインストール</translation>
-    </message>
-    <message>
-        <location filename="../gui/search/searchpluginselectdialog.ui" line="114"/>
-        <source>Check for updates</source>
-        <translation type="unfinished">アップデートをチェック</translation>
+        <translation>新しいものをインストール</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="121"/>
+        <source>Check for updates</source>
+        <translation>更新をチェック</translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchpluginselectdialog.ui" line="128"/>
         <source>Close</source>
-        <translation type="unfinished">閉じる</translation>
+        <translation>閉じる</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.ui" line="138"/>
+        <location filename="../gui/search/searchpluginselectdialog.ui" line="145"/>
         <source>Uninstall</source>
-        <translation type="unfinished">アンインストール</translation>
+        <translation>アンインストール</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="160"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="231"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="296"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="166"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="237"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="302"/>
         <source>Yes</source>
-        <translation type="unfinished">はい</translation>
+        <translation>はい</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="165"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="210"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="236"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="301"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="171"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="216"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="242"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="307"/>
         <source>No</source>
-        <translation type="unfinished">いいえ</translation>
+        <translation>いいえ</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="216"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="222"/>
         <source>Uninstall warning</source>
-        <translation type="unfinished">アンインストールの注意</translation>
+        <translation>アンインストールの注意</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="216"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="222"/>
         <source>Some plugins could not be uninstalled because they are included in qBittorrent. Only the ones you added yourself can be uninstalled.
 Those plugins were disabled.</source>
-        <translation type="unfinished">一部のプラグインはqBittorrentに含まれているため、アンインストールできませんでした。自分で追加したものだけがアンインストールできます。
+        <translation>一部のプラグインはqBittorrentに含まれているため、アンインストールできませんでした。自分で追加したものだけがアンインストールできます。
 次のプラグインは無効になりました。</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="218"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="224"/>
         <source>Uninstall success</source>
-        <translation type="unfinished">アンインストール完了</translation>
+        <translation>アンインストール完了</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="218"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="224"/>
         <source>All selected plugins were uninstalled successfully</source>
-        <translation type="unfinished">選択されたすべてのプラグインは正常にアンインストールされました</translation>
+        <translation>選択されたすべてのプラグインは正常にアンインストールされました</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="341"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="448"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="463"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="495"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="347"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="454"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="469"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="501"/>
         <source>Search plugin update</source>
-        <translation type="unfinished">検索プラグインのアップデート</translation>
+        <translation>検索プラグインのアップデート</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="341"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="347"/>
         <source>Plugins installed or updated: %1</source>
-        <translation type="unfinished">プラグインはインストールまたはアップデートされました: %1</translation>
+        <translation>プラグインはインストールまたはアップデートされました: %1</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="363"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="371"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="369"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="377"/>
         <source>New search engine plugin URL</source>
-        <translation type="unfinished">新しい検索エンジンプラグインのURL</translation>
+        <translation>新しい検索エンジンプラグインのURL</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="364"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="372"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="370"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="378"/>
         <source>URL:</source>
-        <translation type="unfinished">URL:</translation>
+        <translation>URL:</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="369"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="375"/>
         <source>Invalid link</source>
-        <translation type="unfinished">無効なリンク</translation>
+        <translation>無効なリンク</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="369"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="375"/>
         <source>The link doesn&apos;t seem to point to a search engine plugin.</source>
-        <translation type="unfinished">検索エンジンプラグインのリンクではありません。</translation>
+        <translation>検索エンジンプラグインのリンクではありません。</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="386"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="392"/>
         <source>Select search plugins</source>
-        <translation type="unfinished">検索プラグインの選択</translation>
+        <translation>検索プラグインの選択</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="387"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="393"/>
         <source>qBittorrent search plugin</source>
-        <translation type="unfinished">qBittorrent検索プラグイン</translation>
+        <translation>qBittorrent検索プラグイン</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="448"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="454"/>
         <source>All your plugins are already up to date.</source>
-        <translation type="unfinished">すべてのプラグインはすでに最新です。</translation>
+        <translation>すべてのプラグインはすでに最新です。</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="463"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="469"/>
         <source>Sorry, couldn&apos;t check for plugin updates. %1</source>
-        <translation type="unfinished">プラグインのアップデートをチェックできませんでした: %1</translation>
+        <translation>プラグインのアップデートをチェックできませんでした: %1</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="477"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="483"/>
         <source>Search plugin install</source>
-        <translation type="unfinished">検索プラグインのインストール</translation>
+        <translation>検索プラグインのインストール</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="478"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="484"/>
         <source>Couldn&apos;t install &quot;%1&quot; search engine plugin. %2</source>
-        <translation type="unfinished">検索エンジンプラグイン(%1)をインストールできませんでした。%2</translation>
+        <translation>検索エンジンプラグイン(%1)をインストールできませんでした。%2</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="496"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="502"/>
         <source>Couldn&apos;t update &quot;%1&quot; search engine plugin. %2</source>
-        <translation type="unfinished">検索エンジンプラグイン(%1)をアップデートできませんでした。%2</translation>
+        <translation>検索エンジンプラグイン(%1)をアップデートできませんでした。%2</translation>
     </message>
     <message>
-        <source>Install Kettle Plugins</source>
-        <translation>Kettle プラグインをインストール</translation>
-    </message>
-    <message>
+        <location filename="../gui/search/searchpluginselectdialog.ui" line="114"/>
         <source>Install Kettle Plugins</source>
         <translation>Kettle プラグインをインストール</translation>
     </message>
@@ -11258,221 +11124,186 @@ Those plugins were disabled.</source>
     <message>
         <location filename="../gui/search/searchpluginsourcedialog.ui" line="14"/>
         <source>Plugin source</source>
-        <translation type="unfinished">プラグインのソース</translation>
+        <translation>プラグインのソース</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginsourcedialog.ui" line="26"/>
         <source>Search plugin source:</source>
-        <translation type="unfinished">検索プラグインのソース:</translation>
+        <translation>検索プラグインのソース:</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginsourcedialog.ui" line="35"/>
         <source>Local file</source>
-        <translation type="unfinished">ローカルファイル</translation>
+        <translation>ローカルファイル</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginsourcedialog.ui" line="42"/>
         <source>Web link</source>
-        <translation type="unfinished">ウェブリンク</translation>
+        <translation>ウェブリンク</translation>
     </message>
 </context>
 <context>
     <name>SearchWidget</name>
     <message>
         <location filename="../gui/search/searchwidget.ui" line="14"/>
-        <location filename="../gui/search/searchwidget.ui" line="51"/>
+        <location filename="../gui/search/searchwidget.ui" line="146"/>
         <source>Search</source>
         <translation>検索</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.ui" line="86"/>
         <source>There aren&apos;t any search plugins installed.
 Click the &quot;Search plugins...&quot; button at the bottom right of the window to install some.</source>
-        <translation>検索プラグインがインストールされていません。
+        <translation type="vanished">検索プラグインがインストールされていません。
 ウィンドウ右下の&quot;プラグインを検索...&quot;ボタンをクリックしてインストールしてください。</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.ui" line="142"/>
+        <location filename="../gui/search/searchwidget.ui" line="160"/>
         <source>Search plugins...</source>
         <translation>プラグインを検索...</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="358"/>
+        <location filename="../gui/search/searchwidget.cpp" line="442"/>
         <source>A phrase to search for.</source>
         <translation>検索文字列を入力してください。</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="359"/>
+        <location filename="../gui/search/searchwidget.cpp" line="443"/>
         <source>Spaces in a search term may be protected by double quotes.</source>
         <translation>空白を含む文字列を検索したい場合はダブルクォーテーションで括ってください。</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="361"/>
+        <location filename="../gui/search/searchwidget.cpp" line="445"/>
         <source>Example:</source>
         <comment>Search phrase example</comment>
         <translation>例:</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="367"/>
+        <location filename="../gui/search/searchwidget.cpp" line="451"/>
         <source>&lt;b&gt;&amp;quot;foo bar&amp;quot;&lt;/b&gt;: search for &lt;b&gt;foo bar&lt;/b&gt;</source>
         <comment>Search phrase example, illustrates quotes usage, double quotedpair of space delimited words, the whole pair is highlighted</comment>
         <translation>&lt;b&gt;&amp;quot;foo bar&amp;quot;&lt;/b&gt;: 文字列「&lt;b&gt;foo bar&lt;/b&gt;」を検索します</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="594"/>
+        <location filename="../gui/search/searchwidget.cpp" line="748"/>
         <source>All plugins</source>
         <translation>すべてのプラグイン</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="593"/>
+        <location filename="../gui/search/searchwidget.cpp" line="747"/>
         <source>Only enabled</source>
         <translation>有効なものだけ</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="196"/>
-        <location filename="../gui/search/searchwidget.cpp" line="254"/>
+        <location filename="../gui/search/searchwidget.cpp" line="208"/>
+        <location filename="../gui/search/searchwidget.cpp" line="266"/>
         <source>Invalid data format.</source>
         <translation>不正なデータ形式です。</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="363"/>
+        <location filename="../gui/search/searchwidget.cpp" line="447"/>
         <source>&lt;b&gt;foo bar&lt;/b&gt;: search for &lt;b&gt;foo&lt;/b&gt; and &lt;b&gt;bar&lt;/b&gt;</source>
         <comment>Search phrase example, illustrates quotes usage, a pair of space delimited words, individual words are highlighted</comment>
         <translation>&lt;b&gt;foo bar&lt;/b&gt;: 文字列「&lt;b&gt;foo&lt;/b&gt;」と「&lt;b&gt;bar&lt;/b&gt;」を検索します</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="849"/>
         <source>Close tab</source>
-        <translation>タブを閉じる</translation>
+        <translation type="vanished">タブを閉じる</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="850"/>
         <source>Close all tabs</source>
-        <translation>すべてのタブを閉じる</translation>
+        <translation type="vanished">すべてのタブを閉じる</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="595"/>
+        <location filename="../gui/search/searchwidget.cpp" line="749"/>
         <source>Select...</source>
         <translation>選択...</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="841"/>
-        <source>Refresh tab</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/search/searchwidget.cpp" line="845"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1080"/>
         <source>Stop search</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="892"/>
-        <location filename="../gui/search/searchwidget.cpp" line="969"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1127"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1206"/>
         <source>Search Engine</source>
         <translation>検索エンジン</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="892"/>
-        <location filename="../gui/search/searchwidget.cpp" line="969"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1127"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1206"/>
         <source>Please install Python to use the Search Engine.</source>
         <translation>検索エンジンを使用するにはPythonをインストールしてください。</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="886"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1121"/>
         <source>Empty search pattern</source>
         <translation>空の検索パターン</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="886"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1121"/>
         <source>Please type a search pattern first</source>
         <translation>はじめに検索パターンを入力してください</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.ui" line="58"/>
+        <location filename="../gui/search/searchwidget.ui" line="153"/>
         <source>Stop</source>
         <translation>停止</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="45"/>
         <source>Searches</source>
         <translation>検索</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="68"/>
         <source>Close the selected search</source>
         <translation>選択した検索を閉じる</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="71"/>
+        <source>×</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchwidget.ui" line="107"/>
         <source>Search for torrents...</source>
         <translation>torrent を検索...</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="114"/>
         <source>Category to search in</source>
         <translation>検索するカテゴリ</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="127"/>
         <source>Search engines to use</source>
         <translation>使用する検索エンジン</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="188"/>
         <source>There aren&apos;t any search plugins installed.
 Click the &quot;Search plugins...&quot; button at the top right of the window to install some.</source>
         <translation>検索プラグインがインストールされていません。
 インストールするには、ウィンドウ右上の「検索プラグイン...」ボタンをクリックしてください。</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="214"/>
         <source>Type a search above and press Enter.</source>
         <translation>上に検索語を入力して Enter を押してください。</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.cpp" line="1076"/>
         <source>Refresh search</source>
         <translation>検索を更新</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.cpp" line="1084"/>
         <source>Close search</source>
         <translation>検索を閉じる</translation>
     </message>
     <message>
-        <source>Close all searches</source>
-        <translation>すべての検索を閉じる</translation>
-    </message>
-    <message>
-        <source>Searches</source>
-        <translation>検索</translation>
-    </message>
-    <message>
-        <source>Close the selected search</source>
-        <translation>選択した検索を閉じる</translation>
-    </message>
-    <message>
-        <source>Search for torrents...</source>
-        <translation>torrent を検索...</translation>
-    </message>
-    <message>
-        <source>Category to search in</source>
-        <translation>検索するカテゴリ</translation>
-    </message>
-    <message>
-        <source>Search engines to use</source>
-        <translation>使用する検索エンジン</translation>
-    </message>
-    <message>
-        <source>There aren&apos;t any search plugins installed.
-Click the &quot;Search plugins...&quot; button at the top right of the window to install some.</source>
-        <translation>検索プラグインがインストールされていません。
-インストールするには、ウィンドウ右上の「検索プラグイン...」ボタンをクリックしてください。</translation>
-    </message>
-    <message>
-        <source>Type a search above and press Enter.</source>
-        <translation>上に検索語を入力して Enter を押してください。</translation>
-    </message>
-    <message>
-        <source>Refresh search</source>
-        <translation>検索を更新</translation>
-    </message>
-    <message>
-        <source>Close search</source>
-        <translation>検索を閉じる</translation>
-    </message>
-    <message>
+        <location filename="../gui/search/searchwidget.cpp" line="1085"/>
         <source>Close all searches</source>
         <translation>すべての検索を閉じる</translation>
     </message>
@@ -11480,32 +11311,32 @@ Click the &quot;Search plugins...&quot; button at the top right of the window to
 <context>
     <name>SearchWidget::DataStorage</name>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="984"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1221"/>
         <source>Failed to load Search UI saved state data. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>検索UIの状態が保存されたデータを読み込めませんでした。 ファイル: &quot;%1&quot;. エラー: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1004"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1242"/>
         <source>Failed to load saved search results. Tab: &quot;%1&quot;. File: &quot;%2&quot;. Error: &quot;%3&quot;</source>
         <translation>保存された検索結果を読み込めませんでした。タブ: &quot;%1&quot;. ファイル: &quot;%2&quot;. エラー: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1036"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1274"/>
         <source>Failed to save Search UI state. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>検索UIの状態を保存できませんでした。 ファイル: &quot;%1&quot;. エラー: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1068"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1306"/>
         <source>Failed to save search results. Tab: &quot;%1&quot;. File: &quot;%2&quot;. Error: &quot;%3&quot;</source>
         <translation>検索結果を保存できませんでした。タブ: &quot;%1&quot;. ファイル: &quot;%2&quot;. エラー: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1084"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1322"/>
         <source>Failed to load Search UI history. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>検索UIの履歴を読み込めませんでした。 ファイル: &quot;%1&quot;. エラー: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1098"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1336"/>
         <source>Failed to save search history. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>検索履歴を保存できませんでした。 ファイル: &quot;%1&quot;. エラー: &quot;%2&quot;</translation>
     </message>
@@ -11670,52 +11501,52 @@ Click the &quot;Search plugins...&quot; button at the top right of the window to
 <context>
     <name>SpeedPlotView</name>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="172"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="177"/>
         <source>Total Upload</source>
         <translation>総アップロード</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="173"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="178"/>
         <source>Total Download</source>
         <translation>総ダウンロード</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="177"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="182"/>
         <source>Payload Upload</source>
         <translation>アップロードのペイロード</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="178"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="183"/>
         <source>Payload Download</source>
         <translation>ダウンロードのペイロード</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="182"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="187"/>
         <source>Overhead Upload</source>
         <translation>アップロードのオーバーヘッド</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="183"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="188"/>
         <source>Overhead Download</source>
         <translation>ダウンロードのオーバーヘッド</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="187"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="192"/>
         <source>DHT Upload</source>
         <translation>DHTでのアップロード</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="188"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="193"/>
         <source>DHT Download</source>
         <translation>DHTでのダウンロード</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="192"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="197"/>
         <source>Tracker Upload</source>
         <translation>トラッカーのアップロード</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="193"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="198"/>
         <source>Tracker Download</source>
         <translation>トラッカーのダウンロード</translation>
     </message>
@@ -11723,97 +11554,97 @@ Click the &quot;Search plugins...&quot; button at the top right of the window to
 <context>
     <name>SpeedWidget</name>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="67"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="70"/>
         <source>Period:</source>
         <translation>期間:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="70"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="73"/>
         <source>1 Minute</source>
         <translation>1分</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="71"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="74"/>
         <source>5 Minutes</source>
         <translation>5分</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="72"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="75"/>
         <source>30 Minutes</source>
         <translation>30分</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="74"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="77"/>
         <source>6 Hours</source>
         <translation>6時間</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="104"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="107"/>
         <source>Select Graphs</source>
         <translation>グラフの選択</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="82"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="85"/>
         <source>Total Upload</source>
         <translation>総アップロード</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="73"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="76"/>
         <source>3 Hours</source>
         <translation>3時間</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="75"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="78"/>
         <source>12 Hours</source>
         <translation>12時間</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="76"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="79"/>
         <source>24 Hours</source>
         <translation>24時間</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="83"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="86"/>
         <source>Total Download</source>
         <translation>総ダウンロード</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="84"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="87"/>
         <source>Payload Upload</source>
         <translation>アップロードの正味のデータ量</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="85"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="88"/>
         <source>Payload Download</source>
         <translation>ダウンロードの正味のデータ量</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="86"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="89"/>
         <source>Overhead Upload</source>
         <translation>アップロードのオーバーヘッド</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="87"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="90"/>
         <source>Overhead Download</source>
         <translation>ダウンロードのオーバーヘッド</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="88"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="91"/>
         <source>DHT Upload</source>
         <translation>DHTでのアップロード</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="89"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="92"/>
         <source>DHT Download</source>
         <translation>DHTでのダウンロード</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="90"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="93"/>
         <source>Tracker Upload</source>
         <translation>トラッカーのアップロード</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="91"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="94"/>
         <source>Tracker Download</source>
         <translation>トラッカーのダウンロード</translation>
     </message>
@@ -11834,505 +11665,369 @@ Click the &quot;Search plugins...&quot; button at the top right of the window to
         <translation>統計情報</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="38"/>
         <source>User statistics</source>
-        <translation>利用者統計</translation>
+        <translation type="vanished">利用者統計</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="117"/>
         <source>Cache statistics</source>
-        <translation>キャッシュ統計</translation>
+        <translation type="vanished">キャッシュ統計</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="123"/>
+        <location filename="../gui/statsdialog.cpp" line="352"/>
         <source>Read cache hits:</source>
         <translation>読み込みキャッシュヒット:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="202"/>
+        <location filename="../gui/statsdialog.cpp" line="347"/>
         <source>Average time in queue:</source>
         <translation>平均キュー待ち時間:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="230"/>
-        <source>The time it takes from receiving a request from a peer until we&apos;re sending the response back on the socket</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/statsdialog.ui" line="233"/>
+        <location filename="../gui/statsdialog.cpp" line="349"/>
         <source>Request latency:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="250"/>
-        <source>Tracker statistics</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/statsdialog.ui" line="256"/>
+        <location filename="../gui/statsdialog.cpp" line="357"/>
         <source>Queued tracker announces:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="100"/>
+        <location filename="../gui/statsdialog.cpp" line="294"/>
         <source>Connected peers:</source>
         <translation>接続ピア数:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="72"/>
         <source>All-time share ratio:</source>
-        <translation>総合共有比:</translation>
+        <translation type="vanished">総合共有比:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="58"/>
         <source>All-time download:</source>
-        <translation>総合ダウンロード量:</translation>
+        <translation type="vanished">総合ダウンロード量:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="86"/>
         <source>Session waste:</source>
-        <translation>セッション破棄:</translation>
+        <translation type="vanished">セッション破棄:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="44"/>
         <source>All-time upload:</source>
-        <translation>総合アップロード量:</translation>
+        <translation type="vanished">総合アップロード量:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="137"/>
+        <location filename="../gui/statsdialog.cpp" line="350"/>
         <source>Total buffer size:</source>
         <translation>全バッファサイズ:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="154"/>
         <source>Performance statistics</source>
-        <translation>性能統計</translation>
+        <translation type="vanished">性能統計</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="188"/>
+        <location filename="../gui/statsdialog.cpp" line="346"/>
         <source>Queued I/O jobs:</source>
         <translation>待機I/Oジョブ数:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="160"/>
         <source>Write cache overload:</source>
-        <translation>書き込みキャッシュオーバーロード:</translation>
+        <translation type="vanished">書き込みキャッシュオーバーロード:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="174"/>
         <source>Read cache overload:</source>
-        <translation>読み込みキャッシュオーバーロード:</translation>
+        <translation type="vanished">読み込みキャッシュオーバーロード:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="216"/>
+        <location filename="../gui/statsdialog.cpp" line="348"/>
         <source>Total queued size:</source>
         <translation>総キューサイズ:</translation>
     </message>
     <message>
         <source>%1 ms</source>
-        <comment>18 milliseconds</comment>
         <translation type="vanished">%1ミリ秒</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.cpp" line="111"/>
-        <source>%1 ms</source>
-        <translation type="unfinished">%1ミリ秒</translation>
-    </message>
-    <message>
+        <location filename="../gui/statsdialog.cpp" line="174"/>
         <source>Copy</source>
         <translation>コピー</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="256"/>
         <source>Overview</source>
         <translation>概要</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="258"/>
         <source>Transfer</source>
         <translation>転送</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="264"/>
         <source>This session</source>
         <translation>このセッション</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="264"/>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
         <source>All time</source>
         <translation>累計</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="281"/>
+        <location filename="../gui/statsdialog.cpp" line="311"/>
         <source>Downloaded:</source>
         <translation>ダウンロード:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="282"/>
+        <location filename="../gui/statsdialog.cpp" line="312"/>
         <source>Uploaded:</source>
         <translation>アップロード:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="283"/>
+        <location filename="../gui/statsdialog.cpp" line="313"/>
         <source>Share ratio:</source>
         <translation>シェア率:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="286"/>
         <source>Current speed:</source>
         <translation>現在の速度:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="289"/>
         <source>Activity</source>
         <translation>アクティビティ</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="290"/>
         <source>Torrents downloading:</source>
         <translation>ダウンロード中の torrent:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="291"/>
         <source>Torrents seeding:</source>
         <translation>シード中の torrent:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="292"/>
         <source>Torrents stopped:</source>
         <translation>停止中の torrent:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="293"/>
         <source>Torrents with errors:</source>
         <translation>エラーのある torrent:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="295"/>
         <source>Running for:</source>
         <translation>稼働時間:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="302"/>
         <source>History</source>
         <translation>履歴</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="304"/>
         <source>Period</source>
         <translation>期間</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
         <source>Today</source>
         <translation>今日</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
         <source>Last 7 days</source>
         <translation>過去 7 日間</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
         <source>This month</source>
         <translation>今月</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
         <source>Last month</source>
         <translation>先月</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
         <source>Last 12 months</source>
         <translation>過去 12 か月</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="314"/>
         <source>Tracking since:</source>
         <translation>記録開始日:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="316"/>
         <source>By month</source>
         <translation>月別</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="320"/>
         <source>Month</source>
         <translation>月</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="320"/>
         <source>Downloaded</source>
         <translation>ダウンロード</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="320"/>
         <source>Uploaded</source>
         <translation>アップロード</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="320"/>
         <source>Share ratio</source>
         <translation>シェア率</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="331"/>
         <source>WebUI downloads added, this month</source>
         <translation>WebUI から追加されたダウンロード (今月)</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="332"/>
         <source>Counts the requests that added a download. Apps without a login, such as Sonarr and Radarr, are shown as (localhost). Downloads added in the desktop window are not counted.</source>
         <translation>ダウンロードを追加したリクエストを数えます。Sonarr や Radarr など、ログインしないアプリは (localhost) と表示されます。デスクトップのウィンドウで追加したダウンロードは数えません。</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="341"/>
         <source>Technical</source>
         <translation>技術情報</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="343"/>
         <source>Disk</source>
         <translation>ディスク</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="344"/>
         <source>Peers waiting on disk writes:</source>
         <translation>ディスク書き込み待ちのピア:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="345"/>
         <source>Peers waiting on disk reads:</source>
         <translation>ディスク読み込み待ちのピア:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="355"/>
         <source>Network</source>
         <translation>ネットワーク</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="356"/>
         <source>DHT nodes:</source>
         <translation>DHT ノード:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="358"/>
         <source>Data discarded this session:</source>
         <translation>このセッションで破棄されたデータ:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="468"/>
         <source>Before tracking began</source>
         <translation>記録開始前</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="520"/>
         <source>Nothing added yet</source>
         <translation>まだ何も追加されていません</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="549"/>
         <source>Off</source>
         <translation>オフ</translation>
     </message>
     <message>
-        <source>Copy</source>
-        <translation>コピー</translation>
-    </message>
-    <message>
-        <source>Overview</source>
-        <translation>概要</translation>
-    </message>
-    <message>
-        <source>Transfer</source>
-        <translation>転送</translation>
-    </message>
-    <message>
-        <source>This session</source>
-        <translation>このセッション</translation>
-    </message>
-    <message>
-        <source>All time</source>
-        <translation>累計</translation>
-    </message>
-    <message>
-        <source>Downloaded:</source>
-        <translation>ダウンロード:</translation>
-    </message>
-    <message>
-        <source>Uploaded:</source>
-        <translation>アップロード:</translation>
-    </message>
-    <message>
-        <source>Share ratio:</source>
-        <translation>シェア率:</translation>
-    </message>
-    <message>
-        <source>Current speed:</source>
-        <translation>現在の速度:</translation>
-    </message>
-    <message>
-        <source>Activity</source>
-        <translation>アクティビティ</translation>
-    </message>
-    <message>
-        <source>Torrents downloading:</source>
-        <translation>ダウンロード中の torrent:</translation>
-    </message>
-    <message>
-        <source>Torrents seeding:</source>
-        <translation>シード中の torrent:</translation>
-    </message>
-    <message>
-        <source>Torrents stopped:</source>
-        <translation>停止中の torrent:</translation>
-    </message>
-    <message>
-        <source>Torrents with errors:</source>
-        <translation>エラーのある torrent:</translation>
-    </message>
-    <message>
-        <source>Running for:</source>
-        <translation>稼働時間:</translation>
-    </message>
-    <message>
-        <source>History</source>
-        <translation>履歴</translation>
-    </message>
-    <message>
-        <source>Period</source>
-        <translation>期間</translation>
-    </message>
-    <message>
-        <source>Today</source>
-        <translation>今日</translation>
-    </message>
-    <message>
-        <source>Last 7 days</source>
-        <translation>過去 7 日間</translation>
-    </message>
-    <message>
-        <source>This month</source>
-        <translation>今月</translation>
-    </message>
-    <message>
-        <source>Last month</source>
-        <translation>先月</translation>
-    </message>
-    <message>
-        <source>Last 12 months</source>
-        <translation>過去 12 か月</translation>
-    </message>
-    <message>
-        <source>Tracking since:</source>
-        <translation>記録開始日:</translation>
-    </message>
-    <message>
-        <source>By month</source>
-        <translation>月別</translation>
-    </message>
-    <message>
-        <source>Month</source>
-        <translation>月</translation>
-    </message>
-    <message>
-        <source>Downloaded</source>
-        <translation>ダウンロード</translation>
-    </message>
-    <message>
-        <source>Uploaded</source>
-        <translation>アップロード</translation>
-    </message>
-    <message>
-        <source>Share ratio</source>
-        <translation>シェア率</translation>
-    </message>
-    <message>
-        <source>WebUI downloads added, this month</source>
-        <translation>WebUI から追加されたダウンロード (今月)</translation>
-    </message>
-    <message>
-        <source>Counts the requests that added a download. Apps without a login, such as Sonarr and Radarr, are shown as (localhost). Downloads added in the desktop window are not counted.</source>
-        <translation>ダウンロードを追加したリクエストを数えます。Sonarr や Radarr など、ログインしないアプリは (localhost) と表示されます。デスクトップのウィンドウで追加したダウンロードは数えません。</translation>
-    </message>
-    <message>
-        <source>Technical</source>
-        <translation>技術情報</translation>
-    </message>
-    <message>
-        <source>Disk</source>
-        <translation>ディスク</translation>
-    </message>
-    <message>
-        <source>Peers waiting on disk writes:</source>
-        <translation>ディスク書き込み待ちのピア:</translation>
-    </message>
-    <message>
-        <source>Peers waiting on disk reads:</source>
-        <translation>ディスク読み込み待ちのピア:</translation>
-    </message>
-    <message>
-        <source>Network</source>
-        <translation>ネットワーク</translation>
-    </message>
-    <message>
-        <source>DHT nodes:</source>
-        <translation>DHT ノード:</translation>
-    </message>
-    <message>
-        <source>Data discarded this session:</source>
-        <translation>このセッションで破棄されたデータ:</translation>
-    </message>
-    <message>
-        <source>Before tracking began</source>
-        <translation>記録開始前</translation>
-    </message>
-    <message>
-        <source>Nothing added yet</source>
-        <translation>まだ何も追加されていません</translation>
-    </message>
-    <message>
-        <source>Off</source>
-        <translation>オフ</translation>
+        <location filename="../gui/statsdialog.cpp" line="536"/>
+        <source>%1 μs</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>StatusBar</name>
     <message>
-        <location filename="../gui/statusbar.cpp" line="86"/>
+        <location filename="../gui/statusbar.cpp" line="80"/>
         <source>Connection status:</source>
         <translation>接続状態:</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="87"/>
-        <location filename="../gui/statusbar.cpp" line="192"/>
+        <location filename="../gui/statusbar.cpp" line="81"/>
+        <location filename="../gui/statusbar.cpp" line="242"/>
         <source>No direct connections. This may indicate network configuration problems.</source>
         <translation>ネットワークに接続されていません。ネットワーク構成に問題がある可能性があります。</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="96"/>
+        <location filename="../gui/statusbar.cpp" line="102"/>
         <source>Free space: N/A</source>
         <translation>空き容量: N/A</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="100"/>
-        <location filename="../gui/statusbar.cpp" line="229"/>
+        <location filename="../gui/statusbar.cpp" line="106"/>
+        <location filename="../gui/statusbar.cpp" line="279"/>
         <source>External IP: N/A</source>
         <translation>外部 IP: N/A</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="105"/>
-        <location filename="../gui/statusbar.cpp" line="204"/>
+        <location filename="../gui/statusbar.cpp" line="110"/>
+        <location filename="../gui/statusbar.cpp" line="254"/>
         <source>DHT: %1 nodes</source>
         <translation>DHT: %1 ノード</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="157"/>
+        <location filename="../gui/statusbar.cpp" line="207"/>
         <source>qBittorrent needs to be restarted!</source>
         <translation>qBittorrentの再起動が必要です。</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="177"/>
-        <location filename="../gui/statusbar.cpp" line="186"/>
-        <location filename="../gui/statusbar.cpp" line="192"/>
+        <location filename="../gui/statusbar.cpp" line="227"/>
+        <location filename="../gui/statusbar.cpp" line="236"/>
+        <location filename="../gui/statusbar.cpp" line="242"/>
         <source>Connection Status:</source>
         <translation>接続状態:</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="177"/>
+        <location filename="../gui/statusbar.cpp" line="227"/>
         <source>Offline. This usually means that qBittorrent failed to listen on the selected port for incoming connections.</source>
         <translation>オフライン。通常これは、受信用に指定されたポートでの接続待ちができなかったことを意味します。</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="186"/>
+        <location filename="../gui/statusbar.cpp" line="236"/>
         <source>Online</source>
         <translation>オンライン</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="215"/>
+        <location filename="../gui/statusbar.cpp" line="265"/>
         <source>Free space: </source>
         <translation>空き容量:</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="235"/>
+        <location filename="../gui/statusbar.cpp" line="285"/>
         <source>External IPs: %1, %2</source>
         <translation>外部 IP: %1, %2</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="237"/>
+        <location filename="../gui/statusbar.cpp" line="287"/>
         <source>External IP: %1%2</source>
         <translation>外部 IP: %1%2</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="287"/>
+        <location filename="../gui/statusbar.cpp" line="337"/>
         <source>Click to switch to alternative speed limits</source>
         <translation>クリックすると代替速度制限に切り替わります</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="281"/>
+        <location filename="../gui/statusbar.cpp" line="331"/>
         <source>Click to switch to regular speed limits</source>
         <translation>クリックすると通常の速度制限に切り替わります</translation>
     </message>
@@ -12640,27 +12335,27 @@ Click the &quot;Search plugins...&quot; button at the top right of the window to
         <translation>保存パス:</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="46"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="49"/>
         <source>Choose save path</source>
         <translation>保存先の選択</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="49"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="52"/>
         <source>Choose download path</source>
         <translation>ダウンロードパスの選択</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="84"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="90"/>
         <source>New Category</source>
         <translation>新規カテゴリ</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="94"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="100"/>
         <source>Invalid category name</source>
         <translation>不正なカテゴリ名</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="95"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="101"/>
         <source>Category name cannot contain &apos;\&apos;.
 Category name cannot start/end with &apos;/&apos;.
 Category name cannot contain &apos;//&apos; sequence.</source>
@@ -12669,12 +12364,12 @@ Category name cannot contain &apos;//&apos; sequence.</source>
 カテゴリ名に&apos;//&apos;の並びを含めることはできません。</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="102"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="108"/>
         <source>Category creation error</source>
         <translation>カテゴリ作成エラー</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="103"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="109"/>
         <source>Category with the given name already exists.
 Please choose a different name and try again.</source>
         <translation>このカテゴリ名はすでに存在します。
@@ -12737,17 +12432,17 @@ Please choose a different name and try again.</source>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.cpp" line="126"/>
         <source>Rename error</source>
-        <translation type="unfinished">名前変更のエラー</translation>
+        <translation>名前変更のエラー</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.cpp" line="156"/>
         <source>Resize columns</source>
-        <translation type="unfinished">列のリサイズ</translation>
+        <translation>列のリサイズ</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.cpp" line="166"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
-        <translation type="unfinished">非表示以外のすべての列をコンテンツのサイズにリサイズします</translation>
+        <translation>非表示以外のすべての列をコンテンツのサイズにリサイズします</translation>
     </message>
 </context>
 <context>
@@ -12760,48 +12455,48 @@ Please choose a different name and try again.</source>
     <message>
         <location filename="../gui/torrentcontentlayoutmodel.cpp" line="62"/>
         <source>Path</source>
-        <translation type="unfinished">パス</translation>
+        <translation>パス</translation>
     </message>
 </context>
 <context>
     <name>TorrentContentModel</name>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Name</source>
         <translation>名前</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Progress</source>
         <translation>進捗状況</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Download Priority</source>
         <translation>ダウンロード優先度</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Remaining</source>
         <translation>残り</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Availability</source>
         <translation>可用性</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Total Size</source>
         <translation>合計サイズ</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="308"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="323"/>
         <source>The name is invalid: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/torrentcontentmodel.cpp" line="788"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="791"/>
         <source>Failed to rename folder &apos;%1&apos; to &apos;%2&apos;. There are %n file(s) left in the old folder.</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -12849,119 +12544,97 @@ Please choose a different name and try again.</source>
 <context>
     <name>TorrentContentWidget</name>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="91"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="92"/>
         <source>Rename error</source>
         <translation>名前変更のエラー</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="289"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="291"/>
         <source>Renaming</source>
         <translation>名前の変更</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="289"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="291"/>
         <source>New name:</source>
         <translation>新しい名前:</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="385"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="387"/>
         <source>Column visibility</source>
         <translation>表示する列</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="408"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="410"/>
         <source>Resize columns</source>
         <translation>列のリサイズ</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="418"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="420"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>非表示以外のすべての列をコンテンツのサイズにリサイズします</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="438"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="446"/>
         <source>Open</source>
         <translation>開く</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="440"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="448"/>
         <source>Open containing folder</source>
         <translation>フォルダーを開く</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="442"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="450"/>
         <source>Copy path</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="445"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="453"/>
         <source>Rename...</source>
         <translation>名前を変更...</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="449"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="457"/>
         <source>Batch rename...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="453"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="461"/>
         <source>Priority</source>
         <translation>優先度</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="454"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="462"/>
         <source>Do not download</source>
         <translation>ダウンロードしない</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="458"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="466"/>
         <source>Normal</source>
         <translation>標準</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="462"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="470"/>
         <source>High</source>
         <translation>高</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="466"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="474"/>
         <source>Maximum</source>
         <translation>最高</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="471"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="479"/>
         <source>By shown file order</source>
         <translation>表示ファイル順に自動指定</translation>
     </message>
     <message>
-        <source>Normal priority</source>
-        <translation type="vanished">標準優先度</translation>
-    </message>
-    <message>
-        <source>High priority</source>
-        <translation type="vanished">高優先度</translation>
-    </message>
-    <message>
-        <source>Maximum priority</source>
-        <translation type="vanished">最高優先度</translation>
-    </message>
-    <message>
-        <source>Priority by shown file order</source>
-        <translation type="vanished">表示ファイル順の優先度</translation>
-    </message>
-    <message>
+        <location filename="../gui/torrentcontentwidget.cpp" line="421"/>
         <source>Reset auto width</source>
         <translation>自動幅をリセット</translation>
     </message>
     <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>表示中のすべての列を内容に合わせ直し、手動で設定した幅を忘れます</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>自動幅をリセット</translation>
-    </message>
-    <message>
+        <location filename="../gui/torrentcontentwidget.cpp" line="426"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>表示中のすべての列を内容に合わせ直し、手動で設定した幅を忘れます</translation>
     </message>
@@ -13008,13 +12681,13 @@ Please choose a different name and try again.</source>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="101"/>
-        <location filename="../gui/torrentcreatordialog.cpp" line="182"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="188"/>
         <source>Select file</source>
         <translation>ファイルの選択</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="108"/>
-        <location filename="../gui/torrentcreatordialog.cpp" line="174"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="180"/>
         <source>Select folder</source>
         <translation>フォルダーの選択</translation>
     </message>
@@ -13039,7 +12712,7 @@ Please choose a different name and try again.</source>
         <translation>ピースサイズ:</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="125"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="128"/>
         <source>Auto</source>
         <translation>自動</translation>
     </message>
@@ -13129,68 +12802,68 @@ Please choose a different name and try again.</source>
         <translation>進捗状況:</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="133"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="136"/>
         <source>Create Torrent</source>
         <translation>Torrentを作成</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="238"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="244"/>
         <source>Calculating...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="285"/>
-        <location filename="../gui/torrentcreatordialog.cpp" line="342"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="291"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="348"/>
         <source>Torrent creation failed</source>
         <translation>Torrentを作成できませんでした</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="285"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="291"/>
         <source>Reason: Path to file/folder is not readable.</source>
         <translation>理由: ファイル/フォルダーへのパスが読み込み不可です。</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="291"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="297"/>
         <source>Select where to save the new torrent</source>
         <translation>新規Torrentの保存先を選択してください</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="291"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="297"/>
         <source>Torrent Files (*.torrent)</source>
         <translation>Torrentファイル (*.torrent)</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="296"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="302"/>
         <source>Invalid file name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="296"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="302"/>
         <source>The name is invalid: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="381"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="387"/>
         <source>Add torrent to transfer list failed.</source>
         <translation>転送リストにTorrentを追加できませんでした。</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="381"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="387"/>
         <source>Reason: &quot;%1&quot;</source>
         <translation>理由: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="382"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="388"/>
         <source>Add torrent failed</source>
         <translation>Torrentが追加できませんでした</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="351"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="357"/>
         <source>Torrent creator</source>
         <translation>Torrentクリエーター</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="352"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="358"/>
         <source>Torrent created:</source>
         <translation>Torrentを作成しました:</translation>
     </message>
@@ -13351,18 +13024,18 @@ Please choose a different name and try again.</source>
         <translation>このTorrentのLSDを無効にする</translation>
     </message>
     <message>
-        <location filename="../gui/torrentoptionsdialog.cpp" line="64"/>
+        <location filename="../gui/torrentoptionsdialog.cpp" line="66"/>
         <source>Currently used categories</source>
         <translation>現在使用中のカテゴリー</translation>
     </message>
     <message>
-        <location filename="../gui/torrentoptionsdialog.cpp" line="74"/>
-        <location filename="../gui/torrentoptionsdialog.cpp" line="76"/>
+        <location filename="../gui/torrentoptionsdialog.cpp" line="78"/>
+        <location filename="../gui/torrentoptionsdialog.cpp" line="80"/>
         <source>Choose save path</source>
         <translation>保存先の選択</translation>
     </message>
     <message>
-        <location filename="../gui/torrentoptionsdialog.cpp" line="339"/>
+        <location filename="../gui/torrentoptionsdialog.cpp" line="343"/>
         <source>Not applicable to private torrents</source>
         <translation>プライベートTorrentには適用できません</translation>
     </message>
@@ -13690,89 +13363,89 @@ Please choose a different name and try again.</source>
         <translation>Torrentファイルをエクスポートできません。エラー: %1</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2272"/>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2385"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2277"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2390"/>
         <source>Must specify URI or hash</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2276"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2281"/>
         <source>downloader must be a valid search plugin</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2307"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2312"/>
         <source>Unable to download metadata for &apos;%1&apos;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2350"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2355"/>
         <source>Unable to parse &apos;%1&apos;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2359"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2364"/>
         <source>Must specify torrent file(s)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2320"/>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2372"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2325"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2377"/>
         <source>&apos;%1&apos; is not a valid torrent file.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2401"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2406"/>
         <source>Metadata is not yet available</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2405"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2410"/>
         <source>Unable to export torrent metadata. Error: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2417"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2422"/>
         <source>Torrent not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2420"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2425"/>
         <source>Torrent metadata not available</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2429"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2434"/>
         <source>&quot;%1&quot; is not a valid file index</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2432"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2437"/>
         <source>File index %1 is out of bounds</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2448"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2453"/>
         <source>&quot;%1&quot; is not a valid file path</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2452"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2457"/>
         <source>File not fully downloaded</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2477"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2482"/>
         <source>Parse magnet URI failed. URI: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2523"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2528"/>
         <source>Reading downloaded torrent data failed. Data: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2540"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2545"/>
         <source>Parse torrent failed. URL: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13978,89 +13651,83 @@ Please choose a different name and try again.</source>
         <translation>このTorrentはプライベートです</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="274"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="276"/>
         <source>Tracker editing</source>
         <translation>トラッカー編集中</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="274"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="276"/>
         <source>Tracker URL:</source>
         <translation>トラッカーURL:</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="281"/>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="299"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="283"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="301"/>
         <source>Tracker editing failed</source>
         <translation>トラッカー編集失敗</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="281"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="283"/>
         <source>The tracker URL entered is invalid.</source>
         <translation>入力されたトラッカーURLは無効です。</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="299"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="301"/>
         <source>The tracker URL already exists.</source>
         <translation>トラッカーURLはすでに存在します。</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="370"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="372"/>
         <source>Edit tracker URL...</source>
         <translation>トラッカーURLを編集...</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="372"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="374"/>
         <source>Remove tracker</source>
         <translation>トラッカーを削除</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="374"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="376"/>
         <source>Copy tracker URL</source>
         <translation>トラッカーURLをコピー</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="378"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="380"/>
         <source>Force reannounce to selected trackers</source>
         <translation>選択したトラッカーに強制再アナウンス</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="386"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="388"/>
         <source>Force reannounce to all trackers</source>
         <translation>全トラッカーに強制再アナウンス</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="451"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="453"/>
         <source>Resize columns</source>
         <translation>列のリサイズ</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="460"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="462"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>非表示以外のすべての列をコンテンツのサイズにリサイズします</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="365"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="367"/>
         <source>Add trackers...</source>
         <translation>トラッカーを追加...</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="428"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="430"/>
         <source>Column visibility</source>
         <translation>表示カラム</translation>
     </message>
     <message>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="463"/>
         <source>Reset auto width</source>
         <translation>自動幅をリセット</translation>
     </message>
     <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>表示中のすべての列を内容に合わせ直し、手動で設定した幅を忘れます</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>自動幅をリセット</translation>
-    </message>
-    <message>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="468"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>表示中のすべての列を内容に合わせ直し、手動で設定した幅を忘れます</translation>
     </message>
@@ -14229,7 +13896,7 @@ Please choose a different name and try again.</source>
 <context>
     <name>TransferController</name>
     <message>
-        <location filename="../webui/api/transfercontroller.cpp" line="171"/>
+        <location filename="../webui/api/transfercontroller.cpp" line="193"/>
         <source>&apos;mode&apos;: invalid argument</source>
         <translation>&apos;モード&apos;: 無効な引数です</translation>
     </message>
@@ -14237,27 +13904,27 @@ Please choose a different name and try again.</source>
 <context>
     <name>TransferListFiltersWidget</name>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="69"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="80"/>
         <source>Status</source>
         <translation>状態</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="90"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="102"/>
         <source>Categories</source>
         <translation>カテゴリ</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="113"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="126"/>
         <source>Tags</source>
         <translation>タグ</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="128"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="142"/>
         <source>Trackers</source>
         <translation>トラッカー</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="149"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="171"/>
         <source>Tracker status</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14265,224 +13932,224 @@ Please choose a different name and try again.</source>
 <context>
     <name>TransferListModel</name>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="96"/>
+        <location filename="../gui/transferlistmodel.cpp" line="122"/>
         <source>Downloading</source>
         <translation>ダウンロード中</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="97"/>
+        <location filename="../gui/transferlistmodel.cpp" line="123"/>
         <source>Stalled</source>
         <comment>Torrent is waiting for download to begin</comment>
         <translation>停滞中</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="98"/>
+        <location filename="../gui/transferlistmodel.cpp" line="124"/>
         <source>Downloading metadata</source>
         <comment>Used when loading a magnet link</comment>
         <translation>メタデータのダウンロード中</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="99"/>
+        <location filename="../gui/transferlistmodel.cpp" line="125"/>
         <source>[F] Downloading metadata</source>
         <comment>Used when forced to load a magnet link. You probably shouldn&apos;t translate the F.</comment>
         <translation>[F] メタデータのダウンロード中</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="100"/>
+        <location filename="../gui/transferlistmodel.cpp" line="126"/>
         <source>[F] Downloading</source>
         <comment>Used when the torrent is forced started. You probably shouldn&apos;t translate the F.</comment>
         <translation>[F] ダウンロード中</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="101"/>
-        <location filename="../gui/transferlistmodel.cpp" line="102"/>
+        <location filename="../gui/transferlistmodel.cpp" line="127"/>
+        <location filename="../gui/transferlistmodel.cpp" line="128"/>
         <source>Seeding</source>
         <comment>Torrent is complete and in upload-only mode</comment>
         <translation>シード中</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="103"/>
+        <location filename="../gui/transferlistmodel.cpp" line="129"/>
         <source>[F] Seeding</source>
         <comment>Used when the torrent is forced started. You probably shouldn&apos;t translate the F.</comment>
         <translation>[F] シード中</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="104"/>
-        <location filename="../gui/transferlistmodel.cpp" line="105"/>
+        <location filename="../gui/transferlistmodel.cpp" line="130"/>
+        <location filename="../gui/transferlistmodel.cpp" line="131"/>
         <source>Queued</source>
         <comment>Torrent is queued</comment>
         <translation>待機中</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="106"/>
-        <location filename="../gui/transferlistmodel.cpp" line="107"/>
+        <location filename="../gui/transferlistmodel.cpp" line="132"/>
+        <location filename="../gui/transferlistmodel.cpp" line="133"/>
         <source>Checking</source>
         <comment>Torrent local data is being checked</comment>
         <translation>チェック中</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="108"/>
+        <location filename="../gui/transferlistmodel.cpp" line="134"/>
         <source>Checking resume data</source>
         <comment>Used when loading the torrents from disk after qbt is launched. It checks the correctness of the .fastresume file. Normally it is completed in a fraction of a second, unless loading many many torrents.</comment>
         <translation>再開データのチェック中</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="110"/>
+        <location filename="../gui/transferlistmodel.cpp" line="136"/>
         <source>Completed</source>
         <translation>完了</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="111"/>
+        <location filename="../gui/transferlistmodel.cpp" line="137"/>
         <source>Moving</source>
         <comment>Torrent local data are being moved/relocated</comment>
         <translation>移動中</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="112"/>
+        <location filename="../gui/transferlistmodel.cpp" line="138"/>
         <source>Missing Files</source>
         <translation>ファイル不足</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="113"/>
+        <location filename="../gui/transferlistmodel.cpp" line="139"/>
         <source>Errored</source>
         <comment>Torrent status, the torrent has an error</comment>
         <translation>エラー</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="163"/>
+        <location filename="../gui/transferlistmodel.cpp" line="189"/>
         <source>Name</source>
         <comment>i.e: torrent name</comment>
         <translation>名前</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="164"/>
+        <location filename="../gui/transferlistmodel.cpp" line="190"/>
         <source>Size</source>
         <comment>i.e: torrent size</comment>
         <translation>サイズ</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="165"/>
+        <location filename="../gui/transferlistmodel.cpp" line="191"/>
         <source>Progress</source>
         <comment>% Done</comment>
         <translation>進捗状況</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="109"/>
+        <location filename="../gui/transferlistmodel.cpp" line="135"/>
         <source>Stopped</source>
         <translation>停止</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="166"/>
+        <location filename="../gui/transferlistmodel.cpp" line="192"/>
         <source>Status</source>
         <comment>Torrent status (e.g. downloading, seeding, stopped)</comment>
         <translation>状態</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="167"/>
+        <location filename="../gui/transferlistmodel.cpp" line="193"/>
         <source>Seeds</source>
         <comment>i.e. full sources (often untranslated)</comment>
         <translation>シード</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="168"/>
+        <location filename="../gui/transferlistmodel.cpp" line="194"/>
         <source>Peers</source>
         <comment>i.e. partial sources (often untranslated)</comment>
         <translation>ピア</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="169"/>
+        <location filename="../gui/transferlistmodel.cpp" line="195"/>
         <source>Down Speed</source>
         <comment>i.e: Download speed</comment>
         <translation>ダウン速度</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="170"/>
+        <location filename="../gui/transferlistmodel.cpp" line="196"/>
         <source>Up Speed</source>
         <comment>i.e: Upload speed</comment>
         <translation>アップ速度</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="171"/>
+        <location filename="../gui/transferlistmodel.cpp" line="197"/>
         <source>Ratio</source>
         <comment>Share ratio</comment>
         <translation>比率</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="172"/>
+        <location filename="../gui/transferlistmodel.cpp" line="198"/>
         <source>Popularity</source>
         <translation>人気</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="173"/>
+        <location filename="../gui/transferlistmodel.cpp" line="199"/>
         <source>ETA</source>
         <comment>i.e: Estimated Time of Arrival / Time left</comment>
         <translation>予測所要時間</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="174"/>
+        <location filename="../gui/transferlistmodel.cpp" line="200"/>
         <source>Category</source>
         <translation>カテゴリ</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="175"/>
+        <location filename="../gui/transferlistmodel.cpp" line="201"/>
         <source>Tags</source>
         <translation>タグ</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="176"/>
+        <location filename="../gui/transferlistmodel.cpp" line="202"/>
         <source>Created On</source>
         <comment>Torrent was initially created on 01/01/2010 08:00</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="177"/>
+        <location filename="../gui/transferlistmodel.cpp" line="203"/>
         <source>Added On</source>
         <comment>Torrent was added to transfer list on 01/01/2010 08:00</comment>
         <translation>追加日時</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="178"/>
+        <location filename="../gui/transferlistmodel.cpp" line="204"/>
         <source>Completed On</source>
         <comment>Torrent was completed on 01/01/2010 08:00</comment>
         <translation>完了日時</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="179"/>
+        <location filename="../gui/transferlistmodel.cpp" line="205"/>
         <source>Tracker</source>
         <translation>トラッカー</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="180"/>
+        <location filename="../gui/transferlistmodel.cpp" line="206"/>
         <source>Down Limit</source>
         <comment>i.e: Download limit</comment>
         <translation>ダウン制限</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="181"/>
+        <location filename="../gui/transferlistmodel.cpp" line="207"/>
         <source>Up Limit</source>
         <comment>i.e: Upload limit</comment>
         <translation>アップ制限</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="182"/>
+        <location filename="../gui/transferlistmodel.cpp" line="208"/>
         <source>Downloaded</source>
         <comment>Amount of data downloaded (e.g. in MB)</comment>
         <translation>ダウンロード済み</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="183"/>
+        <location filename="../gui/transferlistmodel.cpp" line="209"/>
         <source>Uploaded</source>
         <comment>Amount of data uploaded (e.g. in MB)</comment>
         <translation>アップロード済み</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="186"/>
+        <location filename="../gui/transferlistmodel.cpp" line="212"/>
         <source>Remaining</source>
         <comment>Amount of data left to download (e.g. in MB)</comment>
         <translation>残り</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="187"/>
+        <location filename="../gui/transferlistmodel.cpp" line="213"/>
         <source>Time Active</source>
         <comment>Time (duration) the torrent is active (not stopped)</comment>
         <translation>稼働時間</translation>
@@ -14498,91 +14165,91 @@ Please choose a different name and try again.</source>
         <translation>いいえ</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="188"/>
+        <location filename="../gui/transferlistmodel.cpp" line="214"/>
         <source>Save Path</source>
         <comment>Torrent save path</comment>
         <translation>保存パス</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="184"/>
+        <location filename="../gui/transferlistmodel.cpp" line="210"/>
         <source>Session Downloaded</source>
         <comment>Amount of data downloaded since program open (e.g. in MB)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="185"/>
+        <location filename="../gui/transferlistmodel.cpp" line="211"/>
         <source>Session Uploaded</source>
         <comment>Amount of data uploaded since program open (e.g. in MB)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="189"/>
+        <location filename="../gui/transferlistmodel.cpp" line="215"/>
         <source>Incomplete Save Path</source>
         <comment>Torrent incomplete save path</comment>
         <translation>未完了の保存先</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="190"/>
+        <location filename="../gui/transferlistmodel.cpp" line="216"/>
         <source>Completed</source>
         <comment>Amount of data completed (e.g. in MB)</comment>
         <translation>完了</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="191"/>
+        <location filename="../gui/transferlistmodel.cpp" line="217"/>
         <source>Ratio Limit</source>
         <comment>Upload share ratio limit</comment>
         <translation>共有比制限</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="192"/>
+        <location filename="../gui/transferlistmodel.cpp" line="218"/>
         <source>Last Seen Complete</source>
         <comment>Indicates the time when the torrent was last seen complete/whole</comment>
         <translation>最後に完了が確認された日時</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="193"/>
+        <location filename="../gui/transferlistmodel.cpp" line="219"/>
         <source>Last Activity</source>
         <comment>Time passed since a chunk was downloaded/uploaded</comment>
         <translation>最終アクティビティー</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="194"/>
+        <location filename="../gui/transferlistmodel.cpp" line="220"/>
         <source>Total Size</source>
         <comment>i.e. Size including unwanted data</comment>
         <translation>合計サイズ</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="195"/>
+        <location filename="../gui/transferlistmodel.cpp" line="221"/>
         <source>Availability</source>
         <comment>The number of distributed copies of the torrent</comment>
         <translation>可用性</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="196"/>
+        <location filename="../gui/transferlistmodel.cpp" line="222"/>
         <source>Info Hash v1</source>
         <comment>i.e: torrent info hash v1</comment>
         <translation>Infoハッシュ v1:</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="197"/>
+        <location filename="../gui/transferlistmodel.cpp" line="223"/>
         <source>Info Hash v2</source>
         <comment>i.e: torrent info hash v2</comment>
         <translation>Infoハッシュ v2:</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="198"/>
+        <location filename="../gui/transferlistmodel.cpp" line="224"/>
         <source>Reannounce In</source>
         <comment>Indicates the time until next trackers reannounce</comment>
         <translation>次のアナウンスまで</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="199"/>
+        <location filename="../gui/transferlistmodel.cpp" line="225"/>
         <source>Private</source>
         <comment>Flags private torrents</comment>
         <translation>プライベート</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="207"/>
+        <location filename="../gui/transferlistmodel.cpp" line="233"/>
         <source>Ratio / Time Active (in months), indicates how popular the torrent is</source>
         <translation>Torrentの人気度を示す、比率/稼働時間(月単位)</translation>
     </message>
@@ -14609,340 +14276,334 @@ Please choose a different name and try again.</source>
 <context>
     <name>TransferListWidget</name>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="696"/>
+        <location filename="../gui/transferlistwidget.cpp" line="698"/>
         <source>Column visibility</source>
         <translation>列の表示</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="662"/>
+        <location filename="../gui/transferlistwidget.cpp" line="664"/>
         <source>Recheck confirmation</source>
         <translation>再チェックの確認</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="662"/>
+        <location filename="../gui/transferlistwidget.cpp" line="664"/>
         <source>Are you sure you want to recheck the selected torrent(s)?</source>
         <translation>選択されたTorrentを再チェックしますか？</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="961"/>
+        <location filename="../gui/transferlistwidget.cpp" line="969"/>
         <source>Rename</source>
         <translation>名前の変更</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="961"/>
+        <location filename="../gui/transferlistwidget.cpp" line="969"/>
         <source>New name:</source>
         <translation>新しい名前:</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="349"/>
+        <location filename="../gui/transferlistwidget.cpp" line="351"/>
         <source>Choose save path</source>
         <translation>保存先の選択</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="642"/>
+        <location filename="../gui/transferlistwidget.cpp" line="644"/>
         <source>Unable to preview</source>
         <translation>プレビューできません</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="642"/>
+        <location filename="../gui/transferlistwidget.cpp" line="644"/>
         <source>The selected torrent &quot;%1&quot; does not contain previewable files</source>
         <translation>選択されたTorrent(%1)にプレビュー可能なファイルはありません。</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="725"/>
+        <location filename="../gui/transferlistwidget.cpp" line="727"/>
         <source>Resize columns</source>
         <translation>列のリサイズ</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="734"/>
+        <location filename="../gui/transferlistwidget.cpp" line="736"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>非表示以外のすべての列をコンテンツのサイズにリサイズします</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="764"/>
+        <location filename="../gui/transferlistwidget.cpp" line="772"/>
         <source>Enable automatic torrent management</source>
         <translation>自動Torrent管理を有効にする</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="765"/>
+        <location filename="../gui/transferlistwidget.cpp" line="773"/>
         <source>Are you sure you want to enable Automatic Torrent Management for the selected torrent(s)? They may be relocated.</source>
         <translation>選択されたTorrentの自動Torrent管理を有効にしますか？ それらは再配置される可能性があります。</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="846"/>
+        <location filename="../gui/transferlistwidget.cpp" line="854"/>
         <source>Choose folder to save exported .torrent files</source>
         <translation>エクスポートされた&quot;.torrent&quot;ファイルを保存するフォルダーを選択します</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="860"/>
+        <location filename="../gui/transferlistwidget.cpp" line="868"/>
         <source>Export .torrent file failed. Torrent: &quot;%1&quot;. Save path: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation>&quot;.torrent&quot;ファイルがエクスポートできませんでした。Torrent: &quot;%1&quot;. 保存パス: &quot;%2&quot;. 理由: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="885"/>
+        <location filename="../gui/transferlistwidget.cpp" line="893"/>
         <source>Export .torrent file error</source>
         <translation>&quot;.torrent&quot;ファイルのエクスポートエラー</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="896"/>
+        <location filename="../gui/transferlistwidget.cpp" line="904"/>
         <source>Remove All Tags</source>
         <translation>すべてのタグを削除</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="896"/>
+        <location filename="../gui/transferlistwidget.cpp" line="904"/>
         <source>Remove all tags from selected torrents?</source>
         <translation>選択されたTorrentからすべてのタグを削除しますか？</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="911"/>
+        <location filename="../gui/transferlistwidget.cpp" line="919"/>
         <source>Comma-separated tags:</source>
         <translation>カンマ区切りのタグ:</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="922"/>
+        <location filename="../gui/transferlistwidget.cpp" line="930"/>
         <source>Invalid tag</source>
         <translation>不正なタグ</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="922"/>
+        <location filename="../gui/transferlistwidget.cpp" line="930"/>
         <source>Tag name: &apos;%1&apos; is invalid</source>
         <translation>タグ名: &apos;%1&apos;は正しくありません</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1010"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1018"/>
         <source>Pre&amp;view file...</source>
         <translation>ファイルをプレビュー(&amp;V)...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1012"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1020"/>
         <source>Torrent &amp;options...</source>
         <translation>Torrentのオプション(&amp;O)...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1014"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1022"/>
         <source>Open destination &amp;folder</source>
         <translation>保存先のフォルダーを開く(&amp;F)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1016"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1024"/>
         <source>Move &amp;up</source>
         <comment>i.e. move up in the queue</comment>
         <translation>上へ(&amp;U)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1018"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1026"/>
         <source>Move &amp;down</source>
         <comment>i.e. Move down in the queue</comment>
         <translation>下へ(&amp;D)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1020"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1028"/>
         <source>Move to &amp;top</source>
         <comment>i.e. Move to top of the queue</comment>
         <translation>一番上へ(&amp;T)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1022"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1030"/>
         <source>Move to &amp;bottom</source>
         <comment>i.e. Move to bottom of the queue</comment>
         <translation>一番下へ(&amp;B)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1024"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1032"/>
         <source>Set loc&amp;ation...</source>
         <translation>場所を設定(&amp;A)...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1026"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1034"/>
         <source>Force rec&amp;heck</source>
         <translation>強制再チェック(&amp;H)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1028"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1036"/>
         <source>Force r&amp;eannounce</source>
         <translation>強制再アナウンス(&amp;E)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1030"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1038"/>
         <source>&amp;Magnet link</source>
         <translation>マグネットリンク(&amp;M)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1032"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1040"/>
         <source>Torrent &amp;ID</source>
         <translation>Torrent ID(&amp;I)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1034"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1042"/>
         <source>&amp;Comment</source>
         <translation>コメント(&amp;C)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1036"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1044"/>
         <source>&amp;Name</source>
         <translation>名前(&amp;N)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1038"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1046"/>
         <source>Info &amp;hash v1</source>
         <translation>Infoハッシュ v1(&amp;H)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1040"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1048"/>
         <source>Info h&amp;ash v2</source>
         <translation>Infoハッシュ v2(&amp;A)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1042"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1050"/>
         <source>Content &amp;Path</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1046"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1054"/>
         <source>Re&amp;name...</source>
         <translation>名前を変更(&amp;N)...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1048"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1056"/>
         <source>Manage content...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1057"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1065"/>
         <source>Edit trac&amp;kers...</source>
         <translation>トラッカーを編集(&amp;K)...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1059"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1067"/>
         <source>E&amp;xport .torrent...</source>
         <translation>&quot;.torrent&quot;をエクスポート(&amp;X)...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1206"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1214"/>
         <source>Categor&amp;y</source>
         <translation>カテゴリー(&amp;Y)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1208"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1216"/>
         <source>&amp;New...</source>
         <comment>New category...</comment>
         <translation>新規(&amp;N)...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1210"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1218"/>
         <source>&amp;Reset</source>
         <comment>Reset category</comment>
         <translation>リセット(&amp;R)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1228"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1236"/>
         <source>Ta&amp;gs</source>
         <translation>タグ(&amp;G)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1230"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1238"/>
         <source>&amp;Add...</source>
         <comment>Add / assign multiple tags...</comment>
         <translation>追加(&amp;A)...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1232"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1240"/>
         <source>&amp;Remove All</source>
         <comment>Remove all tags</comment>
         <translation>すべて削除(&amp;R)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1308"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1316"/>
         <source>Can not force reannounce if torrent is Stopped/Queued/Errored/Checking</source>
         <translation>Torrentが停止/待機中/エラー/チェック中は強制アナウンスはできません</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1315"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1323"/>
         <source>&amp;Queue</source>
         <translation>キュー(&amp;Q)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1322"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1330"/>
         <source>&amp;Copy</source>
         <translation>コピー(&amp;C)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1333"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1341"/>
         <source>Exported torrent is not necessarily the same as the imported</source>
         <translation>エクスポートされたTorrentは、インポートされたものと同一とは限りません</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1050"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1058"/>
         <source>Download in sequential order</source>
         <translation>ピースを先頭から順番にダウンロード</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="783"/>
+        <location filename="../gui/transferlistwidget.cpp" line="791"/>
         <source>Add tags</source>
         <translation>タグの追加</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="886"/>
+        <location filename="../gui/transferlistwidget.cpp" line="894"/>
         <source>Errors occurred when exporting .torrent files. Check execution log for details.</source>
         <translation>&quot;.torrent&quot;ファイルのエクスポート中にエラーが発生しました。詳細は実行ログを参照してください。</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1002"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1010"/>
         <source>&amp;Start</source>
         <comment>Resume/start the torrent</comment>
         <translation>開始(&amp;S)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1004"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1012"/>
         <source>Sto&amp;p</source>
         <comment>Stop the torrent</comment>
         <translation>停止(&amp;P)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1006"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1014"/>
         <source>Force Star&amp;t</source>
         <comment>Force Resume/start the torrent</comment>
         <translation>強制開始(&amp;T)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1008"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1016"/>
         <source>&amp;Remove</source>
         <comment>Remove the torrent</comment>
         <translation>削除(&amp;R)</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1052"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1060"/>
         <source>Download first and last pieces first</source>
         <translation>先頭と最後のピースを先にダウンロード</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1054"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1062"/>
         <source>Automatic Torrent Management</source>
         <translation>自動Torrent管理</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1055"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1063"/>
         <source>Automatic mode means that various torrent properties (e.g. save path) will be decided by the associated category</source>
         <translation>自動モードでは、関連付けられたカテゴリーに応じて、Torrentの各種プロパティー(保存先など)が決定されます</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1044"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1052"/>
         <source>Super seeding mode</source>
         <translation>スーパーシードモード</translation>
     </message>
     <message>
+        <location filename="../gui/transferlistwidget.cpp" line="737"/>
         <source>Reset auto width</source>
         <translation>自動幅をリセット</translation>
     </message>
     <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>表示中のすべての列を内容に合わせ直し、手動で設定した幅を忘れます</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>自動幅をリセット</translation>
-    </message>
-    <message>
+        <location filename="../gui/transferlistwidget.cpp" line="742"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>表示中のすべての列を内容に合わせ直し、手動で設定した幅を忘れます</translation>
     </message>
@@ -15021,12 +14682,12 @@ Please choose a different name and try again.</source>
 <context>
     <name>UIThemeManager</name>
     <message>
-        <location filename="../gui/uithememanager.cpp" line="98"/>
+        <location filename="../gui/uithememanager.cpp" line="882"/>
         <source>Set app style failed. Unknown style: &quot;%1&quot;</source>
         <translation>アプリスタイルの設定ができませんでした。 不明なスタイル: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/uithememanager.cpp" line="116"/>
+        <location filename="../gui/uithememanager.cpp" line="792"/>
         <source>Failed to load UI theme from file: &quot;%1&quot;</source>
         <translation>ファイル&quot;%1&quot;からUIのテーマを読み込めませんでした。</translation>
     </message>
@@ -15055,6 +14716,140 @@ Please choose a different name and try again.</source>
     </message>
 </context>
 <context>
+    <name>UpdateInstaller</name>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="267"/>
+        <source>%1 is missing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="272"/>
+        <source>no permission to change the files in %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="281"/>
+        <source>%1 could not be copied</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="321"/>
+        <source>the state file could not be written</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="324"/>
+        <source>%1 could not be started</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="332"/>
+        <source>Installing Kettle Edition %1. qBittorrent restarts now.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="336"/>
+        <source>Failed to install Kettle Edition %1. Error: &quot;%2&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="389"/>
+        <source>Kettle Edition %1 was not installed: %2. It is downloaded again later.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="393"/>
+        <source>Update to Kettle Edition %1 failed and was undone: %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="396"/>
+        <source>Kettle Edition %1 did not work, so qBittorrent went back to your previous version. Your settings are unchanged.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="399"/>
+        <source>Kettle Edition update</source>
+        <translation>Kettle Edition の更新</translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="462"/>
+        <source>Kettle Edition %1 was installed but reports itself as %2. It will not be offered again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="468"/>
+        <source>Updated Kettle Edition %1 → %2%3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="475"/>
+        <source>Kettle Edition was updated to %1.</source>
+        <translation>Kettle Edition を %1 に更新しました。</translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="478"/>
+        <source>Kettle Edition updated</source>
+        <translation>Kettle Edition を更新しました</translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="557"/>
+        <location filename="../gui/updateinstaller.cpp" line="571"/>
+        <location filename="../gui/updateinstaller.cpp" line="579"/>
+        <source>Failed to download the Kettle Edition update. Error: &quot;%1&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="557"/>
+        <location filename="../gui/updateinstaller.cpp" line="571"/>
+        <location filename="../gui/updateinstaller.cpp" line="579"/>
+        <source>The release info is not valid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="585"/>
+        <source>Kettle Edition %1 is not downloaded: installing it failed earlier.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="618"/>
+        <source>Downloading Kettle Edition %1 (%2 changed files).</source>
+        <translation>Kettle Edition %1 をダウンロード中 (変更ファイル %2 個)。</translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="651"/>
+        <source>Failed to download &quot;%1&quot;. Error: &quot;%2&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="658"/>
+        <source>&quot;%1&quot; does not have the expected size.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="663"/>
+        <location filename="../gui/updateinstaller.cpp" line="703"/>
+        <source>&quot;%1&quot; does not match its checksum.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="672"/>
+        <location filename="../gui/updateinstaller.cpp" line="716"/>
+        <source>Failed to save &quot;%1&quot;. Error: &quot;%2&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="682"/>
+        <source>Failed to download Kettle Edition %1. %2 The update is discarded and checked again later.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="721"/>
+        <source>Kettle Edition %1 is downloaded and ready to install.</source>
+        <translation>Kettle Edition %1 のダウンロードが完了し、インストールの準備ができました。</translation>
+    </message>
+</context>
+<context>
     <name>Upgrade</name>
     <message>
         <location filename="../app/upgrade.cpp" line="64"/>
@@ -15074,6 +14869,319 @@ Please choose a different name and try again.</source>
         <location filename="../app/upgrade.cpp" line="514"/>
         <source>Invalid value found in configuration file, reverting it to default. Key: &quot;%1&quot;. Invalid value: &quot;%2&quot;.</source>
         <translation>設定ファイルの無効な値をデフォルト値に戻しています。キー: &quot;%1&quot;. 無効な値: &quot;%2&quot;.</translation>
+    </message>
+</context>
+<context>
+    <name>UserAccountDialog</name>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="14"/>
+        <source>User</source>
+        <translation>ユーザー</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="22"/>
+        <source>Username:</source>
+        <translation>ユーザー名:</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="39"/>
+        <source>Role:</source>
+        <translation>ロール:</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="52"/>
+        <source>Password:</source>
+        <translation>パスワード:</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="69"/>
+        <source>Confirm password:</source>
+        <translation>パスワードの確認:</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="86"/>
+        <source>Disable this account</source>
+        <translation>このアカウントを無効にする</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="59"/>
+        <source>Edit User</source>
+        <translation>ユーザーを編集</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="64"/>
+        <source>Leave empty to keep the current password</source>
+        <translation>現在のパスワードを維持するには空のままにしてください</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="69"/>
+        <source>Add User</source>
+        <translation>ユーザーを追加</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="70"/>
+        <source>At least %1 characters</source>
+        <translation>%1 文字以上</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="118"/>
+        <source>Enter a username.</source>
+        <translation>ユーザー名を入力してください。</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="123"/>
+        <source>The password must be at least %1 characters long.</source>
+        <translation>パスワードは %1 文字以上にしてください。</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="128"/>
+        <source>The passwords don&apos;t match.</source>
+        <translation>パスワードが一致しません。</translation>
+    </message>
+</context>
+<context>
+    <name>UserAccountsWidget</name>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="14"/>
+        <source>User Accounts</source>
+        <translation>ユーザーアカウント</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="43"/>
+        <location filename="../gui/useraccountswidget.cpp" line="98"/>
+        <source>Users</source>
+        <translation>ユーザー</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="49"/>
+        <location filename="../gui/useraccountswidget.cpp" line="194"/>
+        <source>People who can log in to the WebUI with their own username and password.</source>
+        <translation>自分のユーザー名とパスワードで WebUI にログインできる人です。</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="85"/>
+        <source>Add User...</source>
+        <translation>ユーザーを追加...</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="92"/>
+        <location filename="../gui/useraccountswidget.ui" line="171"/>
+        <location filename="../gui/useraccountswidget.cpp" line="470"/>
+        <location filename="../gui/useraccountswidget.cpp" line="488"/>
+        <source>Edit...</source>
+        <translation>編集...</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="99"/>
+        <location filename="../gui/useraccountswidget.ui" line="178"/>
+        <location filename="../gui/useraccountswidget.cpp" line="477"/>
+        <location filename="../gui/useraccountswidget.cpp" line="490"/>
+        <source>Remove</source>
+        <translation>削除</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="122"/>
+        <source>Roles</source>
+        <translation>ロール</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="128"/>
+        <source>A role decides what its users are allowed to do.</source>
+        <translation>ロールは、そのユーザーが何をしてよいかを決めます。</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="164"/>
+        <source>Add Role...</source>
+        <translation>ロールを追加...</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="201"/>
+        <source>Logged In</source>
+        <translation>ログイン中</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="207"/>
+        <source>Browsers and devices where someone is logged in with a user account.</source>
+        <translation>ユーザーアカウントでログインしているブラウザーとデバイスです。</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="246"/>
+        <location filename="../gui/useraccountswidget.cpp" line="501"/>
+        <source>Log Out</source>
+        <translation>ログアウト</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Username</source>
+        <translation>ユーザー名</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Role</source>
+        <translation>ロール</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Status</source>
+        <translation>状態</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Last login</source>
+        <translation>最終ログイン</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Created</source>
+        <translation>作成日</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="98"/>
+        <source>Name</source>
+        <translation>名前</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="98"/>
+        <source>Description</source>
+        <translation>説明</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="98"/>
+        <source>Permissions</source>
+        <translation>権限</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>User</source>
+        <translation>ユーザー</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>Browser</source>
+        <translation>ブラウザー</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>Logged in</source>
+        <translation>ログイン日時</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>Last active</source>
+        <translation>最終アクティビティ</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>Expires</source>
+        <translation>有効期限</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>IP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="124"/>
+        <source>The user database could not be opened. See the Execution Log for details.</source>
+        <translation>ユーザーデータベースを開けませんでした。詳細は実行ログを参照してください。</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="180"/>
+        <source>Disabled</source>
+        <translation>無効</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="180"/>
+        <source>Enabled</source>
+        <translation>有効</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="184"/>
+        <source>Never</source>
+        <translation>なし</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="193"/>
+        <source>No accounts yet, so everyone still uses the shared WebUI login. Add an Admin account first.</source>
+        <translation>アカウントがまだないため、全員が共有の WebUI ログインを使っています。先に Admin アカウントを追加してください。</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="275"/>
+        <source>Couldn&apos;t read the user database. %1</source>
+        <translation>ユーザーデータベースを読み込めませんでした。%1</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="380"/>
+        <source>Remove user</source>
+        <translation>ユーザーを削除</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="381"/>
+        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
+        <translation>ユーザー &apos;%1&apos; を削除してもよろしいですか?</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="433"/>
+        <source>Remove role</source>
+        <translation>ロールを削除</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="434"/>
+        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
+        <translation>ロール &apos;%1&apos; を削除してもよろしいですか?</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="472"/>
+        <source>Enable</source>
+        <translation>有効にする</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="474"/>
+        <source>Disable</source>
+        <translation>無効にする</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="475"/>
+        <source>Log Out Everywhere</source>
+        <translation>すべての場所でログアウト</translation>
+    </message>
+</context>
+<context>
+    <name>UserRoleDialog</name>
+    <message>
+        <location filename="../gui/userroledialog.ui" line="14"/>
+        <source>Role</source>
+        <translation>ロール</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.ui" line="22"/>
+        <source>Name:</source>
+        <translation>名前:</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.ui" line="39"/>
+        <source>Description:</source>
+        <translation>説明:</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.cpp" line="74"/>
+        <source>Gives control over the PC or qBittorrent itself.</source>
+        <translation>PC または qBittorrent 自体の制御を許可します。</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.cpp" line="103"/>
+        <source>Add Role</source>
+        <translation>ロールを追加</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.cpp" line="107"/>
+        <source>Edit Role</source>
+        <translation>ロールを編集</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.cpp" line="145"/>
+        <source>Enter a role name.</source>
+        <translation>ロール名を入力してください。</translation>
     </message>
 </context>
 <context>
@@ -15191,132 +15299,139 @@ Please choose a different name and try again.</source>
 <context>
     <name>WebApplication</name>
     <message>
-        <location filename="../webui/webapplication.cpp" line="229"/>
+        <location filename="../webui/webapplication.cpp" line="268"/>
         <source>Unacceptable file type, only regular file is allowed.</source>
         <translation>許可されないファイルタイプです。通常のファイルだけが許可されます。</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="247"/>
+        <location filename="../webui/webapplication.cpp" line="286"/>
         <source>Symlinks inside alternative UI folder are forbidden.</source>
         <translation>独自UIフォルダー内にシンボリックリンクは使用できません。</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="478"/>
+        <location filename="../webui/webapplication.cpp" line="557"/>
         <source>Using built-in WebUI.</source>
         <translation>ビルトインWebUIを使用しています。</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="480"/>
+        <location filename="../webui/webapplication.cpp" line="559"/>
         <source>Using custom WebUI. Location: &quot;%1&quot;.</source>
         <translation>カスタムWebUI (%1)を使用しています。</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="492"/>
+        <location filename="../webui/webapplication.cpp" line="571"/>
         <source>WebUI translation for selected locale (%1) has been successfully loaded.</source>
         <translation>選択された言語(%1)のWebUIが正しく読み込まれました。</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="497"/>
+        <location filename="../webui/webapplication.cpp" line="576"/>
         <source>Couldn&apos;t load WebUI translation for selected locale (%1).</source>
         <translation>選択された言語(%1)のWebUIを読み込めませんでした。</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="564"/>
+        <location filename="../webui/webapplication.cpp" line="643"/>
         <source>Missing &apos;:&apos; separator in WebUI custom HTTP header: &quot;%1&quot;</source>
         <translation>WebUIカスタムHTTPヘッダーに区切り文字(:)がありません: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="635"/>
+        <location filename="../webui/webapplication.cpp" line="714"/>
         <source>Web server error. %1</source>
         <translation>ウェブサーバーエラー。%1</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="655"/>
+        <location filename="../webui/webapplication.cpp" line="734"/>
         <source>Web server error. Unknown error.</source>
         <translation>ウェブサーバーエラー。不明なエラー。</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1004"/>
+        <location filename="../webui/webapplication.cpp" line="832"/>
+        <source>WebUI: request failed. %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../webui/webapplication.cpp" line="1143"/>
         <source>WebUI: Cross-site request blocked. Source IP: &apos;%1&apos;. Sec-Fetch-Site header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1017"/>
+        <location filename="../webui/webapplication.cpp" line="1159"/>
         <source>WebUI: Origin header &amp; Target origin mismatch! Source IP: &apos;%1&apos;. Origin header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
         <translation>WebUI: オリジンヘッダーとターゲットオリジンが一致しません! ソース IP: &apos;%1&apos;. オリジンヘッダー: &apos;%2&apos;. ターゲットオリジン: &apos;%3&apos;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1029"/>
+        <location filename="../webui/webapplication.cpp" line="1171"/>
         <source>WebUI: Referer header &amp; Target origin mismatch! Source IP: &apos;%1&apos;. Referer header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
         <translation>WebUI: リファラーヘッダーとターゲットオリジンが一致しません! ソース IP: &apos;%1&apos;. リファラーヘッダー: &apos;%2&apos;. ターゲットオリジン: &apos;%3&apos;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1048"/>
+        <location filename="../webui/webapplication.cpp" line="1192"/>
         <source>WebUI: Invalid Host header, port mismatch. Request source IP: &apos;%1&apos;. Server port: &apos;%2&apos;. Received Host header: &apos;%3&apos;</source>
         <translation>WebUI: 不正なホストヘッダー、ポートの不一致です。リクエストソースIP: &apos;%1&apos;. サーバーポート番号: &apos;%2&apos;. 受信ホストヘッダー: &apos;%3&apos;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1068"/>
+        <location filename="../webui/webapplication.cpp" line="1212"/>
         <source>WebUI: Invalid Host header. Request source IP: &apos;%1&apos;. Received Host header: &apos;%2&apos;</source>
         <translation>WebUI: 不正なホストヘッダーです。リクエストソース IP: &apos;%1&apos;. 受信ホストヘッダー: &apos;%2&apos;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1089"/>
+        <location filename="../webui/webapplication.cpp" line="1257"/>
+        <location filename="../webui/webapplication.cpp" line="1585"/>
+        <source>WebUI access: couldn&apos;t write the activity log. %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../webui/webapplication.cpp" line="1270"/>
         <source>WebAPI login failure. Reason: IP has been banned, IP: %1, username: %2</source>
         <translation>WebAPIのログインに失敗しました。理由: IPがアクセス禁止にされています。IP: %1, ユーザー名: %2</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1092"/>
+        <location filename="../webui/webapplication.cpp" line="1273"/>
         <source>Your IP address has been banned after too many failed authentication attempts.</source>
         <translation>認証失敗回数が多すぎるため、使用中のIPアドレスはアクセス禁止にされました。</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1101"/>
+        <location filename="../webui/webapplication.cpp" line="1290"/>
+        <location filename="../webui/webapplication.cpp" line="1295"/>
+        <source>WebAPI login success. IP: %1, user: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../webui/webapplication.cpp" line="1310"/>
+        <source>WebUI access: the user database isn&apos;t open, so the shared WebUI login was accepted without roles or limits. IP: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../webui/webapplication.cpp" line="1316"/>
         <source>WebAPI login success. IP: %1</source>
         <translation>WebAPIのログインに成功しました。IP: %1</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1109"/>
+        <location filename="../webui/webapplication.cpp" line="1328"/>
         <source>WebAPI login failure. Reason: invalid credentials, attempt count: %1, IP: %2, username: %3</source>
         <translation>WebAPIのログインに失敗しました。理由: 無効な資格情報で%1回試行しました。IP: %2 ユーザー名: %3</translation>
     </message>
     <message>
+        <location filename="../webui/webapplication.cpp" line="836"/>
         <source>Something went wrong on the server. Details are in qBittorrent&apos;s log.</source>
         <translation>サーバーで問題が発生しました。詳細は qBittorrent のログにあります。</translation>
     </message>
     <message>
+        <location filename="../webui/webapplication.cpp" line="1264"/>
         <source>This account is locked after too many failed login attempts. Try again in %1 minute(s).</source>
         <translation>ログインの失敗が多すぎるため、このアカウントはロックされています。%1 分後にもう一度お試しください。</translation>
     </message>
     <message>
+        <location filename="../webui/webapplication.cpp" line="1478"/>
         <source>Your role (%1) doesn&apos;t allow this: %2.</source>
         <translation>あなたのロール (%1) ではできません: %2。</translation>
     </message>
     <message>
+        <location filename="../webui/webapplication.cpp" line="1516"/>
         <source>Only an admin can remove the tag that says who added a torrent.</source>
         <translation>torrent を誰が追加したかを示すタグは、管理者だけが削除できます。</translation>
     </message>
     <message>
-        <source>Only an admin can clear or replace all tags of a torrent that has a tag saying who added it.</source>
-        <translation>追加者を示すタグが付いた torrent のタグをすべて消去または置き換えられるのは、管理者だけです。</translation>
-    </message>
-    <message>
-        <source>Something went wrong on the server. Details are in qBittorrent&apos;s log.</source>
-        <translation>サーバーで問題が発生しました。詳細は qBittorrent のログにあります。</translation>
-    </message>
-    <message>
-        <source>This account is locked after too many failed login attempts. Try again in %1 minute(s).</source>
-        <translation>ログインの失敗が多すぎるため、このアカウントはロックされています。%1 分後にもう一度お試しください。</translation>
-    </message>
-    <message>
-        <source>Your role (%1) doesn&apos;t allow this: %2.</source>
-        <translation>あなたのロール (%1) ではできません: %2。</translation>
-    </message>
-    <message>
-        <source>Only an admin can remove the tag that says who added a torrent.</source>
-        <translation>torrent を誰が追加したかを示すタグは、管理者だけが削除できます。</translation>
-    </message>
-    <message>
+        <location filename="../webui/webapplication.cpp" line="1525"/>
         <source>Only an admin can clear or replace all tags of a torrent that has a tag saying who added it.</source>
         <translation>追加者を示すタグが付いた torrent のタグをすべて消去または置き換えられるのは、管理者だけです。</translation>
     </message>
@@ -15350,9 +15465,112 @@ Please choose a different name and try again.</source>
     </message>
 </context>
 <context>
+    <name>WebUIActivityWidget</name>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="92"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="93"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="95"/>
+        <source>All</source>
+        <translation>すべて</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="98"/>
+        <source>Filter activity</source>
+        <translation>アクティビティを絞り込む</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="100"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="247"/>
+        <source>Export...</source>
+        <translation>エクスポート...</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="104"/>
+        <source>User:</source>
+        <translation>ユーザー:</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="106"/>
+        <source>Category:</source>
+        <translation>カテゴリ:</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="108"/>
+        <source>Result:</source>
+        <translation>結果:</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Time</source>
+        <translation>時刻</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>User</source>
+        <translation>ユーザー</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Role</source>
+        <translation>ロール</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Category</source>
+        <translation>カテゴリ</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Action</source>
+        <translation>操作</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Result</source>
+        <translation>結果</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>IP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="141"/>
+        <source>The user database could not be opened. See the General tab for details.</source>
+        <translation>ユーザーデータベースを開けませんでした。詳細は「全般」タブを参照してください。</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="227"/>
+        <source>Results (showing %1 out of %2)</source>
+        <translation>結果 (%2 件中 %1 件を表示)</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="246"/>
+        <source>Copy</source>
+        <translation>コピー</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="267"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="283"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="290"/>
+        <source>Export WebUI activity</source>
+        <translation>WebUI アクティビティをエクスポート</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="268"/>
+        <source>CSV files</source>
+        <translation>CSV ファイル</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="291"/>
+        <source>Couldn&apos;t save the file. Reason: %1</source>
+        <translation>ファイルを保存できませんでした。理由: %1</translation>
+    </message>
+</context>
+<context>
     <name>fs</name>
     <message>
-        <location filename="../base/utils/fs.cpp" line="453"/>
+        <location filename="../base/utils/fs.cpp" line="463"/>
         <source>Unknown error</source>
         <translation>不明なエラー</translation>
     </message>
@@ -15360,86 +15578,86 @@ Please choose a different name and try again.</source>
 <context>
     <name>misc</name>
     <message>
-        <location filename="../base/utils/misc.cpp" line="59"/>
+        <location filename="../base/utils/misc.cpp" line="62"/>
         <source>B</source>
         <comment>bytes</comment>
         <translation>B</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="60"/>
+        <location filename="../base/utils/misc.cpp" line="63"/>
         <source>KiB</source>
         <comment>kibibytes (1024 bytes)</comment>
         <translation>KiB</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="61"/>
+        <location filename="../base/utils/misc.cpp" line="64"/>
         <source>MiB</source>
         <comment>mebibytes (1024 kibibytes)</comment>
         <translation>MiB</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="62"/>
+        <location filename="../base/utils/misc.cpp" line="65"/>
         <source>GiB</source>
         <comment>gibibytes (1024 mibibytes)</comment>
         <translation>GiB</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="63"/>
+        <location filename="../base/utils/misc.cpp" line="66"/>
         <source>TiB</source>
         <comment>tebibytes (1024 gibibytes)</comment>
         <translation>TiB</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="64"/>
+        <location filename="../base/utils/misc.cpp" line="67"/>
         <source>PiB</source>
         <comment>pebibytes (1024 tebibytes)</comment>
         <translation>PiB</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="65"/>
+        <location filename="../base/utils/misc.cpp" line="68"/>
         <source>EiB</source>
         <comment>exbibytes (1024 pebibytes)</comment>
         <translation>EiB</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="101"/>
+        <location filename="../base/utils/misc.cpp" line="104"/>
         <source>/s</source>
         <comment>per second</comment>
         <translation>/秒</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="239"/>
+        <location filename="../base/utils/misc.cpp" line="242"/>
         <source>%1s</source>
         <comment>e.g: 10 seconds</comment>
         <translation>%1秒</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="244"/>
+        <location filename="../base/utils/misc.cpp" line="247"/>
         <source>%1m</source>
         <comment>e.g: 10 minutes</comment>
         <translation>%1分</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="250"/>
+        <location filename="../base/utils/misc.cpp" line="253"/>
         <source>%1h %2m</source>
         <comment>e.g: 3 hours 5 minutes</comment>
         <translation>%1時間%2分</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="257"/>
+        <location filename="../base/utils/misc.cpp" line="260"/>
         <source>%1d %2h</source>
         <comment>e.g: 2 days 10 hours</comment>
         <translation>%1日%2時間</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="262"/>
+        <location filename="../base/utils/misc.cpp" line="265"/>
         <source>%1y %2d</source>
         <comment>e.g: 2 years 10 days</comment>
         <translation>%1年%2日</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="109"/>
-        <location filename="../base/utils/misc.cpp" line="121"/>
+        <location filename="../base/utils/misc.cpp" line="112"/>
+        <location filename="../base/utils/misc.cpp" line="124"/>
         <source>Unknown</source>
         <comment>Unknown (size)</comment>
         <translation>不明</translation>
@@ -15455,673 +15673,10 @@ Please choose a different name and try again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="237"/>
+        <location filename="../base/utils/misc.cpp" line="240"/>
         <source>&lt; 1m</source>
         <comment>&lt; 1 minute</comment>
         <translation>&lt; 1分</translation>
-    </message>
-</context>
-<context>
-    <name>UpdateInstaller</name>
-    <message>
-        <source>Kettle Edition update</source>
-        <translation>Kettle Edition の更新</translation>
-    </message>
-    <message>
-        <source>Kettle Edition was updated to %1.</source>
-        <translation>Kettle Edition を %1 に更新しました。</translation>
-    </message>
-    <message>
-        <source>Kettle Edition updated</source>
-        <translation>Kettle Edition を更新しました</translation>
-    </message>
-    <message>
-        <source>Downloading Kettle Edition %1 (%2 changed files).</source>
-        <translation>Kettle Edition %1 をダウンロード中 (変更ファイル %2 個)。</translation>
-    </message>
-    <message>
-        <source>Kettle Edition %1 is downloaded and ready to install.</source>
-        <translation>Kettle Edition %1 のダウンロードが完了し、インストールの準備ができました。</translation>
-    </message>
-    <message>
-        <source>Kettle Edition update</source>
-        <translation>Kettle Edition の更新</translation>
-    </message>
-    <message>
-        <source>Kettle Edition was updated to %1.</source>
-        <translation>Kettle Edition を %1 に更新しました。</translation>
-    </message>
-    <message>
-        <source>Kettle Edition updated</source>
-        <translation>Kettle Edition を更新しました</translation>
-    </message>
-    <message>
-        <source>Downloading Kettle Edition %1 (%2 changed files).</source>
-        <translation>Kettle Edition %1 をダウンロード中 (変更ファイル %2 個)。</translation>
-    </message>
-    <message>
-        <source>Kettle Edition %1 is downloaded and ready to install.</source>
-        <translation>Kettle Edition %1 のダウンロードが完了し、インストールの準備ができました。</translation>
-    </message>
-</context>
-<context>
-    <name>UserAccountDialog</name>
-    <message>
-        <source>User</source>
-        <translation>ユーザー</translation>
-    </message>
-    <message>
-        <source>Username:</source>
-        <translation>ユーザー名:</translation>
-    </message>
-    <message>
-        <source>Role:</source>
-        <translation>ロール:</translation>
-    </message>
-    <message>
-        <source>Password:</source>
-        <translation>パスワード:</translation>
-    </message>
-    <message>
-        <source>Confirm password:</source>
-        <translation>パスワードの確認:</translation>
-    </message>
-    <message>
-        <source>Disable this account</source>
-        <translation>このアカウントを無効にする</translation>
-    </message>
-    <message>
-        <source>Edit User</source>
-        <translation>ユーザーを編集</translation>
-    </message>
-    <message>
-        <source>Leave empty to keep the current password</source>
-        <translation>現在のパスワードを維持するには空のままにしてください</translation>
-    </message>
-    <message>
-        <source>Add User</source>
-        <translation>ユーザーを追加</translation>
-    </message>
-    <message>
-        <source>At least %1 characters</source>
-        <translation>%1 文字以上</translation>
-    </message>
-    <message>
-        <source>Enter a username.</source>
-        <translation>ユーザー名を入力してください。</translation>
-    </message>
-    <message>
-        <source>The password must be at least %1 characters long.</source>
-        <translation>パスワードは %1 文字以上にしてください。</translation>
-    </message>
-    <message>
-        <source>The passwords don&apos;t match.</source>
-        <translation>パスワードが一致しません。</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>ユーザー</translation>
-    </message>
-    <message>
-        <source>Username:</source>
-        <translation>ユーザー名:</translation>
-    </message>
-    <message>
-        <source>Role:</source>
-        <translation>ロール:</translation>
-    </message>
-    <message>
-        <source>Password:</source>
-        <translation>パスワード:</translation>
-    </message>
-    <message>
-        <source>Confirm password:</source>
-        <translation>パスワードの確認:</translation>
-    </message>
-    <message>
-        <source>Disable this account</source>
-        <translation>このアカウントを無効にする</translation>
-    </message>
-    <message>
-        <source>Edit User</source>
-        <translation>ユーザーを編集</translation>
-    </message>
-    <message>
-        <source>Leave empty to keep the current password</source>
-        <translation>現在のパスワードを維持するには空のままにしてください</translation>
-    </message>
-    <message>
-        <source>Add User</source>
-        <translation>ユーザーを追加</translation>
-    </message>
-    <message>
-        <source>At least %1 characters</source>
-        <translation>%1 文字以上</translation>
-    </message>
-    <message>
-        <source>Enter a username.</source>
-        <translation>ユーザー名を入力してください。</translation>
-    </message>
-    <message>
-        <source>The password must be at least %1 characters long.</source>
-        <translation>パスワードは %1 文字以上にしてください。</translation>
-    </message>
-    <message>
-        <source>The passwords don&apos;t match.</source>
-        <translation>パスワードが一致しません。</translation>
-    </message>
-</context>
-<context>
-    <name>UserAccountsWidget</name>
-    <message>
-        <source>User Accounts</source>
-        <translation>ユーザーアカウント</translation>
-    </message>
-    <message>
-        <source>Users</source>
-        <translation>ユーザー</translation>
-    </message>
-    <message>
-        <source>People who can log in to the WebUI with their own username and password.</source>
-        <translation>自分のユーザー名とパスワードで WebUI にログインできる人です。</translation>
-    </message>
-    <message>
-        <source>Add User...</source>
-        <translation>ユーザーを追加...</translation>
-    </message>
-    <message>
-        <source>Edit...</source>
-        <translation>編集...</translation>
-    </message>
-    <message>
-        <source>Remove</source>
-        <translation>削除</translation>
-    </message>
-    <message>
-        <source>Roles</source>
-        <translation>ロール</translation>
-    </message>
-    <message>
-        <source>A role decides what its users are allowed to do.</source>
-        <translation>ロールは、そのユーザーが何をしてよいかを決めます。</translation>
-    </message>
-    <message>
-        <source>Add Role...</source>
-        <translation>ロールを追加...</translation>
-    </message>
-    <message>
-        <source>Logged In</source>
-        <translation>ログイン中</translation>
-    </message>
-    <message>
-        <source>Browsers and devices where someone is logged in with a user account.</source>
-        <translation>ユーザーアカウントでログインしているブラウザーとデバイスです。</translation>
-    </message>
-    <message>
-        <source>Log Out</source>
-        <translation>ログアウト</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation>ユーザー名</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>ロール</translation>
-    </message>
-    <message>
-        <source>Status</source>
-        <translation>状態</translation>
-    </message>
-    <message>
-        <source>Last login</source>
-        <translation>最終ログイン</translation>
-    </message>
-    <message>
-        <source>Created</source>
-        <translation>作成日</translation>
-    </message>
-    <message>
-        <source>Name</source>
-        <translation>名前</translation>
-    </message>
-    <message>
-        <source>Description</source>
-        <translation>説明</translation>
-    </message>
-    <message>
-        <source>Permissions</source>
-        <translation>権限</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>ユーザー</translation>
-    </message>
-    <message>
-        <source>Browser</source>
-        <translation>ブラウザー</translation>
-    </message>
-    <message>
-        <source>Logged in</source>
-        <translation>ログイン日時</translation>
-    </message>
-    <message>
-        <source>Last active</source>
-        <translation>最終アクティビティ</translation>
-    </message>
-    <message>
-        <source>Expires</source>
-        <translation>有効期限</translation>
-    </message>
-    <message>
-        <source>The user database could not be opened. See the Execution Log for details.</source>
-        <translation>ユーザーデータベースを開けませんでした。詳細は実行ログを参照してください。</translation>
-    </message>
-    <message>
-        <source>Disabled</source>
-        <translation>無効</translation>
-    </message>
-    <message>
-        <source>Enabled</source>
-        <translation>有効</translation>
-    </message>
-    <message>
-        <source>Never</source>
-        <translation>なし</translation>
-    </message>
-    <message>
-        <source>No accounts yet, so everyone still uses the shared WebUI login. Add an Admin account first.</source>
-        <translation>アカウントがまだないため、全員が共有の WebUI ログインを使っています。先に Admin アカウントを追加してください。</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t read the user database. %1</source>
-        <translation>ユーザーデータベースを読み込めませんでした。%1</translation>
-    </message>
-    <message>
-        <source>Remove user</source>
-        <translation>ユーザーを削除</translation>
-    </message>
-    <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>ユーザー &apos;%1&apos; を削除してもよろしいですか?</translation>
-    </message>
-    <message>
-        <source>Remove role</source>
-        <translation>ロールを削除</translation>
-    </message>
-    <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>ロール &apos;%1&apos; を削除してもよろしいですか?</translation>
-    </message>
-    <message>
-        <source>Enable</source>
-        <translation>有効にする</translation>
-    </message>
-    <message>
-        <source>Disable</source>
-        <translation>無効にする</translation>
-    </message>
-    <message>
-        <source>Log Out Everywhere</source>
-        <translation>すべての場所でログアウト</translation>
-    </message>
-    <message>
-        <source>User Accounts</source>
-        <translation>ユーザーアカウント</translation>
-    </message>
-    <message>
-        <source>Users</source>
-        <translation>ユーザー</translation>
-    </message>
-    <message>
-        <source>People who can log in to the WebUI with their own username and password.</source>
-        <translation>自分のユーザー名とパスワードで WebUI にログインできる人です。</translation>
-    </message>
-    <message>
-        <source>Add User...</source>
-        <translation>ユーザーを追加...</translation>
-    </message>
-    <message>
-        <source>Edit...</source>
-        <translation>編集...</translation>
-    </message>
-    <message>
-        <source>Remove</source>
-        <translation>削除</translation>
-    </message>
-    <message>
-        <source>Roles</source>
-        <translation>ロール</translation>
-    </message>
-    <message>
-        <source>A role decides what its users are allowed to do.</source>
-        <translation>ロールは、そのユーザーが何をしてよいかを決めます。</translation>
-    </message>
-    <message>
-        <source>Add Role...</source>
-        <translation>ロールを追加...</translation>
-    </message>
-    <message>
-        <source>Logged In</source>
-        <translation>ログイン中</translation>
-    </message>
-    <message>
-        <source>Browsers and devices where someone is logged in with a user account.</source>
-        <translation>ユーザーアカウントでログインしているブラウザーとデバイスです。</translation>
-    </message>
-    <message>
-        <source>Log Out</source>
-        <translation>ログアウト</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation>ユーザー名</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>ロール</translation>
-    </message>
-    <message>
-        <source>Status</source>
-        <translation>状態</translation>
-    </message>
-    <message>
-        <source>Last login</source>
-        <translation>最終ログイン</translation>
-    </message>
-    <message>
-        <source>Created</source>
-        <translation>作成日</translation>
-    </message>
-    <message>
-        <source>Name</source>
-        <translation>名前</translation>
-    </message>
-    <message>
-        <source>Description</source>
-        <translation>説明</translation>
-    </message>
-    <message>
-        <source>Permissions</source>
-        <translation>権限</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>ユーザー</translation>
-    </message>
-    <message>
-        <source>Browser</source>
-        <translation>ブラウザー</translation>
-    </message>
-    <message>
-        <source>Logged in</source>
-        <translation>ログイン日時</translation>
-    </message>
-    <message>
-        <source>Last active</source>
-        <translation>最終アクティビティ</translation>
-    </message>
-    <message>
-        <source>Expires</source>
-        <translation>有効期限</translation>
-    </message>
-    <message>
-        <source>The user database could not be opened. See the Execution Log for details.</source>
-        <translation>ユーザーデータベースを開けませんでした。詳細は実行ログを参照してください。</translation>
-    </message>
-    <message>
-        <source>Disabled</source>
-        <translation>無効</translation>
-    </message>
-    <message>
-        <source>Enabled</source>
-        <translation>有効</translation>
-    </message>
-    <message>
-        <source>Never</source>
-        <translation>なし</translation>
-    </message>
-    <message>
-        <source>No accounts yet, so everyone still uses the shared WebUI login. Add an Admin account first.</source>
-        <translation>アカウントがまだないため、全員が共有の WebUI ログインを使っています。先に Admin アカウントを追加してください。</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t read the user database. %1</source>
-        <translation>ユーザーデータベースを読み込めませんでした。%1</translation>
-    </message>
-    <message>
-        <source>Remove user</source>
-        <translation>ユーザーを削除</translation>
-    </message>
-    <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>ユーザー &apos;%1&apos; を削除してもよろしいですか?</translation>
-    </message>
-    <message>
-        <source>Remove role</source>
-        <translation>ロールを削除</translation>
-    </message>
-    <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>ロール &apos;%1&apos; を削除してもよろしいですか?</translation>
-    </message>
-    <message>
-        <source>Enable</source>
-        <translation>有効にする</translation>
-    </message>
-    <message>
-        <source>Disable</source>
-        <translation>無効にする</translation>
-    </message>
-    <message>
-        <source>Log Out Everywhere</source>
-        <translation>すべての場所でログアウト</translation>
-    </message>
-</context>
-<context>
-    <name>UserRoleDialog</name>
-    <message>
-        <source>Role</source>
-        <translation>ロール</translation>
-    </message>
-    <message>
-        <source>Name:</source>
-        <translation>名前:</translation>
-    </message>
-    <message>
-        <source>Description:</source>
-        <translation>説明:</translation>
-    </message>
-    <message>
-        <source>Gives control over the PC or qBittorrent itself.</source>
-        <translation>PC または qBittorrent 自体の制御を許可します。</translation>
-    </message>
-    <message>
-        <source>Add Role</source>
-        <translation>ロールを追加</translation>
-    </message>
-    <message>
-        <source>Edit Role</source>
-        <translation>ロールを編集</translation>
-    </message>
-    <message>
-        <source>Enter a role name.</source>
-        <translation>ロール名を入力してください。</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>ロール</translation>
-    </message>
-    <message>
-        <source>Name:</source>
-        <translation>名前:</translation>
-    </message>
-    <message>
-        <source>Description:</source>
-        <translation>説明:</translation>
-    </message>
-    <message>
-        <source>Gives control over the PC or qBittorrent itself.</source>
-        <translation>PC または qBittorrent 自体の制御を許可します。</translation>
-    </message>
-    <message>
-        <source>Add Role</source>
-        <translation>ロールを追加</translation>
-    </message>
-    <message>
-        <source>Edit Role</source>
-        <translation>ロールを編集</translation>
-    </message>
-    <message>
-        <source>Enter a role name.</source>
-        <translation>ロール名を入力してください。</translation>
-    </message>
-</context>
-<context>
-    <name>WebUIActivityWidget</name>
-    <message>
-        <source>All</source>
-        <translation>すべて</translation>
-    </message>
-    <message>
-        <source>Filter activity</source>
-        <translation>アクティビティを絞り込む</translation>
-    </message>
-    <message>
-        <source>Export...</source>
-        <translation>エクスポート...</translation>
-    </message>
-    <message>
-        <source>User:</source>
-        <translation>ユーザー:</translation>
-    </message>
-    <message>
-        <source>Category:</source>
-        <translation>カテゴリ:</translation>
-    </message>
-    <message>
-        <source>Result:</source>
-        <translation>結果:</translation>
-    </message>
-    <message>
-        <source>Time</source>
-        <translation>時刻</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>ユーザー</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>ロール</translation>
-    </message>
-    <message>
-        <source>Category</source>
-        <translation>カテゴリ</translation>
-    </message>
-    <message>
-        <source>Action</source>
-        <translation>操作</translation>
-    </message>
-    <message>
-        <source>Result</source>
-        <translation>結果</translation>
-    </message>
-    <message>
-        <source>The user database could not be opened. See the General tab for details.</source>
-        <translation>ユーザーデータベースを開けませんでした。詳細は「全般」タブを参照してください。</translation>
-    </message>
-    <message>
-        <source>Results (showing %1 out of %2)</source>
-        <translation>結果 (%2 件中 %1 件を表示)</translation>
-    </message>
-    <message>
-        <source>Copy</source>
-        <translation>コピー</translation>
-    </message>
-    <message>
-        <source>Export WebUI activity</source>
-        <translation>WebUI アクティビティをエクスポート</translation>
-    </message>
-    <message>
-        <source>CSV files</source>
-        <translation>CSV ファイル</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t save the file. Reason: %1</source>
-        <translation>ファイルを保存できませんでした。理由: %1</translation>
-    </message>
-    <message>
-        <source>All</source>
-        <translation>すべて</translation>
-    </message>
-    <message>
-        <source>Filter activity</source>
-        <translation>アクティビティを絞り込む</translation>
-    </message>
-    <message>
-        <source>Export...</source>
-        <translation>エクスポート...</translation>
-    </message>
-    <message>
-        <source>User:</source>
-        <translation>ユーザー:</translation>
-    </message>
-    <message>
-        <source>Category:</source>
-        <translation>カテゴリ:</translation>
-    </message>
-    <message>
-        <source>Result:</source>
-        <translation>結果:</translation>
-    </message>
-    <message>
-        <source>Time</source>
-        <translation>時刻</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>ユーザー</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>ロール</translation>
-    </message>
-    <message>
-        <source>Category</source>
-        <translation>カテゴリ</translation>
-    </message>
-    <message>
-        <source>Action</source>
-        <translation>操作</translation>
-    </message>
-    <message>
-        <source>Result</source>
-        <translation>結果</translation>
-    </message>
-    <message>
-        <source>The user database could not be opened. See the General tab for details.</source>
-        <translation>ユーザーデータベースを開けませんでした。詳細は「全般」タブを参照してください。</translation>
-    </message>
-    <message>
-        <source>Results (showing %1 out of %2)</source>
-        <translation>結果 (%2 件中 %1 件を表示)</translation>
-    </message>
-    <message>
-        <source>Copy</source>
-        <translation>コピー</translation>
-    </message>
-    <message>
-        <source>Export WebUI activity</source>
-        <translation>WebUI アクティビティをエクスポート</translation>
-    </message>
-    <message>
-        <source>CSV files</source>
-        <translation>CSV ファイル</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t save the file. Reason: %1</source>
-        <translation>ファイルを保存できませんでした。理由: %1</translation>
     </message>
 </context>
 </TS>

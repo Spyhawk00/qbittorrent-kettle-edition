@@ -19,10 +19,6 @@
         <translation>Chạy torrent</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Bỏ qua kiểm tra băm</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Chế độ quản lý Torrent:</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>Tải xuống theo thứ tự tuần tự</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">Kích cỡ:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>Lưu tại</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Cài đặt torrent</translation>
+        <translation type="vanished">Cài đặt torrent</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -137,10 +129,6 @@
     <message>
         <source>Filter files...</source>
         <translation>Lọc tệp...</translation>
-    </message>
-    <message>
-        <source>Add Torrent</source>
-        <translation type="vanished">Thêm Torrent</translation>
     </message>
     <message>
         <source>Use another path for incomplete torrent</source>
@@ -192,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Tập tin</translation>
+        <translation type="vanished">Tập tin</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>Giới hạn tỷ lệ tải xuống</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (Dung lượng đĩa trống: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -209,27 +193,24 @@
     <message>
         <source>If set, qBittorrent will assume that all files are present for this torrent and that they all match the hashes in the torrent file. The use case for this mode is if a torrent is created and seeded, or if the user already knows that all the files are complete, this is a way to perform only basic file checks and skip initial hash checks.
 The piece hash will be checked when it is requested for the first time by a peer. If a hash check fails, all files in this torrent will be rechecked.</source>
-        <translation type="unfinished" />
+        <translation>Nếu được thiết lập, qBittorrent sẽ giả định rằng tất cả các tệp đều có mặt cho torrent này và tất cả chúng đều khớp với mã băm trong tệp torrent. Trường hợp sử dụng cho chế độ này là khi một torrent được tạo và chia sẻ, hoặc nếu người dùng đã biết rằng tất cả các tệp đều hoàn tất, đây là cách để chỉ thực hiện kiểm tra tệp cơ bản và bỏ qua kiểm tra mã băm ban đầu.
+Mã băm của từng phần sẽ được kiểm tra khi nó được yêu cầu lần đầu tiên bởi một máy ngang hàng. Nếu kiểm tra mã băm thất bại, tất cả các tệp trong torrent này sẽ được kiểm tra lại.</translation>
     </message>
     <message>
         <source>Seed mode</source>
-        <translation type="unfinished" />
+        <translation>Chế độ chia sẻ</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Tải về</translation>
     </message>
     <message>
         <source>%1 free</source>
-        <translation type="unfinished" />
+        <translation type="vanished">%1 trống</translation>
     </message>
     <message>
         <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Không tạo thư mục con</translation>
+        <translation type="vanished">%1 cần · %2 trống</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -247,64 +228,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>Vai trò của bạn lưu torrent vào các thư mục mặc định.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>Tổng quan</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Mạng</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Lưu trữ</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Máy ngang hàng và máy theo dõi</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Hoạt động của chương trình</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>Hiển thị và thông báo</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Kết nối mạng</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Bảo mật và quyền riêng tư</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Tinh chỉnh kết nối</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Lưu và tệp torrent</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Đĩa và bộ nhớ</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Máy theo dõi</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Máy ngang hàng và chia sẻ</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT và I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -358,7 +300,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Buộc khởi động torrent</translation>
     </message>
 </context>
 <context>
@@ -504,7 +446,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>Quản lý tiết kiệm</translation>
+        <translation type="vanished">Quản lý tiết kiệm</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -568,7 +510,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Nhớ lựa chọn</translation>
+        <translation type="vanished">Nhớ lựa chọn</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -683,28 +625,24 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Lỗi:</translation>
     </message>
     <message>
-        <source>Could not contact qBittorrent.</source>
-        <translation type="vanished">Không thể liên hệ với qBittorrent.</translation>
-    </message>
-    <message>
         <source>BitTorrent session shutdown timeout must be between -1 and 2147483647.</source>
-        <translation type="unfinished" />
+        <translation>Thời gian chờ tắt phiên BitTorrent phải nằm trong khoảng từ -1 đến 2147483647.</translation>
     </message>
     <message>
         <source>Unable to resume the session.</source>
-        <translation type="unfinished" />
+        <translation>Không thể tiếp tục phiên làm việc.</translation>
     </message>
     <message>
         <source>Unable to force start torrents.</source>
-        <translation type="unfinished" />
+        <translation>Không thể buộc khởi chạy torrent.</translation>
     </message>
     <message>
         <source>Invalid path to Python executable. Path contains unnecessary leading and trailing quotes.</source>
-        <translation type="unfinished" />
+        <translation>Đường dẫn đến tệp thực thi Python không hợp lệ. Đường dẫn chứa dấu ngoặc kép không cần thiết ở đầu và cuối.</translation>
     </message>
     <message>
         <source>Unable to pause the session.</source>
-        <translation type="unfinished" />
+        <translation>Không thể tạm dừng phiên.</translation>
     </message>
     <message>
         <source>More</source>
@@ -717,6 +655,10 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Signed in as</source>
         <translation>Đăng nhập với tên</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -790,20 +732,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Không</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Giới Hạn Tốc Độ Tải Lên Chung</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Giới Hạn Tốc Độ Tải Xuống Chung</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>Bạn có chắc muốn thoát qBittorrent không?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>Giới hạn tốc độ thay thế</translation>
+        <translation type="vanished">Giới hạn tốc độ thay thế</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -991,11 +925,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remove torrent and content</source>
-        <translation>Xóa torrent và nội dung</translation>
+        <translation type="vanished">Xóa torrent và nội dung</translation>
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation>Xóa torrent</translation>
+        <translation type="vanished">Xóa torrent</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -1003,55 +937,31 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Tiếp tục phiên</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[ĐÃ TẠM DỪNG]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>Giới Hạn Tốc Độ Chung</translation>
     </message>
     <message>
-        <source>Pause Session</source>
-        <translation>Tạm dừng phiên</translation>
-    </message>
-    <message>
         <source>Pause session</source>
         <translation>Tạm dừng phiên</translation>
     </message>
     <message>
+        <source>Pause Session</source>
+        <translation>Tạm Dừng Phiên</translation>
+    </message>
+    <message>
         <source>Resume Session</source>
-        <translation>Tiếp tục phiên</translation>
+        <translation>Tiếp Tục Phiên</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Tiếp tục phiên</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>Tài khoản của bạn không thể thêm torrent.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[ĐÃ TẠM DỪNG]</translation>
     </message>
 </context>
 <context>
@@ -1119,18 +1029,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>Cập nhật tên miền động của tôi</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Giữ các torrent chưa hoàn tất ở:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Sao chép tập tin .torrent đến:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">Sao chép tệp .torrent để tải xuống kết thúc đến:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1424,7 +1322,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>Xóa các tệp .torrent sau đó</translation>
+        <translation type="vanished">Xóa các tệp .torrent sau đó</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1476,7 +1374,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>Khi Đường dẫn Lưu Mặc định thay đổi:</translation>
+        <translation type="vanished">Khi Đường dẫn Lưu Mặc định thay đổi:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1668,7 +1566,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>Chu kỳ lưu dữ liệu hồi phục:</translation>
+        <translation type="vanished">Chu kỳ lưu dữ liệu hồi phục:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1772,7 +1670,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>Xác thực chứng chỉ máy theo dõi HTTPS:</translation>
+        <translation type="vanished">Xác thực chứng chỉ máy theo dõi HTTPS:</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1852,7 +1750,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Max active checking torrents:</source>
-        <translation>Hoạt dộng kiểm tra torrents tối đa:</translation>
+        <translation type="vanished">Hoạt dộng kiểm tra torrents tối đa:</translation>
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -2144,7 +2042,7 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
     </message>
     <message>
         <source>I2P (Experimental)</source>
-        <translation>I2P (Thử nghiệm)</translation>
+        <translation type="vanished">I2P (Thử nghiệm)</translation>
     </message>
     <message>
         <source>Disk IO type (requires restart):</source>
@@ -2195,10 +2093,6 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
         <translation>Bảng màu:</translation>
     </message>
     <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">Hiển thị IP ngoài trong thanh trạng thái</translation>
-    </message>
-    <message>
         <source>Fetched trackers</source>
         <translation>Tìm nạp máy theo dõi</translation>
     </message>
@@ -2233,10 +2127,6 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
     <message>
         <source>URL:</source>
         <translation>URL:</translation>
-    </message>
-    <message>
-        <source>Transfer list</source>
-        <translation type="vanished">Danh sách trao đổi</translation>
     </message>
     <message>
         <source>The announce port must be between 0 and 65535.</source>
@@ -2276,7 +2166,7 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
     </message>
     <message>
         <source>Save statistics interval:</source>
-        <translation>Chu kỳ lưu thống kê:</translation>
+        <translation type="vanished">Chu kỳ lưu thống kê:</translation>
     </message>
     <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
@@ -2320,7 +2210,7 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
     </message>
     <message>
         <source>User interface language:</source>
-        <translation>Ngôn ngữ giao diện người dùng:</translation>
+        <translation type="vanished">Ngôn ngữ giao diện người dùng:</translation>
     </message>
     <message>
         <source>Merge trackers to existing torrent</source>
@@ -2451,10 +2341,6 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
         <translation>Mã hóa SMTP:</translation>
     </message>
     <message>
-        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
-        <translation type="vanished">Đã thử gửi email thử nghiệm.\nKiểm tra hộp thư đến của bạn để xác nhận thành công.\nKiểm tra Nhật Ký Thực Thi để tìm lỗi.</translation>
-    </message>
-    <message>
         <source>Default port</source>
         <translation>Cổng mặc định</translation>
     </message>
@@ -2504,7 +2390,7 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
     </message>
     <message>
         <source>Localization</source>
-        <translation>Bản địa hóa</translation>
+        <translation type="vanished">Bản địa hóa</translation>
     </message>
     <message>
         <source>(best choice if supported)</source>
@@ -2512,143 +2398,139 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
     </message>
     <message>
         <source>Provide the sending email address.</source>
-        <translation type="unfinished" />
+        <translation>Cung cấp địa chỉ email gửi.</translation>
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
+        <translation>Bật Trao đổi ngang hàng I2P (I2P PeX) để tìm thêm các thiết bị ngang hàng khác (yêu cầu khởi động lại).</translation>
     </message>
     <message>
         <source>Status bar</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Thanh trạng thái</translation>
     </message>
     <message>
         <source>Notification</source>
-        <translation type="unfinished" />
+        <translation>Thông báo</translation>
     </message>
     <message>
         <source>Could not contact qBittorrent.</source>
-        <translation type="unfinished" />
+        <translation>Không thể liên hệ với qBittorrent.</translation>
     </message>
     <message>
         <source>Separate multiple emails with a semicolon.</source>
-        <translation type="unfinished" />
+        <translation>Tách nhiều email bằng dấu chấm phẩy.</translation>
     </message>
     <message>
         <source>Allow multiple connections from the same Peer ID:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
+        <translation>Cho phép nhiều kết nối từ cùng một ID Ngang hàng:</translation>
     </message>
     <message>
         <source>Sessions count limit:</source>
-        <translation type="unfinished" />
+        <translation>Giới hạn số phiên:</translation>
     </message>
     <message>
         <source>I2P outbound length variance:</source>
-        <translation type="unfinished" />
+        <translation>Sai lệch độ dài đầu ra I2P:</translation>
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Danh Sách Trao Đổi</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
-        <translation type="unfinished" />
+        <translation>Khởi động phiên BitTorrent ở trạng thái tạm dừng:</translation>
     </message>
     <message>
         <source>Store backup in:</source>
-        <translation type="unfinished" />
+        <translation>Lưu bản sao lưu tại:</translation>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Lưu các tab tìm kiếm</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
-        <translation type="unfinished" />
+        <translation>Lưu bản sao lưu tệp .torrent</translation>
     </message>
     <message>
         <source>Note: b@y.com &amp; c@z.com will both see each other's email addresses, whereas a@x.com will not see them nor be seen.</source>
-        <translation type="unfinished" />
+        <translation>Lưu ý: b@y.com và c@z.com sẽ thấy địa chỉ email của nhau, trong khi a@x.com sẽ không thấy và cũng không được người khác nhìn thấy địa chỉ email của nhau.</translation>
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>Hiển thị nội dung torrent và các tùy chọn khác</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
-        <translation type="unfinished" />
+        <translation>Tách nhiều địa chỉ email trong mỗi email với một dấu phẩy.</translation>
     </message>
     <message>
         <source>Provide the recipient email address or addresses.</source>
-        <translation type="unfinished" />
+        <translation>Cung cấp địa chỉ email hoặc địa chỉ của người nhận.</translation>
     </message>
     <message>
         <source>Show external IP</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Hiển thị IP bên ngoài</translation>
     </message>
     <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Tìm kiếm</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
-        <translation type="unfinished" />
+        <translation>Thời gian chờ tắt phiên BitTorrent [-1: không giới hạn]:</translation>
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Ví dụ:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
-        <translation type="unfinished" />
+        <translation>Cung cấp địa chỉ máy chủ SMTP để gửi thông báo qua email.</translation>
     </message>
     <message>
         <source>smtp.example.com:465 - connect to server smtp.example.com on port 465</source>
-        <translation type="unfinished" />
+        <translation>smtp.example.com:465 - kết nối đến máy chủ smtp.example.com trên cổng 465</translation>
     </message>
     <message>
         <source>Maximum outstanding block requests from a peer:</source>
-        <translation type="unfinished" />
+        <translation>Số lượng yêu cầu khối đang chờ xử lý tối đa từ một máy ngang hàng:</translation>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Cũng lưu kết quả tìm kiếm</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
-        <translation type="unfinished" />
+        <translation>Sai lệch độ dài dữ liệu đầu vào I2P:</translation>
     </message>
     <message>
         <source>To manually specify the server port, add a colon and then the port number to the end.</source>
-        <translation type="unfinished" />
+        <translation>Để chỉ định thủ công cổng máy chủ, hãy thêm dấu hai chấm và sau đó là số cổng vào cuối.</translation>
     </message>
     <message>
         <source>Remove backup when removing torrent</source>
-        <translation type="unfinished" />
+        <translation>Xóa bản sao lưu khi gỡ cài đặt torrent</translation>
     </message>
     <message>
         <source>When torrent finished move backup to:</source>
-        <translation type="unfinished" />
+        <translation>Sau khi quá trình tải torrent hoàn tất, hãy chuyển bản sao lưu đến:</translation>
     </message>
     <message>
         <source>STUN server for WebTorrent NAT traversal:</source>
-        <translation type="unfinished" />
+        <translation>Máy chủ STUN để vượt qua NAT của WebTorrent:</translation>
     </message>
     <message>
         <source>The server address can be entered either as a DNS name or an IP address (DNS name recommended).</source>
-        <translation type="unfinished" />
+        <translation>Địa chỉ máy chủ có thể được nhập dưới dạng tên DNS hoặc địa chỉ IP (nên sử dụng tên DNS).</translation>
     </message>
     <message>
         <source>Allow outgoing connections when seeding:</source>
-        <translation type="unfinished" />
+        <translation>Cho phép các kết nối đi ra khi chia sẻ dữ liệu:</translation>
     </message>
     <message>
         <source>a@x.com;b@y.com,c@z.com - send two emails: the first to just a@x.com, the second to both b@y.com and c@z.com</source>
-        <translation type="unfinished" />
+        <translation>a@x.com;b@y.com,c@z.com - gửi hai email: email đầu tiên chỉ đến a@x.com, email thứ hai đến cả b@y.com và c@z.com</translation>
     </message>
     <message>
         <source>0 means users are logged out after the session timeout.</source>
@@ -2659,20 +2541,8 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
         <translation>Truy cập</translation>
     </message>
     <message>
-        <source>All the above</source>
-        <translation>Tất cả điều trên</translation>
-    </message>
-    <message>
-        <source>Allow this login when user accounts exist</source>
-        <translation>Cho phép cách đăng nhập này khi đã có tài khoản người dùng</translation>
-    </message>
-    <message>
-        <source>Also save search results</source>
-        <translation>Lưu cả kết quả tìm kiếm</translation>
-    </message>
-    <message>
-        <source>Also when addition is cancelled</source>
-        <translation>Ngoài ra khi việc bổ sung bị hủy bỏ</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation>Xác nhận xóa máy theo dõi khỏi tất cả các torrent:</translation>
     </message>
     <message>
         <source>Any of the above</source>
@@ -2687,24 +2557,12 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
         <translation>Thay đổi về người dùng, vai trò và đăng nhập có hiệu lực ngay.</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Không tạo thư mục con</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Ví dụ:</translation>
-    </message>
-    <message>
         <source>I2P (experimental)</source>
         <translation>I2P (thử nghiệm)</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
         <translation>Giữ nhật ký hoạt động WebUI trong:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>Giữ các tập tin không được chọn trong thư mục &quot;.unwanted&quot;</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2743,10 +2601,6 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
         <translation>Mức ưu tiên bộ nhớ của tiến trình:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Lưu các tab tìm kiếm</translation>
-    </message>
-    <message>
         <source>Search UI</source>
         <translation>UI Tìm Kiếm</translation>
     </message>
@@ -2767,10 +2621,6 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
         <translation>Hiện cửa sổ khi thêm torrent</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>Chỉ định IP proxy ngược (hoặc mạng con, ví dụ: 0.0.0.0/24) để sử dụng địa chỉ ứng dụng khách được chuyển tiếp (tiêu đề X-Forwarded-For). Sử dụng &apos;;&apos; để chia nhiều mục nhập.</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>Thanh trạng thái và nhật ký</translation>
     </message>
@@ -2781,14 +2631,6 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
     <message>
         <source>The settings below apply with OK or Apply.</source>
         <translation>Các cài đặt bên dưới có hiệu lực khi nhấn OK hoặc Áp dụng.</translation>
-    </message>
-    <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Mẹo: Bao bọc tham số bằng ngoặc kép để tránh văn bản bị cắt tại khoảng trắng (v.d., &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Danh Sách Trao Đổi</translation>
     </message>
     <message>
         <source>Until the first user account is created, this login always works.</source>
@@ -2815,24 +2657,80 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
         <translation>Khi Đường Dẫn Lưu/Chưa Hoàn Tất Mặc Định thay đổi:</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>Danh sách trắng để lọc các giá trị tiêu đề Máy chủ lưu trữ HTTP.
-Để bảo vệ khỏi cuộc tấn công gắn lại DNS,
-bạn nên đặt tên miền được sử dụng bởi máy chủ WebUI.
-
-Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng ký tự đại diện &apos;*&apos;.</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>Bạn đã đổi địa chỉ, cổng hoặc cài đặt HTTPS của WebUI. Lưu sẽ di chuyển WebUI, nên Tùy chọn sẽ lưu, đóng và tải lại trang như khi nhấn OK. Nếu trang không trở lại, hãy mở WebUI ở địa chỉ mới.\n\nVẫn lưu?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>khóa trong:</translation>
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation>Tất cả điều trên</translation>
+    </message>
+    <message>
+        <source>Allow this login when user accounts exist</source>
+        <translation>Cho phép cách đăng nhập này khi đã có tài khoản người dùng</translation>
+    </message>
+    <message>
+        <source>Also when addition is cancelled</source>
+        <translation>Ngoài ra khi việc bổ sung bị hủy bỏ</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">Đồng thời xóa các tệp .torrent có phần bổ sung đã bị hủy</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>Dùng đường dẫn khác cho torrent chưa hoàn tất</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation>Xác nhận xóa tất cả các thẻ:</translation>
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation>Đã thử gửi email thử nghiệm.\nKiểm tra hộp thư đến của bạn để xác nhận thành công.\nKiểm tra Nhật Ký Thực Thi để tìm lỗi.</translation>
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -2919,7 +2817,7 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Contribution</source>
-        <translation type="unfinished" />
+        <translation>Đóng góp</translation>
     </message>
 </context>
 <context>
@@ -3116,7 +3014,7 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>%1 (seeded for %2)</source>
-        <translation>%1 (đã chia sẻ cho %2)</translation>
+        <translation>%1 (đã chia sẻ %2)</translation>
     </message>
     <message>
         <source>Info Hash v2:</source>
@@ -3252,19 +3150,15 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Copy path</source>
-        <translation type="unfinished" />
+        <translation>Sao chép đường dẫn</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Tải về</translation>
     </message>
     <message>
         <source>Copy download URL</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Copy path</source>
-        <translation>Sao chép đường dẫn</translation>
+        <translation>Sao chép URL tải xuống</translation>
     </message>
 </context>
 <context>
@@ -3305,15 +3199,15 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Thống kê người dùng</translation>
+        <translation type="vanished">Thống kê người dùng</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Thống kê bộ nhớ đệm</translation>
+        <translation type="vanished">Thống kê bộ nhớ đệm</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Đọc lần truy cập bộ nhớ cache:</translation>
+        <translation type="vanished">Đọc lần truy cập bộ nhớ cache:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3325,19 +3219,19 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>Tỷ lệ chia sẻ mọi lúc:</translation>
+        <translation type="vanished">Tỷ lệ chia sẻ mọi lúc:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>Tải xuống mọi lúc:</translation>
+        <translation type="vanished">Tải xuống mọi lúc:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>Phiên lãng phí:</translation>
+        <translation type="vanished">Phiên lãng phí:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>Tải lên mọi lúc:</translation>
+        <translation type="vanished">Tải lên mọi lúc:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3345,7 +3239,7 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Thống kê hiệu suất</translation>
+        <translation type="vanished">Thống kê hiệu suất</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3353,11 +3247,11 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Ghi dữ liệu đè lên bộ nhớ đệm:</translation>
+        <translation type="vanished">Ghi dữ liệu đè lên bộ nhớ đệm:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Đọc quá tải bộ nhớ đệm:</translation>
+        <translation type="vanished">Đọc quá tải bộ nhớ đệm:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
@@ -3365,7 +3259,7 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation>Thống kê máy theo dõi</translation>
+        <translation type="vanished">Thống kê máy theo dõi</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3373,11 +3267,11 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Độ trễ yêu cầu:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Khoảng thời gian từ khi nhận được yêu cầu từ phía đối tác cho đến khi chúng ta gửi phản hồi trở lại qua socket.</translation>
     </message>
     <message>
         <source>Activity</source>
@@ -3460,10 +3354,6 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
         <translation>Khoảng thời gian</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>Độ trễ yêu cầu:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>Đã chạy:</translation>
     </message>
@@ -3514,6 +3404,34 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>Tải xuống thêm qua WebUI, tháng này</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3652,7 +3570,7 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Buộc khởi động torrent</translation>
     </message>
 </context>
 <context>
@@ -4059,7 +3977,7 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>%1 (seeded for %2)</source>
-        <translation>%1 (đã chia sẻ cho %2)</translation>
+        <translation>%1 (đã chia sẻ %2)</translation>
     </message>
     <message>
         <source>[F] Downloading metadata</source>
@@ -4361,6 +4279,14 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
         <translation>Hành động khi đạt đến giới hạn</translation>
     </message>
     <message>
+        <source>Mode</source>
+        <translation>Chế độ</translation>
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation>Mặc định (Phù hợp với bất kỳ giới hạn nào)</translation>
+    </message>
+    <message>
         <source>Match all the limits</source>
         <translation>Phù hợp tất cả các giới hạn</translation>
     </message>
@@ -4536,7 +4462,7 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Filter</source>
-        <translation>Bộ Lọc</translation>
+        <translation type="vanished">Bộ Lọc</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4548,7 +4474,7 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>out of</source>
-        <translation>trên</translation>
+        <translation type="vanished">trên</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4556,11 +4482,11 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Warning</source>
-        <translation>Cảnh báo</translation>
+        <translation type="vanished">Cảnh báo</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>Tăng chiều rộng cửa sổ để hiển thị các bộ lọc bổ sung</translation>
+        <translation type="vanished">Tăng chiều rộng cửa sổ để hiển thị các bộ lọc bổ sung</translation>
     </message>
     <message>
         <source>to</source>
@@ -4568,15 +4494,15 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Results</source>
-        <translation>Kết quả</translation>
+        <translation type="vanished">Kết quả</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>hiển thị</translation>
+        <translation type="vanished">hiển thị</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>Bấm vào nút "Tìm kiếm plugin..." ở dưới cùng bên phải của cửa sổ để cài đặt một số plugin.</translation>
+        <translation type="vanished">Bấm vào nút "Tìm kiếm plugin..." ở dưới cùng bên phải của cửa sổ để cài đặt một số plugin.</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4592,7 +4518,7 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Start a search above.</source>
-        <translation>Bắt đầu tìm kiếm ở trên.</translation>
+        <translation type="vanished">Bắt đầu tìm kiếm ở trên.</translation>
     </message>
     <message>
         <source>Max size prefix</source>
@@ -4629,6 +4555,18 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Nhập từ khóa tìm kiếm ở trên rồi nhấn Enter.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4668,10 +4606,6 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     <message>
         <source>Search plugins</source>
         <translation>Tìm kiếm plugin</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Cảnh báo: Đảm bảo tuân thủ luật bản quyền của quốc gia bạn khi tải xuống torrent từ bất kỳ công cụ tìm kiếm nào trong số này.</translation>
     </message>
 </context>
 <context>
@@ -4795,7 +4729,7 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Buộc khởi động torrent</translation>
     </message>
 </context>
 <context>
@@ -4821,7 +4755,7 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Diễn đàn:</translation>
+        <translation type="vanished">Diễn đàn:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4865,7 +4799,7 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent được xây dựng với các thư viện sau:</translation>
+        <translation type="vanished">qBittorrent được xây dựng với các thư viện sau:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4919,6 +4853,14 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
         <source>qBittorrent project:</source>
         <translation>Dự án qBittorrent:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4971,7 +4913,7 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Close tab</source>
-        <translation>Đóng tab</translation>
+        <translation type="vanished">Đóng tab</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4983,11 +4925,11 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>Đóng tất cả cửa sổ</translation>
+        <translation type="vanished">Đóng tất cả cửa sổ</translation>
     </message>
     <message>
         <source>Refresh tab</source>
-        <translation>Làm mới tab</translation>
+        <translation type="vanished">Làm mới tab</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5003,23 +4945,23 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Blocked opening search result description page URL. Only http:// and https:// links can be opened.</source>
-        <translation type="unfinished" />
+        <translation>Đã chặn việc mở URL trang mô tả kết quả tìm kiếm. Chỉ có thể mở các liên kết http:// và https://.</translation>
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>Thêm %1 torrents</translation>
     </message>
     <message>
         <source>Search results are no longer available</source>
-        <translation type="unfinished" />
+        <translation>Kết quả tìm kiếm không còn khả dụng.</translation>
     </message>
     <message>
         <source>Open separate download windows</source>
-        <translation type="unfinished" />
+        <translation>Mở các cửa sổ tải xuống riêng biệt</translation>
     </message>
     <message>
         <source>Open shared download window</source>
-        <translation type="unfinished" />
+        <translation>Mở cửa sổ tải xuống được chia sẻ</translation>
     </message>
     <message>
         <source>%1 of %2 shown</source>
@@ -5060,6 +5002,10 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     <message>
         <source>Searching: %1</source>
         <translation>Đang tìm: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5197,11 +5143,23 @@ Sử dụng &apos;;&apos; để chia nhiều mục nhập. Có thể sử dụng
     </message>
     <message>
         <source>Blocked opening RSS article URL. Only http:// and https:// links can be opened.</source>
-        <translation type="unfinished" />
+        <translation>Đã chặn việc mở URL bài viết RSS. Chỉ có thể mở các liên kết http:// và https://.</translation>
     </message>
     <message>
         <source>Details</source>
         <translation>Chi tiết</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation>Thêm %1 torrents</translation>
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation>Mở cửa sổ tải xuống được chia sẻ</translation>
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation>Mở các cửa sổ tải xuống riêng biệt</translation>
     </message>
 </context>
 <context>
@@ -5474,15 +5432,11 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
     </message>
     <message>
         <source>Export</source>
-        <translation type="unfinished" />
+        <translation>Xuất</translation>
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Không tạo thư mục con</translation>
+        <translation>Nhập dữ liệu</translation>
     </message>
 </context>
 <context>
@@ -5525,7 +5479,7 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Buộc khởi động torrent</translation>
     </message>
 </context>
 <context>
@@ -5693,6 +5647,10 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
         <source>WebUI Activity</source>
         <translation>Hoạt động WebUI</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5758,10 +5716,6 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
     <message>
         <source>Category does not exist</source>
         <translation>Danh mục không tồn tại</translation>
-    </message>
-    <message>
-        <source>Torrent share limits</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Torrent share limits</source>
@@ -5833,7 +5787,7 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>Đóng tab</translation>
+        <translation type="vanished">Đóng tab</translation>
     </message>
 </context>
 <context>
@@ -5898,12 +5852,6 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
         <translation>Không thể tạo torrent.</translation>
     </message>
     <message>
-        <source>Private
-                torrent (Won't distribute on DHT network)</source>
-        <translation type="vanished">Riêng tư
-                torrent (Sẽ không phân phối trên mạng DHT)</translation>
-    </message>
-    <message>
         <source>Unable to export torrent file</source>
         <translation>Không thể xuất tệp torrent</translation>
     </message>
@@ -5952,12 +5900,6 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
         <translation>Trạng thái</translation>
     </message>
     <message>
-        <source>Align to piece boundary for files larger
-                than:</source>
-        <translation type="vanished">Căn chỉnh ranh giới mảnh cho các tệp lớn hơn
-                hơn:</translation>
-    </message>
-    <message>
         <source>Select file/folder to share:</source>
         <translation>Chọn tệp/thư mục để chia sẻ:</translation>
     </message>
@@ -5980,12 +5922,6 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
     <message>
         <source>Unable to load torrent creation tasks</source>
         <translation>Không thể tải các tác vụ tạo torrent</translation>
-    </message>
-    <message>
-        <source>Optimize
-                    alignment</source>
-        <translation type="vanished">Tối ưu hóa
-                    căn chỉnh</translation>
     </message>
     <message>
         <source>N/A</source>
@@ -6018,14 +5954,6 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
     <message>
         <source>Web Seeds</source>
         <translation>Web Hạt Giống</translation>
-    </message>
-    <message>
-        <source>Start
-                seeding
-                immediately</source>
-        <translation type="vanished">Bắt đầu
-                gieo hạt
-                ngay lập tức</translation>
     </message>
     <message>
         <source>Format</source>
@@ -6077,63 +6005,43 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Đồng Ý</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Ignore Dotfiles</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
+        <translation>Bỏ qua dotfiles</translation>
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
         <translation>Căn chỉnh theo ranh giới mảnh cho các tệp lớn hơn:</translation>
     </message>
     <message>
-        <source>Optimize alignment</source>
-        <translation>Căn chỉnh tối ưu hóa</translation>
+        <source>Private torrent (Won't distribute on DHT network)</source>
+        <translation>Torrent riêng tư (Sẽ không phân phối trên mạng DHT)</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Torrent riêng tư (Sẽ không phân phối trên mạng DHT)</translation>
+        <source>Ignore Dotfiles</source>
+        <translation>Bỏ qua Dotfiles</translation>
     </message>
     <message>
         <source>Start seeding immediately</source>
         <translation>Bắt đầu chia sẻ ngay lập tức</translation>
     </message>
+    <message>
+        <source>Optimize alignment</source>
+        <translation>Căn chỉnh tối ưu hóa</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>Không</translation>
+    </message>
+    <message>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation>Nếu tùy chọn này được chọn, các tên tệp bắt đầu bằng dấu chấm `.` sẽ không được thêm vào torrent đã tạo.</translation>
+    </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Tải về</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Liên kết nam châm</translation>
@@ -6156,23 +6064,23 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>Thêm %1 torrents</translation>
     </message>
     <message>
         <source>Open separate dialog for each torrent</source>
-        <translation type="unfinished" />
+        <translation>Mở hộp thoại riêng cho mỗi torrent</translation>
     </message>
     <message>
         <source>Add Torrents</source>
-        <translation type="unfinished" />
+        <translation>Thêm Torrent</translation>
     </message>
     <message>
         <source>Continue</source>
-        <translation type="unfinished" />
+        <translation>Tiếp tục</translation>
     </message>
     <message>
         <source>All torrents will use a single options dialog. Check below to configure each one separately.</source>
-        <translation type="unfinished" />
+        <translation>Tất cả các torrent sẽ sử dụng một hộp thoại tùy chọn duy nhất. Xem bên dưới để cấu hình từng torrent riêng biệt.</translation>
     </message>
 </context>
 <context>
@@ -6199,47 +6107,43 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
     </message>
     <message>
         <source>Upload speed</source>
-        <translation type="unfinished" />
+        <translation>Tốc độ tải lên</translation>
     </message>
     <message>
         <source>Download speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative download speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative upload speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Apply</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Upload:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative speed limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Download:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Failed to set speed limits</source>
-        <translation type="unfinished" />
+        <translation>Tốc độ tải xuống</translation>
     </message>
     <message>
         <source>Speed limits</source>
         <translation>Giới hạn tốc độ</translation>
+    </message>
+    <message>
+        <source>Alternative download speed</source>
+        <translation>Tốc độ tải xuống thay thế</translation>
+    </message>
+    <message>
+        <source>Alternative upload speed</source>
+        <translation>Tốc độ tải lên thay thế</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>Áp dụng</translation>
+    </message>
+    <message>
+        <source>Upload:</source>
+        <translation>Tải lên:</translation>
+    </message>
+    <message>
+        <source>Alternative speed limits</source>
+        <translation>Giới hạn tốc độ thay thế</translation>
+    </message>
+    <message>
+        <source>Download:</source>
+        <translation>Tải về:</translation>
+    </message>
+    <message>
+        <source>Failed to set speed limits</source>
+        <translation>Đặt giới hạn tốc độ thất bại</translation>
     </message>
 </context>
 <context>
@@ -6270,10 +6174,6 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
     <message>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
         <translation>Xoay khóa API này? Khóa hiện tại sẽ ngay lập tức ngừng hoạt động và một khóa mới sẽ được tạo.</translation>
-    </message>
-    <message>
-        <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
-        <translation>Tạo khóa API? Khóa này có thể được sử dụng để tương tác với API của qBittorrent.</translation>
     </message>
 </context>
 <context>
@@ -6315,95 +6215,15 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>phút</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Mặc định</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Inactive seeding time:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Match all the limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Ratio:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Match any limit</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Share limit values cannot be empty or invalid.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>From category (%1)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Set to</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>From category</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Default (%1)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Seeding time:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Unlimited</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Stop torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation>Hành động khi đạt đến giới hạn:</translation>
-    </message>
-    <message>
-        <source>Default (%1)</source>
-        <translation>Mặc định (%1)</translation>
-    </message>
-    <message>
-        <source>From category</source>
-        <translation>Từ danh mục</translation>
-    </message>
-    <message>
-        <source>From category (%1)</source>
-        <translation>Từ danh mục (%1)</translation>
+        <translation>Bật siêu chia sẻ cho torrent</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
@@ -6414,39 +6234,130 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
         <translation>Phù hợp tất cả các giới hạn</translation>
     </message>
     <message>
-        <source>Match any limit</source>
-        <translation>Phù hợp với bất kỳ giới hạn nào</translation>
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation>Chế độ:</translation>
-    </message>
-    <message>
         <source>Ratio:</source>
         <translation>Tỉ lệ:</translation>
     </message>
     <message>
-        <source>Seeding time:</source>
-        <translation>Thời gian Seeding:</translation>
+        <source>Match any limit</source>
+        <translation>Phù hợp với bất kỳ giới hạn nào</translation>
+    </message>
+    <message>
+        <source>Remove torrent and its content</source>
+        <translation>Xóa torrent và xóa nội dung của nó</translation>
+    </message>
+    <message>
+        <source>Share limit values cannot be empty or invalid.</source>
+        <translation>Giá trị giới hạn chia sẻ không được để trống hoặc không hợp lệ.</translation>
+    </message>
+    <message>
+        <source>Action when the limit is reached:</source>
+        <translation>Hành động khi đạt đến giới hạn:</translation>
+    </message>
+    <message>
+        <source>From category (%1)</source>
+        <translation>Từ danh mục (%1)</translation>
     </message>
     <message>
         <source>Set to</source>
         <translation>Đặt là</translation>
     </message>
     <message>
+        <source>From category</source>
+        <translation>Từ danh mục</translation>
+    </message>
+    <message>
+        <source>Default (%1)</source>
+        <translation>Mặc định (%1)</translation>
+    </message>
+    <message>
+        <source>Seeding time:</source>
+        <translation>Thời gian Seeding:</translation>
+    </message>
+    <message>
         <source>Unlimited</source>
         <translation>Không giới hạn</translation>
+    </message>
+    <message>
+        <source>Stop torrent</source>
+        <translation>Dừng torrent</translation>
+    </message>
+    <message>
+        <source>Mode:</source>
+        <translation>Chế độ:</translation>
+    </message>
+    <message>
+        <source>Remove torrent</source>
+        <translation>Xóa torrent</translation>
     </message>
 </context>
 <context>
     <name>TorrentContent</name>
     <message>
         <source>Unavailable until all selected files are downloaded</source>
-        <translation type="unfinished" />
+        <translation>Không khả dụng cho đến khi tất cả các tệp đã chọn được tải xuống</translation>
     </message>
     <message>
         <source>Not available for folders</source>
-        <translation type="unfinished" />
+        <translation>Không khả dụng cho thư mục</translation>
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>Tổng quan</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Mạng</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Lưu trữ</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Máy ngang hàng và máy theo dõi</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Hoạt động của chương trình</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Hiển thị và thông báo</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Kết nối mạng</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Bảo mật và quyền riêng tư</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Tinh chỉnh kết nối</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Lưu và tệp torrent</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Đĩa và bộ nhớ</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Máy theo dõi</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Máy ngang hàng và chia sẻ</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT và I2P</translation>
     </message>
 </context>
 <context>
@@ -6476,12 +6387,12 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
         <translation>Thêm người dùng...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>Bạn có chắc muốn gỡ bỏ vai trò &apos;%1&apos; không?</translation>
+        <source>Are you sure you want to remove the role '%1'?</source>
+        <translation>Bạn có chắc muốn gỡ bỏ vai trò '%1' không?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>Bạn có chắc muốn gỡ bỏ người dùng &apos;%1&apos; không?</translation>
+        <source>Are you sure you want to remove the user '%1'?</source>
+        <translation>Bạn có chắc muốn gỡ bỏ người dùng '%1' không?</translation>
     </message>
     <message>
         <source>At least %1 characters</source>
@@ -6620,7 +6531,7 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
         <translation>Mật khẩu phải dài ít nhất %1 ký tự.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>Mật khẩu không khớp.</translation>
     </message>
     <message>
@@ -6630,6 +6541,58 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>Mật khẩu của bạn đã được đổi. Các trình duyệt và thiết bị khác mà bạn đã đăng nhập đã bị đăng xuất.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6649,6 +6612,18 @@ Hỗ trợ định dạng: S01E01, 1x1, 2017.12.31 và 31.12.2017 (Hỗ trợ đ
     <message>
         <source>Time</source>
         <translation>Thời gian</translation>
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

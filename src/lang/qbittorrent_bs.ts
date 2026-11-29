@@ -17,183 +17,166 @@
 <context>
     <name>AboutDialog</name>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="15"/>
+        <location filename="../gui/aboutdialog.ui" line="21"/>
         <source>About qBittorrent</source>
         <translation>O qBittorrent</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="55"/>
+        <location filename="../gui/aboutdialog.ui" line="61"/>
         <source>About</source>
         <translation>O</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="87"/>
+        <location filename="../gui/aboutdialog.ui" line="100"/>
         <source>Authors</source>
         <translation>Autori</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="93"/>
+        <location filename="../gui/aboutdialog.ui" line="187"/>
         <source>Current maintainer</source>
         <translation>Trenutni moderator</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="120"/>
+        <location filename="../gui/aboutdialog.ui" line="214"/>
         <source>Greece</source>
         <translation>Grčka</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="113"/>
-        <location filename="../gui/aboutdialog.ui" line="183"/>
+        <location filename="../gui/aboutdialog.ui" line="207"/>
+        <location filename="../gui/aboutdialog.ui" line="277"/>
         <source>Nationality:</source>
         <translation>Nacionalnost:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="127"/>
-        <location filename="../gui/aboutdialog.ui" line="197"/>
+        <location filename="../gui/aboutdialog.ui" line="221"/>
+        <location filename="../gui/aboutdialog.ui" line="291"/>
         <source>E-mail:</source>
         <translation>E-mail:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="99"/>
-        <location filename="../gui/aboutdialog.ui" line="169"/>
+        <location filename="../gui/aboutdialog.ui" line="115"/>
+        <location filename="../gui/aboutdialog.ui" line="193"/>
+        <location filename="../gui/aboutdialog.ui" line="263"/>
         <source>Name:</source>
         <translation>Ime:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="163"/>
+        <location filename="../gui/aboutdialog.ui" line="257"/>
         <source>Original author</source>
         <translation>Osnivač</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="190"/>
+        <location filename="../gui/aboutdialog.ui" line="284"/>
         <source>France</source>
         <translation>Francuska</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="247"/>
+        <location filename="../gui/aboutdialog.ui" line="341"/>
         <source>Special Thanks</source>
         <translation>Posebna Pohvala</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="273"/>
+        <location filename="../gui/aboutdialog.ui" line="367"/>
         <source>Translators</source>
         <translation>Prevodioci</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="302"/>
+        <location filename="../gui/aboutdialog.ui" line="396"/>
         <source>License</source>
         <translation>Licenca</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="328"/>
+        <location filename="../gui/aboutdialog.ui" line="422"/>
         <source>Software Used</source>
         <translation>Korišteni softver</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="336"/>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorent je izgrađen sa sljedećim programskim jezicima:</translation>
+        <location filename="../gui/aboutdialog.ui" line="430"/>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.ui" line="356"/>
+        <source>qBittorrent was built with the following libraries:</source>
+        <translation type="vanished">qBittorent je izgrađen sa sljedećim programskim jezicima:</translation>
+    </message>
+    <message>
+        <location filename="../gui/aboutdialog.ui" line="450"/>
         <source>Copy to clipboard</source>
         <translation>Kopiraj u međuspremnik</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="74"/>
+        <location filename="../gui/aboutdialog.cpp" line="79"/>
         <source>An advanced BitTorrent client programmed in C++, based on Qt toolkit and libtorrent-rasterbar.</source>
         <translation>Napredni BitTorrent klijent programiran u C++, baziran na Qt alatima i libtorrent-rasterbar-u.</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="76"/>
+        <location filename="../gui/aboutdialog.cpp" line="81"/>
         <source>Copyright %1 2006-2026 The qBittorrent project</source>
         <translation>Autorska prava %1 2006-2026 Projekt qBittorrent</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="77"/>
+        <location filename="../gui/aboutdialog.cpp" line="82"/>
         <source>Home Page:</source>
         <translation>Početna stranica:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="78"/>
         <source>Forum:</source>
-        <translation>Forum:</translation>
+        <translation type="vanished">Forum:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="79"/>
+        <location filename="../gui/aboutdialog.cpp" line="84"/>
         <source>Bug Tracker:</source>
         <translation>Praćenje grešaka:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="117"/>
-        <location filename="../gui/aboutdialog.cpp" line="172"/>
+        <location filename="../gui/aboutdialog.cpp" line="132"/>
+        <location filename="../gui/aboutdialog.cpp" line="188"/>
         <source>Lua:</source>
-        <translation type="unfinished"></translation>
+        <translation>Lua:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="129"/>
-        <location filename="../gui/aboutdialog.cpp" line="173"/>
+        <location filename="../gui/aboutdialog.cpp" line="144"/>
+        <location filename="../gui/aboutdialog.cpp" line="189"/>
         <source>LuaBridge:</source>
-        <translation type="unfinished"></translation>
+        <translation>LuaBridge:</translation>
     </message>
     <message>
-        <location filename="../gui/aboutdialog.cpp" line="143"/>
+        <location filename="../gui/aboutdialog.cpp" line="158"/>
         <source>The free IP to Country Lite database by DB-IP is used for resolving the countries of peers. The database is licensed under the Creative Commons Attribution 4.0 International License</source>
         <translation>Besplatna IP prema Zemlji Lagodna baza podataka koju nudi DB-IP koristi se za razlučivanje država peerova. Baza podataka je licencirana pod međunarodnom licencom Creative Commons Attribution 4.0</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.ui" line="109"/>
         <source>This edition</source>
         <translation>Ovo izdanje</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.ui" line="129"/>
         <source>Edition version:</source>
         <translation>Verzija izdanja:</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.ui" line="143"/>
         <source>Based on:</source>
         <translation>Zasnovano na:</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.ui" line="157"/>
         <source>Maintainer:</source>
         <translation>Održavatelj:</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.cpp" line="83"/>
         <source>qBittorrent project:</source>
         <translation>qBittorrent projekt:</translation>
     </message>
     <message>
+        <location filename="../gui/aboutdialog.cpp" line="85"/>
         <source>Kettle Edition is a personal build of qBittorrent that adds user accounts with roles for the WebUI and the desktop app, an activity log, and an installable WebUI with a phone layout. A kettle is a group of hawks soaring together. This is an unofficial build, not affiliated with the qBittorrent project.</source>
         <translation>Kettle Edition je lična verzija qBittorrenta koja dodaje korisničke račune s ulogama za WebUI i desktop aplikaciju, dnevnik aktivnosti i WebUI koji se može instalirati s rasporedom za telefon. Kettle je grupa jastrebova koji zajedno lebde. Ovo je nezvanična verzija koja nije povezana s qBittorrent projektom.</translation>
     </message>
     <message>
-        <source>N/A</source>
-        <translation>N/D</translation>
-    </message>
-    <message>
-        <source>This edition</source>
-        <translation>Ovo izdanje</translation>
-    </message>
-    <message>
-        <source>Edition version:</source>
-        <translation>Verzija izdanja:</translation>
-    </message>
-    <message>
-        <source>Based on:</source>
-        <translation>Zasnovano na:</translation>
-    </message>
-    <message>
-        <source>Maintainer:</source>
-        <translation>Održavatelj:</translation>
-    </message>
-    <message>
-        <source>qBittorrent project:</source>
-        <translation>qBittorrent projekt:</translation>
-    </message>
-    <message>
-        <source>Kettle Edition is a personal build of qBittorrent that adds user accounts with roles for the WebUI and the desktop app, an activity log, and an installable WebUI with a phone layout. A kettle is a group of hawks soaring together. This is an unofficial build, not affiliated with the qBittorrent project.</source>
-        <translation>Kettle Edition je lična verzija qBittorrenta koja dodaje korisničke račune s ulogama za WebUI i desktop aplikaciju, dnevnik aktivnosti i WebUI koji se može instalirati s rasporedom za telefon. Kettle je grupa jastrebova koji zajedno lebde. Ovo je nezvanična verzija koja nije povezana s qBittorrent projektom.</translation>
-    </message>
-    <message>
+        <location filename="../gui/aboutdialog.cpp" line="122"/>
         <source>N/A</source>
         <translation>N/D</translation>
     </message>
@@ -230,6 +213,29 @@
     </message>
 </context>
 <context>
+    <name>Access::AccessStore</name>
+    <message>
+        <location filename="../base/access/accessstore.cpp" line="220"/>
+        <source>WebUI access: couldn&apos;t open the user database &quot;%1&quot;. Error: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/access/accessstore.cpp" line="234"/>
+        <source>WebUI access: the user database &quot;%1&quot; was made by a newer version and is not used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/access/accessstore.cpp" line="242"/>
+        <source>WebUI access: couldn&apos;t prepare the user database. Error: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/access/accessstore.cpp" line="947"/>
+        <source>WebUI access: housekeeping failed. %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>AddNewTorrentDialog</name>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="113"/>
@@ -260,10 +266,6 @@
         <location filename="../gui/addnewtorrentdialog.ui" line="381"/>
         <source>Torrent information</source>
         <translation>Torrent informacija</translation>
-    </message>
-    <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Preskoči provjeru heša</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="122"/>
@@ -301,25 +303,25 @@
         <translation>Uslov zaustavljanja:</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="213"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="218"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="228"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="233"/>
         <source>None</source>
         <translation>Nema</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="214"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="391"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="229"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="425"/>
         <source>Metadata received</source>
         <translation>Primljeni metapodaci</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="215"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="230"/>
         <source>Torrents that have metadata initially will be added as stopped.</source>
         <translation>Torrenti koji inicijalno imaju metapodatke bit će dodani kao zaustavljeni.</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="216"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="219"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="231"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="234"/>
         <source>Files checked</source>
         <translation>Datoteke provjerene</translation>
     </message>
@@ -331,12 +333,12 @@
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="290"/>
         <source>Seed mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Mod dijeljenja</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="293"/>
         <source>&lt;p&gt;If set, qBittorrent will assume that all files are present for this torrent and that they all match the hashes in the torrent file. The use case for this mode is if a torrent is created and seeded, or if the user already knows that all the files are complete, this is a way to perform only basic file checks and skip initial hash checks.&lt;/p&gt;&lt;p&gt;The piece hash will be checked when it is requested for the first time by a peer. If a hash check fails, all files in this torrent will be rechecked.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Ako je ova opcija postavljena, qBittorrent će pretpostaviti da su sve datoteke za ovaj torrent dostupne i da odgovaraju hash vrijednostima iz torrent datoteke. Ovaj način rada namijenjen je slučajevima kada je torrent kreiran i već se dijeli ili kada korisnik već zna da su sve datoteke kompletne. Na ovaj način mogu se izvršiti samo osnovne provjere datoteka, bez početne provjere hash vrijednosti.&lt;/p&gt;&lt;p&gt;Hash vrijednost dijela provjerit će se kada je peer prvi put zatraži. Ako provjera hash vrijednosti ne uspije, sve datoteke u ovom torrentu bit će ponovo provjerene..&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="314"/>
@@ -444,122 +446,132 @@
         <translation>Sačuvaj kao .torrent datoteku...</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="597"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="631"/>
         <source>I/O Error</source>
         <translation>I/O Greška</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="419"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="453"/>
         <source>Not Available</source>
         <comment>This comment is unavailable</comment>
         <translation>Nije dostupno</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="420"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="454"/>
         <source>Not Available</source>
         <comment>This date is unavailable</comment>
         <translation>Nije dostupno</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="820"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="854"/>
         <source>Not available</source>
         <translation>Nije dostupno</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="418"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="452"/>
         <source>Magnet link</source>
         <translation>Magnet link</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="422"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="456"/>
         <source>Retrieving metadata...</source>
         <translation>Preuzimanje metapodataka...</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="205"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="209"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="220"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="224"/>
         <source>Choose save path</source>
         <translation>Izaberi put za sačuvanje.</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="213"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="228"/>
         <source>No stop condition is set.</source>
         <translation>Nije postavljen uslov za zaustavljanje.</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="214"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="229"/>
         <source>Torrent will stop after metadata is received.</source>
         <translation>Torrent će se zaustaviti nakon što se prime metapodaci.</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="216"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="231"/>
         <source>Torrent will stop after files are initially checked.</source>
         <translation>Torrent će se zaustaviti nakon što se datoteke inicijalno provjere.</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="217"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="232"/>
         <source>This will also download metadata if it wasn&apos;t there initially.</source>
         <translation>Ovo će također preuzeti metapodatke ako ih prvobitno nije bilo.</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="404"/>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="405"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="355"/>
+        <source>Windows kept the Add torrent window behind other windows. It was brought to the front.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="357"/>
+        <source>Windows kept the keyboard on another window. The Add torrent window was placed above it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="438"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="439"/>
         <source>N/A</source>
         <translation>N/P</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="507"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="541"/>
         <source>%1 (Free space on disk: %2)</source>
         <translation>%1 (Slobodan prostor na disku: %2)</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="508"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="542"/>
         <source>Not available</source>
         <comment>This size is unavailable.</comment>
         <translation>Nije dostupno</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="584"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="618"/>
         <source>Torrent file (*%1)</source>
         <translation>Torrent datoteka (*%1)</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="586"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="620"/>
         <source>Save as torrent file</source>
         <translation>Sačuvaj kao torrent datoteku</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="598"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="632"/>
         <source>Couldn&apos;t export torrent metadata file &apos;%1&apos;. Reason: %2.</source>
         <translation>Nije moguće izvesti torrent datoteku s metapodacima &apos;%1&apos;. Razlog: %2.</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="708"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="742"/>
         <source>Invalid save path</source>
         <translation>Nevažeći put za sačuvanje</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="709"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="743"/>
         <source>The &quot;Save at&quot; path contains invalid characters.</source>
         <translation>Putanja &quot;Sačuvaj na&quot; sadrži nevažeće znakove.</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="790"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="824"/>
         <source>Cannot create v2 torrent until its data is fully downloaded.</source>
         <translation>Ne mogu kreirati v2 torrent dok se njegovi podaci u potpunosti ne preuzmu.</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="225"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="240"/>
         <source>Filter files...</source>
         <translation>Filtriraj datoteke...</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="769"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="803"/>
         <source>Parsing metadata...</source>
         <translation>Raščlanjivanje metapodataka...</translation>
     </message>
     <message>
-        <location filename="../gui/addnewtorrentdialog.cpp" line="773"/>
+        <location filename="../gui/addnewtorrentdialog.cpp" line="807"/>
         <source>Metadata retrieval complete</source>
         <translation>Preuzimanje metapodataka završeno</translation>
     </message>
@@ -677,16 +689,12 @@
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="346"/>
         <source>Seed mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Mod dijeljenja</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="349"/>
         <source>&lt;p&gt;If set, qBittorrent will assume that all files are present for this torrent and that they all match the hashes in the torrent file. The use case for this mode is if a torrent is created and seeded, or if the user already knows that all the files are complete, this is a way to perform only basic file checks and skip initial hash checks.&lt;/p&gt;&lt;p&gt;The piece hash will be checked when it is requested for the first time by a peer. If a hash check fails, all files in this torrent will be rechecked.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Preskoči provjeru heša</translation>
+        <translation>&lt;p&gt;Ako je ova opcija postavljena, qBittorrent će pretpostaviti da su sve datoteke za ovaj torrent dostupne i da odgovaraju hash vrijednostima iz torrent datoteke. Ovaj način rada namijenjen je slučajevima kada je torrent kreiran i već se dijeli ili kada korisnik već zna da su sve datoteke kompletne. Na ovaj način mogu se izvršiti samo osnovne provjere datoteka, bez početne provjere hash vrijednosti.&lt;/p&gt;&lt;p&gt;Hash vrijednost dijela provjerit će se kada je peer prvi put zatraži. Ako provjera hash vrijednosti ne uspije, sve datoteke u ovom torrentu bit će ponovo provjerene..&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="357"/>
@@ -767,808 +775,817 @@
 <context>
     <name>AdvancedSettings</name>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="424"/>
-        <location filename="../gui/advancedsettings.cpp" line="531"/>
-        <location filename="../gui/advancedsettings.cpp" line="592"/>
-        <location filename="../gui/advancedsettings.cpp" line="736"/>
+        <location filename="../gui/advancedsettings.cpp" line="439"/>
+        <location filename="../gui/advancedsettings.cpp" line="536"/>
+        <location filename="../gui/advancedsettings.cpp" line="597"/>
+        <location filename="../gui/advancedsettings.cpp" line="741"/>
         <source> MiB</source>
         <translation> MiB</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="815"/>
+        <location filename="../gui/advancedsettings.cpp" line="820"/>
         <source>Recheck torrents on completion</source>
         <translation>Provjera torrenta na završetku</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="436"/>
-        <location filename="../gui/advancedsettings.cpp" line="824"/>
+        <location filename="../gui/advancedsettings.cpp" line="451"/>
+        <location filename="../gui/advancedsettings.cpp" line="829"/>
         <source> ms</source>
         <comment> milliseconds</comment>
         <translation> ms</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="205"/>
         <source>Setting</source>
-        <translation>Postavak</translation>
+        <translation type="vanished">Postavak</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="205"/>
         <source>Value</source>
         <comment>Value set for this setting</comment>
-        <translation>Vrijednost</translation>
+        <translation type="vanished">Vrijednost</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="420"/>
+        <location filename="../gui/advancedsettings.cpp" line="435"/>
         <source> (disabled)</source>
         <translation> (onemogućeno)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="422"/>
+        <location filename="../gui/advancedsettings.cpp" line="437"/>
         <source> (auto)</source>
         <translation> (automatski)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="722"/>
-        <location filename="../gui/advancedsettings.cpp" line="729"/>
+        <location filename="../gui/advancedsettings.cpp" line="727"/>
+        <location filename="../gui/advancedsettings.cpp" line="734"/>
         <source> min</source>
         <comment> minutes</comment>
         <translation> minuta</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="458"/>
+        <location filename="../gui/advancedsettings.cpp" line="473"/>
         <source>All addresses</source>
         <translation>Sve adrese</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="506"/>
         <source>qBittorrent Section</source>
-        <translation>qBittorent sekcija</translation>
+        <translation type="vanished">qBittorent sekcija</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="503"/>
-        <location filename="../gui/advancedsettings.cpp" line="511"/>
+        <location filename="../gui/advancedsettings.cpp" line="516"/>
         <source>Open documentation</source>
         <translation>Otvorena dokumentacija</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="459"/>
+        <location filename="../gui/advancedsettings.cpp" line="474"/>
         <source>All IPv4 addresses</source>
         <translation>Sve IPv4 adrese</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="460"/>
+        <location filename="../gui/advancedsettings.cpp" line="475"/>
         <source>All IPv6 addresses</source>
         <translation>Sve IPv6 adrese</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="514"/>
         <source>libtorrent Section</source>
-        <translation>libtorrent Sekcija</translation>
+        <translation type="vanished">libtorrent Sekcija</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="517"/>
+        <location filename="../gui/advancedsettings.cpp" line="522"/>
         <source>Fastresume files</source>
         <translation>Fastresume datoteke</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="518"/>
+        <location filename="../gui/advancedsettings.cpp" line="523"/>
         <source>SQLite database (experimental)</source>
         <translation>SQLite baza podataka (eksperimentalna)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="520"/>
+        <location filename="../gui/advancedsettings.cpp" line="525"/>
         <source>Resume data storage type (requires restart)</source>
         <translation>Vrsta pohrane podataka za nastavak (potreban je ponovni start)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="537"/>
+        <location filename="../gui/advancedsettings.cpp" line="542"/>
         <source>Normal</source>
         <translation>Normalno</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="538"/>
+        <location filename="../gui/advancedsettings.cpp" line="543"/>
         <source>Below normal</source>
         <translation>Ispod normalnog</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="539"/>
+        <location filename="../gui/advancedsettings.cpp" line="544"/>
         <source>Medium</source>
         <translation>Umjereno</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="540"/>
+        <location filename="../gui/advancedsettings.cpp" line="545"/>
         <source>Low</source>
         <translation>Nisko</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="541"/>
+        <location filename="../gui/advancedsettings.cpp" line="546"/>
         <source>Very low</source>
         <translation>Vrlo nisko</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="533"/>
+        <location filename="../gui/advancedsettings.cpp" line="538"/>
         <source>Physical memory (RAM) usage limit</source>
         <translation>Ograničenje korištenja fizičke memorije (RAM)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="563"/>
+        <location filename="../gui/advancedsettings.cpp" line="568"/>
         <source>Asynchronous I/O threads</source>
         <translation>Asinhrone ulazno/izlazne niti</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="571"/>
+        <location filename="../gui/advancedsettings.cpp" line="576"/>
         <source>Hashing threads</source>
         <translation>Heširanje niti</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="579"/>
+        <location filename="../gui/advancedsettings.cpp" line="584"/>
         <source>File pool size</source>
         <translation>Veličina skupa datoteka</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="593"/>
+        <location filename="../gui/advancedsettings.cpp" line="598"/>
         <source>Outstanding memory when checking torrents</source>
         <translation>Izvanredna memorija prilikom provjere torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="609"/>
+        <location filename="../gui/advancedsettings.cpp" line="614"/>
         <source>Disk cache</source>
         <translation>Keš memorije diska</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="615"/>
-        <location filename="../gui/advancedsettings.cpp" line="758"/>
-        <location filename="../gui/advancedsettings.cpp" line="779"/>
-        <location filename="../gui/advancedsettings.cpp" line="877"/>
-        <location filename="../gui/advancedsettings.cpp" line="1012"/>
+        <location filename="../gui/advancedsettings.cpp" line="620"/>
+        <location filename="../gui/advancedsettings.cpp" line="763"/>
+        <location filename="../gui/advancedsettings.cpp" line="784"/>
+        <location filename="../gui/advancedsettings.cpp" line="882"/>
+        <location filename="../gui/advancedsettings.cpp" line="1017"/>
         <source> s</source>
         <comment> seconds</comment>
         <translation> s</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="616"/>
+        <location filename="../gui/advancedsettings.cpp" line="621"/>
         <source>Disk cache expiry interval</source>
         <translation>Disk cache interval isteka</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="624"/>
+        <location filename="../gui/advancedsettings.cpp" line="629"/>
         <source>Disk queue size</source>
         <translation>Veličina reda čekanja na disku</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="641"/>
-        <location filename="../gui/advancedsettings.cpp" line="647"/>
+        <location filename="../gui/advancedsettings.cpp" line="646"/>
+        <location filename="../gui/advancedsettings.cpp" line="652"/>
         <source>Enable OS cache</source>
         <translation>Omogućiti OS cache</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="657"/>
+        <location filename="../gui/advancedsettings.cpp" line="662"/>
         <source>Coalesce reads &amp; writes</source>
         <translation>Coalece čita i piše</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="662"/>
+        <location filename="../gui/advancedsettings.cpp" line="667"/>
         <source>Use piece extent affinity</source>
         <translation>Koristi afinitet opsega dijela</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="665"/>
+        <location filename="../gui/advancedsettings.cpp" line="670"/>
         <source>Send upload piece suggestions</source>
         <translation>Pošalji prijedloge za postavljanje dijelova</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="723"/>
-        <location filename="../gui/advancedsettings.cpp" line="730"/>
-        <location filename="../gui/advancedsettings.cpp" line="742"/>
-        <location filename="../gui/advancedsettings.cpp" line="750"/>
-        <location filename="../gui/advancedsettings.cpp" line="878"/>
+        <location filename="../gui/advancedsettings.cpp" line="728"/>
+        <location filename="../gui/advancedsettings.cpp" line="735"/>
+        <location filename="../gui/advancedsettings.cpp" line="747"/>
+        <location filename="../gui/advancedsettings.cpp" line="755"/>
+        <location filename="../gui/advancedsettings.cpp" line="883"/>
         <source>0 (disabled)</source>
         <translation>0 (onemogućeno)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="724"/>
+        <location filename="../gui/advancedsettings.cpp" line="729"/>
         <source>Save resume data interval [0: disabled]</source>
         <comment>How often the fastresume file is saved.</comment>
         <translation>Interval spremanja podataka za nastavak [0: onemogućeno]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="743"/>
+        <location filename="../gui/advancedsettings.cpp" line="748"/>
         <source>Outgoing ports (Min) [0: disabled]</source>
         <translation>Odlazni portovi (Min) [0: onemogućeno]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="751"/>
+        <location filename="../gui/advancedsettings.cpp" line="756"/>
         <source>Outgoing ports (Max) [0: disabled]</source>
         <translation>Odlazni portovi (Maks.) [0: onemogućeno]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="759"/>
+        <location filename="../gui/advancedsettings.cpp" line="764"/>
         <source>0 (permanent lease)</source>
         <translation>0 (trajni zakup)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="760"/>
+        <location filename="../gui/advancedsettings.cpp" line="765"/>
         <source>UPnP lease duration [0: permanent lease]</source>
         <translation>Trajanje UPnP zakupa [0: stalni zakup]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="766"/>
+        <location filename="../gui/advancedsettings.cpp" line="771"/>
         <source>Differentiated Services Code Point (DSCP) for connections to peers</source>
         <translation>Diferencirana Servisna Kodna Tačka (DSCP) za veze sa peer-ovima</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="818"/>
+        <location filename="../gui/advancedsettings.cpp" line="823"/>
         <source>It appends the text to the window title to help distinguish qBittorrent instances</source>
         <translation>Dodaje tekst naslovu prozora kako bi se lakše razlikovale instance qBittorrent-a</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="879"/>
+        <location filename="../gui/advancedsettings.cpp" line="884"/>
         <source>Stop tracker timeout [0: disabled]</source>
         <translation>Vrijeme isteka zaustavljanja trackera [0: onemogućeno]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="895"/>
+        <location filename="../gui/advancedsettings.cpp" line="900"/>
         <source>Notification timeout [0: infinite, -1: system default]</source>
         <translation>Vremensko ograničenje obavještenja [0: beskonačno, -1: sistemski zadano]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1020"/>
+        <location filename="../gui/advancedsettings.cpp" line="1025"/>
         <source>Maximum outstanding requests to a single peer</source>
         <translation>Maksimalan broj neizvršenih zahtjeva prema jednom peer-u</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="623"/>
-        <location filename="../gui/advancedsettings.cpp" line="670"/>
-        <location filename="../gui/advancedsettings.cpp" line="676"/>
-        <location filename="../gui/advancedsettings.cpp" line="700"/>
-        <location filename="../gui/advancedsettings.cpp" line="708"/>
+        <location filename="../gui/advancedsettings.cpp" line="628"/>
+        <location filename="../gui/advancedsettings.cpp" line="675"/>
+        <location filename="../gui/advancedsettings.cpp" line="681"/>
+        <location filename="../gui/advancedsettings.cpp" line="705"/>
+        <location filename="../gui/advancedsettings.cpp" line="713"/>
         <source> KiB</source>
         <translation> KiB</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="432"/>
+        <location filename="../gui/advancedsettings.cpp" line="447"/>
         <source> (infinite)</source>
         <translation> (beskonačno)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="434"/>
+        <location filename="../gui/advancedsettings.cpp" line="449"/>
         <source> (system default)</source>
         <translation> (sistemski zadano)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="522"/>
+        <location filename="../gui/advancedsettings.cpp" line="527"/>
         <source>Delete files permanently</source>
         <translation>Trajno izbriši datoteke</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="523"/>
+        <location filename="../gui/advancedsettings.cpp" line="528"/>
         <source>Move files to trash (if possible)</source>
         <translation>Premjestite datoteke u smeće (ako je moguće)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="525"/>
+        <location filename="../gui/advancedsettings.cpp" line="530"/>
         <source>Torrent content removing mode</source>
         <translation>Način uklanjanja torrent sadržaja</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="543"/>
+        <location filename="../gui/advancedsettings.cpp" line="548"/>
         <source>Process memory priority</source>
         <translation>Prioritet procesne memorije</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="551"/>
+        <location filename="../gui/advancedsettings.cpp" line="556"/>
         <source>Bdecode depth limit</source>
         <translation>Ograničenje dubine Bdecode-a</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="557"/>
+        <location filename="../gui/advancedsettings.cpp" line="562"/>
         <source>Bdecode token limit</source>
         <translation>Ograničenje Bdecode tokena</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="628"/>
+        <location filename="../gui/advancedsettings.cpp" line="633"/>
         <source>Default</source>
         <translation>Zadano</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="629"/>
+        <location filename="../gui/advancedsettings.cpp" line="634"/>
         <source>Memory mapped files</source>
         <translation>Datoteke mapirane u memoriji</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="630"/>
+        <location filename="../gui/advancedsettings.cpp" line="635"/>
         <source>POSIX-compliant</source>
         <translation>POSIX-kompatibilan</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="631"/>
+        <location filename="../gui/advancedsettings.cpp" line="636"/>
         <source>Simple pread/pwrite</source>
         <translation>Jednostavno prepisanje/pisanje</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="633"/>
+        <location filename="../gui/advancedsettings.cpp" line="638"/>
         <source>Pread/pwrite</source>
         <translation>Prepisanje/pisanje</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="636"/>
+        <location filename="../gui/advancedsettings.cpp" line="641"/>
         <source>Disk IO type (requires restart)</source>
         <translation>Tip IO diska (zahtijeva ponovno pokretanje)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="640"/>
-        <location filename="../gui/advancedsettings.cpp" line="646"/>
+        <location filename="../gui/advancedsettings.cpp" line="645"/>
+        <location filename="../gui/advancedsettings.cpp" line="651"/>
         <source>Disable OS cache</source>
         <translation>Onemogući keš memoriju operativnog sistema</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="643"/>
+        <location filename="../gui/advancedsettings.cpp" line="648"/>
         <source>Disk IO read mode</source>
         <translation>Način čitanja diska IO-om</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="649"/>
+        <location filename="../gui/advancedsettings.cpp" line="654"/>
         <source>Write-through</source>
         <translation>Prolazno pisanje</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="652"/>
+        <location filename="../gui/advancedsettings.cpp" line="657"/>
         <source>Disk IO write mode</source>
         <translation>Način pisanja na disk IO</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="672"/>
+        <location filename="../gui/advancedsettings.cpp" line="677"/>
         <source>Send buffer watermark</source>
         <translation>Pošalji vodeni žig međumemorije</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="678"/>
+        <location filename="../gui/advancedsettings.cpp" line="683"/>
         <source>Send buffer low watermark</source>
         <translation>Vodeni žig za slanje niske razine međuspremnika</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="684"/>
+        <location filename="../gui/advancedsettings.cpp" line="689"/>
         <source>Send buffer watermark factor</source>
         <translation>Faktor vodenog žiga za slanje u međuspremniku</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="690"/>
+        <location filename="../gui/advancedsettings.cpp" line="695"/>
         <source>Outgoing connections per second</source>
         <translation>Odlazne veze u sekundi</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="694"/>
+        <location filename="../gui/advancedsettings.cpp" line="699"/>
         <source>Allow outgoing connections when seeding</source>
-        <translation type="unfinished"></translation>
+        <translation>Dozvoli odlazne veze prilikom dijeljenja</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="701"/>
-        <location filename="../gui/advancedsettings.cpp" line="709"/>
+        <location filename="../gui/advancedsettings.cpp" line="706"/>
+        <location filename="../gui/advancedsettings.cpp" line="714"/>
         <source>0 (system default)</source>
         <translation>0 (sistemski zadano)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="702"/>
+        <location filename="../gui/advancedsettings.cpp" line="707"/>
         <source>Socket send buffer size [0: system default]</source>
         <translation>Veličina bafera za slanje soketa [0: sistemska zadana vrijednost]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="710"/>
+        <location filename="../gui/advancedsettings.cpp" line="715"/>
         <source>Socket receive buffer size [0: system default]</source>
         <translation>Veličina bafera za prijem utičnice [0: sistemska zadana vrijednost]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="716"/>
+        <location filename="../gui/advancedsettings.cpp" line="721"/>
         <source>Socket backlog size</source>
         <translation>Veličina zaostatka u socketu</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="731"/>
+        <location filename="../gui/advancedsettings.cpp" line="736"/>
         <source>Save statistics interval [0: disabled]</source>
         <comment>How often the statistics file is saved.</comment>
         <translation>Interval spremanja statistike [0: onemogućeno]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="737"/>
+        <location filename="../gui/advancedsettings.cpp" line="742"/>
         <source>.torrent file size limit</source>
         <translation>Ograničenje veličine .torrent datoteke</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="769"/>
+        <location filename="../gui/advancedsettings.cpp" line="774"/>
         <source>Prefer TCP</source>
         <translation>Preferiraj TCP</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="770"/>
+        <location filename="../gui/advancedsettings.cpp" line="775"/>
         <source>Peer proportional (throttles TCP)</source>
         <translation>Proporcionalno od strane peerova (ograničava TCP)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="780"/>
+        <location filename="../gui/advancedsettings.cpp" line="785"/>
         <source>Internal hostname resolver cache expiry interval</source>
         <translation>Interval isteka keš memorije internog razrješivača imena hosta</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="785"/>
+        <location filename="../gui/advancedsettings.cpp" line="790"/>
         <source>Support internationalized domain name (IDN)</source>
         <translation>Podrška za internacionalizirana imena domena (IDN)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="790"/>
+        <location filename="../gui/advancedsettings.cpp" line="795"/>
         <source>Allow multiple connections from the same IP address</source>
         <translation>Dozvoli više konekcija sa iste IP adrese</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="796"/>
+        <location filename="../gui/advancedsettings.cpp" line="801"/>
         <source>Allow multiple connections from the same Peer ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Dozvoli više konekcija sa istim ID-om peera</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="802"/>
+        <location filename="../gui/advancedsettings.cpp" line="807"/>
         <source>Validate HTTPS tracker certificates</source>
         <translation>Validacija HTTPS certifikata za trackera</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="807"/>
+        <location filename="../gui/advancedsettings.cpp" line="812"/>
         <source>Server-side request forgery (SSRF) mitigation</source>
         <translation>Ublažavanje krivotvorenja zahtjeva na strani servera (SSRF)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="812"/>
+        <location filename="../gui/advancedsettings.cpp" line="817"/>
         <source>Disallow connection to peers on privileged ports</source>
         <translation>Zabrani povezivanje s peer-ovima na privilegovanim portovima</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="819"/>
+        <location filename="../gui/advancedsettings.cpp" line="824"/>
         <source>Customize application instance name</source>
         <translation>Prilagodite naziv instance aplikacije</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="825"/>
+        <location filename="../gui/advancedsettings.cpp" line="830"/>
         <source>It controls the internal state update interval which in turn will affect UI updates</source>
         <translation>Kontrolira interval ažuriranja internog stanja, što će zauzvrat utjecati na ažuriranja korisničkog interfejsa</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="826"/>
+        <location filename="../gui/advancedsettings.cpp" line="831"/>
         <source>Refresh interval</source>
         <translation>Interval osvježavanja</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="832"/>
+        <location filename="../gui/advancedsettings.cpp" line="837"/>
         <source>Resolve peer host names</source>
         <translation>Riješi peer host imena</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="859"/>
+        <location filename="../gui/advancedsettings.cpp" line="864"/>
         <source>IP address reported to trackers (requires restart)</source>
         <translation>IP adresa prijavljena trackerima (potrebno je ponovno pokretanje)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="866"/>
+        <location filename="../gui/advancedsettings.cpp" line="871"/>
         <source>Port reported to trackers (requires restart) [0: listening port]</source>
         <translation>Port prijavljen trackerima (zahtijeva ponovno pokretanje) [0: port za slušanje]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="899"/>
+        <location filename="../gui/advancedsettings.cpp" line="904"/>
         <source>Reannounce to all trackers when IP or port changed</source>
         <translation>Ponovo obavijesti sve trackere kada se promijeni IP adresa ili port</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="913"/>
+        <location filename="../gui/advancedsettings.cpp" line="918"/>
         <source>Enable icons in menus</source>
         <translation>Omogući ikone u menijima</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="916"/>
+        <location filename="../gui/advancedsettings.cpp" line="921"/>
         <source>Attach &quot;Add new torrent&quot; dialog to main window</source>
         <translation>Priložite dijalog &quot;Dodaj novi torrent&quot; glavnom prozoru</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="928"/>
+        <location filename="../gui/advancedsettings.cpp" line="933"/>
         <source>Enable port forwarding for embedded tracker</source>
         <translation>Omogući prosljeđivanje portova za ugrađeni tracker</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="932"/>
+        <location filename="../gui/advancedsettings.cpp" line="937"/>
         <source>Enable quarantine for downloaded files</source>
         <translation>Omogući karantin za preuzete datoteke</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="934"/>
+        <location filename="../gui/advancedsettings.cpp" line="939"/>
         <source>Enable Mark-of-the-Web (MOTW) for downloaded files</source>
         <translation>Omogući Mark-of-the-Web (MOTW) za preuzete datoteke</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="941"/>
+        <location filename="../gui/advancedsettings.cpp" line="946"/>
         <source>Affects certificate validation and non-torrent protocol activities (e.g. RSS feeds, program updates, torrent files, geoip db, etc)</source>
         <translation>Utiče na validaciju certifikata i aktivnosti protokola koji nisu vezani za torrent (npr. RSS feedove, ažuriranja programa, torrent datoteke, geoip bazu podataka itd.)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="942"/>
+        <location filename="../gui/advancedsettings.cpp" line="947"/>
         <source>Ignore SSL errors</source>
         <translation>Zanemarite SSL greške</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="945"/>
+        <location filename="../gui/advancedsettings.cpp" line="950"/>
         <source>Select Python Executable</source>
-        <translation type="unfinished"></translation>
+        <translation>Odaberi izvršnu datoteku Pythona</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="946"/>
+        <location filename="../gui/advancedsettings.cpp" line="951"/>
         <source>(Auto detect if empty)</source>
         <translation>(Automatsko otkrivanje ako je prazno)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="948"/>
+        <location filename="../gui/advancedsettings.cpp" line="953"/>
         <source>Python executable path (may require restart)</source>
         <translation>Putanja za izvršnu datoteku u Pythonu (može zahtijevati ponovno pokretanje)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="951"/>
+        <location filename="../gui/advancedsettings.cpp" line="956"/>
         <source>Start BitTorrent session in paused state</source>
         <translation>Pokreni BitTorrent sesiju u pauziranom stanju</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="956"/>
+        <location filename="../gui/advancedsettings.cpp" line="961"/>
         <source> sec</source>
         <comment> seconds</comment>
         <translation> sek</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="957"/>
+        <location filename="../gui/advancedsettings.cpp" line="962"/>
         <source>-1 (unlimited)</source>
         <translation>-1 (neograničeno)</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="959"/>
+        <location filename="../gui/advancedsettings.cpp" line="964"/>
         <source>BitTorrent session shutdown timeout [-1: unlimited]</source>
         <translation>Vremensko ograničenje gašenja BitTorrent sesije [-1: neograničeno]</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="984"/>
+        <location filename="../gui/advancedsettings.cpp" line="989"/>
         <source>Confirm removal of tracker from all torrents</source>
         <translation>Potvrdi uklanjanje trackera sa svih torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1002"/>
+        <location filename="../gui/advancedsettings.cpp" line="1007"/>
         <source>Peer turnover disconnect percentage</source>
         <translation>Procenat prekida veze sa kolegama</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1008"/>
+        <location filename="../gui/advancedsettings.cpp" line="1013"/>
         <source>Peer turnover threshold percentage</source>
         <translation>Procenat praga fluktuacije kolega</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1014"/>
+        <location filename="../gui/advancedsettings.cpp" line="1019"/>
         <source>Peer turnover disconnect interval</source>
         <translation>Interval za prekid veze peerova</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1026"/>
+        <location filename="../gui/advancedsettings.cpp" line="1031"/>
         <source>Maximum outstanding block requests from a peer</source>
-        <translation type="unfinished"></translation>
+        <translation>Maksimalan broj zahtjeva za blokove na čekanju od jednog peera</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1029"/>
+        <location filename="../gui/advancedsettings.cpp" line="1034"/>
         <source>Resets to default if empty</source>
         <translation>Vraća se na zadane vrijednosti ako je prazno</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1031"/>
+        <location filename="../gui/advancedsettings.cpp" line="1036"/>
         <source>DHT bootstrap nodes</source>
         <translation>DHT bootstrap čvorovi</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1036"/>
+        <location filename="../gui/advancedsettings.cpp" line="1041"/>
         <source>STUN server for WebTorrent NAT traversal</source>
-        <translation type="unfinished"></translation>
+        <translation>STUN server za WebTorrent prolazak kroz NAT</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1044"/>
+        <location filename="../gui/advancedsettings.cpp" line="1049"/>
         <source>I2P inbound quantity</source>
         <translation>Količina dolaznih I2P signala</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1049"/>
+        <location filename="../gui/advancedsettings.cpp" line="1054"/>
         <source>I2P outbound quantity</source>
         <translation>Količina izlaznih I2P signala</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1054"/>
+        <location filename="../gui/advancedsettings.cpp" line="1059"/>
         <source>I2P inbound length</source>
         <translation>Dužina dolaznog I2P-a</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1059"/>
+        <location filename="../gui/advancedsettings.cpp" line="1064"/>
         <source>I2P outbound length</source>
         <translation>Dužina odlaznog I2P-a</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="1065"/>
-        <source>I2P inbound length variance</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="../gui/advancedsettings.cpp" line="1070"/>
-        <source>I2P outbound length variance</source>
-        <translation type="unfinished"></translation>
+        <source>I2P inbound length variance</source>
+        <translation>Varijacija dužine dolazne I2P rute</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="883"/>
+        <location filename="../gui/advancedsettings.cpp" line="1075"/>
+        <source>I2P outbound length variance</source>
+        <translation>Varijacija dužine izlazne I2P rute</translation>
+    </message>
+    <message>
+        <location filename="../gui/advancedsettings.cpp" line="888"/>
         <source>Display notifications</source>
         <translation>Prikaz obavijesti</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="886"/>
+        <location filename="../gui/advancedsettings.cpp" line="891"/>
         <source>Display notifications for added torrents</source>
         <translation>Prikaz obavjesti za dodane torrente</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="902"/>
+        <location filename="../gui/advancedsettings.cpp" line="907"/>
         <source>Download tracker&apos;s favicon</source>
         <translation>Preuzmi favicon trackera</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="906"/>
+        <location filename="../gui/advancedsettings.cpp" line="911"/>
         <source>Save path history length</source>
         <translation>Sačuvaj dužinu historije puta</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="909"/>
+        <location filename="../gui/advancedsettings.cpp" line="914"/>
         <source>Enable speed graphs</source>
         <translation>Omogući grafikone brzine</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="961"/>
+        <location filename="../gui/advancedsettings.cpp" line="966"/>
         <source>Fixed slots</source>
         <translation>Fiksni slotovi</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="962"/>
+        <location filename="../gui/advancedsettings.cpp" line="967"/>
         <source>Upload rate based</source>
         <translation>Na osnovu brzine otpremanja</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="964"/>
+        <location filename="../gui/advancedsettings.cpp" line="969"/>
         <source>Upload slots behavior</source>
         <translation>Ponašanje slotova za otpremanje</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="967"/>
+        <location filename="../gui/advancedsettings.cpp" line="972"/>
         <source>Round-robin</source>
         <translation>Kružni sistem</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="968"/>
+        <location filename="../gui/advancedsettings.cpp" line="973"/>
         <source>Fastest upload</source>
         <translation>Najbrže otpremanje</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="969"/>
+        <location filename="../gui/advancedsettings.cpp" line="974"/>
         <source>Anti-leech</source>
         <translation>Protiv pijavica</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="971"/>
+        <location filename="../gui/advancedsettings.cpp" line="976"/>
         <source>Upload choking algorithm</source>
         <translation>Algoritam za gušenje otpremanja</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="976"/>
+        <location filename="../gui/advancedsettings.cpp" line="981"/>
         <source>Confirm torrent recheck</source>
         <translation>Potvrdi ponovno provjeravanje torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="980"/>
+        <location filename="../gui/advancedsettings.cpp" line="985"/>
         <source>Confirm removal of all tags</source>
         <translation>Potvrdite uklanjanje svih oznaka</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="988"/>
+        <location filename="../gui/advancedsettings.cpp" line="993"/>
         <source>Always announce to all trackers in a tier</source>
         <translation>Uvijek najavi svim trackerima u nivou</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="994"/>
+        <location filename="../gui/advancedsettings.cpp" line="999"/>
         <source>Always announce to all tiers</source>
         <translation>Uvijek najavi svim nivoima</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="834"/>
+        <location filename="../gui/advancedsettings.cpp" line="839"/>
         <source>Any interface</source>
         <comment>i.e. Any network interface</comment>
         <translation>Bilo koji interfejs</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="772"/>
+        <location filename="../gui/advancedsettings.cpp" line="777"/>
         <source>%1-TCP mixed mode algorithm</source>
         <comment>uTP-TCP mixed mode algorithm</comment>
         <translation>%1-TCP algoritam miješanog načina rada</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="829"/>
+        <location filename="../gui/advancedsettings.cpp" line="834"/>
         <source>Resolve peer countries</source>
         <translation>Razriješi probleme sa zemljama ravnopravnim partnerima</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="853"/>
+        <location filename="../gui/advancedsettings.cpp" line="858"/>
         <source>Network interface</source>
         <translation>Mrežni interfejs</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="856"/>
+        <location filename="../gui/advancedsettings.cpp" line="861"/>
         <source>Optional IP address to bind to</source>
         <translation>Opcionalna IP adresa za povezivanje</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="872"/>
+        <location filename="../gui/advancedsettings.cpp" line="877"/>
         <source>Max concurrent HTTP announces</source>
         <translation>Maksimalan broj istovremenih HTTP najava</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="920"/>
+        <location filename="../gui/advancedsettings.cpp" line="925"/>
         <source>Enable embedded tracker</source>
         <translation>Omogućiti ugrađeni tracker</translation>
     </message>
     <message>
-        <location filename="../gui/advancedsettings.cpp" line="925"/>
+        <location filename="../gui/advancedsettings.cpp" line="930"/>
         <source>Embedded tracker port</source>
         <translation>Ugrađeni port trackera</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1112"/>
         <source>Network</source>
         <translation>Mreža</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1132"/>
         <source>Storage</source>
         <translation>Pohrana</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1161"/>
         <source>Peers and trackers</source>
         <translation>Peerovi i trackeri</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1099"/>
         <source>Program behavior</source>
         <translation>Ponašanje programa</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1102"/>
         <source>Display and notifications</source>
         <translation>Prikaz i obavještenja</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1114"/>
         <source>Network connection</source>
         <translation>Mrežna veza</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1120"/>
         <source>Security and privacy</source>
         <translation>Sigurnost i privatnost</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1129"/>
         <source>Connection tuning</source>
         <translation>Podešavanje veze</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1134"/>
         <source>Saving and torrent files</source>
         <translation>Spremanje i torrent datoteke</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1136"/>
         <source>Disk and memory</source>
         <translation>Disk i memorija</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1165"/>
         <source>Peers and seeding</source>
         <translation>Peerovi i seedanje</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1167"/>
         <source>DHT and I2P</source>
         <translation>DHT i I2P</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1097"/>
         <source>General</source>
         <translation>Općenito</translation>
     </message>
     <message>
+        <location filename="../gui/advancedsettings.cpp" line="1163"/>
         <source>Trackers</source>
         <translation>Trackeri</translation>
     </message>
@@ -1576,38 +1593,38 @@
 <context>
     <name>AppController</name>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="948"/>
+        <location filename="../webui/api/appcontroller.cpp" line="978"/>
         <source>WebUI username must be at least 3 characters long</source>
         <translation>Korisničko ime za WebUI mora imati najmanje 3 znaka.</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="950"/>
+        <location filename="../webui/api/appcontroller.cpp" line="980"/>
         <source>WebUI username cannot contain a colon</source>
         <translation>Korisničko ime za WebUI ne može sadržavati dvotačku.</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="957"/>
+        <location filename="../webui/api/appcontroller.cpp" line="987"/>
         <source>WebUI password must be at least 6 characters long</source>
         <translation>Lozinka za WebUI mora imati najmanje 6 znakova.</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="1287"/>
-        <location filename="../webui/api/appcontroller.cpp" line="1291"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1339"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1343"/>
         <source>Invalid directory path</source>
         <translation>Nevažeća putanja direktorija</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="1293"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1345"/>
         <source>Directory does not exist</source>
         <translation>Direktorij ne postoji</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="1305"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1357"/>
         <source>Invalid mode, allowed values: %1</source>
         <translation>Nevažeći način rada, dozvoljene vrijednosti: %1</translation>
     </message>
     <message>
-        <location filename="../webui/api/appcontroller.cpp" line="1390"/>
+        <location filename="../webui/api/appcontroller.cpp" line="1433"/>
         <source>cookies must be array</source>
         <translation>kolačići moraju biti niz</translation>
     </message>
@@ -1615,121 +1632,121 @@
 <context>
     <name>Application</name>
     <message>
-        <location filename="../app/application.cpp" line="365"/>
+        <location filename="../app/application.cpp" line="396"/>
         <source>Running in portable mode. Auto detected profile folder at: %1</source>
         <translation>Pokreće se u prenosivom režimu. Automatski detektovana fascikla profila na: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="367"/>
+        <location filename="../app/application.cpp" line="398"/>
         <source>Redundant command line flag detected: &quot;%1&quot;. Portable mode implies relative fastresume.</source>
         <translation>Otkrivena je redundantna zastavica komandne linije: &quot;%1&quot;. Prenosivi način rada podrazumijeva relativno brzo nastavljanje rada.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="371"/>
+        <location filename="../app/application.cpp" line="402"/>
         <source>Using config directory: %1</source>
         <translation>Korištenje konfiguracijskog direktorija: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="745"/>
+        <location filename="../app/application.cpp" line="776"/>
         <source>Torrent name: %1</source>
         <translation>Naziv torrenta: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="746"/>
+        <location filename="../app/application.cpp" line="777"/>
         <source>Torrent size: %1</source>
         <translation>Veličina torrenta: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="747"/>
+        <location filename="../app/application.cpp" line="778"/>
         <source>Save path: %1</source>
         <translation>Putanja za spremanje: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="748"/>
+        <location filename="../app/application.cpp" line="779"/>
         <source>The torrent was downloaded in %1.</source>
         <comment>The torrent was downloaded in 1 hour and 20 seconds</comment>
         <translation>Torrent je preuzet u %1.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="750"/>
-        <location filename="../app/application.cpp" line="765"/>
+        <location filename="../app/application.cpp" line="781"/>
+        <location filename="../app/application.cpp" line="796"/>
         <source>Thank you for using qBittorrent.</source>
         <translation>Hvala vam što koristite qBittorrent.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="793"/>
+        <location filename="../app/application.cpp" line="824"/>
         <source>Torrent: %1, sending mail notification</source>
         <translation>Torrent: %1, šaljem obavještenje putem e-pošte</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="989"/>
+        <location filename="../app/application.cpp" line="1040"/>
         <source>Add torrent failed</source>
         <translation>Dodavanje torrenta nije uspjelo</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="990"/>
+        <location filename="../app/application.cpp" line="1041"/>
         <source>Couldn&apos;t add torrent &apos;%1&apos;, reason: %2.</source>
         <translation>Nije moguće dodati torrent &apos;%1&apos;, razlog: %2.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1039"/>
+        <location filename="../app/application.cpp" line="1090"/>
         <source>The WebUI administrator username is: %1</source>
         <translation>Korisničko ime administratora WebUI-ja je: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1040"/>
+        <location filename="../app/application.cpp" line="1091"/>
         <source>The WebUI administrator password was not set. A temporary password is provided for this session: %1</source>
         <translation>Administratorska lozinka za WebUI nije postavljena. Za ovu sesiju je obezbijeđena privremena lozinka: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1041"/>
+        <location filename="../app/application.cpp" line="1092"/>
         <source>You should set your own password in program preferences.</source>
         <translation>Trebali biste postaviti vlastitu lozinku u postavkama programa.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1047"/>
+        <location filename="../app/application.cpp" line="1098"/>
         <source>The WebUI is disabled! To enable the WebUI, edit the config file manually.</source>
         <translation>WebUI je onemogućen! Da biste omogućili WebUI, ručno uredite konfiguracijsku datoteku.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="652"/>
+        <location filename="../app/application.cpp" line="683"/>
         <source>Running external program. Torrent: &quot;%1&quot;. Command: `%2`</source>
         <translation>Pokrenut eksterni program. Torrent: &quot;%1&quot;. Naredba: `%2`</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="653"/>
+        <location filename="../app/application.cpp" line="684"/>
         <source>Failed to run external program. Torrent: &quot;%1&quot;. Command: `%2`</source>
         <translation>Nije uspjelo pokretanje vanjskog programa. Torrent: &quot;%1&quot;. Naredba: `%2`</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="755"/>
+        <location filename="../app/application.cpp" line="786"/>
         <source>Torrent &quot;%1&quot; has finished downloading</source>
         <translation>Preuzimanje torrenta &quot;%1&quot; je završeno</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="891"/>
+        <location filename="../app/application.cpp" line="931"/>
         <source>WebUI will be started shortly after internal preparations. Please wait...</source>
         <translation>WebUI će biti pokrenut ubrzo nakon internih priprema. Molimo pričekajte...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="916"/>
-        <location filename="../app/application.cpp" line="1078"/>
+        <location filename="../app/application.cpp" line="967"/>
+        <location filename="../app/application.cpp" line="1129"/>
         <source>Loading torrents...</source>
         <translation>Učitavanje torrenta...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="919"/>
+        <location filename="../app/application.cpp" line="970"/>
         <source>E&amp;xit</source>
         <translation>&amp;Izlaz</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="971"/>
+        <location filename="../app/application.cpp" line="1022"/>
         <source>I/O Error</source>
         <comment>i.e: Input/Output Error</comment>
         <translation>I/O Greška</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="972"/>
+        <location filename="../app/application.cpp" line="1023"/>
         <source>An I/O error occurred for torrent &apos;%1&apos;.
  Reason: %2</source>
         <comment>e.g: An error occurred for torrent &apos;xxx.avi&apos;.
@@ -1738,130 +1755,130 @@
 Razlog: %2</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="984"/>
+        <location filename="../app/application.cpp" line="1035"/>
         <source>Torrent added</source>
         <translation>Torrent je dodan</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="984"/>
+        <location filename="../app/application.cpp" line="1035"/>
         <source>&apos;%1&apos; was added.</source>
         <comment>e.g: xxx.avi was added.</comment>
         <translation>Dodan je &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="978"/>
+        <location filename="../app/application.cpp" line="1029"/>
         <source>Download completed</source>
         <translation>Preuzimanje završeno</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="361"/>
+        <location filename="../app/application.cpp" line="392"/>
         <source>qBittorrent %1 started. Process ID: %2</source>
         <comment>qBittorrent v3.2.0alpha started</comment>
         <translation>qBittorrent %1 spokrenut. ID procesa: %2</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="764"/>
+        <location filename="../app/application.cpp" line="795"/>
         <source>This is a test email.</source>
         <translation>Ovo je probna e-pošta.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="769"/>
+        <location filename="../app/application.cpp" line="800"/>
         <source>Test email</source>
         <translation>Probna e-pošta</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="978"/>
+        <location filename="../app/application.cpp" line="1029"/>
         <source>&apos;%1&apos; has finished downloading.</source>
         <comment>e.g: xxx.avi has finished downloading.</comment>
         <translation>Preuzimanje datoteke &apos;%1&apos; je završeno.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1021"/>
+        <location filename="../app/application.cpp" line="1072"/>
         <source>Information</source>
         <translation>Informacije</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1026"/>
+        <location filename="../app/application.cpp" line="1077"/>
         <source>To fix the error, you may need to edit the config file manually.</source>
         <translation>Da biste ispravili grešku, možda ćete morati ručno urediti konfiguracijsku datoteku.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1035"/>
+        <location filename="../app/application.cpp" line="1086"/>
         <source>To control qBittorrent, access the WebUI at: %1</source>
         <translation>Za kontrolu qBittorrent-a, pristupite WebUI-ju na: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1078"/>
+        <location filename="../app/application.cpp" line="1129"/>
         <source>Exit</source>
         <translation>Izlaz</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1124"/>
+        <location filename="../app/application.cpp" line="1175"/>
         <source>Recursive download confirmation</source>
         <translation>Rekurzivna potvrda preuzimanja</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1125"/>
+        <location filename="../app/application.cpp" line="1176"/>
         <source>The torrent &apos;%1&apos; contains .torrent files, do you want to proceed with their downloads?</source>
         <translation>Torrent &apos;%1&apos; sadrži .torrent datoteke, želite li nastaviti s njihovim preuzimanjem?</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1131"/>
+        <location filename="../app/application.cpp" line="1182"/>
         <source>Never</source>
         <translation>Nikad</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1160"/>
+        <location filename="../app/application.cpp" line="1211"/>
         <source>Recursive download .torrent file within torrent. Source torrent: &quot;%1&quot;. File: &quot;%2&quot;</source>
         <translation>Rekurzivno preuzimanje .torrent datoteke unutar torrenta. Izvorni torrent: &quot;%1&quot;. Datoteka: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1251"/>
+        <location filename="../app/application.cpp" line="1302"/>
         <source>Failed to set physical memory (RAM) usage limit. Error code: %1. Error message: &quot;%2&quot;</source>
         <translation>Nije uspjelo postavljanje ograničenja korištenja fizičke memorije (RAM). Kod greške: %1. Poruka o grešci: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1286"/>
+        <location filename="../app/application.cpp" line="1337"/>
         <source>Failed to set physical memory (RAM) usage hard limit. Requested size: %1. System hard limit: %2. Error code: %3. Error message: &quot;%4&quot;</source>
         <translation>Nije uspjelo postavljanje hardverskog ograničenja korištenja fizičke memorije (RAM). Tražena veličina: %1. Hardversko ograničenje sistema: %2. Kod greške: %3. Poruka o grešci: &quot;%4&quot;</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1389"/>
+        <location filename="../app/application.cpp" line="1440"/>
         <source>Load Qt translation successful. Locale: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Qt prijevod je uspješno učitan. Lokalizacija: %1.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1393"/>
+        <location filename="../app/application.cpp" line="1444"/>
         <source>Load Qt translation failed. Temporarily falling back to English. Locale not found: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje Qt prijevoda nije uspjelo. Privremeno se koristi engleski jezik. Lokalizacija nije pronađena: %1.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1401"/>
+        <location filename="../app/application.cpp" line="1452"/>
         <source>Load qBittorrent translation successful. Locale: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>qBittorrent prijevod je uspješno učitan. Lokalizacija: %1.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1405"/>
+        <location filename="../app/application.cpp" line="1456"/>
         <source>Load qBittorrent translation failed. Temporarily falling back to English. Locale not found: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje qBittorrent prijevoda nije uspjelo. Privremeno se koristi engleski jezik. Lokalizacija nije pronađena: %1.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1423"/>
+        <location filename="../app/application.cpp" line="1474"/>
         <source>qBittorrent termination initiated</source>
         <translation>Započeto je gašenje qBittorrent-a</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1429"/>
+        <location filename="../app/application.cpp" line="1480"/>
         <source>qBittorrent is shutting down...</source>
         <translation>qBittorrent se gasi...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1457"/>
+        <location filename="../app/application.cpp" line="1508"/>
         <source>Saving torrent progress...</source>
         <translation>Spremanje napretka u torrentu...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1498"/>
+        <location filename="../app/application.cpp" line="1550"/>
         <source>qBittorrent is now ready to exit</source>
         <translation>qBittorrent je sada spreman za izlazak</translation>
     </message>
@@ -1975,290 +1992,290 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <translation>&amp;Izvoz...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="114"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="117"/>
         <source>Matches articles based on episode filter.</source>
         <translation>Pronalazi članke na osnovu filtera epizoda.</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="114"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="117"/>
         <source>Example: </source>
         <translation>Primjer: </translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="115"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="118"/>
         <source> will match 2, 5, 8 through 15, 30 and onward episodes of season one</source>
         <comment>example X will match</comment>
         <translation> će se podudarati sa 2, 5, 8 do 15, 30 i nadalje epizodama prve sezone</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="116"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="119"/>
         <source>Episode filter rules: </source>
         <translation>Pravila filtriranja epizoda: </translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="116"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="119"/>
         <source>Season number is a mandatory non-zero value</source>
         <translation>Broj sezone je obavezna vrijednost različita od nule</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="118"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="121"/>
         <source>Filter must end with semicolon</source>
         <translation>Filter mora završiti tačkom-zarezom</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="119"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="122"/>
         <source>Three range types for episodes are supported: </source>
         <translation>Podržana su tri tipa raspona za epizode: </translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="120"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="123"/>
         <source>Single number: &lt;b&gt;1x25;&lt;/b&gt; matches episode 25 of season one</source>
         <translation>Jedan broj: &lt;b&gt;1x25;&lt;/b&gt; odgovara epizodi 25 prve sezone</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="121"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="124"/>
         <source>Normal range: &lt;b&gt;1x25-40;&lt;/b&gt; matches episodes 25 through 40 of season one</source>
         <translation>Normalni raspon: &lt;b&gt;1x25-40;&lt;/b&gt; odgovara epizodama od 25 do 40 prve sezone</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="117"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="120"/>
         <source>Episode number is a mandatory positive value</source>
         <translation>Broj epizode je obavezna pozitivna vrijednost</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="66"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="67"/>
         <source>Rules</source>
         <translation>Pravila</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="67"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="68"/>
         <source>Rules (legacy)</source>
         <translation>Pravila (naslijeđena)</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="97"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="100"/>
         <source>Clone selected rule to a new rule.</source>
         <translation>Kloniraj odabrano pravilo u novo pravilo.</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="98"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="101"/>
         <source>The cloned rule will be set as disabled and the downloaded episodes history will be cleared.</source>
         <translation>Klonirano pravilo će biti onemogućeno, a historija preuzetih epizoda će biti obrisana.</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="122"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="125"/>
         <source>Infinite range: &lt;b&gt;1x25-;&lt;/b&gt; matches episodes 25 and upward of season one, and all episodes of later seasons</source>
         <translation>Beskonačni raspon: &lt;b&gt;1x25-;&lt;/b&gt; odgovara epizodama od 25. sezone i nadalje, te svim epizodama kasnijih sezona</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="325"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="331"/>
         <source>Last Match: %1 days ago</source>
         <translation>Posljednja utakmica: prije %1 d dana</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="327"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="333"/>
         <source>Last Match: Unknown</source>
         <translation>Posljednja utakmica: Nepoznato</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="394"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="400"/>
         <source>New rule name</source>
         <translation>Naziv novog pravila</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="394"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="400"/>
         <source>Please type the name of the new download rule.</source>
         <translation>Molimo unesite naziv novog pravila preuzimanja.</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="400"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="576"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="597"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="406"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="582"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="603"/>
         <source>Rule name conflict</source>
         <translation>Sukob naziva pravila</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="401"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="577"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="598"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="407"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="583"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="604"/>
         <source>A rule with this name already exists, please choose another name.</source>
         <translation>Pravilo s ovim nazivom već postoji, molimo odaberite drugi naziv.</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="418"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="424"/>
         <source>Are you sure you want to remove the download rule named &apos;%1&apos;?</source>
         <translation>Jeste li sigurni da želite ukloniti pravilo preuzimanja pod nazivom &apos;%1&apos;?</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="420"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="426"/>
         <source>Are you sure you want to remove the selected download rules?</source>
         <translation>Jeste li sigurni da želite ukloniti odabrana pravila preuzimanja?</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="421"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="427"/>
         <source>Rule deletion confirmation</source>
         <translation>Potvrda brisanja pravila</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="437"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="443"/>
         <source>Invalid action</source>
         <translation>Nevažeća radnja</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="438"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="444"/>
         <source>The list is empty, there is nothing to export.</source>
         <translation>Lista je prazna, nema ništa za izvoz.</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="444"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="450"/>
         <source>Export RSS rules</source>
         <translation>Izvoz RSS pravila</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="471"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="477"/>
         <source>I/O Error</source>
         <translation>I/O Greška</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="472"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="478"/>
         <source>Failed to create the destination file. Reason: %1</source>
         <translation>Nije uspjelo kreiranje odredišne datoteke. Razlog: %1</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="480"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="486"/>
         <source>Import RSS rules</source>
         <translation>Uvoz RSS pravila</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="509"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="515"/>
         <source>Failed to import the selected rules file. Reason: %1</source>
         <translation>Uvoz odabrane datoteke s pravilima nije uspio. Razlog: %1</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="518"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="524"/>
         <source>Add new rule...</source>
         <translation>Dodaj novo pravilo...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="527"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="533"/>
         <source>Delete rule</source>
         <translation>Izbriši pravilo</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="530"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="536"/>
         <source>Rename rule...</source>
         <translation>Preimenuj pravilo...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="533"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="539"/>
         <source>Clone rule...</source>
         <translation>Kloniraj pravilo…</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="538"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="544"/>
         <source>Delete selected rules</source>
         <translation>Izbriši odabrana pravila</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="543"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="549"/>
         <source>Clear downloaded episodes...</source>
         <translation>Obriši preuzete epizode...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="561"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="567"/>
         <source>Rule cloning</source>
         <translation>Kloniranje pravila</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="561"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="567"/>
         <source>Please type the name for the clone of the download rule.</source>
         <translation>Molimo unesite naziv za klon pravila preuzimanja.</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="590"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="596"/>
         <source>Rule renaming</source>
         <translation>Preimenovanje pravila</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="590"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="596"/>
         <source>Please type the new rule name</source>
         <translation>Molimo unesite naziv novog pravila</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="618"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="624"/>
         <source>Clear downloaded episodes</source>
         <translation>Obriši preuzete epizode</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="619"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="625"/>
         <source>Are you sure you want to clear the list of downloaded episodes for the selected rule?</source>
         <translation>Jeste li sigurni da želite obrisati listu preuzetih epizoda za odabrano pravilo?</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="733"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="739"/>
         <source>Regex mode: use Perl-compatible regular expressions</source>
         <translation>Regex način rada: koristite Perl-kompatibilne regularne izraze</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="783"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="830"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="789"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="836"/>
         <source>Position %1: %2</source>
         <translation>Pozicija %1: %2</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="737"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="743"/>
         <source>Wildcard mode: you can use</source>
         <translation>Način džoker znakova: možete koristiti</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="490"/>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="508"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="496"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="514"/>
         <source>Import error</source>
         <translation>Greška pri uvozu</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="491"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="497"/>
         <source>Failed to read the file. %1</source>
         <translation>Nije moguće pročitati datoteku. %1</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="738"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="744"/>
         <source>? to match any single character</source>
         <translation>? za podudaranje sa bilo kojim pojedinačnim znakom</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="739"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="745"/>
         <source>* to match zero or more of any characters</source>
         <translation>* za podudaranje s nula ili više bilo kojih znakova</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="740"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="746"/>
         <source>Whitespaces count as AND operators (all words, any order)</source>
         <translation>Prazna mjesta se računaju kao I operatori (sve riječi, bilo kojim redoslijedom)</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="741"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="747"/>
         <source>| is used as OR operator</source>
         <translation>| se koristi kao ILI operator</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="742"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="748"/>
         <source>If word order is important use * instead of whitespace.</source>
         <translation>Ako je red riječi važan, koristite * umjesto razmaka.</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="749"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="755"/>
         <source>An expression with an empty %1 clause (e.g. %2)</source>
         <comment>We talk about regex/wildcards in the RSS filters section here. So a valid sentence would be: An expression with an empty | clause (e.g. expr|)</comment>
         <translation>Izraz sa praznom %1 cklauzulom (npr. %2)</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="753"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="759"/>
         <source> will match all articles.</source>
         <translation> će se podudarati sa svim člancima.</translation>
     </message>
     <message>
-        <location filename="../gui/rss/automatedrssdownloader.cpp" line="754"/>
+        <location filename="../gui/rss/automatedrssdownloader.cpp" line="760"/>
         <source> will exclude all articles.</source>
         <translation> isključit će sve članke.</translation>
     </message>
@@ -2300,72 +2317,69 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
 <context>
     <name>BitTorrent::BencodeResumeDataStorage</name>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="119"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="175"/>
         <source>Cannot create torrent resume folder: &quot;%1&quot;</source>
         <translation>Nije moguće kreirati mapu za nastavak torrenta: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="240"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="300"/>
         <source>Cannot parse resume data: invalid format</source>
         <translation>Nije moguće analizirati podatke životopisa: nevažeći format</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="318"/>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="330"/>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="339"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="378"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="390"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="399"/>
         <source>Cannot parse torrent info: %1</source>
         <translation>Ne mogu analizirati informacije o torrentu: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="321"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="381"/>
         <source>Cannot parse torrent info: invalid format</source>
         <translation>Ne mogu analizirati informacije o torrentu: nevažeći format</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="351"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="411"/>
         <source>Mismatching info-hash detected in resume data</source>
         <translation>Otkriveno neusklađeno info-heš u podacima životopisa</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="358"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="418"/>
         <source>Corrupted resume data: %1</source>
         <translation>Oštećeni podaci životopisa: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="358"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="418"/>
         <source>save_path is invalid</source>
         <translation>putanja_spremanja je nevažeća</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="449"/>
         <source>Couldn&apos;t save torrent metadata to &apos;%1&apos;. Error: %2.</source>
-        <translation>Nije moguće sačuvati metapodatke torrenta u &apos;%1&apos;. Greška: %2.</translation>
+        <translation type="vanished">Nije moguće sačuvati metapodatke torrenta u &apos;%1&apos;. Greška: %2.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="487"/>
         <source>Couldn&apos;t save torrent resume data to &apos;%1&apos;. Error: %2.</source>
-        <translation>Nije moguće sačuvati podatke o nastavku torrenta u &apos;%1&apos;. Greška: %2.</translation>
+        <translation type="vanished">Nije moguće sačuvati podatke o nastavku torrenta u &apos;%1&apos;. Greška: %2.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="194"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="254"/>
         <source>Couldn&apos;t load torrents queue: %1</source>
         <translation>Nije moguće učitati red čekanja za torrente: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="237"/>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="311"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="297"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="371"/>
         <source>Cannot parse resume data: %1</source>
         <translation>Nije moguće analizirati podatke životopisa: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="372"/>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="432"/>
         <source>Resume data is invalid: neither metadata nor info-hash was found</source>
         <translation>Podaci o životopisu su nevažeći: nisu pronađeni ni metapodaci ni info heš</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="512"/>
         <source>Couldn&apos;t save data to &apos;%1&apos;. Error: %2</source>
-        <translation>Nije moguće sačuvati podatke u &apos;%1&apos;. Greška: %2</translation>
+        <translation type="vanished">Nije moguće sačuvati podatke u &apos;%1&apos;. Greška: %2</translation>
     </message>
 </context>
 <context>
@@ -2425,617 +2439,616 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <translation>putanja_spremanja je nevažeća</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="774"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="777"/>
         <source>Save resume data transaction failed. Error: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t begin transaction. Error: %1</source>
-        <translation type="vanished">Nije moguće započeti transakciju. Greška: %1</translation>
+        <translation>Transakcija spremanja podataka za nastavak nije uspjela. Greška: %1</translation>
     </message>
 </context>
 <context>
     <name>BitTorrent::ResumeDataStorage</name>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="906"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="908"/>
         <source>Couldn&apos;t save torrent metadata. Error: %1.</source>
         <translation>Nije moguće sačuvati metapodatke torrenta. Greška: %1.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="967"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="969"/>
         <source>Couldn&apos;t store resume data for torrent &apos;%1&apos;. Error: %2</source>
         <translation>Nije moguće pohraniti podatke o rezimeu za torrent &apos;%1&apos;. Greška: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="995"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="997"/>
         <source>Couldn&apos;t delete resume data of torrent &apos;%1&apos;. Error: %2</source>
         <translation>Nije moguće izbrisati podatke o rezimeu torrenta &apos;%1&apos;. Greška: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="1029"/>
+        <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="1031"/>
         <source>Couldn&apos;t store torrents queue positions. Error: %1</source>
         <translation>Nije moguće sačuvati pozicije u redu čekanja za torrente. Greška: %1</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="566"/>
+        <source>Couldn&apos;t save torrent metadata to &apos;%1&apos;. Error: %2.</source>
+        <translation type="unfinished">Nije moguće sačuvati metapodatke torrenta u &apos;%1&apos;. Greška: %2.</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="604"/>
+        <source>Couldn&apos;t save torrent resume data to &apos;%1&apos;. Error: %2.</source>
+        <translation type="unfinished">Nije moguće sačuvati podatke o nastavku torrenta u &apos;%1&apos;. Greška: %2.</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="639"/>
+        <source>Couldn&apos;t save data to &apos;%1&apos;. Error: %2</source>
+        <translation type="unfinished">Nije moguće sačuvati podatke u &apos;%1&apos;. Greška: %2</translation>
     </message>
 </context>
 <context>
     <name>BitTorrent::SessionImpl</name>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="855"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1864"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
         <source>Distributed Hash Table (DHT) support: %1</source>
         <translation>Podrška za distribuiranu heš tabelu (DHT): %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="855"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1864"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1865"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1866"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3936"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4947"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
         <source>ON</source>
         <translation>UKLJUČENO</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="855"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1864"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1865"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1866"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3936"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4947"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
         <source>OFF</source>
         <translation>Isklj.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1865"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
         <source>Local Peer Discovery support: %1</source>
         <translation>Podrška za lokalno otkrivanje peerova: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="884"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="889"/>
         <source>Restart is required to toggle Peer Exchange (PeX) support</source>
         <translation>Potrebno je ponovo pokrenuti uređaj da biste uključili/isključili podršku za Peer Exchange (PeX)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1576"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1581"/>
         <source>Failed to resume torrent. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>Neuspješno nastavljanje torrenta. Torrent: &quot;%1&quot;. Razlog: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1627"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1634"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1632"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1639"/>
         <source>Failed to resume torrent: inconsistent torrent ID is detected. Torrent: &quot;%1&quot;</source>
         <translation>Neuspješno nastavljanje torrenta: otkriven je nedosljedan ID torrenta. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1668"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1673"/>
         <source>Detected inconsistent data: category is missing from the configuration file. Category will be recovered but its settings will be reset to default. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>Otkrivene nekonzistentne informacije: kategorija nedostaje u konfiguracijskoj datoteci. Kategorija će biti oporavljena, ali će njene postavke biti vraćene na zadane vrijednosti. Torrent: &quot;%1&quot;. Kategorija: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1675"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1680"/>
         <source>Detected inconsistent data: invalid category. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>Otkrivene nekonzistentne informacije: nevažeća kategorija. Torrent: &quot;%1&quot;. Kategorija: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1690"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1695"/>
         <source>Detected mismatch between the save paths of the recovered category and the current save path of the torrent. Torrent is now switched to Manual mode. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>Otkrivena je neusklađenost između putanja spremanja oporavljene kategorije i trenutne putanje spremanja torrenta. Torrent je sada prebačen u ručni način rada. Torrent: &quot;%1&quot;. Kategorija: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1704"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1709"/>
         <source>Detected inconsistent data: tag is missing from the configuration file. Tag will be recovered. Torrent: &quot;%1&quot;. Tag: &quot;%2&quot;</source>
         <translation>Otkrivene nekonzistentne informacije: oznaka nedostaje u konfiguracijskoj datoteci. Oznaka će biti oporavljena. Torrent: &quot;%1&quot;. Oznaka: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1710"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1715"/>
         <source>Detected inconsistent data: invalid tag. Torrent: &quot;%1&quot;. Tag: &quot;%2&quot;</source>
         <translation>Otkrivene nekonzistentne informacije: nevažeća oznaka. Torrent: &quot;%1&quot;. Oznaka: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1788"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1793"/>
         <source>System wake-up event detected. Re-announcing to all the trackers...</source>
         <translation>Detektovano je buđenje sistema. Ponovno obavještavamo sve trackere...</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1862"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
         <source>Peer ID: &quot;%1&quot;</source>
         <translation>Peer ID: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1863"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
         <source>HTTP User-Agent: &quot;%1&quot;</source>
         <translation>HTTP korisnički agent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1866"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
         <source>Peer Exchange (PeX) support: %1</source>
         <translation>Podrška za Peer Exchange (PeX): %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4947"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
         <source>Anonymous mode: %1</source>
         <translation>Anonimni način rada: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3935"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3940"/>
         <source>Encryption support: %1</source>
         <translation>Podrška za šifriranje: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3936"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
         <source>FORCED</source>
         <translation>PRISILNO</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2346"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2351"/>
         <source>Could not find GUID of network interface. Interface: &quot;%1&quot;</source>
         <translation>Nije moguće pronaći GUID mrežnog interfejsa. Interfejs: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2363"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2368"/>
         <source>Trying to listen on the following list of IP addresses: &quot;%1&quot;</source>
         <translation>Pokušavam osluškivati sljedeću listu IP adresa: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2518"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2523"/>
         <source>Torrent reached the share ratio limit.</source>
         <translation>Torrent je dostigao ograničenje omjera dijeljenja.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2536"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2541"/>
         <source>Torrent reached the share limit(s).</source>
         <translation>Torrent je dostigao ograničenje dijeljenja.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2557"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2562"/>
         <source>Torrent: &quot;%1&quot;.</source>
         <translation>Torrent: &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2577"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2582"/>
         <source>Super seeding enabled.</source>
         <translation>Super-dijeljenje je omogućeno.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2710"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2715"/>
         <source>Could not remove .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće ukloniti sigurnosnu kopiju .torrent datoteke. Torrent: &quot;%1&quot;. Datoteka: &quot;%2&quot;. Razlog: %3</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5509"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5532"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5514"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5537"/>
         <source>Failed to backup .torrent file. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Izrada sigurnosne kopije .torrent datoteke nije uspjela. Torrent: &quot;%1&quot;. Odredište: &quot;%2&quot;. Razlog: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5538"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5543"/>
         <source>Could not parse backup Magnet URI. Torrent: &quot;%1&quot;. URI: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće obraditi Magnet URI iz sigurnosne kopije. Torrent: &quot;%1&quot;. URI: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5681"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5686"/>
         <source>Could not move .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće premjestiti sigurnosnu kopiju .torrent datoteke. Torrent: &quot;%1&quot;. Datoteka: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6407"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6419"/>
         <source>Port forwarding failed. Protocol: %1. Local address: &quot;%2&quot;. Message: &quot;%3&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Prosljeđivanje porta nije uspjelo. Protokol: %1. Lokalna adresa: &quot;%2&quot;. Poruka: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6411"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6423"/>
         <source>Port forwarding failed. Protocol: %1. Message: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Prosljeđivanje porta nije uspjelo. Protokol: %1. Poruka: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6420"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6432"/>
         <source>Port forwarding succeeded. Protocol: %1. Local address: &quot;%2&quot;. External port: %3. Message: &quot;%4&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Prosljeđivanje porta je uspjelo. Protokol: %1. Lokalna adresa: &quot;%2&quot;. Vanjski port: %3. Poruka: &quot;%4&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6424"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6436"/>
         <source>Port forwarding succeeded. Protocol: %1. External port: %2. Message: &quot;%3&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Prosljeđivanje porta je uspjelo. Protokol: %1. Vanjski port: %2. Poruka: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6861"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6873"/>
         <source>IP banned by libtorrent. IP: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>libtorrent je blokirao IP adresu: %1.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7057"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7149"/>
         <source>Failed to load additional trackers from file. Reason: %1</source>
         <translation>Neuspjelo učitavanje dodatnih trackera iz datoteke. Razlog: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2524"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2529"/>
         <source>Torrent reached the seeding time limit.</source>
         <translation>Torrent je dostigao ograničenje vremena dijeljenja.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2530"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2535"/>
         <source>Torrent reached the inactive seeding time limit.</source>
         <translation>Torrent je dostigao ograničenje vremena neaktivnog dijeljenja.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1727"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1732"/>
         <source>Failed to load torrent. Reason: &quot;%1&quot;</source>
         <translation>Učitavanje torrenta nije uspjelo. Razlog: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6760"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6772"/>
         <source>I2P error. Message: &quot;%1&quot;.</source>
         <translation>I2P greška. Poruka: &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3207"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3212"/>
         <source>UPnP/NAT-PMP support: ON</source>
         <translation>Podrška za UPnP/NAT-PMP: UKLJUČENA</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="799"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="804"/>
         <source>Saving resume data completed.</source>
         <translation>Spremanje podataka životopisa je završeno.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="810"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="815"/>
         <source>BitTorrent session successfully finished.</source>
         <translation>BitTorrent sesija je uspješno završena.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="812"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="817"/>
         <source>Session shutdown timed out.</source>
         <translation>Isteklo je vrijeme za gašenje sesije.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2561"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2566"/>
         <source>Removing torrent.</source>
         <translation>Uklanjanje torrenta.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2566"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2571"/>
         <source>Removing torrent and deleting its content.</source>
         <translation>Uklanjanje torrenta i brisanje njegovog sadržaja.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2572"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2577"/>
         <source>Torrent stopped.</source>
         <translation>Torrent je zaustavljen.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2586"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2591"/>
         <source>Torrent content removed. Torrent: &quot;%1&quot;</source>
         <translation>Sadržaj torrenta uklonjen. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2590"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2595"/>
         <source>Failed to remove torrent content. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Uklanjanje torrent sadržaja nije uspjelo. Torrent: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2718"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2723"/>
         <source>Torrent removed. Torrent: &quot;%1&quot;</source>
         <translation>Torrent uklonjen. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2910"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2915"/>
         <source>Merging of trackers is disabled</source>
         <translation>Spajanje trackera je onemogućeno</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2920"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2925"/>
         <source>Trackers cannot be merged because it is a private torrent</source>
         <translation>Trakeri se ne mogu spojiti jer je u pitanju privatni torrent</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2931"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2936"/>
         <source>Trackers are merged from new source</source>
         <translation>Trakeri su spojeni iz novog izvora</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3153"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3158"/>
         <source>Failed to add torrent. Reason: &quot;%1&quot;</source>
         <translation>Dodavanje torrenta nije uspjelo. Razlog: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3226"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3231"/>
         <source>UPnP/NAT-PMP support: OFF</source>
         <translation>Podrška za UPnP/NAT-PMP: ISKLJUČENO</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3333"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3338"/>
         <source>Failed to download torrent metadata. Reason: &quot;%1&quot;</source>
         <translation>Preuzimanje metapodataka torrenta nije uspjelo. Razlog: &quot;%1&quot;</translation>
     </message>
     <message>
-        <source>Failed to export torrent. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
-        <translation type="vanished">Izvoz torrenta nije uspio. Torrent: &quot;%1&quot;. Odredište: &quot;%2&quot;. Razlog: &quot;%3&quot;</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3397"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3402"/>
         <source>Aborted saving resume data. Number of outstanding torrents: %1</source>
         <translation>Prekinuto spremanje podataka o rezimeu. Broj preostalih torrenta: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3533"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3538"/>
         <source>The configured network address is invalid. Address: &quot;%1&quot;</source>
         <translation>Konfigurisana mrežna adresa je nevažeća. Adresa: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3574"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3608"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3579"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3613"/>
         <source>Failed to find the configured network address to listen on. Address: &quot;%1&quot;</source>
         <translation>Nije moguće pronaći konfiguriranu mrežnu adresu za slušanje. Adresa: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3587"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3592"/>
         <source>The configured network interface is invalid. Interface: &quot;%1&quot;</source>
         <translation>Konfigurisani mrežni interfejs je nevažeći. Interfejs: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4246"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4251"/>
         <source>Tracker list updated</source>
         <translation>Lista trackera je ažurirana</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4250"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4255"/>
         <source>Failed to update tracker list. Reason: &quot;%1&quot;</source>
         <translation>Ažuriranje liste trackera nije uspjelo. Razlog: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5581"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5586"/>
         <source>Added tracker to torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
         <translation>Dodan tracker u torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5588"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5593"/>
         <source>Removed tracker from torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
         <translation>Tracker uklonjen iz torrenta. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5600"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5605"/>
         <source>Added URL seed to torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
         <translation>Dodan URL seed u torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5606"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5611"/>
         <source>Removed URL seed from torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
         <translation>Uklonjen URL seed iz torrenta. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6889"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6901"/>
         <source>Generate resume data failed. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>Generiranje podataka za životopis nije uspjelo. Torrent: &quot;%1&quot;. Razlog: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6905"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6917"/>
         <source>Failed to restore torrent. Files were probably moved or storage isn&apos;t accessible. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>Neuspješno vraćanje torrenta. Datoteke su vjerovatno premještene ili pohrana nije dostupna. Torrent: &quot;%1&quot;. Razlog: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6932"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6944"/>
         <source>File rename failed. Torrent: &quot;%1&quot;, file: &quot;%2&quot;, reason: &quot;%3&quot;</source>
         <translation>Preimenovanje datoteke nije uspjelo. Torrent: &quot;%1&quot;, datoteka: &quot;%2&quot;, razlog: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6949"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6961"/>
         <source>Performance alert: %1. More info: %2</source>
         <translation>Upozorenje o performansama: %1. Više informacija: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7026"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7118"/>
         <source>Failed to remove partfile. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;.</source>
         <translation>Nije uspjelo uklanjanje partfile-a. Torrent: &quot;%1&quot;. Razlog: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5639"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5644"/>
         <source>Torrent resumed. Torrent: &quot;%1&quot;</source>
         <translation>Torrent je nastavljen. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5853"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5860"/>
         <source>Torrent download finished. Torrent: &quot;%1&quot;</source>
         <translation>Preuzimanje torrenta završeno. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5756"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5763"/>
         <source>Torrent move canceled. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
         <translation>Premještanje torrenta otkazano. Torrent: &quot;%1&quot;. Izvor: &quot;%2&quot;. Odredište: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2911"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2921"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2932"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3147"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2916"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2926"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2937"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3152"/>
         <source>Detected an attempt to add a duplicate torrent. Existing torrent: &quot;%1&quot;. Torrent infohash: %2. Result: %3</source>
         <translation>Otkriven je pokušaj dodavanja duplikata torrenta. Postojeći torrent: &quot;%1&quot;. Torrent info heš: %2. Rezultat: %3</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5633"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5638"/>
         <source>Torrent stopped. Torrent: &quot;%1&quot;</source>
         <translation>Torrent zaustavljen. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5767"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5774"/>
         <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: torrent is currently moving to the destination</source>
         <translation>Neuspješno stavljanje torrenta u red čekanja. Torrent: &quot;%1&quot;. Izvor: &quot;%2&quot;. Odredište: &quot;%3&quot;. Razlog: torrent se trenutno premješta na odredište</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5776"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5783"/>
         <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot; Destination: &quot;%3&quot;. Reason: both paths point to the same location</source>
         <translation>Neuspješno stavljanje torrenta u red čekanja. Torrent: &quot;%1&quot;. Izvor: &quot;%2&quot; Odredište: &quot;%3&quot;. Razlog: obje putanje pokazuju na istu lokaciju</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5784"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5791"/>
         <source>Enqueued torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
         <translation>Premještanje torrenta u redu čekanja. Torrent: &quot;%1&quot;. Izvor: &quot;%2&quot;. Odredište: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5811"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5818"/>
         <source>Start moving torrent. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
         <translation>Započni premještanje torrenta. Torrent: &quot;%1&quot;. Odredište: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5884"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5891"/>
         <source>Failed to save Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Nije moguće sačuvati konfiguraciju kategorija. Datoteka: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5931"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5938"/>
         <source>Failed to parse Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Nije uspjelo raščlaniti konfiguraciju kategorija. Datoteka: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6036"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6048"/>
         <source>Successfully parsed the IP filter file. Number of rules applied: %1</source>
         <translation>Uspješno raščlanjena IP datoteka filtera. Broj primijenjenih pravila: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6046"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6058"/>
         <source>Failed to parse the IP filter file</source>
         <translation>Nije uspjelo raščlaniti datoteku IP filtera</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1734"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1739"/>
         <source>Restored torrent. Torrent: &quot;%1&quot;</source>
         <translation>Obnovljen torrent. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3167"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3172"/>
         <source>Added new torrent. Torrent: &quot;%1&quot;</source>
         <translation>Dodan novi torrent. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4381"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4386"/>
         <source>Rejected invalid IP address range while applying the list of banned IP addresses. IP range: &quot;%1&quot;</source>
         <translation>Odbijena je nevažeća IP adresa prilikom primjene liste zabranjenih IP adresa. Raspon IP adresa: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6276"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6288"/>
         <source>Torrent errored. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Greška u torrentu. Torrent: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6332"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6344"/>
         <source>Torrent is missing SSL parameters. Torrent: &quot;%1&quot;. Message: &quot;%2&quot;</source>
         <translation>Torrentu nedostaju SSL parametri. Torrent: &quot;%1&quot;. Poruka: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6395"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6407"/>
         <source>File error alert. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation>Upozorenje na grešku datoteke. Torrent: &quot;%1&quot;. Datoteka: &quot;%2&quot;. Razlog: &quot;%3&quot;</translation>
     </message>
     <message>
-        <source>UPnP/NAT-PMP port mapping failed. Message: &quot;%1&quot;</source>
-        <translation type="vanished">Mapiranje UPnP/NAT-PMP porta nije uspjelo. Poruka: &quot;%1&quot;</translation>
-    </message>
-    <message>
-        <source>UPnP/NAT-PMP port mapping succeeded. Message: &quot;%1&quot;</source>
-        <translation type="vanished">Mapiranje UPnP/NAT-PMP porta je uspjelo. Poruka: &quot;%1&quot;</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6445"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6457"/>
         <source>IP filter</source>
         <comment>this peer was blocked. Reason: IP filter.</comment>
         <translation>IP filter</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6448"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6460"/>
         <source>filtered port (%1)</source>
         <comment>this peer was blocked. Reason: filtered port (8899).</comment>
         <translation>filtrirani port (%1)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6454"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6466"/>
         <source>privileged port (%1)</source>
         <comment>this peer was blocked. Reason: privileged port (80).</comment>
         <translation>privilegovani port (%1)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6493"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6505"/>
         <source>URL seed connection failed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Error: &quot;%3&quot;</source>
         <translation>Povezivanje URL-a nije uspjelo. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Greška: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6548"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6560"/>
         <source>BitTorrent session encountered a serious error. Reason: &quot;%1&quot;</source>
         <translation>Došlo je do ozbiljne greške u BitTorrent sesiji. Razlog: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6746"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6758"/>
         <source>SOCKS5 proxy error. Address: %1. Message: &quot;%2&quot;.</source>
         <translation>Greška SOCKS5 proxyja. Adresa: %1. Poruka: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6451"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6463"/>
         <source>%1 mixed mode restrictions</source>
         <comment>this peer was blocked. Reason: I2P mixed mode restrictions.</comment>
         <translation>%1 ograničenja miješanog načina rada</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5923"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5930"/>
         <source>Failed to load Categories. %1</source>
         <translation>Nije moguće učitati kategorije. %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5938"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5945"/>
         <source>Failed to load Categories configuration. File: &quot;%1&quot;. Error: &quot;Invalid data format&quot;</source>
         <translation>Nije uspjelo učitavanje konfiguracije kategorija. Datoteka: &quot;%1&quot;. Greška: &quot;Nevažeći format podataka&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6457"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6469"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: uTP is disabled.</comment>
         <translation>%1 je onemogućen</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6460"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6472"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: TCP is disabled.</comment>
         <translation>%1 je onemogućen</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6499"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6511"/>
         <source>Received error message from URL seed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Message: &quot;%3&quot;</source>
         <translation>Primljena je poruka o grešci sa URL seed-a. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Poruka: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6508"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6520"/>
         <source>Successfully listening on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;</source>
         <translation>Uspješno slušanje na IP adresi. IP adresa: &quot;%1&quot;. Port: &quot;%2/%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6515"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6527"/>
         <source>Failed to listen on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;. Reason: &quot;%4&quot;</source>
         <translation>Slušanje na IP adresi nije uspjelo. IP adresa: &quot;%1&quot;. Port: &quot;%2/%3&quot;. Razlog: &quot;%4&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6527"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6539"/>
         <source>Detected external IP. IP: &quot;%1&quot;</source>
         <translation>Detektovana vanjska IP adresa. IP adresa: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6673"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6685"/>
         <source>Error: Internal alert queue is full and alerts are dropped, you might see degraded performance. Dropped alert type: &quot;%1&quot;. Message: &quot;%2&quot;</source>
         <translation>Greška: Interni red čekanja za upozorenja je pun i upozorenja su odbačena. Moguće je da ćete primijetiti smanjenje performansi. Vrsta odbačenog upozorenja: &quot;%1&quot;. Poruka: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6689"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6701"/>
         <source>Moved torrent successfully. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
         <translation>Torrent uspješno premješten. Torrent: &quot;%1&quot;. Odredište: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6706"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6718"/>
         <source>Failed to move torrent. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: &quot;%4&quot;</source>
         <translation>Neuspješno premještanje torrenta. Torrent: &quot;%1&quot;. Izvor: &quot;%2&quot;. Odredište: &quot;%3&quot;. Razlog: &quot;%4&quot;</translation>
     </message>
@@ -3046,39 +3059,39 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="41"/>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="67"/>
         <source>The old path is invalid: &apos;%1&apos;.</source>
-        <translation type="unfinished">Stara putanja je nevažeća: &apos;%1&apos;.</translation>
+        <translation>Stara putanja je nevažeća: &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="43"/>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="69"/>
         <source>The new path is invalid: &apos;%1&apos;.</source>
-        <translation type="unfinished">Nova putanja je nevažeća: &apos;%1&apos;.</translation>
+        <translation>Nova putanja je nevažeća: &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="45"/>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="71"/>
         <source>Absolute path isn&apos;t allowed: &apos;%1&apos;.</source>
-        <translation type="unfinished">Apsolutna putanja nije dozvoljena: &apos;%1&apos;.</translation>
+        <translation>Apsolutna putanja nije dozvoljena: &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="55"/>
         <source>The file already exists: &apos;%1&apos;.</source>
-        <translation type="unfinished">Datoteka već postoji: &apos;%1&apos;.</translation>
+        <translation>Datoteka već postoji: &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="59"/>
         <source>No such file: &apos;%1&apos;.</source>
-        <translation type="unfinished">Nema takve datoteke: &apos;%1&apos;.</translation>
+        <translation>Nema takve datoteke: &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="80"/>
         <source>The folder already exists: &apos;%1&apos;.</source>
-        <translation type="unfinished">Fascikla već postoji: &apos;%1&apos;.</translation>
+        <translation>Fascikla već postoji: &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="87"/>
         <source>No such folder: &apos;%1&apos;.</source>
-        <translation type="unfinished">Nema takve mape: &apos;%1&apos;.</translation>
+        <translation>Nema takve mape: &apos;%1&apos;.</translation>
     </message>
 </context>
 <context>
@@ -3099,7 +3112,7 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     <message>
         <location filename="../base/bittorrent/torrentcreator.cpp" line="227"/>
         <source>All files have been filtered out by &apos;Ignore dotfiles&apos; option</source>
-        <translation type="unfinished"></translation>
+        <translation>Sve datoteke su isključene opcijom „Zanemari skrivene datoteke s tačkom na početku naziva“</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcreator.cpp" line="304"/>
@@ -3152,7 +3165,7 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <translation>Neuspješno ponovno učitavanje torrenta. Torrent: %1. Razlog: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/torrentimpl.cpp" line="2867"/>
+        <location filename="../base/bittorrent/torrentimpl.cpp" line="2868"/>
         <source>Missing metadata</source>
         <translation>Nedostajući metapodaci</translation>
     </message>
@@ -3197,7 +3210,7 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     <message>
         <location filename="../app/cmdoptions.cpp" line="401"/>
         <source>Seed mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Mod dijeljenja</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="474"/>
@@ -3325,10 +3338,6 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <translation>Dodaj torrente kao pokrenute ili zaustavljene</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Preskoči provjeru heša</translation>
-    </message>
-    <message>
         <location filename="../app/cmdoptions.cpp" line="403"/>
         <source>Assign torrents to category. If the category doesn&apos;t exist, it will be created.</source>
         <translation>Dodijeli torrente kategoriji. Ako kategorija ne postoji, bit će kreirana.</translation>
@@ -3417,7 +3426,7 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     <message>
         <location filename="../gui/transferlistfilters/categoryfilterwidget.cpp" line="137"/>
         <source>Force start torrents</source>
-        <translation type="unfinished"></translation>
+        <translation>Prisilno pokreni torrente</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/categoryfilterwidget.cpp" line="139"/>
@@ -3451,27 +3460,28 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
 <context>
     <name>ClientDataStorage</name>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="53"/>
+        <location filename="../webui/clientdatastorage.cpp" line="55"/>
         <source>Failed to load web client data. %1</source>
         <translation>Nije moguće učitati podatke web klijenta. %1</translation>
     </message>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="61"/>
+        <location filename="../webui/clientdatastorage.cpp" line="63"/>
         <source>Failed to parse web client data. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Nije uspjelo raščlanjivanje podataka web klijenta. Datoteka: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="68"/>
+        <location filename="../webui/clientdatastorage.cpp" line="70"/>
         <source>Failed to load web client data. File: &quot;%1&quot;. Error: &quot;Invalid data format&quot;</source>
         <translation>Nije uspjelo učitavanje podataka web klijenta. Datoteka: &quot;%1&quot;. Greška: &quot;Nevažeći format podataka&quot;</translation>
     </message>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="113"/>
+        <location filename="../webui/clientdatastorage.cpp" line="124"/>
         <source>Total web client data must not be larger than %1 bytes</source>
         <translation>Ukupni podaci web klijenta ne smiju biti veći od %1 bajtova</translation>
     </message>
     <message>
-        <location filename="../webui/clientdatastorage.cpp" line="116"/>
+        <location filename="../webui/clientdatastorage.cpp" line="133"/>
+        <location filename="../webui/clientdatastorage.cpp" line="140"/>
         <source>Failed to save web client data. Error: &quot;%1&quot;</source>
         <translation>Nije uspjelo spremanje podataka web klijenta. Greška: &quot;%1&quot;</translation>
     </message>
@@ -3559,52 +3569,41 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <translation>Ukloni torrent(e)</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.ui" line="67"/>
         <source>Remember choice</source>
-        <translation>Zapamti izbor</translation>
+        <translation type="vanished">Zapamti izbor</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.ui" line="91"/>
+        <location filename="../gui/deletionconfirmationdialog.ui" line="77"/>
         <source>Also remove the content files</source>
         <translation>Također uklonite datoteke sadržaja</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="48"/>
+        <location filename="../gui/deletionconfirmationdialog.cpp" line="50"/>
         <source>Are you sure you want to remove &apos;%1&apos; from the transfer list?</source>
         <comment>Are you sure you want to remove &apos;ubuntu-linux-iso&apos; from the transfer list?</comment>
         <translation>Jeste li sigurni da želite ukloniti &apos;%1&apos; sa liste za transfer?</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="50"/>
+        <location filename="../gui/deletionconfirmationdialog.cpp" line="52"/>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
         <comment>Are you sure you want to remove these 5 torrents from the transfer list?</comment>
         <translation>Jeste li sigurni da želite ukloniti ove %1 torrente sa liste za transfer?</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="70"/>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="72"/>
         <source>Remove torrent and content</source>
-        <translation>Uklonite torrent i sadržaj</translation>
+        <translation type="vanished">Uklonite torrent i sadržaj</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="70"/>
-        <location filename="../gui/deletionconfirmationdialog.cpp" line="72"/>
         <source>Remove torrent</source>
-        <translation>Ukloni torrent</translation>
+        <translation type="vanished">Ukloni torrent</translation>
     </message>
     <message>
+        <location filename="../gui/deletionconfirmationdialog.ui" line="87"/>
         <source>This choice is remembered for the next removal.</source>
         <translation>Ovaj izbor će biti zapamćen za sljedeće uklanjanje.</translation>
     </message>
     <message>
-        <source>Remove</source>
-        <translation>Ukloni</translation>
-    </message>
-    <message>
-        <source>This choice is remembered for the next removal.</source>
-        <translation>Ovaj izbor će biti zapamćen za sljedeće uklanjanje.</translation>
-    </message>
-    <message>
+        <location filename="../gui/deletionconfirmationdialog.cpp" line="74"/>
         <source>Remove</source>
         <translation>Ukloni</translation>
     </message>
@@ -3673,20 +3672,17 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <translation>Blokirane IP adrese</translation>
     </message>
     <message>
-        <location filename="../gui/executionlogwidget.cpp" line="95"/>
+        <location filename="../gui/executionlogwidget.cpp" line="98"/>
         <source>Copy</source>
         <translation>Kopiraj</translation>
     </message>
     <message>
-        <location filename="../gui/executionlogwidget.cpp" line="99"/>
+        <location filename="../gui/executionlogwidget.cpp" line="102"/>
         <source>Clear</source>
         <translation>Rasčisti</translation>
     </message>
     <message>
-        <source>WebUI Activity</source>
-        <translation>WebUI aktivnost</translation>
-    </message>
-    <message>
+        <location filename="../gui/executionlogwidget.ui" line="48"/>
         <source>WebUI Activity</source>
         <translation>WebUI aktivnost</translation>
     </message>
@@ -4011,34 +4007,34 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
 <context>
     <name>KeyValueDataStorage</name>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="110"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="111"/>
         <source>Inserting (updating) database record failed. Database: %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Umetanje (ažuriranje) zapisa u bazu podataka nije uspjelo. Baza podataka: %1. Greška: %2</translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="155"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="156"/>
         <source>Fetching database record failed. Database: %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Dohvatanje zapisa iz baze podataka nije uspjelo. Baza podataka: %1. Greška: %2</translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="192"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="193"/>
         <source>Deleting database record failed. Database: %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Brisanje zapisa iz baze podataka nije uspjelo. Baza podataka: %1. Greška: %2</translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="406"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="411"/>
         <source>Opening database failed. Database: %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Otvaranje baze podataka nije uspjelo. Baza podataka: %1. Greška: %2</translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="413"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="418"/>
         <source>Starting database transaction failed. Database: %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Pokretanje transakcije baze podataka nije uspjelo. Baza podataka: %1. Greška: %2</translation>
     </message>
     <message>
-        <location filename="../base/keyvaluedatastorage.cpp" line="424"/>
+        <location filename="../base/keyvaluedatastorage.cpp" line="429"/>
         <source>Creating database table failed. Database: %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreiranje tabele u bazi podataka nije uspjelo. Baza podataka: %1. Greška: %2</translation>
     </message>
 </context>
 <context>
@@ -4087,54 +4083,54 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
 <context>
     <name>Main</name>
     <message>
-        <location filename="../app/main.cpp" line="226"/>
+        <location filename="../app/main.cpp" line="230"/>
         <source>%1 is an unknown command line parameter.</source>
         <comment>--random-parameter is an unknown command line parameter.</comment>
         <translation>%1 je nepoznati parametar komandne linije.</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="94"/>
+        <location filename="../app/main.cpp" line="93"/>
         <source>Run application with -h option to read about command line parameters.</source>
         <translation>Pokrenite aplikaciju s opcijom -h da biste pročitali parametre komandne linije.</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="96"/>
+        <location filename="../app/main.cpp" line="95"/>
         <source>Bad command line</source>
         <translation>Loša komandna linija</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="102"/>
+        <location filename="../app/main.cpp" line="101"/>
         <source>Bad command line: </source>
         <translation>Loša komandna linija: </translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="116"/>
+        <location filename="../app/main.cpp" line="115"/>
         <source>An unrecoverable error occurred.</source>
         <translation>Došlo je do nepopravljive greške.</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="124"/>
-        <location filename="../app/main.cpp" line="128"/>
+        <location filename="../app/main.cpp" line="123"/>
+        <location filename="../app/main.cpp" line="127"/>
         <source>qBittorrent has encountered an unrecoverable error.</source>
         <translation>qBittorrent je naišao na nepopravljivu grešku.</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="237"/>
+        <location filename="../app/main.cpp" line="241"/>
         <source>You cannot use %1: qBittorrent is already running.</source>
         <translation>Ne možete koristiti %1: qBittorrent je već pokrenut.</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="244"/>
+        <location filename="../app/main.cpp" line="248"/>
         <source>Another qBittorrent instance is already running.</source>
         <translation>Druga instanca qBittorrent-a je već pokrenuta.</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="300"/>
+        <location filename="../app/main.cpp" line="303"/>
         <source>Found unexpected qBittorrent instance. Exiting this instance. Current process ID: %1.</source>
         <translation>Pronađena je neočekivana instanca qBittorrent-a. Izlaz iz instance. Trenutni ID procesa: %1.</translation>
     </message>
     <message>
-        <location filename="../app/main.cpp" line="309"/>
+        <location filename="../app/main.cpp" line="312"/>
         <source>Error when daemonizing. Reason: &quot;%1&quot;. Error code: %2.</source>
         <translation>Greška prilikom demonizacije. Razlog: &quot;%1&quot;. Kod greške: %2.</translation>
     </message>
@@ -4170,11 +4166,6 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <location filename="../gui/mainwindow.ui" line="101"/>
         <source>&amp;View</source>
         <translation>&amp;Prikaz</translation>
-    </message>
-    <message>
-        <location filename="../gui/mainwindow.ui" line="130"/>
-        <source>Plugins</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="194"/>
@@ -4270,22 +4261,22 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     <message>
         <location filename="../gui/mainwindow.ui" line="504"/>
         <source>Open Destination Folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Otvori Odredišnu Mapu</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="507"/>
         <source>Open Folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Otvori Mapu</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="512"/>
         <source>Manage Plugins...</source>
-        <translation type="unfinished"></translation>
+        <translation> Upravljaj dodacima...</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="515"/>
         <source>Manage installed plugins</source>
-        <translation type="unfinished"></translation>
+        <translation>Upravljaj instaliranim dodacima</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="451"/>
@@ -4321,6 +4312,11 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <location filename="../gui/mainwindow.ui" line="105"/>
         <source>&amp;Log</source>
         <translation>&amp;Zapis</translation>
+    </message>
+    <message>
+        <location filename="../gui/mainwindow.ui" line="130"/>
+        <source>&amp;Plugins</source>
+        <translation>&amp;Dodaci</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="204"/>
@@ -4455,12 +4451,12 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
     <message>
         <location filename="../gui/mainwindow.ui" line="428"/>
         <location filename="../gui/mainwindow.ui" line="462"/>
-        <location filename="../gui/mainwindow.cpp" line="1541"/>
+        <location filename="../gui/mainwindow.cpp" line="1625"/>
         <source>Show</source>
         <translation>Prikaži</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1699"/>
+        <location filename="../gui/mainwindow.cpp" line="1783"/>
         <source>Check for program updates</source>
         <translation>Provjerite ažuriranja programa</translation>
     </message>
@@ -4475,430 +4471,408 @@ Podržava formate: S01E01, 1x1, 2017.12.31 i 31.12.2017 (Formati datuma također
         <translation>Ako vam se sviđa qBittorrent, molimo vas da donirate!</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1779"/>
-        <location filename="../gui/mainwindow.cpp" line="1781"/>
+        <location filename="../gui/mainwindow.cpp" line="1867"/>
+        <location filename="../gui/mainwindow.cpp" line="1869"/>
         <source>Execution Log</source>
         <translation>Zapisnik izvršenja</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="707"/>
+        <location filename="../gui/mainwindow.cpp" line="783"/>
         <source>Clear the password</source>
         <translation>Obriši lozinku</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="221"/>
+        <location filename="../gui/mainwindow.cpp" line="271"/>
         <source>&amp;Set Password</source>
         <translation>&amp;Postavi lozinku</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="171"/>
+        <location filename="../gui/mainwindow.cpp" line="219"/>
         <source>Preferences</source>
         <translation>Postavke</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="222"/>
+        <location filename="../gui/mainwindow.cpp" line="272"/>
         <source>&amp;Clear Password</source>
         <translation>&amp;Obriši lozinku</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="279"/>
+        <location filename="../gui/mainwindow.cpp" line="352"/>
         <source>Transfers</source>
         <translation>Transferi</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="360"/>
+        <location filename="../gui/mainwindow.cpp" line="436"/>
         <source>&amp;Window</source>
         <translation>P&amp;rozor</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="492"/>
-        <location filename="../gui/mainwindow.cpp" line="1312"/>
+        <location filename="../gui/mainwindow.cpp" line="568"/>
+        <location filename="../gui/mainwindow.cpp" line="1393"/>
         <source>qBittorrent is minimized to tray</source>
         <translation>qBittorrent je minimiziran u sistemsku paletu</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="492"/>
-        <location filename="../gui/mainwindow.cpp" line="1219"/>
-        <location filename="../gui/mainwindow.cpp" line="1312"/>
+        <location filename="../gui/mainwindow.cpp" line="568"/>
+        <location filename="../gui/mainwindow.cpp" line="1300"/>
+        <location filename="../gui/mainwindow.cpp" line="1393"/>
         <source>This behavior can be changed in the settings. You won&apos;t be reminded again.</source>
         <translation>Ovo ponašanje se može promijeniti u postavkama. Nećete više dobiti podsjetnik.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="605"/>
+        <location filename="../gui/mainwindow.cpp" line="681"/>
         <source>Icons Only</source>
         <translation>Samo ikone</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="606"/>
+        <location filename="../gui/mainwindow.cpp" line="682"/>
         <source>Text Only</source>
         <translation>Samo tekst</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="607"/>
+        <location filename="../gui/mainwindow.cpp" line="683"/>
         <source>Text Alongside Icons</source>
         <translation>Tekst pored ikona</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="608"/>
+        <location filename="../gui/mainwindow.cpp" line="684"/>
         <source>Text Under Icons</source>
         <translation>Tekst ispod ikona</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="609"/>
+        <location filename="../gui/mainwindow.cpp" line="685"/>
         <source>Follow System Style</source>
         <translation>Pratite stil sistema</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="690"/>
-        <location filename="../gui/mainwindow.cpp" line="1060"/>
+        <location filename="../gui/mainwindow.cpp" line="766"/>
+        <location filename="../gui/mainwindow.cpp" line="1141"/>
         <source>UI lock password</source>
         <translation>Lozinka za zaključavanje korisničkog interfejsa</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="691"/>
-        <location filename="../gui/mainwindow.cpp" line="1061"/>
+        <location filename="../gui/mainwindow.cpp" line="767"/>
+        <location filename="../gui/mainwindow.cpp" line="1142"/>
         <source>Please type the UI lock password:</source>
         <translation>Molimo unesite lozinku za zaključavanje korisničkog interfejsa:</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="708"/>
+        <location filename="../gui/mainwindow.cpp" line="784"/>
         <source>Are you sure you want to clear the password?</source>
         <translation>Jeste li sigurni da želite obrisati lozinku?</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="767"/>
+        <location filename="../gui/mainwindow.cpp" line="848"/>
         <source>Use regular expressions</source>
         <translation>Koristite regularne izraze</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="790"/>
-        <location filename="../gui/mainwindow.cpp" line="792"/>
+        <location filename="../gui/mainwindow.cpp" line="871"/>
+        <location filename="../gui/mainwindow.cpp" line="873"/>
         <source>Search Engine</source>
         <translation>Pretraživač</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="790"/>
+        <location filename="../gui/mainwindow.cpp" line="871"/>
         <source>Search has failed</source>
         <translation>Pretraga nije uspjela</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="792"/>
+        <location filename="../gui/mainwindow.cpp" line="873"/>
         <source>Search has finished</source>
         <translation>Pretraga je završena</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="799"/>
+        <location filename="../gui/mainwindow.cpp" line="308"/>
+        <location filename="../gui/mainwindow.cpp" line="880"/>
         <source>Search</source>
         <translation>Pretraga</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="824"/>
+        <location filename="../gui/mainwindow.cpp" line="905"/>
         <source>Transfers (%1)</source>
         <translation>Transferi (%1)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1083"/>
+        <location filename="../gui/mainwindow.cpp" line="1164"/>
         <source>qBittorrent was just updated and needs to be restarted for the changes to be effective.</source>
         <translation>qBittorrent je upravo ažuriran i potrebno ga je ponovo pokrenuti da bi promjene stupile na snagu.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1219"/>
+        <location filename="../gui/mainwindow.cpp" line="1300"/>
         <source>qBittorrent is closed to tray</source>
         <translation>qBittorrent je zatvoren u sistemskoj paleti</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1239"/>
+        <location filename="../gui/mainwindow.cpp" line="1320"/>
         <source>Some files are currently transferring.</source>
         <translation>Trenutno se prenose neke datoteke.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1239"/>
+        <location filename="../gui/mainwindow.cpp" line="1320"/>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>Jeste li sigurni da želite zatvoriti qBittorrent?</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1241"/>
+        <location filename="../gui/mainwindow.cpp" line="1322"/>
         <source>&amp;No</source>
         <translation>&amp;Ne</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1242"/>
+        <location filename="../gui/mainwindow.cpp" line="1323"/>
         <source>&amp;Yes</source>
         <translation>&amp;Da</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1243"/>
+        <location filename="../gui/mainwindow.cpp" line="1324"/>
         <source>&amp;Always Yes</source>
         <translation>&amp;Uvijek Da</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1372"/>
+        <location filename="../gui/mainwindow.cpp" line="1453"/>
         <source>Options saved.</source>
         <translation>Opcije spašene.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1890"/>
+        <location filename="../gui/mainwindow.cpp" line="1825"/>
+        <source>qBittorrent Kettle Edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/mainwindow.cpp" line="1978"/>
         <source>[PAUSED] %1</source>
         <comment>%1 is the rest of the window title</comment>
         <translation>[PAUZIRANO] %1</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1897"/>
+        <location filename="../gui/mainwindow.cpp" line="1985"/>
         <source>[D: %1, U: %2] %3</source>
         <comment>D = Download; U = Upload; %3 is the rest of the window title</comment>
         <translation>[D: %1, U: %2] %3</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1972"/>
+        <location filename="../gui/mainwindow.cpp" line="2060"/>
         <source>Failed SHA2-256 hash check for Python installer. File: &quot;%1&quot;. Result hash: &quot;%2&quot;. Expected hash: &quot;%3&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Provjera SHA2-256 sažetka instalacijskog programa za Python nije uspjela. Datoteka: &quot;%1&quot;. Dobiveni sažetak: &quot;%2&quot;. Očekivani sažetak: &quot;%3&quot;.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1994"/>
+        <location filename="../gui/mainwindow.cpp" line="2082"/>
         <source>Python installer could not be downloaded. Error: %1.
 Please install it manually.</source>
         <translation>Instalacijski program za Python nije moguće preuzeti. Greška: %1.
 Molimo vas da ga instalirate ručno.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2002"/>
+        <location filename="../gui/mainwindow.cpp" line="2090"/>
         <source>Rename Python installer failed. Source: &quot;%1&quot;. Destination: &quot;%2&quot;.</source>
         <translation>Preimenovanje instalacijskog programa Pythona nije uspjelo. Izvor: &quot;%1&quot;. Odredište: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2019"/>
+        <location filename="../gui/mainwindow.cpp" line="2107"/>
         <source>Python installation success.</source>
         <translation>Uspješna instalacija Pythona.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2034"/>
+        <location filename="../gui/mainwindow.cpp" line="2122"/>
         <source>Exit code: %1.</source>
         <translation>Izlazni kod: %1.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2035"/>
+        <location filename="../gui/mainwindow.cpp" line="2123"/>
         <source>Reason: installer crashed.</source>
         <translation>Razlog: instalacijski program se srušio.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2036"/>
+        <location filename="../gui/mainwindow.cpp" line="2124"/>
         <source>Python installation failed.</source>
         <translation>Instalacija Pythona nije uspjela.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="2039"/>
+        <location filename="../gui/mainwindow.cpp" line="2127"/>
         <source>Launching Python installer. File: &quot;%1&quot;.</source>
         <translation>Pokretanje instalacijskog programa Pythona. Datoteka: &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1641"/>
-        <location filename="../gui/mainwindow.cpp" line="1647"/>
+        <location filename="../gui/mainwindow.cpp" line="1725"/>
+        <location filename="../gui/mainwindow.cpp" line="1731"/>
         <source>Missing Python Runtime</source>
         <translation>Nedostaje Python Runtime</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1714"/>
         <source>qBittorrent Update Available</source>
-        <translation>Dostupno ažuriranje za qBittorrent</translation>
+        <translation type="vanished">Dostupno ažuriranje za qBittorrent</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1642"/>
+        <location filename="../gui/mainwindow.cpp" line="1726"/>
         <source>Python is required to use the search engine but it does not seem to be installed.
 Do you want to install it now?</source>
         <translation>Python je potreban za korištenje pretraživača, ali izgleda da nije instaliran. Želite li ga sada instalirati?</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1648"/>
+        <location filename="../gui/mainwindow.cpp" line="1732"/>
         <source>Python is required to use the search engine but it does not seem to be installed.</source>
         <translation>Python je potreban za korištenje pretraživača, ali izgleda da nije instaliran.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1660"/>
-        <location filename="../gui/mainwindow.cpp" line="1667"/>
+        <location filename="../gui/mainwindow.cpp" line="1744"/>
+        <location filename="../gui/mainwindow.cpp" line="1751"/>
         <source>Old Python Runtime</source>
         <translation>Staro Python okruženje za izvršavanje</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1711"/>
         <source>A new version is available.</source>
-        <translation>Dostupna je nova verzija.</translation>
+        <translation type="vanished">Dostupna je nova verzija.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1712"/>
         <source>Do you want to download %1?</source>
-        <translation>Želite li preuzeti %1?</translation>
+        <translation type="vanished">Želite li preuzeti %1?</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1713"/>
         <source>Open changelog...</source>
-        <translation>Otvori dnevnik promjena...</translation>
+        <translation type="vanished">Otvori dnevnik promjena...</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1735"/>
         <source>No updates available.
 You are already using the latest version.</source>
-        <translation>Nema dostupnih ažuriranja.
+        <translation type="vanished">Nema dostupnih ažuriranja.
 Već koristite najnoviju verziju.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1698"/>
+        <location filename="../gui/mainwindow.cpp" line="1782"/>
         <source>&amp;Check for Updates</source>
         <translation>&amp;Provjeri ažuriranja</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1661"/>
+        <location filename="../gui/mainwindow.cpp" line="1745"/>
         <source>Your Python version (%1) is outdated. Minimum requirement: %2.
 Do you want to install a newer version now?</source>
         <translation>Vaša verzija Pythona (%1) je zastarjela. Minimalni zahtjev: %2.
 Želite li sada instalirati noviju verziju?</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1668"/>
+        <location filename="../gui/mainwindow.cpp" line="1752"/>
         <source>Your Python version (%1) is outdated. Please upgrade to latest version for search engines to work.
 Minimum requirement: %2.</source>
         <translation>Vaša verzija Pythona (%1) je zastarjela. Molimo vas da ažurirate na najnoviju verziju kako bi pretraživači radili.
 Minimalni zahtjev: %2.</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1920"/>
+        <location filename="../gui/mainwindow.cpp" line="2008"/>
         <source>Paused</source>
         <translation>Pauzirano</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1931"/>
+        <location filename="../gui/mainwindow.cpp" line="2019"/>
         <source>Checking for Updates...</source>
         <translation>Provjera ažuriranja...</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1932"/>
+        <location filename="../gui/mainwindow.cpp" line="2020"/>
         <source>Already checking for program updates in the background</source>
         <translation>Već se provjeravaju ažuriranja programa u pozadini</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1948"/>
+        <location filename="../gui/mainwindow.cpp" line="2036"/>
         <source>Python installation in progress...</source>
         <translation>Instalacija Pythona u toku...</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1964"/>
+        <location filename="../gui/mainwindow.cpp" line="2052"/>
         <source>Failed to open Python installer. File: &quot;%1&quot;.</source>
         <translation>Nije moguće otvoriti instalacijski program Pythona. Datoteka: &quot;%1&quot;.</translation>
     </message>
     <message>
-        <source>Failed MD5 hash check for Python installer. File: &quot;%1&quot;. Result hash: &quot;%2&quot;. Expected hash: &quot;%3&quot;.</source>
-        <translation type="vanished">Provjera MD5 heša za instalacijski program Pythona nije uspjela. Datoteka: &quot;%1&quot;. Heš rezultata: &quot;%2&quot;. Očekivani heš: &quot;%3&quot;.</translation>
-    </message>
-    <message>
-        <source>Failed SHA3-512 hash check for Python installer. File: &quot;%1&quot;. Result hash: &quot;%2&quot;. Expected hash: &quot;%3&quot;.</source>
-        <translation type="vanished">Provjera SHA3-512 heša za instalacijski program Pythona nije uspjela. Datoteka: &quot;%1&quot;. Heš rezultata: &quot;%2&quot;. Očekivani heš: &quot;%3&quot;.</translation>
-    </message>
-    <message>
-        <location filename="../gui/mainwindow.cpp" line="1993"/>
+        <location filename="../gui/mainwindow.cpp" line="2081"/>
         <source>Download error</source>
         <translation>Greška pri preuzimanju</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="697"/>
-        <location filename="../gui/mainwindow.cpp" line="1069"/>
+        <location filename="../gui/mainwindow.cpp" line="773"/>
+        <location filename="../gui/mainwindow.cpp" line="1150"/>
         <source>Invalid password</source>
         <translation>Nevažeća lozinka</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="246"/>
+        <location filename="../gui/mainwindow.cpp" line="299"/>
         <source>Filter torrents...</source>
         <translation>Filtriranje torrenta...</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="256"/>
+        <location filename="../gui/mainwindow.cpp" line="324"/>
         <source>Filter by:</source>
         <translation>Filtriraj po:</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="697"/>
+        <location filename="../gui/mainwindow.cpp" line="773"/>
         <source>The password must be at least 3 characters long</source>
         <translation>Lozinka mora biti dugačka najmanje 3 znaka</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="733"/>
-        <location filename="../gui/mainwindow.cpp" line="746"/>
-        <location filename="../gui/mainwindow.cpp" line="748"/>
+        <location filename="../gui/mainwindow.cpp" line="809"/>
+        <location filename="../gui/mainwindow.cpp" line="827"/>
+        <location filename="../gui/mainwindow.cpp" line="829"/>
         <source>RSS (%1)</source>
         <translation>RSS (%1)</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1069"/>
+        <location filename="../gui/mainwindow.cpp" line="1150"/>
         <source>The password is invalid</source>
         <translation>Lozinka je nevažeća</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1914"/>
+        <location filename="../gui/mainwindow.cpp" line="2002"/>
         <source>DL speed: %1</source>
         <comment>e.g: Download speed: 10 KiB/s</comment>
         <translation>Brzina skidanja: %1</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1915"/>
+        <location filename="../gui/mainwindow.cpp" line="2003"/>
         <source>UP speed: %1</source>
         <comment>e.g: Upload speed: 10 KiB/s</comment>
         <translation>Brzina slanja: %1</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1541"/>
+        <location filename="../gui/mainwindow.cpp" line="1625"/>
         <source>Hide</source>
         <translation>Sakrij</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1237"/>
+        <location filename="../gui/mainwindow.cpp" line="1318"/>
         <source>Exiting qBittorrent</source>
         <translation>Izlazak iz qBittorrent-a</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1345"/>
+        <location filename="../gui/mainwindow.cpp" line="1426"/>
         <source>Open Torrent Files</source>
         <translation>Otvorite torrent datoteke</translation>
     </message>
     <message>
-        <location filename="../gui/mainwindow.cpp" line="1346"/>
+        <location filename="../gui/mainwindow.cpp" line="1427"/>
         <source>Torrent Files</source>
         <translation>Torrent datoteke</translation>
     </message>
     <message>
+        <location filename="../gui/mainwindow.cpp" line="1796"/>
         <source>Kettle Edition %1 is available.</source>
         <translation>Kettle Edition %1 je dostupan.</translation>
     </message>
     <message>
+        <location filename="../gui/mainwindow.cpp" line="1809"/>
         <source>qBittorrent Kettle Edition %1 is available. It is downloaded now and installed at 4:00 AM, or when qBittorrent starts next.</source>
         <translation>qBittorrent Kettle Edition %1 je dostupan. Preuzima se sada i instalira u 4:00 ujutro ili pri sljedećem pokretanju qBittorrenta.</translation>
     </message>
     <message>
+        <location filename="../gui/mainwindow.cpp" line="1811"/>
         <source>qBittorrent Kettle Edition %1 is available. It is downloaded now. Turn on &quot;Automatically install Kettle Edition updates&quot; in Options to install it.</source>
         <translation>qBittorrent Kettle Edition %1 je dostupan. Preuzima se sada. Uključite &quot;Automatski instaliraj Kettle Edition nadogradnje&quot; u Opcijama da ga instalirate.</translation>
     </message>
     <message>
+        <location filename="../gui/mainwindow.cpp" line="1816"/>
         <source>You have the latest qBittorrent Kettle Edition (%1).</source>
         <translation>Imate najnoviji qBittorrent Kettle Edition (%1).</translation>
     </message>
     <message>
-        <source>Could not check for qBittorrent Kettle Edition updates. See the Execution Log for details.</source>
-        <translation>Nije moguće provjeriti nadogradnje za qBittorrent Kettle Edition. Pojedinosti pogledajte u dnevniku izvršavanja.</translation>
-    </message>
-    <message>
-        <source>Kettle Edition %1 is available.</source>
-        <translation>Kettle Edition %1 je dostupan.</translation>
-    </message>
-    <message>
-        <source>qBittorrent Kettle Edition %1 is available. It is downloaded now and installed at 4:00 AM, or when qBittorrent starts next.</source>
-        <translation>qBittorrent Kettle Edition %1 je dostupan. Preuzima se sada i instalira u 4:00 ujutro ili pri sljedećem pokretanju qBittorrenta.</translation>
-    </message>
-    <message>
-        <source>qBittorrent Kettle Edition %1 is available. It is downloaded now. Turn on &quot;Automatically install Kettle Edition updates&quot; in Options to install it.</source>
-        <translation>qBittorrent Kettle Edition %1 je dostupan. Preuzima se sada. Uključite &quot;Automatski instaliraj Kettle Edition nadogradnje&quot; u Opcijama da ga instalirate.</translation>
-    </message>
-    <message>
-        <source>You have the latest qBittorrent Kettle Edition (%1).</source>
-        <translation>Imate najnoviji qBittorrent Kettle Edition (%1).</translation>
-    </message>
-    <message>
+        <location filename="../gui/mainwindow.cpp" line="1820"/>
         <source>Could not check for qBittorrent Kettle Edition updates. See the Execution Log for details.</source>
         <translation>Nije moguće provjeriti nadogradnje za qBittorrent Kettle Edition. Pojedinosti pogledajte u dnevniku izvršavanja.</translation>
     </message>
@@ -4982,12 +4956,12 @@ Minimalni zahtjev: %2.</translation>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="236"/>
         <source>Redirect to unsupported or dangerous protocol: &apos;%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Preusmjeravanje na nepodržan ili opasan protokol: &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="244"/>
         <source>Redirect from a secure to an insecure protocol: &apos;%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Preusmjeravanje sa sigurnog na nesigurni protokol: &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="277"/>
@@ -5103,12 +5077,12 @@ Minimalni zahtjev: %2.</translation>
 <context>
     <name>Net::DownloadManager</name>
     <message>
-        <location filename="../base/net/downloadmanager.cpp" line="155"/>
+        <location filename="../base/net/downloadmanager.cpp" line="156"/>
         <source>SSL error, URL: &quot;%1&quot;, errors: &quot;%2&quot;</source>
         <translation>SSL greška, URL: &quot;%1&quot;, greške: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/net/downloadmanager.cpp" line="159"/>
+        <location filename="../base/net/downloadmanager.cpp" line="160"/>
         <source>Ignoring SSL error, URL: &quot;%1&quot;, errors: &quot;%2&quot;</source>
         <translation>Ignorisanje SSL greške, URL: &quot;%1&quot;, greške: &quot;%2&quot;</translation>
     </message>
@@ -6404,63 +6378,63 @@ Minimalni zahtjev: %2.</translation>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="293"/>
         <source>Connection failed, unrecognized reply: %1</source>
-        <translation type="unfinished">Veza nije uspjela, neprepoznat odgovor: %1</translation>
+        <translation>Veza nije uspjela, neprepoznat odgovor: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="319"/>
         <source>STARTTLS is required but was not enabled by the server. Unable to send the email.</source>
-        <translation type="unfinished">STARTTLS je obavezan, ali ga server nije omogućio. Slanje e-pošte nije moguće.</translation>
+        <translation>STARTTLS je obavezan, ali ga server nije omogućio. Slanje e-pošte nije moguće.</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="345"/>
         <source>Authentication failed, msg: %1</source>
-        <translation type="unfinished">Autentifikacija nije uspjela, poruka: %1</translation>
+        <translation>Autentifikacija nije uspjela, poruka: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="364"/>
         <location filename="../base/net/smtpclient.cpp" line="379"/>
         <source>&lt;rcpt to&gt; was rejected by server, msg: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;Rcpt to&gt;je odbijeno od strane servera, poruka: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="366"/>
         <source>&lt;mail from&gt; was rejected by server, msg: %1</source>
-        <translation type="unfinished">&lt;mail from&gt;je odbijeno od strane servera, poruka: %1</translation>
+        <translation>&lt;mail from&gt;je odbijeno od strane servera, poruka: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="392"/>
         <source>&lt;data&gt; was rejected by server, msg: %1</source>
-        <translation type="unfinished">&lt;data&gt;je odbijeno od strane servera, poruka: %1</translation>
+        <translation>&lt;data&gt;je odbijeno od strane servera, poruka: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="406"/>
         <source>Message was rejected by the server, error: %1</source>
-        <translation type="unfinished">Server je odbacio poruku, greška: %1</translation>
+        <translation>Server je odbacio poruku, greška: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="450"/>
         <source>Both EHLO and HELO failed, msg: %1</source>
-        <translation type="unfinished">Ni EHLO ni HELO nisu uspjeli, poruka: %1</translation>
+        <translation>Ni EHLO ni HELO nisu uspjeli, poruka: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="491"/>
         <source>STARTTLS is required but was not offered by the server. Unable to send the email.</source>
-        <translation type="unfinished">STARTTLS je obavezan, ali ga server nije ponudio. Slanje e-pošte nije moguće.</translation>
+        <translation>STARTTLS je obavezan, ali ga server nije ponudio. Slanje e-pošte nije moguće.</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="537"/>
         <source>The SMTP server does not seem to support any of the authentications modes we support [CRAM-MD5|PLAIN|LOGIN], skipping authentication, knowing it is likely to fail... Server Auth Modes: %1</source>
-        <translation type="unfinished">Izgleda da SMTP server ne podržava nijedan od načina autentifikacije koje podržavamo [CRAM-MD5|PLAIN|LOGIN], preskačući autentifikaciju, znajući da će vjerovatno neuspjeti... Načini autentifikacije servera: %1</translation>
+        <translation>Izgleda da SMTP server ne podržava nijedan od načina autentifikacije koje podržavamo [CRAM-MD5|PLAIN|LOGIN], preskačući autentifikaciju, znajući da će vjerovatno neuspjeti... Načini autentifikacije servera: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="622"/>
         <source>Email Notification Error: %1</source>
-        <translation type="unfinished">Greška u obavještenju putem e-pošte: %1</translation>
+        <translation>Greška u obavještenju putem e-pošte: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="634"/>
         <source>Check the email server supports SMTPS (SMTP over SSL) and you are using the correct port</source>
-        <translation type="unfinished">Provjerite da li e-mail server podržava SMTPS (SMTP preko SSL-a) i da li koristite ispravan port.</translation>
+        <translation>Provjerite da li e-mail server podržava SMTPS (SMTP preko SSL-a) i da li koristite ispravan port.</translation>
     </message>
 </context>
 <context>
@@ -6522,366 +6496,368 @@ Minimalni zahtjev: %2.</translation>
         <translation>Opcije</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="52"/>
+        <location filename="../gui/optionsdialog.ui" line="34"/>
         <source>Behavior</source>
         <translation>Ponašanje</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="57"/>
+        <location filename="../gui/optionsdialog.ui" line="39"/>
         <source>Downloads</source>
         <translation>Preuzimanja</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="62"/>
+        <location filename="../gui/optionsdialog.ui" line="44"/>
         <source>Connection</source>
         <translation>Veza</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="67"/>
+        <location filename="../gui/optionsdialog.ui" line="49"/>
         <source>Speed</source>
         <translation>Brzina</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="72"/>
+        <location filename="../gui/optionsdialog.ui" line="54"/>
         <source>BitTorrent</source>
         <translation>BitTorrent</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="82"/>
+        <location filename="../gui/optionsdialog.ui" line="59"/>
         <source>RSS</source>
         <translation>RSS</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="92"/>
+        <location filename="../gui/optionsdialog.ui" line="74"/>
         <source>Advanced</source>
         <translation>Napredno</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="264"/>
+        <location filename="../gui/optionsdialog.ui" line="249"/>
         <source>Customize UI Theme...</source>
         <translation>Prilagodi temu korisničkog interfejsa...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="274"/>
+        <location filename="../gui/optionsdialog.ui" line="259"/>
         <source>Transfer List</source>
         <translation>Lista transfera</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="283"/>
+        <location filename="../gui/optionsdialog.ui" line="268"/>
         <source>Confirm when deleting torrents</source>
         <translation>Potvrdi prilikom brisanja torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="293"/>
+        <location filename="../gui/optionsdialog.ui" line="278"/>
         <source>Use alternating row colors</source>
         <extracomment>In table elements, every other row will have a grey background.</extracomment>
         <translation>Koristite naizmjenične boje redova</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="322"/>
+        <location filename="../gui/optionsdialog.ui" line="307"/>
         <source>Hide zero and infinity values</source>
         <translation>Sakrij vrijednosti nula i beskonačnost</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="330"/>
+        <location filename="../gui/optionsdialog.ui" line="315"/>
         <source>Always</source>
         <translation>Uvijek</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="358"/>
+        <location filename="../gui/optionsdialog.ui" line="343"/>
         <source>Action on double-click</source>
         <translation>Radnja pri dvostrukom kliku</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="364"/>
+        <location filename="../gui/optionsdialog.ui" line="349"/>
         <source>Downloading torrents:</source>
         <translation>Preuzimanje torrenta:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="380"/>
-        <location filename="../gui/optionsdialog.ui" line="429"/>
+        <location filename="../gui/optionsdialog.ui" line="365"/>
+        <location filename="../gui/optionsdialog.ui" line="414"/>
         <source>Open destination folder</source>
         <translation>Otvori odredišnu mapu</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="395"/>
-        <location filename="../gui/optionsdialog.ui" line="444"/>
+        <location filename="../gui/optionsdialog.ui" line="380"/>
+        <location filename="../gui/optionsdialog.ui" line="429"/>
         <source>No action</source>
         <translation>Nema akcije</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="416"/>
+        <location filename="../gui/optionsdialog.ui" line="401"/>
         <source>Completed torrents:</source>
         <translation>Završeni torrenti:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="455"/>
+        <location filename="../gui/optionsdialog.ui" line="440"/>
         <source>Auto hide zero status filters</source>
         <translation>Automatsko skrivanje filtera za nulti status</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="462"/>
+        <location filename="../gui/optionsdialog.ui" line="447"/>
         <source>Use separate &quot;Tracker status&quot; filter. Otherwise it gets merged with &quot;Trackers&quot; filter.</source>
         <translation>Koristite zaseban filter &quot;Status trackera&quot;, inače se spaja s filterom &quot;Trackeri&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="465"/>
+        <location filename="../gui/optionsdialog.ui" line="450"/>
         <source>Use separate &quot;Tracker status&quot; filter</source>
         <translation>Koristite zaseban filter &quot;Status trackera&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="517"/>
+        <location filename="../gui/optionsdialog.ui" line="479"/>
         <source>Desktop</source>
         <translation>Sučelje</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="523"/>
+        <location filename="../gui/optionsdialog.ui" line="485"/>
         <source>Start qBittorrent on Windows start up</source>
         <translation>Pokrenite qBittorrent pri pokretanju Windowsa</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="530"/>
+        <location filename="../gui/optionsdialog.ui" line="492"/>
         <source>Show splash screen on start up</source>
         <translation>Prikaži uvodni ekran pri pokretanju</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="574"/>
+        <location filename="../gui/optionsdialog.ui" line="536"/>
         <source>Confirmation on exit when torrents are active</source>
         <translation>Potvrda pri izlasku kada su torrenti aktivni</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="584"/>
+        <location filename="../gui/optionsdialog.ui" line="546"/>
         <source>Confirmation on auto-exit when downloads finish</source>
         <translation>Potvrda o automatskom izlasku kada se preuzimanja završe</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="641"/>
+        <location filename="../gui/optionsdialog.ui" line="603"/>
         <source>Monochrome</source>
         <translation>Monokromatski</translation>
     </message>
     <message>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;To set qBittorrent as default program for .torrent files and/or Magnet links&lt;br/&gt;you can use &lt;span style=&quot; font-weight:600;&quot;&gt;Default Programs&lt;/span&gt; dialog from &lt;span style=&quot; font-weight:600;&quot;&gt;Control Panel&lt;/span&gt;.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Postavljanje qBittorrent-a kao zadanog programa za .torrent datoteke i/ili Magnet linkove&lt;br/&gt; Možete koristiti dijalog &lt;span style=&quot; font-weight:600;&quot;&gt;Zadani programi&lt;/span&gt; iz &lt;span style=&quot; font-weight:600;&quot;&gt;Kontrolne ploče&lt;/span&gt; .&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="756"/>
+        <location filename="../gui/optionsdialog.ui" line="718"/>
         <source>Show speed in Dock</source>
         <translation>Prikaži brzinu u Docku</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="763"/>
+        <location filename="../gui/optionsdialog.ui" line="725"/>
         <source>Show qBittorrent in menu bar</source>
         <translation>Prikaži qBittorrent u traci izbornika</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="840"/>
+        <location filename="../gui/optionsdialog.ui" line="871"/>
         <source> KiB</source>
         <translation> KiB</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="964"/>
         <source>Show free disk space in status bar</source>
-        <translation type="vanished">Prikaži slobodan prostor na disku u statusnoj traci</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1018"/>
+        <location filename="../gui/optionsdialog.ui" line="971"/>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.ui" line="1063"/>
         <source>Torrent content layout:</source>
         <translation>Raspored sadržaja torrenta:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1029"/>
+        <location filename="../gui/optionsdialog.ui" line="1074"/>
         <source>Original</source>
         <translation>Original</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1034"/>
+        <location filename="../gui/optionsdialog.ui" line="1079"/>
         <source>Create subfolder</source>
         <translation>Kreiraj subfolder</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1039"/>
+        <location filename="../gui/optionsdialog.ui" line="1084"/>
         <source>Don&apos;t create subfolder</source>
         <translation>Ne kreiraj podmapu</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1062"/>
+        <location filename="../gui/optionsdialog.ui" line="1107"/>
         <source>The torrent will be added to the top of the download queue</source>
         <translation>Torrent će biti dodan na vrh liste za preuzimanje</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1065"/>
+        <location filename="../gui/optionsdialog.ui" line="1110"/>
         <source>Add to top of queue</source>
         <extracomment>The torrent will be added to the top of the download queue</extracomment>
         <translation>Dodaj na vrh reda</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1134"/>
+        <location filename="../gui/optionsdialog.ui" line="1179"/>
         <source>Merge trackers to existing torrent</source>
         <translation>Spoji trackere sa postojećim torrentom</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1157"/>
+        <location filename="../gui/optionsdialog.ui" line="1202"/>
         <source>Store backup .torrent file</source>
-        <translation type="unfinished"></translation>
+        <translation>Pohrani rezervnu .torrent datoteku</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1163"/>
+        <location filename="../gui/optionsdialog.ui" line="1208"/>
         <source>Store backup in:</source>
-        <translation type="unfinished"></translation>
+        <translation>Pohrani rezervnu kopiju u:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1173"/>
+        <location filename="../gui/optionsdialog.ui" line="1218"/>
         <source>When torrent finished move backup to:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kada torrent završi, premjesti rezervnu kopiju u:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1183"/>
+        <location filename="../gui/optionsdialog.ui" line="1228"/>
         <source>Remove backup when removing torrent</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukloni rezervnu kopiju prilikom uklanjanja torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1196"/>
+        <location filename="../gui/optionsdialog.ui" line="1241"/>
         <source>De&amp;lete .torrent file afterwards </source>
-        <translation type="unfinished"></translation>
+        <translation>Izbri&amp;ši .torrent datoteke nakon toga </translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1265"/>
+        <location filename="../gui/optionsdialog.ui" line="1310"/>
         <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
         <translation>Neodabrane datoteke čuvajte u mapi &quot;.unwanted&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1541"/>
+        <location filename="../gui/optionsdialog.ui" line="1586"/>
         <source>Add...</source>
         <translation>Dodaj...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1551"/>
+        <location filename="../gui/optionsdialog.ui" line="1596"/>
         <source>Options..</source>
         <translation>Opcije..</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1561"/>
+        <location filename="../gui/optionsdialog.ui" line="1606"/>
         <source>Remove</source>
         <translation>Ukloni</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1628"/>
+        <location filename="../gui/optionsdialog.ui" line="1673"/>
         <source>Email notification &amp;upon download completion</source>
         <translation>Obavještenje &amp;putem e-pošte i nakon završetka preuzimanja</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1686"/>
+        <location filename="../gui/optionsdialog.ui" line="1731"/>
         <source>SMTP encryption:</source>
         <translation>SMTP šifriranje:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1698"/>
+        <location filename="../gui/optionsdialog.ui" line="1743"/>
         <source>Default port: </source>
         <translation>Zadani port:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1767"/>
+        <location filename="../gui/optionsdialog.ui" line="1812"/>
         <source>Send test email</source>
         <translation>Pošalji probni email</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1783"/>
+        <location filename="../gui/optionsdialog.ui" line="1828"/>
         <source>Run on torrent added:</source>
         <translation>Dodato pokretanje na torrentu:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1801"/>
+        <location filename="../gui/optionsdialog.ui" line="1846"/>
         <source>Run on torrent finished:</source>
         <translation>Pokretanje na torrentu završeno:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1873"/>
+        <location filename="../gui/optionsdialog.ui" line="1918"/>
         <source>Peer connection protocol:</source>
         <translation>Protokol za povezivanje ravnopravnih korisnika:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1932"/>
+        <location filename="../gui/optionsdialog.ui" line="1977"/>
         <source>Any</source>
         <translation>Bilo koji</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2082"/>
+        <location filename="../gui/optionsdialog.ui" line="2127"/>
         <source>I2P (experimental)</source>
         <translation>I2P (eksperimentalno)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2144"/>
+        <location filename="../gui/optionsdialog.ui" line="2189"/>
         <source>Mixed mode</source>
         <translation>Mješoviti način rada</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2151"/>
+        <location filename="../gui/optionsdialog.ui" line="2196"/>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished"></translation>
+        <translation>Omogućite I2P Peer Exchange (I2P PeX) da biste pronašli više peerova (zahtijeva ponovno pokretanje)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2239"/>
+        <location filename="../gui/optionsdialog.ui" line="2284"/>
         <source>If checked, hostname lookups are done via the proxy</source>
         <translation>Ako je označeno, pretrage imena hosta se vrše putem proxyja</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2242"/>
+        <location filename="../gui/optionsdialog.ui" line="2287"/>
         <source>Perform hostname lookup via proxy</source>
         <translation>Izvršite pretragu imena hosta putem proxyja</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2302"/>
+        <location filename="../gui/optionsdialog.ui" line="2347"/>
         <source>Use proxy for BitTorrent purposes</source>
         <translation>Koristite proxy za BitTorrent svrhe</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2327"/>
+        <location filename="../gui/optionsdialog.ui" line="2372"/>
         <source>RSS feeds will use proxy</source>
         <translation>RSS feedovi će koristiti proxy</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2330"/>
+        <location filename="../gui/optionsdialog.ui" line="2375"/>
         <source>Use proxy for RSS purposes</source>
         <translation>Koristite proxy za RSS potrebe</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2340"/>
+        <location filename="../gui/optionsdialog.ui" line="2385"/>
         <source>Search engine, software updates or anything else will use proxy</source>
         <translation>Tražilice, ažuriranja softvera ili bilo šta drugo će koristiti proxy</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2343"/>
+        <location filename="../gui/optionsdialog.ui" line="2388"/>
         <source>Use proxy for general purposes</source>
         <translation>Koristite proxy za opšte svrhe</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2356"/>
+        <location filename="../gui/optionsdialog.ui" line="2401"/>
         <source>IP Fi&amp;ltering</source>
         <translation>IP fil&amp;riranje</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2605"/>
+        <location filename="../gui/optionsdialog.ui" line="2650"/>
         <source>Schedule &amp;the use of alternative rate limits</source>
         <translation>&amp;Raspored i korištenje alternativnih ograničenja cijena</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2620"/>
+        <location filename="../gui/optionsdialog.ui" line="2665"/>
         <source>From:</source>
         <comment>From start time</comment>
         <translation>Od:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2650"/>
+        <location filename="../gui/optionsdialog.ui" line="2695"/>
         <source>To:</source>
         <comment>To end time</comment>
         <translation>Do:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2809"/>
+        <location filename="../gui/optionsdialog.ui" line="2854"/>
         <source>Find peers on the DHT network</source>
         <translation>Pronađite korisnike na DHT mreži</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2857"/>
+        <location filename="../gui/optionsdialog.ui" line="2902"/>
         <source>Allow encryption: Connect to peers regardless of setting
 Require encryption: Only connect to peers with protocol encryption
 Disable encryption: Only connect to peers without protocol encryption</source>
@@ -6890,230 +6866,227 @@ Zahtevaj enkripciju: Poveži se samo sa peerovima koji koriste protokol enkripci
 Onemogući enkripciju: Poveži se samo sa peerovima koji ne koriste protokol enkripciju</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2863"/>
+        <location filename="../gui/optionsdialog.ui" line="2908"/>
         <source>Allow encryption</source>
         <translation>Dozvoli šifriranje</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2908"/>
+        <location filename="../gui/optionsdialog.ui" line="2953"/>
         <source>(&lt;a href=&quot;https://github.com/qbittorrent/qBittorrent/wiki/Anonymous-Mode&quot;&gt;More information&lt;/a&gt;)</source>
         <translation>( &lt;a href=&quot;https://github.com/qbittorrent/qBittorrent/wiki/Anonymous-Mode&quot;&gt;Više informacija&lt;/a&gt; )</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2941"/>
+        <location filename="../gui/optionsdialog.ui" line="2986"/>
         <source>Maximum active checking torrents:</source>
         <translation>Maksimalan broj aktivnih provjera torrenta:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2976"/>
+        <location filename="../gui/optionsdialog.ui" line="3021"/>
         <source>&amp;Torrent Queueing</source>
         <translation>&amp;Čekanje torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3200"/>
+        <location filename="../gui/optionsdialog.ui" line="3245"/>
         <source>When total seeding time reaches</source>
         <translation>Kada ukupan vrijeme dijeljenja dostigne</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3223"/>
+        <location filename="../gui/optionsdialog.ui" line="3268"/>
         <source>When inactive seeding time reaches</source>
         <translation>Kada vrijeme neaktivnog dijeljenja dostigne</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3248"/>
+        <location filename="../gui/optionsdialog.ui" line="3293"/>
         <source>Any of the above</source>
         <translation>Bilo koje od gore navedenih</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3258"/>
+        <location filename="../gui/optionsdialog.ui" line="3303"/>
         <source>All the above</source>
         <translation> Sve gore navedeno</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3492"/>
+        <location filename="../gui/optionsdialog.ui" line="817"/>
         <source>Allow closing tabs with middle-click</source>
-        <translation type="unfinished"></translation>
+        <translation>Dozvoli zatvaranje kartica srednjim klikom miša</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3550"/>
+        <location filename="../gui/optionsdialog.ui" line="3478"/>
         <source>RSS Reader</source>
         <translation>RSS čitač</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3556"/>
+        <location filename="../gui/optionsdialog.ui" line="3484"/>
         <source>Enable fetching RSS feeds</source>
         <translation>Omogući preuzimanje RSS feedova</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3565"/>
+        <location filename="../gui/optionsdialog.ui" line="3493"/>
         <source>Feeds refresh interval:</source>
         <translation>Interval osvježavanja feedova:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3601"/>
+        <location filename="../gui/optionsdialog.ui" line="3529"/>
         <source>Same host request delay:</source>
         <translation>Kašnjenje zahtjeva istog hosta:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3621"/>
+        <location filename="../gui/optionsdialog.ui" line="3549"/>
         <source>Maximum number of articles per feed:</source>
         <translation>Maksimalan broj članaka po feedu:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3210"/>
-        <location filename="../gui/optionsdialog.ui" line="3233"/>
-        <location filename="../gui/optionsdialog.ui" line="3572"/>
+        <location filename="../gui/optionsdialog.ui" line="3255"/>
+        <location filename="../gui/optionsdialog.ui" line="3278"/>
+        <location filename="../gui/optionsdialog.ui" line="3500"/>
         <source> min</source>
         <extracomment>minutes</extracomment>
         <translation> minuta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3161"/>
+        <location filename="../gui/optionsdialog.ui" line="3206"/>
         <source>Seeding Limits</source>
         <translation>Ograničenja dijeljenja</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3299"/>
+        <location filename="../gui/optionsdialog.ui" line="3344"/>
         <source>Remove torrent</source>
         <translation>Ukloni torrent</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3304"/>
+        <location filename="../gui/optionsdialog.ui" line="3349"/>
         <source>Remove torrent and its files</source>
         <translation>Uklonite torrent i njegove datoteke</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3309"/>
+        <location filename="../gui/optionsdialog.ui" line="3354"/>
         <source>Enable super seeding for torrent</source>
         <translation>Omogući super-dijeljenje za torrent</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3167"/>
+        <location filename="../gui/optionsdialog.ui" line="3212"/>
         <source>When ratio reaches</source>
         <translation>Kada omjer dostigne</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="494"/>
         <source>Status Bar</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Statusna traka</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="500"/>
         <source>Show free disk space</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Prikaži slobodan prostor na disku</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="507"/>
         <source>Show external IP</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Prikaži vanjsku IP</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="720"/>
+        <location filename="../gui/optionsdialog.ui" line="682"/>
         <source>To set qBittorrent as the default program for .torrent files and Magnet links, click the button below and add them manually:</source>
-        <translation type="unfinished"></translation>
+        <translation>Da biste postavili qBittorrent kao zadani program za .torrent datoteke i Magnet veze, kliknite dugme ispod i dodajte ih ručno:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="736"/>
+        <location filename="../gui/optionsdialog.ui" line="698"/>
         <source>Open Windows Default Apps settings page</source>
-        <translation type="unfinished"></translation>
+        <translation>Otvori stranicu postavki zadanih aplikacija u Windowsu</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2232"/>
+        <location filename="../gui/optionsdialog.ui" line="2277"/>
         <source>Some functions are unavailable with the chosen proxy type!</source>
         <translation>Neke funkcije nisu dostupne s odabranim tipom proxyja!</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2292"/>
+        <location filename="../gui/optionsdialog.ui" line="2337"/>
         <source>Note: The password is saved unencrypted</source>
         <translation>Napomena: Lozinka se čuva nešifrovana</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3294"/>
+        <location filename="../gui/optionsdialog.ui" line="3339"/>
         <source>Stop torrent</source>
         <translation>Zaustavi torrent</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3320"/>
+        <location filename="../gui/optionsdialog.ui" line="3365"/>
         <source>A&amp;utomatically append these trackers to new downloads:</source>
         <translation>Automatski &amp;dodajte ove trackere novim preuzimanjima:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3342"/>
+        <location filename="../gui/optionsdialog.ui" line="3387"/>
         <source>Automatically append trackers from URL to new downloads:</source>
         <translation>Automatski dodaj trackere sa URL-a novim preuzimanjima:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3356"/>
+        <location filename="../gui/optionsdialog.ui" line="3401"/>
         <source>URL:</source>
         <translation>URL:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3368"/>
+        <location filename="../gui/optionsdialog.ui" line="3413"/>
         <source>Fetched trackers</source>
         <translation>Preuzeti trackeri</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3433"/>
+        <location filename="../gui/optionsdialog.ui" line="758"/>
         <source>Search UI</source>
         <translation>Korisnički interfejs za pretragu</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3439"/>
+        <location filename="../gui/optionsdialog.ui" line="764"/>
         <source>Store opened tabs</source>
         <translation>Sačuvaj otvorene kartice</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3451"/>
+        <location filename="../gui/optionsdialog.ui" line="776"/>
         <source>Also store search results</source>
         <translation>Također pohrani rezultate pretrage</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3463"/>
+        <location filename="../gui/optionsdialog.ui" line="788"/>
         <source>History length</source>
         <translation>Dužina historije</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3643"/>
+        <location filename="../gui/optionsdialog.ui" line="3571"/>
         <source>RSS Torrent Auto Downloader</source>
         <translation>Automatsko preuzimanje RSS torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3649"/>
+        <location filename="../gui/optionsdialog.ui" line="3577"/>
         <source>Enable auto downloading of RSS torrents</source>
         <translation>Omogući automatsko preuzimanje RSS torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3656"/>
+        <location filename="../gui/optionsdialog.ui" line="3584"/>
         <source>Edit auto downloading rules...</source>
         <translation>Uredi pravila automatskog preuzimanja...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3666"/>
+        <location filename="../gui/optionsdialog.ui" line="3594"/>
         <source>RSS Smart Episode Filter</source>
         <translation>RSS pametni filter epizoda</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3672"/>
+        <location filename="../gui/optionsdialog.ui" line="3600"/>
         <source>Download REPACK/PROPER episodes</source>
         <translation>Preuzmite REPACK/PROPER epizode</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3679"/>
+        <location filename="../gui/optionsdialog.ui" line="3607"/>
         <source>Filters:</source>
         <translation>Filteri:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3744"/>
+        <location filename="../gui/optionsdialog.ui" line="3672"/>
         <source>Web User Interface (Remote control)</source>
         <translation>Web korisničko sučelje (daljinsko upravljanje)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3770"/>
+        <location filename="../gui/optionsdialog.ui" line="3698"/>
         <source>IP address:</source>
         <translation>IP adresa:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3777"/>
+        <location filename="../gui/optionsdialog.ui" line="3705"/>
         <source>IP address that the Web UI will bind to.
 Specify an IPv4 or IPv6 address. You can specify &quot;0.0.0.0&quot; for any IPv4 address,
 &quot;::&quot; for any IPv6 address, or &quot;*&quot; for both IPv4 and IPv6.</source>
@@ -7122,80 +7095,81 @@ Navedite IPv4 ili IPv6 adresu. Možete navesti &quot;0.0.0.0&quot; za bilo koju 
 &quot;::&quot; za bilo koju IPv6 adresu ili &quot;*&quot; za IPv4 i IPv6.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3878"/>
+        <location filename="../gui/optionsdialog.ui" line="3806"/>
         <source>User</source>
         <translation>Korisnik</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3914"/>
+        <location filename="../gui/optionsdialog.ui" line="3852"/>
         <source>API Key</source>
         <translation>API ključ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3932"/>
+        <location filename="../gui/optionsdialog.ui" line="3870"/>
         <source>Generate a key</source>
         <translation>Generiši ključ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3942"/>
+        <location filename="../gui/optionsdialog.ui" line="3880"/>
         <source>Copy API key</source>
         <translation>Kopiraj API ključ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3953"/>
-        <location filename="../gui/optionsdialog.cpp" line="1585"/>
-        <location filename="../gui/optionsdialog.cpp" line="1638"/>
+        <location filename="../gui/optionsdialog.ui" line="3891"/>
+        <location filename="../gui/optionsdialog.cpp" line="1847"/>
+        <location filename="../gui/optionsdialog.cpp" line="1900"/>
         <source>Generate API key</source>
         <translation>Generiši API ključ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3964"/>
-        <location filename="../gui/optionsdialog.cpp" line="1607"/>
+        <location filename="../gui/optionsdialog.ui" line="3902"/>
+        <location filename="../gui/optionsdialog.cpp" line="1869"/>
         <source>Delete API key</source>
         <translation>Izbriši API ključ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4009"/>
+        <location filename="../gui/optionsdialog.ui" line="3947"/>
         <source>Ban client after consecutive failures:</source>
         <translation>Zabrani klijenta nakon uzastopnih neuspjeha:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4016"/>
+        <location filename="../gui/optionsdialog.ui" line="3967"/>
+        <location filename="../gui/optionsdialog.ui" line="4449"/>
         <source>Never</source>
         <translation>Nikad</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4039"/>
+        <location filename="../gui/optionsdialog.ui" line="3977"/>
         <source>ban for:</source>
         <translation>zabrana za:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4066"/>
+        <location filename="../gui/optionsdialog.ui" line="4001"/>
         <source>Session timeout:</source>
         <translation>Vremensko ograničenje sesije:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4073"/>
+        <location filename="../gui/optionsdialog.ui" line="4008"/>
         <source>Disabled</source>
         <translation>Onemogućeno</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4103"/>
+        <location filename="../gui/optionsdialog.ui" line="4038"/>
         <source>Sessions count limit:</source>
-        <translation type="unfinished"></translation>
+        <translation>Ograničenje broja sesija:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4110"/>
+        <location filename="../gui/optionsdialog.ui" line="4045"/>
         <source>Unlimited</source>
-        <translation type="unfinished">Neograničeno</translation>
+        <translation>Neograničeno</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4218"/>
+        <location filename="../gui/optionsdialog.ui" line="4153"/>
         <source>Server domains:</source>
         <translation>Domene servera:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4225"/>
+        <location filename="../gui/optionsdialog.ui" line="4160"/>
         <source>Whitelist for filtering HTTP Host header values.
 In order to defend against DNS rebinding attack,
 you should put in domain names used by WebUI server.
@@ -7208,497 +7182,479 @@ trebali biste unijeti nazive domena koje koristi WebUI server.
 Koristite &apos;;&apos; za razdvajanje više unosa. Možete koristiti džoker &apos;*&apos;.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3818"/>
+        <location filename="../gui/optionsdialog.ui" line="3746"/>
         <source>&amp;Use HTTPS instead of HTTP</source>
         <translation>&amp;Koristite HTTPS umjesto HTTP-a</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3980"/>
+        <location filename="../gui/optionsdialog.ui" line="3918"/>
         <source>Bypass authentication for clients on localhost</source>
         <translation>Zaobilaženje autentifikacije za klijente na localhostu</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3987"/>
+        <location filename="../gui/optionsdialog.ui" line="3925"/>
         <source>Bypass authentication for clients in whitelisted IP subnets</source>
         <translation>Zaobilaženje autentifikacije za klijente u podmrežama s bijele liste IP adresa</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4000"/>
+        <location filename="../gui/optionsdialog.ui" line="3938"/>
         <source>IP subnet whitelist...</source>
         <translation>Bijela lista IP podmreža...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4138"/>
+        <location filename="../gui/optionsdialog.ui" line="4073"/>
         <source>Use alternative WebUI</source>
         <translation>Koristite alternativni WebUI</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4287"/>
+        <location filename="../gui/optionsdialog.ui" line="4222"/>
         <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
         <translation>Navedite IP adrese (ili podmreže obrnutog proxyja, npr. 0.0.0.0/24) kako biste koristili proslijeđenu adresu klijenta (zaglavlje X-Forwarded-For). Koristite znak &apos;;&apos; za razdvajanje više unosa.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4312"/>
+        <location filename="../gui/optionsdialog.ui" line="4247"/>
         <source>Upda&amp;te my dynamic domain name</source>
         <translation>&amp;Ažuriraj moj dinamički naziv domene</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="606"/>
+        <location filename="../gui/optionsdialog.ui" line="568"/>
         <source>Minimize qBittorrent to notification area</source>
         <translation>Minimiziraj qBittorrent u područje za obavještenja</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="77"/>
         <source>Search</source>
-        <translation>Pretraga</translation>
+        <translation type="vanished">Pretraga</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="87"/>
+        <location filename="../gui/optionsdialog.ui" line="64"/>
         <source>WebUI</source>
         <translation>WebUI</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="138"/>
+        <location filename="../gui/optionsdialog.ui" line="120"/>
         <source>Interface</source>
         <translation>Interfejs</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="158"/>
+        <location filename="../gui/optionsdialog.ui" line="140"/>
         <source>Language:</source>
         <translation>Jezik:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="185"/>
+        <location filename="../gui/optionsdialog.ui" line="167"/>
         <source>Style:</source>
         <translation>Stil:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="204"/>
+        <location filename="../gui/optionsdialog.ui" line="189"/>
         <source>Color scheme:</source>
         <translation>Šema boja:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="303"/>
+        <location filename="../gui/optionsdialog.ui" line="288"/>
         <source>Use different text colors by torrent states</source>
         <translation>Koristite boje teksta po stanju torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="313"/>
+        <location filename="../gui/optionsdialog.ui" line="298"/>
         <source>Make progress bars follow text colors</source>
         <extracomment>Progress bar color is based on text color.</extracomment>
         <translation>Neka trake napretka prate boje teksta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="335"/>
+        <location filename="../gui/optionsdialog.ui" line="320"/>
         <source>Stopped torrents only</source>
         <translation>Samo zaustavljeni torrenti</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="375"/>
-        <location filename="../gui/optionsdialog.ui" line="424"/>
+        <location filename="../gui/optionsdialog.ui" line="360"/>
+        <location filename="../gui/optionsdialog.ui" line="409"/>
         <source>Start / stop torrent</source>
         <translation>Pokreni/zaustavi torrent</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="390"/>
-        <location filename="../gui/optionsdialog.ui" line="439"/>
+        <location filename="../gui/optionsdialog.ui" line="375"/>
+        <location filename="../gui/optionsdialog.ui" line="424"/>
         <source>Open torrent options dialog</source>
         <translation>Otvori dijalog s opcijama torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="475"/>
+        <location filename="../gui/optionsdialog.ui" line="460"/>
         <source>Torrent Content View</source>
         <translation>Pregled sadržaja torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="481"/>
+        <location filename="../gui/optionsdialog.ui" line="466"/>
         <source>Replaces multi-selection (hold Alt key to invert)</source>
         <translation>Zamjenjuje višestruki odabir (držite Alt za obrnut odabir)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="484"/>
+        <location filename="../gui/optionsdialog.ui" line="469"/>
         <source>Drag content from qBittorrent</source>
         <translation>Prevucite sadržaj iz qBittorrenta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="628"/>
+        <location filename="../gui/optionsdialog.ui" line="590"/>
         <source>Tray icon style:</source>
         <translation>Stil ikone u sistemskoj paleti:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="636"/>
-        <location filename="../gui/optionsdialog.cpp" line="322"/>
+        <location filename="../gui/optionsdialog.ui" line="598"/>
+        <location filename="../gui/optionsdialog.cpp" line="565"/>
         <source>Normal</source>
         <translation>Normalno</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="667"/>
+        <location filename="../gui/optionsdialog.ui" line="629"/>
         <source>File association</source>
         <translation>Asocijacija datoteka</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="688"/>
+        <location filename="../gui/optionsdialog.ui" line="650"/>
         <source>Use qBittorrent for .torrent files</source>
         <translation>Koristite qBittorrent za .torrent datoteke</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="695"/>
+        <location filename="../gui/optionsdialog.ui" line="657"/>
         <source>Use qBittorrent for magnet links</source>
         <translation>Koristite qBittorrent za magnet linkove</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="749"/>
         <source>Check for program updates</source>
-        <translation>Provjerite ažuriranja programa</translation>
+        <translation type="vanished">Provjerite ažuriranja programa</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="773"/>
+        <location filename="../gui/optionsdialog.ui" line="735"/>
         <source>Power Management</source>
         <translation>Upravljanje napajanjem</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="796"/>
+        <location filename="../gui/optionsdialog.ui" line="827"/>
         <source>&amp;Log Files</source>
         <translation>&amp;Datoteke dnevnika</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="816"/>
+        <location filename="../gui/optionsdialog.ui" line="847"/>
         <source>Save path:</source>
         <translation>Sačuvaj putanju:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="833"/>
+        <location filename="../gui/optionsdialog.ui" line="864"/>
         <source>Backup the log file after:</source>
         <translation>Napravite sigurnosnu kopiju datoteke dnevnika nakon:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="873"/>
+        <location filename="../gui/optionsdialog.ui" line="904"/>
         <source>Delete backup logs older than:</source>
         <translation>Obriši zapise sigurnosnih kopija starijih od:</translation>
     </message>
     <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">Prikaži vanjsku IP adresu u statusnoj traci</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="988"/>
+        <location filename="../gui/optionsdialog.ui" line="1033"/>
         <source>When adding a torrent</source>
         <translation>Prilikom dodavanja torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1003"/>
+        <location filename="../gui/optionsdialog.ui" line="1048"/>
         <source>Bring torrent dialog to the front</source>
         <translation>Dovedi dijalog torrenta u prvi plan</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1072"/>
+        <location filename="../gui/optionsdialog.ui" line="1117"/>
         <source>The torrent will be added to download list in a stopped state</source>
         <translation>Torrent će biti dodan na listu za preuzimanje u zaustavljenom stanju</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1128"/>
+        <location filename="../gui/optionsdialog.ui" line="1173"/>
         <source>When adding a duplicate torrent</source>
         <translation>Prilikom dodavanja duplikata torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1144"/>
+        <location filename="../gui/optionsdialog.ui" line="1189"/>
         <source>Ask to merge trackers for manually added torrent</source>
         <translation>Pitaj prije spajanja trackera za ručno dodani torrent</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1208"/>
+        <location filename="../gui/optionsdialog.ui" line="1253"/>
         <source>Also delete .torrent files whose addition was cancelled</source>
         <translation>Također izbrišite .torrent datoteke čije je dodavanje otkazano</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1211"/>
+        <location filename="../gui/optionsdialog.ui" line="1256"/>
         <source>Also when addition is cancelled</source>
         <translation>Također kada se dodavanje otkaže</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1233"/>
+        <location filename="../gui/optionsdialog.ui" line="1278"/>
         <source>Warning! Data loss possible!</source>
         <translation>Upozorenje! Moguć je gubitak podataka!</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1282"/>
+        <location filename="../gui/optionsdialog.ui" line="1327"/>
         <source>Saving Management</source>
         <translation>Upravljanje uštedama</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1290"/>
+        <location filename="../gui/optionsdialog.ui" line="1335"/>
         <source>Default Torrent Management Mode:</source>
         <translation>Zadani način upravljanja torrentima:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1307"/>
+        <location filename="../gui/optionsdialog.ui" line="1352"/>
         <source>Manual</source>
         <translation>Ručno</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1312"/>
+        <location filename="../gui/optionsdialog.ui" line="1357"/>
         <source>Automatic</source>
         <translation>Automatski</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1335"/>
+        <location filename="../gui/optionsdialog.ui" line="1380"/>
         <source>When Torrent Category changed:</source>
         <translation>Kada se promijenila kategorija torrenta:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1345"/>
+        <location filename="../gui/optionsdialog.ui" line="1390"/>
         <source>Relocate torrent</source>
         <translation>Premjesti torrent</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1350"/>
+        <location filename="../gui/optionsdialog.ui" line="1395"/>
         <source>Switch torrent to Manual Mode</source>
         <translation>Prebaci torrent u ručni način rada</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1386"/>
-        <location filename="../gui/optionsdialog.ui" line="1427"/>
+        <location filename="../gui/optionsdialog.ui" line="1431"/>
+        <location filename="../gui/optionsdialog.ui" line="1472"/>
         <source>Relocate affected torrents</source>
         <translation>Premjestite pogođene torrente</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1391"/>
-        <location filename="../gui/optionsdialog.ui" line="1432"/>
+        <location filename="../gui/optionsdialog.ui" line="1436"/>
+        <location filename="../gui/optionsdialog.ui" line="1477"/>
         <source>Switch affected torrents to Manual Mode</source>
         <translation>Prebacite pogođene torrente u ručni način rada</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1469"/>
+        <location filename="../gui/optionsdialog.ui" line="1514"/>
         <source>Default Save Path:</source>
         <translation>Zadana putanja za spremanje:</translation>
     </message>
     <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Kopirajte .torrent datoteke na:</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="594"/>
+        <location filename="../gui/optionsdialog.ui" line="556"/>
         <source>Show &amp;qBittorrent in notification area</source>
         <translation>Prikaži &amp;qBittorrent u području za obavještenja</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="994"/>
+        <location filename="../gui/optionsdialog.ui" line="1039"/>
         <source>Display &amp;torrent content and some options</source>
         <translation>&amp;Prikaz torrent sadržaja i neke opcije</translation>
     </message>
     <message>
-        <source>De&amp;lete .torrent files afterwards </source>
-        <translation type="vanished">Izbri&amp;ši .torrent datoteke nakon toga </translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">Kopirajte .torrent datoteke za završena preuzimanja na:</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.ui" line="1251"/>
+        <location filename="../gui/optionsdialog.ui" line="1296"/>
         <source>Pre-allocate disk space for all files</source>
         <translation>Unaprijed dodijelite prostor na disku za sve datoteke</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="229"/>
+        <location filename="../gui/optionsdialog.ui" line="214"/>
         <source>Use custom UI Theme</source>
         <translation>Koristite prilagođenu temu korisničkog interfejsa</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="238"/>
+        <location filename="../gui/optionsdialog.ui" line="223"/>
         <source>UI Theme file:</source>
         <translation>Datoteka UI teme:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="149"/>
+        <location filename="../gui/optionsdialog.ui" line="131"/>
         <source>Changing Interface settings requires application restart</source>
         <translation>Promjena postavki interfejsa zahtijeva ponovno pokretanje aplikacije</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="280"/>
+        <location filename="../gui/optionsdialog.ui" line="265"/>
         <source>Shows a confirmation dialog upon torrent deletion</source>
         <translation>Prikazuje dijalog za potvrdu nakon brisanja torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="385"/>
-        <location filename="../gui/optionsdialog.ui" line="434"/>
+        <location filename="../gui/optionsdialog.ui" line="370"/>
+        <location filename="../gui/optionsdialog.ui" line="419"/>
         <source>Preview file, otherwise open destination folder</source>
         <translation>Pregled datoteke, u suprotnom otvorite odredišnu mapu</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="571"/>
+        <location filename="../gui/optionsdialog.ui" line="533"/>
         <source>Shows a confirmation dialog when exiting with active torrents</source>
         <translation>Prikazuje dijalog za potvrdu prilikom izlaska s aktivnim torrentima</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="603"/>
+        <location filename="../gui/optionsdialog.ui" line="565"/>
         <source>When minimizing, the main window is closed and must be reopened from the systray icon</source>
         <translation>Prilikom minimiziranja, glavni prozor se zatvara i mora se ponovo otvoriti iz ikone u sistemskoj paleti</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="616"/>
+        <location filename="../gui/optionsdialog.ui" line="578"/>
         <source>The systray icon will still be visible when closing the main window</source>
         <translation>Ikona sistemske trake će i dalje biti vidljiva prilikom zatvaranja glavnog prozora</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="619"/>
+        <location filename="../gui/optionsdialog.ui" line="581"/>
         <source>Close qBittorrent to notification area</source>
         <extracomment>The systray icon will still be visible when closing the main window</extracomment>
         <translation>Zatvori qBittorrent u područje za obavještenja</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="779"/>
+        <location filename="../gui/optionsdialog.ui" line="741"/>
         <source>Inhibit system sleep when torrents are downloading</source>
         <translation>Spreči stanje mirovanja sistema tokom preuzimanja torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="786"/>
+        <location filename="../gui/optionsdialog.ui" line="748"/>
         <source>Inhibit system sleep when torrents are seeding</source>
         <translation>Spreči stanje mirovanja sistema kada se torrenti zasijuju</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="830"/>
+        <location filename="../gui/optionsdialog.ui" line="861"/>
         <source>Creates an additional log file after the log file reaches the specified file size</source>
         <translation>Kreira dodatnu datoteku dnevnika nakon što datoteka dnevnika dostigne određenu veličinu datoteke</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="897"/>
+        <location filename="../gui/optionsdialog.ui" line="928"/>
         <source>days</source>
         <extracomment>Delete backup logs older than 10 days</extracomment>
         <translation>dana</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="902"/>
+        <location filename="../gui/optionsdialog.ui" line="933"/>
         <source>months</source>
         <extracomment>Delete backup logs older than 10 months</extracomment>
         <translation>mjeseci</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="907"/>
+        <location filename="../gui/optionsdialog.ui" line="938"/>
         <source>years</source>
         <extracomment>Delete backup logs older than 10 years</extracomment>
         <translation>godina</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="933"/>
+        <location filename="../gui/optionsdialog.ui" line="978"/>
         <source>Log performance warnings</source>
         <translation>Upozorenja o performansama zapisnika</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1075"/>
+        <location filename="../gui/optionsdialog.ui" line="1120"/>
         <source>Do not start the download automatically</source>
         <extracomment>The torrent will be added to download list in a stopped state</extracomment>
         <translation>Ne pokreći preuzimanje automatski</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1193"/>
+        <location filename="../gui/optionsdialog.ui" line="1238"/>
         <source>Whether the .torrent file should be deleted after adding it</source>
         <translation>Da li .torrent datoteku treba izbrisati nakon dodavanja</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1248"/>
+        <location filename="../gui/optionsdialog.ui" line="1293"/>
         <source>Allocate full file sizes on disk before starting downloads, to minimize fragmentation. Only useful for HDDs.</source>
         <translation>Dodijelite pune veličine datoteka na disku prije početka preuzimanja kako biste smanjili fragmentaciju. Korisno samo za tvrde diskove.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1258"/>
+        <location filename="../gui/optionsdialog.ui" line="1303"/>
         <source>Append .!qB extension to incomplete files</source>
         <translation>Dodavanje ekstenzije .!qB nepotpunim datotekama</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1272"/>
+        <location filename="../gui/optionsdialog.ui" line="1317"/>
         <source>When a torrent is downloaded, offer to add torrents from any .torrent files found inside it</source>
         <translation>Kada se preuzme torrent, ponudi dodavanje torrenta iz bilo kojih .torrent datoteka koje se nalaze u njemu</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1275"/>
+        <location filename="../gui/optionsdialog.ui" line="1320"/>
         <source>Enable recursive download dialog</source>
         <translation>Omogući rekurzivni dijalog za preuzimanje</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1302"/>
+        <location filename="../gui/optionsdialog.ui" line="1347"/>
         <source>Automatic: Various torrent properties (e.g. save path) will be decided by the associated category
 Manual: Various torrent properties (e.g. save path) must be assigned manually</source>
         <translation>Automatski: Različita svojstva torrenta (npr. putanja spremanja) bit će određena odgovarajućom kategorijom.
 Ručno: Različita svojstva torrenta (npr. putanja spremanja) moraju se dodijeliti ručno</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1373"/>
+        <location filename="../gui/optionsdialog.ui" line="1418"/>
         <source>When Default Save/Incomplete Path changed:</source>
         <translation>Kada se promijeni zadana putanja za spremanje/nepotpuno spremanje:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1414"/>
+        <location filename="../gui/optionsdialog.ui" line="1459"/>
         <source>When Category Save Path changed:</source>
         <translation>Kada se promijenila putanja spremanja kategorije:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1460"/>
+        <location filename="../gui/optionsdialog.ui" line="1505"/>
         <source>Use Category paths in Manual Mode</source>
         <translation>Koristite putanje kategorija u ručnom načinu rada</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1457"/>
+        <location filename="../gui/optionsdialog.ui" line="1502"/>
         <source>Resolve relative Save Path against appropriate Category path instead of Default one</source>
         <translation>Razriješi relativnu putanju spremanja u odnosu na odgovarajuću putanju kategorije umjesto zadane</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="251"/>
+        <location filename="../gui/optionsdialog.ui" line="236"/>
         <source>Use icons from system theme</source>
         <translation>Koristite ikone iz sistemske teme</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="542"/>
+        <location filename="../gui/optionsdialog.ui" line="504"/>
         <source>Window state on start up:</source>
         <translation>Stanje prozora pri pokretanju:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="549"/>
+        <location filename="../gui/optionsdialog.ui" line="511"/>
         <source>qBittorrent window state on start up</source>
         <translation>Stanje prozora qBittorrent-a pri pokretanju</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1084"/>
+        <location filename="../gui/optionsdialog.ui" line="1129"/>
         <source>Torrent stop condition:</source>
         <translation>Uslov zaustavljanja torrenta:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1095"/>
-        <location filename="../gui/optionsdialog.cpp" line="586"/>
-        <location filename="../gui/optionsdialog.cpp" line="700"/>
-        <location filename="../gui/optionsdialog.cpp" line="712"/>
+        <location filename="../gui/optionsdialog.ui" line="1140"/>
+        <location filename="../gui/optionsdialog.cpp" line="830"/>
+        <location filename="../gui/optionsdialog.cpp" line="944"/>
+        <location filename="../gui/optionsdialog.cpp" line="956"/>
         <source>None</source>
         <translation>Nema</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1100"/>
-        <location filename="../gui/optionsdialog.cpp" line="587"/>
+        <location filename="../gui/optionsdialog.ui" line="1145"/>
+        <location filename="../gui/optionsdialog.cpp" line="831"/>
         <source>Metadata received</source>
         <translation>Primljeni metapodaci</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1105"/>
-        <location filename="../gui/optionsdialog.cpp" line="589"/>
+        <location filename="../gui/optionsdialog.ui" line="1150"/>
+        <location filename="../gui/optionsdialog.cpp" line="833"/>
         <source>Files checked</source>
         <translation>Datoteke provjerene</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1479"/>
+        <location filename="../gui/optionsdialog.ui" line="1524"/>
         <source>Use another path for incomplete torrents:</source>
         <translation>Koristite drugu putanju za nepotpune torrente:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1494"/>
+        <location filename="../gui/optionsdialog.ui" line="1539"/>
         <source>Automatically add torrents from:</source>
         <translation>Automatski dodaj torrente iz:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1588"/>
+        <location filename="../gui/optionsdialog.ui" line="1633"/>
         <source>Excluded file names</source>
         <translation>Isključena imena datoteka</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1600"/>
+        <location filename="../gui/optionsdialog.ui" line="1645"/>
         <source>Blacklist filtered file names from being downloaded from torrent(s).
 Files matching any of the filters in this list will have their priority automatically set to &quot;Do not download&quot;.
 
@@ -7727,905 +7683,916 @@ readme.txt: filtrira tačan naziv datoteke.
 readme[0-9].txt: filtrira &apos;readme1.txt&apos;, &apos;readme2.txt&apos; ali ne &apos;readme10.txt&apos;.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1659"/>
+        <location filename="../gui/optionsdialog.ui" line="1704"/>
         <source>Receiver</source>
         <translation>Primatelj</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1662"/>
+        <location filename="../gui/optionsdialog.ui" line="1707"/>
         <source>To:</source>
         <comment>To receiver</comment>
         <translation>Do:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1672"/>
+        <location filename="../gui/optionsdialog.ui" line="1717"/>
         <source>SMTP server:</source>
         <translation>SMTP server:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1642"/>
+        <location filename="../gui/optionsdialog.ui" line="1687"/>
         <source>Sender</source>
         <translation>Pošiljaoc</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1645"/>
+        <location filename="../gui/optionsdialog.ui" line="1690"/>
         <source>From:</source>
         <comment>From sender</comment>
         <translation>Od:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1722"/>
-        <location filename="../gui/optionsdialog.ui" line="3872"/>
+        <location filename="../gui/optionsdialog.ui" line="1767"/>
+        <location filename="../gui/optionsdialog.ui" line="3800"/>
         <source>Authentication</source>
         <translation>Autentifikacija</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1734"/>
-        <location filename="../gui/optionsdialog.ui" line="2266"/>
-        <location filename="../gui/optionsdialog.ui" line="3884"/>
-        <location filename="../gui/optionsdialog.ui" line="4370"/>
+        <location filename="../gui/optionsdialog.ui" line="1779"/>
+        <location filename="../gui/optionsdialog.ui" line="2311"/>
+        <location filename="../gui/optionsdialog.ui" line="3812"/>
+        <location filename="../gui/optionsdialog.ui" line="4305"/>
         <source>Username:</source>
         <translation>Korisničko ime:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1744"/>
-        <location filename="../gui/optionsdialog.ui" line="2276"/>
-        <location filename="../gui/optionsdialog.ui" line="3894"/>
-        <location filename="../gui/optionsdialog.ui" line="4380"/>
+        <location filename="../gui/optionsdialog.ui" line="1789"/>
+        <location filename="../gui/optionsdialog.ui" line="2321"/>
+        <location filename="../gui/optionsdialog.ui" line="3822"/>
+        <location filename="../gui/optionsdialog.ui" line="4315"/>
         <source>Password:</source>
         <translation>Lozinka:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1777"/>
+        <location filename="../gui/optionsdialog.ui" line="1822"/>
         <source>Run external program</source>
         <translation>Pokreni eksterni program</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1819"/>
+        <location filename="../gui/optionsdialog.ui" line="1864"/>
         <source>Show console window</source>
         <translation>Prikaži prozor konzole</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1881"/>
+        <location filename="../gui/optionsdialog.ui" line="1926"/>
         <source>TCP and μTP</source>
         <translation>TCP i μTP</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1914"/>
+        <location filename="../gui/optionsdialog.ui" line="1959"/>
         <source>Listening Port</source>
         <translation>Port za slušanje</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1922"/>
+        <location filename="../gui/optionsdialog.ui" line="1967"/>
         <source>Port used for incoming connections:</source>
         <translation>Port koji se koristi za dolazne veze:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1929"/>
+        <location filename="../gui/optionsdialog.ui" line="1974"/>
         <source>Set to 0 to let your system pick an unused port</source>
         <translation>Postavite na 0 da biste dozvolili sistemu da odabere nekorišteni port</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1942"/>
+        <location filename="../gui/optionsdialog.ui" line="1987"/>
         <source>Random</source>
         <translation>Nasumično</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1964"/>
+        <location filename="../gui/optionsdialog.ui" line="2009"/>
         <source>Use UPnP / NAT-PMP port forwarding from my router</source>
         <translation>Koristi UPnP / NAT-PMP prosljeđivanje portova s mog rutera</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1977"/>
+        <location filename="../gui/optionsdialog.ui" line="2022"/>
         <source>Connections Limits</source>
         <translation>Ograničenja veza</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2022"/>
+        <location filename="../gui/optionsdialog.ui" line="2067"/>
         <source>Maximum number of connections per torrent:</source>
         <translation>Maksimalan broj konekcija po torrentu:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="1983"/>
+        <location filename="../gui/optionsdialog.ui" line="2028"/>
         <source>Global maximum number of connections:</source>
         <translation>Globalni maksimalni broj konekcija:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2062"/>
+        <location filename="../gui/optionsdialog.ui" line="2107"/>
         <source>Maximum number of upload slots per torrent:</source>
         <translation>Maksimalan broj slotova za upload po torrentu:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2045"/>
+        <location filename="../gui/optionsdialog.ui" line="2090"/>
         <source>Global maximum number of upload slots:</source>
         <translation>Globalni maksimalni broj slotova za otpremanje:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2164"/>
+        <location filename="../gui/optionsdialog.ui" line="2209"/>
         <source>Proxy Server</source>
         <translation>Proxy server</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2172"/>
+        <location filename="../gui/optionsdialog.ui" line="2217"/>
         <source>Type:</source>
         <translation>Vrsta:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="974"/>
+        <location filename="../gui/optionsdialog.cpp" line="1218"/>
         <source>SOCKS4</source>
         <translation>ČARAPE4</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="975"/>
+        <location filename="../gui/optionsdialog.cpp" line="1219"/>
         <source>SOCKS5</source>
         <translation>ČARAPE5</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="976"/>
+        <location filename="../gui/optionsdialog.cpp" line="1220"/>
         <source>HTTP</source>
         <translation>HTTP</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2096"/>
-        <location filename="../gui/optionsdialog.ui" line="2182"/>
+        <location filename="../gui/optionsdialog.ui" line="2141"/>
+        <location filename="../gui/optionsdialog.ui" line="2227"/>
         <source>Host:</source>
         <translation>Host:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2106"/>
-        <location filename="../gui/optionsdialog.ui" line="2192"/>
-        <location filename="../gui/optionsdialog.ui" line="3786"/>
+        <location filename="../gui/optionsdialog.ui" line="2151"/>
+        <location filename="../gui/optionsdialog.ui" line="2237"/>
+        <location filename="../gui/optionsdialog.ui" line="3714"/>
         <source>Port:</source>
         <translation>Port:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2314"/>
+        <location filename="../gui/optionsdialog.ui" line="2359"/>
         <source>Otherwise, the proxy server is only used for tracker connections</source>
         <translation>U suprotnom, proxy server se koristi samo za veze s trackerom</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2317"/>
+        <location filename="../gui/optionsdialog.ui" line="2362"/>
         <source>Use proxy for peer connections</source>
         <translation>Koristite proxy za peer veze</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2252"/>
+        <location filename="../gui/optionsdialog.ui" line="2297"/>
         <source>A&amp;uthentication</source>
         <translation>&amp;Autentifikacija</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2364"/>
+        <location filename="../gui/optionsdialog.ui" line="2409"/>
         <source>Filter path (.dat, .p2p, .p2b):</source>
         <translation>Putanja filtera (.dat, .p2p, .p2b):</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2374"/>
+        <location filename="../gui/optionsdialog.ui" line="2419"/>
         <source>Reload the filter</source>
         <translation>Ponovo napunite filter</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2389"/>
+        <location filename="../gui/optionsdialog.ui" line="2434"/>
         <source>Manually banned IP addresses...</source>
         <translation>Ručno zabranjene IP adrese...</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2396"/>
+        <location filename="../gui/optionsdialog.ui" line="2441"/>
         <source>Apply to trackers</source>
         <translation>Primijeni na trackere</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2454"/>
+        <location filename="../gui/optionsdialog.ui" line="2499"/>
         <source>Global Rate Limits</source>
         <translation>Globalna ograničenja cijena</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2470"/>
-        <location filename="../gui/optionsdialog.ui" line="2509"/>
-        <location filename="../gui/optionsdialog.ui" line="2547"/>
-        <location filename="../gui/optionsdialog.ui" line="2586"/>
-        <location filename="../gui/optionsdialog.ui" line="2995"/>
-        <location filename="../gui/optionsdialog.ui" line="3028"/>
-        <location filename="../gui/optionsdialog.ui" line="3048"/>
+        <location filename="../gui/optionsdialog.ui" line="2515"/>
+        <location filename="../gui/optionsdialog.ui" line="2554"/>
+        <location filename="../gui/optionsdialog.ui" line="2592"/>
+        <location filename="../gui/optionsdialog.ui" line="2631"/>
+        <location filename="../gui/optionsdialog.ui" line="3040"/>
+        <location filename="../gui/optionsdialog.ui" line="3073"/>
+        <location filename="../gui/optionsdialog.ui" line="3093"/>
         <source>∞</source>
         <translation>∞</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2473"/>
-        <location filename="../gui/optionsdialog.ui" line="2512"/>
-        <location filename="../gui/optionsdialog.ui" line="2550"/>
-        <location filename="../gui/optionsdialog.ui" line="2589"/>
-        <location filename="../gui/optionsdialog.ui" line="3080"/>
-        <location filename="../gui/optionsdialog.ui" line="3116"/>
+        <location filename="../gui/optionsdialog.ui" line="2518"/>
+        <location filename="../gui/optionsdialog.ui" line="2557"/>
+        <location filename="../gui/optionsdialog.ui" line="2595"/>
+        <location filename="../gui/optionsdialog.ui" line="2634"/>
+        <location filename="../gui/optionsdialog.ui" line="3125"/>
+        <location filename="../gui/optionsdialog.ui" line="3161"/>
         <source> KiB/s</source>
         <translation> KiB/s</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2463"/>
-        <location filename="../gui/optionsdialog.ui" line="2540"/>
+        <location filename="../gui/optionsdialog.ui" line="2508"/>
+        <location filename="../gui/optionsdialog.ui" line="2585"/>
         <source>Upload:</source>
         <translation>Otpremi:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2502"/>
-        <location filename="../gui/optionsdialog.ui" line="2579"/>
+        <location filename="../gui/optionsdialog.ui" line="2547"/>
+        <location filename="../gui/optionsdialog.ui" line="2624"/>
         <source>Download:</source>
         <translation>Preuzimanje:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2531"/>
+        <location filename="../gui/optionsdialog.ui" line="2576"/>
         <source>Alternative Rate Limits</source>
         <translation>Alternativna ograničenja cijena</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2617"/>
+        <location filename="../gui/optionsdialog.ui" line="2662"/>
         <source>Start time</source>
         <translation>Vrijeme početka</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2647"/>
+        <location filename="../gui/optionsdialog.ui" line="2692"/>
         <source>End time</source>
         <translation>Vrijeme završetka</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2687"/>
+        <location filename="../gui/optionsdialog.ui" line="2732"/>
         <source>When:</source>
         <translation>Kada:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2701"/>
+        <location filename="../gui/optionsdialog.ui" line="2746"/>
         <source>Every day</source>
         <translation>Svaki dan</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2706"/>
+        <location filename="../gui/optionsdialog.ui" line="2751"/>
         <source>Weekdays</source>
         <translation>Radnim danima</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2711"/>
+        <location filename="../gui/optionsdialog.ui" line="2756"/>
         <source>Weekends</source>
         <translation>Vikendi</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2725"/>
+        <location filename="../gui/optionsdialog.ui" line="2770"/>
         <source>Rate Limits Settings</source>
         <translation>Postavke ograničenja brzine</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2745"/>
+        <location filename="../gui/optionsdialog.ui" line="2790"/>
         <source>Apply rate limit to peers on LAN</source>
         <translation>Primijeni ograničenje brzine na peer-ove na LAN-u</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2738"/>
+        <location filename="../gui/optionsdialog.ui" line="2783"/>
         <source>Apply rate limit to transport overhead</source>
         <translation>Primijenite ograničenje cijene na režijske troškove prijevoza</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2141"/>
+        <location filename="../gui/optionsdialog.ui" line="2186"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If &quot;mixed mode&quot; is enabled I2P torrents are allowed to also get peers from other sources than the tracker, and connect to regular IPs, not providing any anonymization. This may be useful if the user is not interested in the anonymization of I2P, but still wants to be able to connect to I2P peers.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ako je omogućen &quot;mješoviti način rada&quot;, I2P torrentima je dozvoljeno da dobijaju peer-ove i iz drugih izvora osim trackera i da se povezuju na regularne IP adrese, bez pružanja anonimnosti. Ovo može biti korisno ako korisnik nije zainteresovan za anonimizaciju I2P-a, ali i dalje želi da se poveže sa I2P peer-ovima.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2731"/>
+        <location filename="../gui/optionsdialog.ui" line="2776"/>
         <source>Apply rate limit to µTP protocol</source>
         <translation>Primijeni ograničenje brzine na µTP protokol</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2803"/>
+        <location filename="../gui/optionsdialog.ui" line="2848"/>
         <source>Privacy</source>
         <translation>Privatnost</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2812"/>
+        <location filename="../gui/optionsdialog.ui" line="2857"/>
         <source>Enable DHT (decentralized network) to find more peers</source>
         <translation>Omogućite DHT (decentraliziranu mrežu) da biste pronašli više peerova</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2822"/>
+        <location filename="../gui/optionsdialog.ui" line="2867"/>
         <source>Exchange peers with compatible Bittorrent clients (µTorrent, Vuze, ...)</source>
         <translation>Razmjena peer-ova sa kompatibilnim Bittorrent klijentima (µTorrent, Vuze, ...)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2825"/>
+        <location filename="../gui/optionsdialog.ui" line="2870"/>
         <source>Enable Peer Exchange (PeX) to find more peers</source>
         <translation>Omogućite Peer Exchange (PeX) da biste pronašli više peerova</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2835"/>
+        <location filename="../gui/optionsdialog.ui" line="2880"/>
         <source>Look for peers on your local network</source>
         <translation>Traži peerove na lokalnoj mreži</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2838"/>
+        <location filename="../gui/optionsdialog.ui" line="2883"/>
         <source>Enable Local Peer Discovery to find more peers</source>
         <translation>Omogući pronalaženje lokalnih peerova da biste našli više peerova</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2850"/>
+        <location filename="../gui/optionsdialog.ui" line="2895"/>
         <source>Encryption mode:</source>
         <translation>Način šifriranja:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2868"/>
+        <location filename="../gui/optionsdialog.ui" line="2913"/>
         <source>Require encryption</source>
         <translation>Zahtijeva šifriranje</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2873"/>
+        <location filename="../gui/optionsdialog.ui" line="2918"/>
         <source>Disable encryption</source>
         <translation>Onemogući šifriranje</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2898"/>
+        <location filename="../gui/optionsdialog.ui" line="2943"/>
         <source>Enable when using a proxy or a VPN connection</source>
         <translation>Omogući kada koristite proxy ili VPN vezu</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2901"/>
+        <location filename="../gui/optionsdialog.ui" line="2946"/>
         <source>Enable anonymous mode</source>
         <translation>Omogući anonimni način rada</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="2988"/>
+        <location filename="../gui/optionsdialog.ui" line="3033"/>
         <source>Maximum active downloads:</source>
         <translation>Maksimalan broj aktivnih preuzimanja:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3021"/>
+        <location filename="../gui/optionsdialog.ui" line="3066"/>
         <source>Maximum active uploads:</source>
         <translation>Maksimalan broj aktivnih otpremanja:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3041"/>
+        <location filename="../gui/optionsdialog.ui" line="3086"/>
         <source>Maximum active torrents:</source>
         <translation>Maksimalan broj aktivnih torrenta:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3061"/>
+        <location filename="../gui/optionsdialog.ui" line="3106"/>
         <source>Do not count slow torrents in these limits</source>
         <translation>Ne uračunavaj spore torrente u ova ograničenja</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3109"/>
+        <location filename="../gui/optionsdialog.ui" line="3154"/>
         <source>Upload rate threshold:</source>
         <translation>Prag brzine otpremanja:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3073"/>
+        <location filename="../gui/optionsdialog.ui" line="3118"/>
         <source>Download rate threshold:</source>
         <translation>Prag brzine preuzimanja:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3139"/>
-        <location filename="../gui/optionsdialog.ui" line="3608"/>
-        <location filename="../gui/optionsdialog.ui" line="4049"/>
-        <location filename="../gui/optionsdialog.ui" line="4076"/>
+        <location filename="../gui/optionsdialog.ui" line="3184"/>
+        <location filename="../gui/optionsdialog.ui" line="3536"/>
+        <location filename="../gui/optionsdialog.ui" line="3984"/>
+        <location filename="../gui/optionsdialog.ui" line="4011"/>
+        <location filename="../gui/optionsdialog.ui" line="4466"/>
         <source> sec</source>
         <extracomment>seconds</extracomment>
         <translation> sek</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3132"/>
+        <location filename="../gui/optionsdialog.ui" line="3177"/>
         <source>Torrent inactivity timer:</source>
         <translation>Tajmer neaktivnosti torrenta:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3280"/>
+        <location filename="../gui/optionsdialog.ui" line="3325"/>
         <source>then</source>
         <translation>onda</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3808"/>
+        <location filename="../gui/optionsdialog.ui" line="3736"/>
         <source>Use UPnP / NAT-PMP to forward the port from my router</source>
         <translation>Koristi UPnP / NAT-PMP za prosljeđivanje porta s mog rutera</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3833"/>
+        <location filename="../gui/optionsdialog.ui" line="3761"/>
         <source>Certificate:</source>
         <translation>Certifikat:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3846"/>
-        <location filename="../gui/optionsdialog.ui" line="3920"/>
+        <location filename="../gui/optionsdialog.ui" line="3774"/>
+        <location filename="../gui/optionsdialog.ui" line="3858"/>
         <source>Key:</source>
         <translation>Ključ:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3856"/>
+        <location filename="../gui/optionsdialog.ui" line="3784"/>
         <source>&lt;a href=https://httpd.apache.org/docs/current/ssl/ssl_faq.html#aboutcerts&gt;Information about certificates&lt;/a&gt;</source>
         <translation>&lt;a href=https://httpd.apache.org/docs/current/ssl/ssl_faq.html#aboutcerts&gt;Informacije o certifikatima&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="3904"/>
+        <location filename="../gui/optionsdialog.ui" line="3832"/>
         <source>Change current password</source>
         <translation>Promijeni trenutnu lozinku</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4152"/>
+        <location filename="../gui/optionsdialog.ui" line="4087"/>
         <source>Files location:</source>
         <translation>Lokacija datoteka:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4164"/>
+        <location filename="../gui/optionsdialog.ui" line="4099"/>
         <source>&lt;a href=&quot;https://github.com/qbittorrent/qBittorrent/wiki/List-of-known-alternate-WebUIs&quot;&gt;List of alternative WebUI&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://github.com/qbittorrent/qBittorrent/wiki/List-of-known-alternate-WebUIs&quot;&gt;Lista alternativnih WebUI-ja&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4180"/>
+        <location filename="../gui/optionsdialog.ui" line="4115"/>
         <source>Security</source>
         <translation>Sigurnost</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4186"/>
+        <location filename="../gui/optionsdialog.ui" line="4121"/>
         <source>Enable clickjacking protection</source>
         <translation>Omogući zaštitu od klikanja</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4193"/>
+        <location filename="../gui/optionsdialog.ui" line="4128"/>
         <source>Enable Cross-Site Request Forgery (CSRF) protection</source>
         <translation>Omogući zaštitu od krivotvorenja zahtjeva na više lokacija (CSRF)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4200"/>
+        <location filename="../gui/optionsdialog.ui" line="4135"/>
         <source>Enable cookie Secure flag (requires HTTPS or localhost connection)</source>
         <translation>Omogući zastavicu sigurnosti kolačića (zahtijeva HTTPS ili localhost vezu)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4207"/>
+        <location filename="../gui/optionsdialog.ui" line="4142"/>
         <source>Enable Host header validation</source>
         <translation>Omogući validaciju zaglavlja hosta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4244"/>
+        <location filename="../gui/optionsdialog.ui" line="4179"/>
         <source>Add custom HTTP headers</source>
         <translation>Dodajte prilagođene HTTP zaglavlja</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4259"/>
+        <location filename="../gui/optionsdialog.ui" line="4194"/>
         <source>Header: value pairs, one per line</source>
         <translation>Zaglavlje: parovi vrijednosti, jedan po redu</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4269"/>
+        <location filename="../gui/optionsdialog.ui" line="4204"/>
         <source>Enable reverse proxy support</source>
         <translation>Omogući podršku za obrnuti proxy</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4280"/>
+        <location filename="../gui/optionsdialog.ui" line="4215"/>
         <source>Trusted proxies list:</source>
         <translation>Lista pouzdanih proxyja:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4296"/>
+        <location filename="../gui/optionsdialog.ui" line="4231"/>
         <source>&lt;a href=https://github.com/qbittorrent/qBittorrent/wiki#reverse-proxy-setup-for-webui-access&gt;Reverse proxy setup examples&lt;/a&gt;</source>
         <translation>&lt;a href=https://github.com/qbittorrent/qBittorrent/wiki#reverse-proxy-setup-for-webui-access&gt;Primjeri podešavanja obrnutog proxyja&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4324"/>
+        <location filename="../gui/optionsdialog.ui" line="4259"/>
         <source>Service:</source>
         <translation>Usluga:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4347"/>
+        <location filename="../gui/optionsdialog.ui" line="4282"/>
         <source>Register</source>
         <translation>Registrujte se</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.ui" line="4356"/>
+        <location filename="../gui/optionsdialog.ui" line="4291"/>
         <source>Domain name:</source>
         <translation>Naziv domene:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="628"/>
+        <location filename="../gui/optionsdialog.cpp" line="872"/>
         <source>By enabling these options, you can &lt;strong&gt;irrevocably lose&lt;/strong&gt; your .torrent files!</source>
         <translation>Omogućavanjem ovih opcija možete &lt;strong&gt;nepovratno izgubiti&lt;/strong&gt; svoje .torrent datoteke!</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="635"/>
+        <location filename="../gui/optionsdialog.cpp" line="879"/>
         <source>If you enable the second option (&amp;ldquo;Also when addition is cancelled&amp;rdquo;) the .torrent file &lt;strong&gt;will be deleted&lt;/strong&gt; even if you press &amp;ldquo;&lt;strong&gt;Cancel&lt;/strong&gt;&amp;rdquo; in the &amp;ldquo;Add torrent&amp;rdquo; dialog</source>
         <translation>Ako omogućite drugu opciju (&amp;ldquo;Također kada je dodavanje otkazano&amp;rdquo;), .torrent datoteka &lt;strong&gt;će biti izbrisana&lt;/strong&gt; čak i ako pritisnete „ &lt;strong&gt;Otkaži&lt;/strong&gt; “ u dijalogu &amp;ldquo;Dodaj torrent&amp;rdquo;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="272"/>
+        <location filename="../gui/optionsdialog.cpp" line="515"/>
         <source>Select qBittorrent UI Theme file</source>
         <translation>Odaberite datoteku teme korisničkog interfejsa qBittorrent-a</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1431"/>
+        <location filename="../gui/optionsdialog.cpp" line="1675"/>
         <source>Choose Alternative UI files location</source>
         <translation>Odaberite lokaciju alternativnih UI datoteka</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="731"/>
+        <location filename="../gui/optionsdialog.cpp" line="975"/>
         <source>Supported parameters (case sensitive):</source>
         <translation>Podržani parametri (osjetljivost na velika i mala slova):</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="323"/>
+        <location filename="../gui/optionsdialog.cpp" line="566"/>
         <source>Minimized</source>
         <translation>Minimizirano</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="325"/>
+        <location filename="../gui/optionsdialog.cpp" line="568"/>
         <source>Hidden</source>
         <translation>Skriveno</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="340"/>
+        <location filename="../gui/optionsdialog.cpp" line="583"/>
         <source>Disabled due to failed to detect system tray presence</source>
         <translation>Onemogućeno zbog neuspjelog otkrivanja prisutnosti sistemske palete</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="586"/>
+        <location filename="../gui/optionsdialog.cpp" line="830"/>
         <source>No stop condition is set.</source>
         <translation>Nije postavljen uslov za zaustavljanje.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="587"/>
+        <location filename="../gui/optionsdialog.cpp" line="831"/>
         <source>Torrent will stop after metadata is received.</source>
         <translation>Torrent će se zaustaviti nakon što se prime metapodaci.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="589"/>
+        <location filename="../gui/optionsdialog.cpp" line="833"/>
         <source>Torrent will stop after files are initially checked.</source>
         <translation>Torrent će se zaustaviti nakon što se datoteke inicijalno provjere.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="590"/>
+        <location filename="../gui/optionsdialog.cpp" line="834"/>
         <source>This will also download metadata if it wasn&apos;t there initially.</source>
         <translation>Ovo će također preuzeti metapodatke ako ih prvobitno nije bilo.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="608"/>
-        <location filename="../gui/optionsdialog.cpp" line="614"/>
+        <location filename="../gui/optionsdialog.cpp" line="852"/>
+        <location filename="../gui/optionsdialog.cpp" line="858"/>
         <source>Choose backup directory</source>
-        <translation type="unfinished"></translation>
+        <translation>Odaberi mapu za sigurnosne kopije</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="674"/>
+        <location filename="../gui/optionsdialog.cpp" line="918"/>
         <source>Provide the sending email address.</source>
-        <translation type="unfinished"></translation>
+        <translation>Unesite adresu e-pošte pošiljaoca.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="676"/>
+        <location filename="../gui/optionsdialog.cpp" line="920"/>
         <source>Provide the recipient email address or addresses.</source>
-        <translation type="unfinished"></translation>
+        <translation>Unesite adresu ili adrese e-pošte primatelja.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="678"/>
+        <location filename="../gui/optionsdialog.cpp" line="922"/>
         <source>Separate multiple emails with a semicolon.</source>
-        <translation type="unfinished"></translation>
+        <translation>Odvojite više adresa e-pošte tačkom i zarezom.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="680"/>
+        <location filename="../gui/optionsdialog.cpp" line="924"/>
         <source>Separate multiple email addresses within each email with a comma.</source>
-        <translation type="unfinished"></translation>
+        <translation>Odvojite više adresa e-pošte unutar svakog e-maila zarezom.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="682"/>
-        <location filename="../gui/optionsdialog.cpp" line="694"/>
+        <location filename="../gui/optionsdialog.cpp" line="926"/>
+        <location filename="../gui/optionsdialog.cpp" line="938"/>
         <source>Example:</source>
-        <translation type="unfinished">Primjer:</translation>
+        <translation>Primjer:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="684"/>
+        <location filename="../gui/optionsdialog.cpp" line="928"/>
         <source>a@x.com;b@y.com,c@z.com - send two emails: the first to just a@x.com, the second to both b@y.com and c@z.com</source>
-        <translation type="unfinished"></translation>
+        <translation>a@x.com;b@y.com,c@z.com - pošaljite dvije e-poruke: prvu samo na a@x.com, drugu na b@y.com i c@z.com.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="686"/>
+        <location filename="../gui/optionsdialog.cpp" line="930"/>
         <source>Note: b@y.com &amp; c@z.com will both see each other&apos;s email addresses, whereas a@x.com will not see them nor be seen.</source>
-        <translation type="unfinished"></translation>
+        <translation>Napomena: b@y.com i c@z.com će vidjeti međusobne adrese e-pošte, dok ih a@x.com neće vidjeti niti će oni vidjeti njegovu adresu.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="688"/>
+        <location filename="../gui/optionsdialog.cpp" line="932"/>
         <source>Provide the SMTP server address for sending email notifications.</source>
-        <translation type="unfinished"></translation>
+        <translation>Unesite adresu SMTP servera za slanje obavijesti e-poštom.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="690"/>
+        <location filename="../gui/optionsdialog.cpp" line="934"/>
         <source>The server address can be entered either as a DNS name or an IP address (DNS name recommended).</source>
-        <translation type="unfinished"></translation>
+        <translation>Adresa servera može se unijeti kao DNS naziv ili IP adresa (preporučuje se DNS naziv).</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="692"/>
+        <location filename="../gui/optionsdialog.cpp" line="936"/>
         <source>To manually specify the server port, add a colon and then the port number to the end.</source>
-        <translation type="unfinished"></translation>
+        <translation>Da biste ručno naveli port servera, dodajte dvotačku, a zatim broj porta na kraju.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="696"/>
+        <location filename="../gui/optionsdialog.cpp" line="940"/>
         <source>smtp.example.com:465 - connect to server smtp.example.com on port 465</source>
-        <translation type="unfinished"></translation>
+        <translation>smtp.example.com:465 - povežite se na server smtp.example.com na portu 465</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="698"/>
+        <location filename="../gui/optionsdialog.cpp" line="942"/>
         <source>Select the encryption type used when sending SMTP emails</source>
         <translation>Odaberite vrstu šifriranja koja se koristi pri slanju SMTP e-mailova.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="700"/>
+        <location filename="../gui/optionsdialog.cpp" line="944"/>
         <source>no encryption used when sending emails</source>
         <translation>bez šifriranja pri slanju e-mailova</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="701"/>
+        <location filename="../gui/optionsdialog.cpp" line="945"/>
         <source>(last choice if no other option)</source>
         <translation>(posljednja opcija ako nema drugih izbora)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="701"/>
-        <location filename="../gui/optionsdialog.cpp" line="705"/>
-        <location filename="../gui/optionsdialog.cpp" line="709"/>
+        <location filename="../gui/optionsdialog.cpp" line="945"/>
+        <location filename="../gui/optionsdialog.cpp" line="949"/>
+        <location filename="../gui/optionsdialog.cpp" line="953"/>
         <source>Default port</source>
         <translation>Zadani port</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="704"/>
-        <location filename="../gui/optionsdialog.cpp" line="713"/>
+        <location filename="../gui/optionsdialog.cpp" line="948"/>
+        <location filename="../gui/optionsdialog.cpp" line="957"/>
         <source>STARTTLS</source>
         <translation>STARTTLS</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="704"/>
+        <location filename="../gui/optionsdialog.cpp" line="948"/>
         <source>use STARTTLS encryption when sending emails</source>
         <translation>koristi STARTTLS šifriranje pri slanju e-mailova</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="705"/>
+        <location filename="../gui/optionsdialog.cpp" line="949"/>
         <source>(alternative choice if supported)</source>
         <translation>(alternativna opcija ako je podržana)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="708"/>
-        <location filename="../gui/optionsdialog.cpp" line="714"/>
+        <location filename="../gui/optionsdialog.cpp" line="952"/>
+        <location filename="../gui/optionsdialog.cpp" line="958"/>
         <source>SMTPS</source>
         <translation>SMTPS</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="708"/>
+        <location filename="../gui/optionsdialog.cpp" line="952"/>
         <source>use SMTPS encryption when sending emails</source>
         <translation>koristi SMTPS šifriranje pri slanju e-mailova</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="709"/>
+        <location filename="../gui/optionsdialog.cpp" line="953"/>
         <source>(best choice if supported)</source>
         <translation>(najbolja opcija ako je podržana)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="732"/>
+        <location filename="../gui/optionsdialog.cpp" line="976"/>
         <source>%N: Torrent name</source>
         <translation>%N: Naziv torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="733"/>
+        <location filename="../gui/optionsdialog.cpp" line="977"/>
         <source>%L: Category</source>
         <translation>%L: Kategorija</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="735"/>
+        <location filename="../gui/optionsdialog.cpp" line="979"/>
         <source>%F: Content path (same as root path for multifile torrent)</source>
         <translation>%F: Putanja do sadržaja (ista kao i putanja korijena za torrent s više datoteka)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="736"/>
+        <location filename="../gui/optionsdialog.cpp" line="980"/>
         <source>%R: Root path (first torrent subdirectory path)</source>
         <translation>%R: Korjenska putanja (putanja prvog poddirektorija torrenta)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="737"/>
+        <location filename="../gui/optionsdialog.cpp" line="981"/>
         <source>%D: Save path</source>
         <translation>%D: Sačuvaj putanju</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="738"/>
+        <location filename="../gui/optionsdialog.cpp" line="982"/>
         <source>%C: Number of files</source>
         <translation>%C: Broj datoteka</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="739"/>
+        <location filename="../gui/optionsdialog.cpp" line="983"/>
         <source>%Z: Torrent size (bytes)</source>
         <translation>%Z: Veličina torrenta (bajtovi)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="740"/>
+        <location filename="../gui/optionsdialog.cpp" line="984"/>
         <source>%T: Current tracker</source>
         <translation>%T: Trenutni tracker</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="744"/>
+        <location filename="../gui/optionsdialog.cpp" line="988"/>
         <source>%M: Comment</source>
         <translation>%M: Komentar</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="745"/>
+        <location filename="../gui/optionsdialog.cpp" line="989"/>
         <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
         <translation>Savjet: Parametar stavite u navodnike kako biste izbjegli da se tekst odsijeca na praznim mjestima (npr. &quot;%N&quot;)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="813"/>
+        <location filename="../gui/optionsdialog.cpp" line="1057"/>
         <source>Test email</source>
         <translation>Probna e-pošta</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="973"/>
+        <location filename="../gui/optionsdialog.cpp" line="1217"/>
         <source>(None)</source>
         <translation>(Nema)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1196"/>
+        <location filename="../gui/optionsdialog.cpp" line="1440"/>
         <source>A torrent will be considered slow if its download and upload rates stay below these values for &quot;Torrent inactivity timer&quot; seconds</source>
         <translation>Torrent će se smatrati sporim ako mu brzine preuzimanja i otpremanja ostanu ispod ovih vrijednosti tokom &quot;Tajmera neaktivnosti torrenta&quot; sekundi</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1425"/>
+        <location filename="../gui/optionsdialog.cpp" line="1669"/>
         <source>Certificate</source>
         <translation>Certifikat</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1426"/>
+        <location filename="../gui/optionsdialog.cpp" line="1670"/>
         <source>Select certificate</source>
         <translation>Odaberite certifikat</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1428"/>
+        <location filename="../gui/optionsdialog.cpp" line="1672"/>
         <source>Private key</source>
         <translation>Privatni ključ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1429"/>
+        <location filename="../gui/optionsdialog.cpp" line="1673"/>
         <source>Select private key</source>
         <translation>Odaberite privatni ključ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1434"/>
+        <location filename="../gui/optionsdialog.cpp" line="1678"/>
         <source>WebUI configuration failed. Reason: %1</source>
         <translation>Konfiguracija WebUI-ja nije uspjela. Razlog: %1</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1586"/>
-        <location filename="../gui/optionsdialog.cpp" line="1630"/>
+        <location filename="../gui/optionsdialog.cpp" line="1848"/>
+        <location filename="../gui/optionsdialog.cpp" line="1892"/>
         <source>Rotate API key</source>
         <translation>Zamijeni API ključ</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1588"/>
+        <location filename="../gui/optionsdialog.cpp" line="1850"/>
         <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
         <translation>Generišete li API ključ? Ovaj ključ možete koristiti za interakciju s qBittorrent API-jem.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1589"/>
+        <location filename="../gui/optionsdialog.cpp" line="1851"/>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
         <translation>Zamijenite ovaj API ključ? Trenutni odmah prestaje raditi, novi će biti generisan</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1608"/>
+        <location filename="../gui/optionsdialog.cpp" line="1870"/>
         <source>Delete this API key? The current key will immediately stop working.</source>
         <translation>Izbrišite ovaj API ključ? Trenutni odmah prestaje raditi.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1948"/>
+        <location filename="../gui/optionsdialog.cpp" line="2429"/>
         <source>Default port: %1</source>
         <translation>Zadani port: %1</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1959"/>
         <source>%1 is recommended for best compatibility with Windows dark mode</source>
         <comment>Fusion is recommended for best compatibility with Windows dark mode</comment>
-        <translation>%1 se preporučuje za najbolju kompatibilnost s tamnim načinom rada u sustavu Windows</translation>
+        <translation type="vanished">%1 se preporučuje za najbolju kompatibilnost s tamnim načinom rada u sustavu Windows</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1966"/>
+        <location filename="../gui/optionsdialog.cpp" line="2447"/>
         <source>System</source>
         <comment>System default Qt style</comment>
         <translation>Sistem</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1967"/>
+        <location filename="../gui/optionsdialog.cpp" line="2448"/>
         <source>Let Qt decide the style for this system</source>
         <translation>Neka Qt odluči o stilu za ovaj sistem</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1984"/>
+        <location filename="../gui/optionsdialog.cpp" line="2456"/>
+        <source>Windows 11</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2458"/>
+        <source>Windows Vista</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2460"/>
+        <source>Windows Classic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2475"/>
         <source>Dark</source>
         <comment>Dark color scheme</comment>
         <translation>Tamna</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1985"/>
+        <location filename="../gui/optionsdialog.cpp" line="2476"/>
         <source>Light</source>
         <comment>Light color scheme</comment>
         <translation>Slabo</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1986"/>
+        <location filename="../gui/optionsdialog.cpp" line="2477"/>
         <source>System</source>
         <comment>System color scheme</comment>
         <translation>Sistem</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2097"/>
+        <location filename="../gui/optionsdialog.cpp" line="2588"/>
         <source>Select folder to monitor</source>
         <translation>Odaberite mapu za praćenje</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2119"/>
+        <location filename="../gui/optionsdialog.cpp" line="2610"/>
         <source>Adding entry failed</source>
         <translation>Dodavanje unosa nije uspjelo</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2219"/>
+        <location filename="../gui/optionsdialog.cpp" line="2710"/>
         <source>The WebUI username must be at least 3 characters long.</source>
         <translation>Korisničko ime za WebUI mora imati najmanje 3 znaka.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2224"/>
+        <location filename="../gui/optionsdialog.cpp" line="2715"/>
         <source>Character Error</source>
         <translation>Greška u znaku</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2224"/>
+        <location filename="../gui/optionsdialog.cpp" line="2715"/>
         <source>The WebUI username must not contain a colon.</source>
         <translation>Korisničko ime za WebUI ne može sadržavati dvotačku.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2231"/>
+        <location filename="../gui/optionsdialog.cpp" line="2722"/>
         <source>The WebUI password must be at least 6 characters long.</source>
         <translation>Lozinka za WebUI mora imati najmanje 6 znakova.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2241"/>
+        <location filename="../gui/optionsdialog.cpp" line="2732"/>
         <source>Location Error</source>
         <translation>Greška lokacije</translation>
     </message>
     <message>
-        <source>Choose export directory</source>
-        <translation type="vanished">Odaberite direktorij za izvoz</translation>
-    </message>
-    <message>
-        <location filename="../gui/optionsdialog.cpp" line="630"/>
+        <location filename="../gui/optionsdialog.cpp" line="874"/>
         <source>When these options are enabled, qBittorrent will &lt;strong&gt;delete&lt;/strong&gt; .torrent files after they were successfully (the first option) or not (the second option) added to its download queue. This will be applied &lt;strong&gt;not only&lt;/strong&gt; to the files opened via &amp;ldquo;Add torrent&amp;rdquo; menu action but to those opened via &lt;strong&gt;file type association&lt;/strong&gt; as well</source>
         <translation>Kada su ove opcije omogućene, qBittorrent će &lt;strong&gt;izbrisati&lt;/strong&gt; .torrent datoteke nakon što su uspješno (prva opcija) ili ne (druga opcija) dodane u red za preuzimanje. Ovo će se primijeniti &lt;strong&gt;ne samo&lt;/strong&gt; na datoteke otvorene putem akcije menija &amp;quot;Dodaj torrent&amp;quot;, već i na one otvorene putem &lt;strong&gt;asocijacije tipa datoteke.&lt;/strong&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="273"/>
+        <location filename="../gui/optionsdialog.cpp" line="516"/>
         <source>qBittorrent UI Theme file (*.qbtheme config.json)</source>
         <translation>Datoteka teme korisničkog interfejsa qBittorrent-a (*.qbtheme config.json)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="734"/>
+        <location filename="../gui/optionsdialog.cpp" line="978"/>
         <source>%G: Tags (separated by comma)</source>
         <translation>%G: Oznake (odvojene zarezom)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="741"/>
+        <location filename="../gui/optionsdialog.cpp" line="985"/>
         <source>%I: Info hash v1 (or &apos;-&apos; if unavailable)</source>
         <translation>%I: Info heš v1 (ili &apos;-&apos; ako nije dostupno)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="742"/>
+        <location filename="../gui/optionsdialog.cpp" line="986"/>
         <source>%J: Info hash v2 (or &apos;-&apos; if unavailable)</source>
         <translation>%J: Info heš v2 (ili &apos;-&apos; ako nije dostupno)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="743"/>
+        <location filename="../gui/optionsdialog.cpp" line="987"/>
         <source>%K: Torrent ID (either sha-1 info hash for v1 torrent or truncated sha-256 info hash for v2/hybrid torrent)</source>
         <translation>%K: ID torrenta (ili sha-1 info heš za v1 torrent ili skraćeni sha-256 info heš za v2/hibridni torrent)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="373"/>
-        <location filename="../gui/optionsdialog.cpp" line="652"/>
-        <location filename="../gui/optionsdialog.cpp" line="657"/>
+        <location filename="../gui/optionsdialog.cpp" line="616"/>
+        <location filename="../gui/optionsdialog.cpp" line="896"/>
+        <location filename="../gui/optionsdialog.cpp" line="901"/>
         <source>Choose a save directory</source>
         <translation>Odaberite direktorij za spremanje</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="588"/>
+        <location filename="../gui/optionsdialog.cpp" line="832"/>
         <source>Torrents that have metadata initially will be added as stopped.</source>
         <translation>Torrenti koji inicijalno imaju metapodatke bit će dodani kao zaustavljeni.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="813"/>
+        <location filename="../gui/optionsdialog.cpp" line="1057"/>
         <source>Attempted to send test email.
 Check your inbox to confirm success.
 Check the Execution Log for errors.</source>
@@ -8634,239 +8601,175 @@ Provjerite pristiglu poštu da potvrdite uspjeh.
 Provjerite dnevnik izvršavanja za greške.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="993"/>
+        <location filename="../gui/optionsdialog.cpp" line="1237"/>
         <source>Choose an IP filter file</source>
         <translation>Odaberite datoteku IP filtera</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="995"/>
+        <location filename="../gui/optionsdialog.cpp" line="1239"/>
         <source>All supported filters</source>
         <translation>Svi podržani filteri</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2241"/>
+        <location filename="../gui/optionsdialog.cpp" line="2440"/>
+        <source>%1 works best with Windows dark mode</source>
+        <comment>Fusion works best with Windows dark mode</comment>
+        <translation type="unfinished">%1 najbolje radi s Windows tamnim načinom rada</translation>
+    </message>
+    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2732"/>
         <source>The alternative WebUI files location cannot be blank.</source>
         <translation>Lokacija alternativnih WebUI datoteka ne može biti prazna.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2278"/>
+        <location filename="../gui/optionsdialog.cpp" line="2795"/>
         <source>Parsing error</source>
         <translation>Greška pri parsiranju</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2278"/>
+        <location filename="../gui/optionsdialog.cpp" line="2795"/>
         <source>Failed to parse the provided IP filter</source>
         <translation>Nije uspjelo raščlaniti navedeni IP filter</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2280"/>
+        <location filename="../gui/optionsdialog.cpp" line="2797"/>
         <source>Successfully refreshed</source>
         <translation>Uspješno osvježeno</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2280"/>
+        <location filename="../gui/optionsdialog.cpp" line="2797"/>
         <source>Successfully parsed the provided IP filter: %1 rules were applied.</source>
         <comment>%1 is a number</comment>
         <translation>Uspješno analiziran unešeni IP filter: Primijenjeno je %1 pravila.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="172"/>
+        <location filename="../gui/optionsdialog.cpp" line="391"/>
         <source>Preferences</source>
         <translation>Postavke</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2289"/>
+        <location filename="../gui/optionsdialog.cpp" line="2806"/>
         <source>Time Error</source>
         <translation>Vremenska greška</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2289"/>
+        <location filename="../gui/optionsdialog.cpp" line="2806"/>
         <source>The start time and the end time can&apos;t be the same.</source>
         <translation>Vrijeme početka i vrijeme završetka ne mogu biti isti.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2219"/>
-        <location filename="../gui/optionsdialog.cpp" line="2231"/>
+        <location filename="../gui/optionsdialog.cpp" line="2710"/>
+        <location filename="../gui/optionsdialog.cpp" line="2722"/>
         <source>Length Error</source>
         <translation>Greška dužine</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="25"/>
         <source>Search settings</source>
         <translation>Pretraži postavke</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="25"/>
         <source>No settings match</source>
         <translation>Nema podudarnih postavki</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="69"/>
         <source>User Accounts</source>
         <translation>Korisnički računi</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="711"/>
         <source>Automatically install Kettle Edition updates</source>
         <translation>Automatski instaliraj Kettle Edition nadogradnje</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="961"/>
         <source>Status bar and log</source>
         <translation>Statusna traka i dnevnik</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="1290"/>
         <source>Files</source>
         <translation>Datoteke</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="2981"/>
         <source>Checking</source>
         <translation>Provjera</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="3839"/>
         <source>Until the first user account is created, this login always works.</source>
         <translation>Dok se ne napravi prvi korisnički račun, ova prijava uvijek radi.</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="3842"/>
         <source>Allow this login when user accounts exist</source>
         <translation>Dozvoli ovu prijavu kada postoje korisnički računi</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="3915"/>
         <source>Access</source>
         <translation>Pristup</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4368"/>
         <source>Changes to users, roles and logins apply at once. The settings below apply with OK or Apply.</source>
         <translation>Promjene korisnika, uloga i prijava primjenjuju se odmah. Postavke ispod primjenjuju se s U redu ili Primijeni.</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4378"/>
         <source>Logins and Activity Log</source>
         <translation>Prijave i dnevnik aktivnosti</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4386"/>
         <source>0 means users are logged out after the session timeout.</source>
         <translation>0 znači da se korisnici odjavljuju nakon isteka sesije.</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4389"/>
         <source>Keep users logged in for:</source>
         <translation>Drži korisnike prijavljenima:</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4396"/>
         <source>Until session timeout</source>
         <translation>Do isteka sesije</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4399"/>
+        <location filename="../gui/optionsdialog.ui" line="4436"/>
         <source> days</source>
         <translation> dana</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4422"/>
         <source>Lock account after consecutive failures:</source>
         <translation>Zaključaj račun nakon uzastopnih neuspjeha:</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4429"/>
         <source>Keep WebUI activity log for:</source>
         <translation>Čuvaj WebUI dnevnik aktivnosti:</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.ui" line="4459"/>
         <source>lock for:</source>
         <translation>zaključaj na:</translation>
     </message>
     <message>
         <source>%1 works best with Windows dark mode</source>
-        <translation>%1 najbolje radi s Windows tamnim načinom rada</translation>
+        <translation type="vanished">%1 najbolje radi s Windows tamnim načinom rada</translation>
     </message>
     <message>
+        <location filename="../gui/optionsdialog.cpp" line="2747"/>
         <source>WebUI address</source>
         <translation>WebUI adresa</translation>
     </message>
     <message>
-        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.
-
-Save anyway?</source>
-        <translation>Kada je WebUI adresa postavljena na %1, samo ovaj računar može pristupiti WebUI-ju. Udaljeni pristup, uključujući preko obrnutog proksija na drugoj mašini, prestat će raditi.
-
-Sačuvati svejedno?</translation>
-    </message>
-    <message>
-        <source>Search settings</source>
-        <translation>Pretraži postavke</translation>
-    </message>
-    <message>
-        <source>No settings match</source>
-        <translation>Nema podudarnih postavki</translation>
-    </message>
-    <message>
-        <source>User Accounts</source>
-        <translation>Korisnički računi</translation>
-    </message>
-    <message>
-        <source>Automatically install Kettle Edition updates</source>
-        <translation>Automatski instaliraj Kettle Edition nadogradnje</translation>
-    </message>
-    <message>
-        <source>Status bar and log</source>
-        <translation>Statusna traka i dnevnik</translation>
-    </message>
-    <message>
-        <source>Files</source>
-        <translation>Datoteke</translation>
-    </message>
-    <message>
-        <source>Checking</source>
-        <translation>Provjera</translation>
-    </message>
-    <message>
-        <source>Until the first user account is created, this login always works.</source>
-        <translation>Dok se ne napravi prvi korisnički račun, ova prijava uvijek radi.</translation>
-    </message>
-    <message>
-        <source>Allow this login when user accounts exist</source>
-        <translation>Dozvoli ovu prijavu kada postoje korisnički računi</translation>
-    </message>
-    <message>
-        <source>Access</source>
-        <translation>Pristup</translation>
-    </message>
-    <message>
-        <source>Changes to users, roles and logins apply at once. The settings below apply with OK or Apply.</source>
-        <translation>Promjene korisnika, uloga i prijava primjenjuju se odmah. Postavke ispod primjenjuju se s U redu ili Primijeni.</translation>
-    </message>
-    <message>
-        <source>Logins and Activity Log</source>
-        <translation>Prijave i dnevnik aktivnosti</translation>
-    </message>
-    <message>
-        <source>0 means users are logged out after the session timeout.</source>
-        <translation>0 znači da se korisnici odjavljuju nakon isteka sesije.</translation>
-    </message>
-    <message>
-        <source>Keep users logged in for:</source>
-        <translation>Drži korisnike prijavljenima:</translation>
-    </message>
-    <message>
-        <source>Until session timeout</source>
-        <translation>Do isteka sesije</translation>
-    </message>
-    <message>
-        <source> days</source>
-        <translation> dana</translation>
-    </message>
-    <message>
-        <source>Lock account after consecutive failures:</source>
-        <translation>Zaključaj račun nakon uzastopnih neuspjeha:</translation>
-    </message>
-    <message>
-        <source>Keep WebUI activity log for:</source>
-        <translation>Čuvaj WebUI dnevnik aktivnosti:</translation>
-    </message>
-    <message>
-        <source>lock for:</source>
-        <translation>zaključaj na:</translation>
-    </message>
-    <message>
-        <source>%1 works best with Windows dark mode</source>
-        <translation>%1 najbolje radi s Windows tamnim načinom rada</translation>
-    </message>
-    <message>
-        <source>WebUI address</source>
-        <translation>WebUI adresa</translation>
-    </message>
-    <message>
+        <location filename="../gui/optionsdialog.cpp" line="2748"/>
         <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.
 
 Save anyway?</source>
@@ -8961,185 +8864,179 @@ Sačuvati svejedno?</translation>
 <context>
     <name>PeerListWidget</name>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="114"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="115"/>
         <source>Country/Region</source>
         <translation>Zemlja/Regija</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="115"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="116"/>
         <source>IP/Address</source>
         <translation>IP/Adresa</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="116"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="117"/>
         <source>Port</source>
         <translation>Port</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="117"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="118"/>
         <source>Flags</source>
         <translation>Flags</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="118"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="119"/>
         <source>Connection</source>
         <translation>Veza</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="119"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="120"/>
         <source>Client</source>
         <comment>i.e.: Client application</comment>
         <translation>Klijent</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="120"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="121"/>
         <source>Peer ID Client</source>
         <comment>i.e.: Client resolved from Peer ID</comment>
         <translation>Klijent za identifikaciju partnera</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="121"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="122"/>
         <source>Progress</source>
         <comment>i.e: % downloaded</comment>
         <translation>Napredak</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="122"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="123"/>
         <source>Down Speed</source>
         <comment>i.e: Download speed</comment>
         <translation>Brzina skidanja</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="123"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="124"/>
         <source>Up Speed</source>
         <comment>i.e: Upload speed</comment>
         <translation>Brzina slanja</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="124"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="125"/>
         <source>Downloaded</source>
         <comment>i.e: total data downloaded</comment>
         <translation>Preuzeto</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="125"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="126"/>
         <source>Uploaded</source>
         <comment>i.e: total data uploaded</comment>
         <translation>Otpremljeno</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="126"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="127"/>
         <source>Relevance</source>
         <comment>i.e: How relevant this peer is to us. How many pieces it has that we don&apos;t.</comment>
         <translation>Važnost</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="127"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="128"/>
         <source>Contribution</source>
         <comment>i.e: How much of this peer&apos;s current progress was provided by us</comment>
-        <translation type="unfinished"></translation>
+        <translation>Doprinos</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="128"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="129"/>
         <source>Files</source>
         <comment>i.e. files that are being downloaded right now</comment>
         <translation>Datoteke</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="207"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="211"/>
         <source>Column visibility</source>
         <translation>Vidljivost kolone</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="233"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="237"/>
         <source>Resize columns</source>
         <translation>Promjena veličine kolona</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="242"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="246"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>Promijeni veličinu svih kolona koje nisu skrivene na veličinu njihovog sadržaja</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="296"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="306"/>
         <source>Add peers...</source>
         <translation>Dodajte kolege...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="305"/>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="307"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="315"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="317"/>
         <source>Adding peers</source>
         <translation>Dodavanje peerova</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="305"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="315"/>
         <source>Some peers cannot be added. Check the Log for details.</source>
         <translation>Neki peer-ovi se ne mogu dodati. Provjerite zapisnik za detalje.</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="307"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="317"/>
         <source>Peers are added to this torrent.</source>
         <translation>Peerovi su dodani ovom torrentu.</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="312"/>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="355"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="322"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="365"/>
         <source>Ban peer permanently</source>
         <translation>Trajno zabrani pristup peer-u</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="323"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="333"/>
         <source>Cannot add peers to a private torrent</source>
         <translation>Ne mogu dodati peer-ove privatnom torrentu</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="325"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="335"/>
         <source>Cannot add peers when the torrent is checking</source>
         <translation>Ne mogu dodati peer-ove dok se provjerava torrent</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="327"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="337"/>
         <source>Cannot add peers when the torrent is queued</source>
         <translation>Ne mogu dodati peer-ove kada je torrent u redu čekanja</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="331"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="341"/>
         <source>No peer was selected</source>
         <translation>Nije odabran nijedan peer</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="356"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="366"/>
         <source>Are you sure you want to permanently ban the selected peers?</source>
         <translation>Jeste li sigurni da želite trajno zabraniti odabrane korisnike?</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="362"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="372"/>
         <source>Peer &quot;%1&quot; is manually banned</source>
         <translation>Vrstnik &quot;%1&quot; je ručno zabranjen</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="453"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="463"/>
         <source>N/A</source>
         <translation>N/P</translation>
     </message>
     <message>
-        <location filename="../gui/properties/peerlistwidget.cpp" line="309"/>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="319"/>
         <source>Copy IP:port</source>
         <translation>Kopiraj IP:port</translation>
     </message>
     <message>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="247"/>
         <source>Reset auto width</source>
         <translation>Poništi automatsku širinu</translation>
     </message>
     <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>Ponovo prilagodi sve vidljive kolone njihovom sadržaju i zaboravi ručno postavljene širine</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>Poništi automatsku širinu</translation>
-    </message>
-    <message>
+        <location filename="../gui/properties/peerlistwidget.cpp" line="252"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>Ponovo prilagodi sve vidljive kolone njihovom sadržaju i zaboravi ručno postavljene širine</translation>
     </message>
@@ -9198,27 +9095,27 @@ Sačuvati svejedno?</translation>
 <context>
     <name>PiecesBar</name>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="291"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="296"/>
         <source>Files in this piece:</source>
         <translation>Datoteke u ovom dijelu:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="293"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="298"/>
         <source>File in this piece:</source>
         <translation>Datoteka u ovom dijelu:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="295"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="300"/>
         <source>File in these pieces:</source>
         <translation>Arhivirajte u ovim dijelovima:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="314"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="319"/>
         <source>Wait until metadata become available to see detailed information</source>
         <translation>Sačekajte da metapodaci postanu dostupni da biste vidjeli detaljne informacije</translation>
     </message>
     <message>
-        <location filename="../gui/properties/piecesbar.cpp" line="316"/>
+        <location filename="../gui/properties/piecesbar.cpp" line="321"/>
         <source>Hold Shift key for detailed information</source>
         <translation>Držite tipku Shift za detaljne informacije</translation>
     </message>
@@ -9228,22 +9125,22 @@ Sačuvati svejedno?</translation>
     <message>
         <location filename="../base/plugins/plugin.cpp" line="60"/>
         <source>Timed out.</source>
-        <translation type="unfinished"></translation>
+        <translation>Isteklo je vrijeme čekanja.</translation>
     </message>
     <message>
         <location filename="../base/plugins/plugin.cpp" line="74"/>
         <source>Failed to allocate Lua state.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće dodijeliti Lua stanje.</translation>
     </message>
     <message>
         <location filename="../base/plugins/plugin.cpp" line="132"/>
         <source>Plugin name is missing or invalid.</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv dodatka nedostaje ili nije ispravan.</translation>
     </message>
     <message>
         <location filename="../base/plugins/plugin.cpp" line="140"/>
         <source>Plugin version is missing or invalid.</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzija dodatka nedostaje ili nije ispravna.</translation>
     </message>
 </context>
 <context>
@@ -9399,68 +9296,68 @@ Ti dodaci su bili onemogućeni.</translation>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="17"/>
         <source>Plugins</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaci</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="29"/>
         <source>Installed plugins:</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalirani dodaci:</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="52"/>
         <source>ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="57"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="62"/>
         <source>Version</source>
-        <translation type="unfinished">Verzija</translation>
+        <translation>Verzija</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="67"/>
         <source>Invocable</source>
-        <translation type="unfinished"></translation>
+        <translation>Moguće pozvati</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="70"/>
         <source>Plugin provides &apos;invoke&apos; function that is called when user triggers corresponding plugin action from &apos;Plugins&apos; menu.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodatak pruža funkciju &quot;invoke&quot; koja se poziva kada korisnik pokrene odgovarajuću radnju dodatka iz menija &quot;Dodaci&quot;.</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="75"/>
         <location filename="../gui/plugins/pluginsdialog.ui" line="117"/>
         <source>Enabled</source>
-        <translation type="unfinished">Omogućeno</translation>
+        <translation>Omogućeno</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="98"/>
         <source>Install/Update plugins</source>
-        <translation type="unfinished"></translation>
+        <translation>Instaliraj/ažuriraj dodatke</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="105"/>
         <source>Close</source>
-        <translation type="unfinished">Zatvori</translation>
+        <translation>Zatvori</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="122"/>
         <source>Uninstall</source>
-        <translation type="unfinished">Deinstaliraj</translation>
+        <translation>Deinstaliraj</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="143"/>
         <source>Select plugins</source>
-        <translation type="unfinished"></translation>
+        <translation>Odaberite dodatke</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="144"/>
         <source>qBittorrent plugin</source>
-        <translation type="unfinished"></translation>
+        <translation>qBittorrent dodatak</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="213"/>
@@ -9469,7 +9366,7 @@ Ti dodaci su bili onemogućeni.</translation>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="281"/>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="391"/>
         <source>Yes</source>
-        <translation type="unfinished">Da</translation>
+        <translation>Da</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="218"/>
@@ -9478,58 +9375,60 @@ Ti dodaci su bili onemogućeni.</translation>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="281"/>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="396"/>
         <source>No</source>
-        <translation type="unfinished">Ne</translation>
+        <translation>Ne</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="314"/>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="323"/>
         <source>Plugin install</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalacija dodatka</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="314"/>
         <source>Plugin &apos;%1&apos; installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodatak &apos;%1&apos; je instaliran.</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="324"/>
         <source>Couldn&apos;t install plugin from file &apos;%1&apos;.
 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće instalirati dodatak iz datoteke &apos;%1&apos;.
+%2</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="335"/>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="346"/>
         <source>Plugin update</source>
-        <translation type="unfinished"></translation>
+        <translation>Ažuriranje dodatka</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="335"/>
         <source>Plugin &apos;%1&apos; updated to version %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodatak &apos;%1&apos; je ažuriran na verziju %2.</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="347"/>
         <source>Couldn&apos;t update plugin &apos;%1&apos; from file &apos;%2&apos;.
 %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće ažurirati dodatak &apos;%1&apos; iz datoteke &apos;%2&apos;.
+%3</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="362"/>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="377"/>
         <source>Plugin uninstall</source>
-        <translation type="unfinished"></translation>
+        <translation>Deinstalacija dodatka</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="362"/>
         <source>Plugin &apos;%1&apos; uninstalled.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodatak &apos;%1&apos; je deinstaliran.</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="378"/>
         <source>Failed to uninstall plugin &apos;%1&apos;.
 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Deinstalacija dodatka &apos;%1&apos; nije uspjela. %2</translation>
     </message>
 </context>
 <context>
@@ -9537,27 +9436,27 @@ Ti dodaci su bili onemogućeni.</translation>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="119"/>
         <source>Failed to load plugins configuration. %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje konfiguracije dodataka nije uspjelo. %1</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="127"/>
         <source>Failed to parse plugins configuration from %1. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Obrada konfiguracije dodataka iz %1 nije uspjela. Greška: &quot;%2&quot;</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="134"/>
         <source>Failed to load plugins configuration from %1. Error: &quot;Invalid data format.&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje konfiguracije dodataka iz %1 nije uspjelo. Greška: &quot;Neispravan format podataka.&quot;</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="162"/>
         <source>Couldn&apos;t store plugins configuration to %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće sačuvati konfiguraciju dodataka u %1. Greška: %2</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="208"/>
         <source>&apos;%1&apos; is invalid plugin path. An absolute path is expected.</source>
-        <translation type="unfinished"></translation>
+        <translation>&apos;%1&apos; nije ispravna putanja dodatka. Očekuje se apsolutna putanja.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="209"/>
@@ -9566,17 +9465,17 @@ Ti dodaci su bili onemogućeni.</translation>
         <location filename="../base/plugins/pluginsengine.cpp" line="296"/>
         <location filename="../base/plugins/pluginsengine.cpp" line="314"/>
         <source>Couldn&apos;t install plugin. File: %1. Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće instalirati dodatak. Datoteka: %1. Razlog: %2</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="216"/>
         <source>&apos;%1&apos; is already scheduled to install.</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalacija &apos;%1&apos; je već zakazana.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="270"/>
         <source>The same version of plugin &apos;%1&apos; is already installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ista verzija dodatka &apos;%1&apos; već je instalirana.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="271"/>
@@ -9584,70 +9483,70 @@ Ti dodaci su bili onemogućeni.</translation>
         <location filename="../base/plugins/pluginsengine.cpp" line="291"/>
         <location filename="../base/plugins/pluginsengine.cpp" line="309"/>
         <source>Couldn&apos;t update plugin. File: %1. Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće ažurirati dodatak. Datoteka: %1. Razlog: %2</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="278"/>
         <source>The newest version of plugin &apos;%1&apos; is already installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Najnovija verzija dodatka &apos;%1&apos; već je instalirana.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="287"/>
         <source>Couldn&apos;t remove file &apos;%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće ukloniti datoteku &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="305"/>
         <source>Couldn&apos;t copy file &apos;%1&apos; to plugins directory.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće kopirati datoteku &apos;%1&apos; u mapu dodataka.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="328"/>
         <source>Updated plugin. ID: %1. Version: %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodatak je ažuriran. ID: %1. Verzija: %2.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="333"/>
         <source>Installed plugin. ID: %1. Version: %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodatak je instaliran. ID: %1. Verzija: %2.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="344"/>
         <source>Plugin &apos;%1&apos; is not installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodatak &apos;%1&apos; nije instaliran.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="345"/>
         <location filename="../base/plugins/pluginsengine.cpp" line="353"/>
         <location filename="../base/plugins/pluginsengine.cpp" line="389"/>
         <source>Couldn&apos;t uninstall plugin. ID: %1. Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće deinstalirati dodatak. ID: %1. Razlog: %2</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="352"/>
         <source>Plugin &apos;%1&apos; is already scheduled to uninstall.</source>
-        <translation type="unfinished"></translation>
+        <translation>Deinstalacija dodatka &apos;%1&apos; je već zakazana.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="382"/>
         <source>Uninstalled plugin. ID: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodatak je deinstaliran. ID: %1.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="406"/>
         <source>Loaded plugin. ID: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodatak je učitan. ID: %1.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="410"/>
         <source>Couldn&apos;t load plugin. File: %1. Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće učitati dodatak. Datoteka: %1. Razlog: %2</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="479"/>
         <location filename="../base/plugins/pluginsengine.cpp" line="517"/>
         <source>Failed to call the plugin. Plugin: %1. Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozivanje dodatka nije uspjelo. Dodatak: %1. Razlog: %2</translation>
     </message>
 </context>
 <context>
@@ -9734,9 +9633,20 @@ Ti dodaci su bili onemogućeni.</translation>
 <context>
     <name>ProgramUpdater</name>
     <message>
-        <location filename="../gui/programupdater.cpp" line="111"/>
+        <location filename="../gui/programupdater.cpp" line="149"/>
+        <location filename="../gui/programupdater.cpp" line="159"/>
         <source>Failed to download the program update info. URL: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Neuspjelo preuzimanje informacija o ažuriranju programa. URL: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
+    </message>
+    <message>
+        <location filename="../gui/programupdater.cpp" line="160"/>
+        <source>The file is larger than expected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/programupdater.cpp" line="192"/>
+        <source>Ignored the Kettle Edition update info because its signature is not valid.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9947,124 +9857,124 @@ Ti dodaci su bili onemogućeni.</translation>
         <translation>Sačuvaj putanju:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="461"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="462"/>
         <source>Never</source>
         <translation>Nikad</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="469"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="470"/>
         <source>%1 x %2 (have %3)</source>
         <comment>(torrent pieces) eg 152 x 4MB (have 25)</comment>
         <translation>%1 x %2 (imaju %3)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="404"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="407"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="405"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="408"/>
         <source>%1 (%2 this session)</source>
         <translation>%1 (%2 ove sesije)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="319"/>
         <location filename="../gui/properties/propertieswidget.cpp" line="320"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="339"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="321"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="340"/>
         <source>N/A</source>
         <translation>N/P</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="335"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
         <source>Yes</source>
         <translation>Da</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="335"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
         <source>No</source>
         <translation>Ne</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="417"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="418"/>
         <source>%1 (seeded for %2)</source>
         <comment>e.g. 4m39s (seeded for 3m10s)</comment>
         <translation>%1 (osnovan za %2)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="427"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="428"/>
         <source>%1 (%2 max)</source>
         <comment>%1 and %2 are numbers, e.g. 3 (10 max)</comment>
         <translation>%1 (maksimalno %2)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="443"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="447"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="444"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="448"/>
         <source>%1 (%2 total)</source>
         <comment>%1 and %2 are numbers, e.g. 3 (10 total)</comment>
         <translation>%1 (ukupno %2)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="453"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="458"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="454"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="459"/>
         <source>%1 (%2 avg.)</source>
         <comment>%1 and %2 are speed rates, e.g. 200KiB/s (100KiB/s avg.)</comment>
         <translation>%1 (%2 prosjek)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="610"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="612"/>
         <source>Add web seed</source>
         <comment>Add HTTP source</comment>
         <translation>Dodaj web seed-ove</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="611"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="613"/>
         <source>Add web seed:</source>
         <translation>Dodaj web seed-ove:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="617"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="670"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="619"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="672"/>
         <source>This web seed is already in the list.</source>
         <translation>Ovo web seeder je već na listi.</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="82"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="83"/>
         <source>Filter files...</source>
         <translation>Filtriraj datoteke...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="548"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="549"/>
         <source>Add web seed...</source>
         <translation>Dodaj web seed-ove...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="552"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="553"/>
         <source>Remove web seed</source>
         <translation>Uklonite web seed-ove</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="555"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="556"/>
         <source>Copy web seed URL</source>
         <translation>Kopiraj URL web seed-a</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="557"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="558"/>
         <source>Edit web seed URL...</source>
         <translation>Uredi URL web seed-a...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="597"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="598"/>
         <source>Speed graphs are disabled</source>
         <translation>Grafikoni brzine su onemogućeni</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="597"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="598"/>
         <source>You can enable it in Advanced Options</source>
         <translation>Možete ga omogućiti u Naprednim opcijama</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="662"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="664"/>
         <source>Web seed editing</source>
         <translation>Uređivanje web seed-a</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="663"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="665"/>
         <source>Web seed URL:</source>
         <translation>URL početne web stranice:</translation>
     </message>
@@ -10095,7 +10005,7 @@ Ti dodaci su bili onemogućeni.</translation>
     <message>
         <location filename="../base/rss/rss_autodownloader.cpp" line="504"/>
         <source>Failed to add torrent from RSS article. Reason: unsupported torrent URL. Only HTTP(S) URLs, magnet URIs and info hashes are supported. Article: &quot;%1&quot;. URL: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće dodati torrent iz RSS članka. Razlog: nepodržan URL torrenta. Podržani su samo HTTP(S) URL-ovi, magnet URI-ji i info hashovi. Članak: &quot;%1&quot;. URL: &quot;%2&quot;</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_autodownloader.cpp" line="543"/>
@@ -10297,7 +10207,7 @@ Ti dodaci su bili onemogućeni.</translation>
     <message>
         <location filename="../webui/api/rsscontroller.cpp" line="201"/>
         <source>Exactly one rules file is required</source>
-        <translation type="unfinished"></translation>
+        <translation>Potrebna je tačno jedna datoteka s pravilima</translation>
     </message>
 </context>
 <context>
@@ -10336,31 +10246,35 @@ Ti dodaci su bili onemogućeni.</translation>
         <translation>Pretraga</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="31"/>
-        <source>Fetching of RSS feeds is disabled now! You can enable it in application settings.</source>
-        <translation>Preuzimanje RSS feedova je sada onemogućeno! Možete ga omogućiti u postavkama aplikacije.</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;a href=&quot;#&quot;&gt;&lt;span style=&quot; text-decoration: none; color:#ff0000;&quot;&gt;Fetching of RSS feeds is disabled now! You can enable it in application settings.&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;a href=&quot;#&quot;&gt;&lt;span style=&quot; text-decoration: none; color:#ff0000;&quot;&gt;Dohvatanje RSS kanala je trenutno onemogućeno! Možete ga omogućiti u postavkama aplikacije.&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="43"/>
+        <location filename="../gui/rss/rsswidget.ui" line="25"/>
         <source>New subscription</source>
         <translation>Nova pretplata</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="50"/>
+        <location filename="../gui/rss/rsswidget.ui" line="32"/>
         <location filename="../gui/rss/rsswidget.ui" line="171"/>
         <location filename="../gui/rss/rsswidget.ui" line="174"/>
         <source>Mark items read</source>
         <translation>Označi stavke kao pročitane</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="57"/>
+        <location filename="../gui/rss/rsswidget.ui" line="39"/>
         <source>Refresh RSS streams</source>
         <translation>Osvježi RSS streamove</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="60"/>
+        <location filename="../gui/rss/rsswidget.ui" line="42"/>
         <source>Update all</source>
         <translation>Ažuriraj sve</translation>
+    </message>
+    <message>
+        <location filename="../gui/rss/rsswidget.ui" line="57"/>
+        <source>Fetching of RSS feeds is disabled now! You can enable it in application settings.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.ui" line="80"/>
@@ -10368,7 +10282,7 @@ Ti dodaci su bili onemogućeni.</translation>
         <translation>Program za preuzimanje RSS-a...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.ui" line="108"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="146"/>
         <source>Torrents: (double-click to download)</source>
         <translation>Torrenti: (dvostruki klik za preuzimanje)</translation>
     </message>
@@ -10431,112 +10345,110 @@ Ti dodaci su bili onemogućeni.</translation>
         <translation>Opcije feeda...</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="137"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="169"/>
         <source>Filter feed items...</source>
         <translation>Filtriraj stavke feeda…</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="310"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="356"/>
         <source>Please choose a folder name</source>
         <translation>Molimo odaberite naziv mape</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="310"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="356"/>
         <source>Folder name:</source>
         <translation>Naziv mape:</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="311"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="357"/>
         <source>New folder</source>
         <translation>Nova mapa</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="404"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="450"/>
         <source>Deletion confirmation</source>
         <translation>Potvrda brisanja</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="404"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="450"/>
         <source>Are you sure you want to delete the selected RSS feeds?</source>
         <translation>Jeste li sigurni da želite izbrisati odabrane RSS feedove?</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="517"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="563"/>
         <source>Blocked opening RSS article URL. URL pointing to local file might be malicious behaviour. Article: &quot;%1&quot;. URL: &quot;%2&quot;.</source>
         <translation>Blokirano otvaranje RSS članka. URL koji pokazuje na lokalnu datoteku može predstavljati maliciozno ponašanje. Članak: &quot;%1&quot;. URL: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="528"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="574"/>
         <source>Blocked opening RSS article URL. The following article URL is pointing to local file and it may be malicious behaviour:
 %1</source>
         <translation>Blokirano otvaranje RSS članka. Sljedeći URL članka pokazuje na lokalnu datoteku i može predstavljati maliciozno ponašanje: 
 %1</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="485"/>
-        <location filename="../gui/rss/rsswidget.cpp" line="530"/>
-        <location filename="../gui/rss/rsswidget.cpp" line="537"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="531"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="576"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="583"/>
         <source>There are %1 more articles with the same issue.</source>
         <translation>Postoji još %1 članaka s istim problemom.</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="471"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="517"/>
         <source>Blocked adding torrent from RSS article. Unsupported torrent URL. Only HTTP(S) URLs, magnet URIs and info hashes are supported. Article: &quot;%1&quot;. URL: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Blokirano dodavanje torrenta iz RSS članka. Nepodržan URL torrenta. Podržani su samo HTTP(S) URL-ovi, magnet URI-ji i info hashovi. Članak: &quot;%1&quot;. URL: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="483"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="529"/>
         <source>Blocked adding torrent from RSS article. The following article has an unsupported torrent URL and it may be malicious behaviour:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Blokirano dodavanje torrenta iz RSS članka. Sljedeći članak sadrži nepodržan URL torrenta i možda se radi o zlonamjernom sadržaju:
+%1</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="535"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="581"/>
         <source>The following article has no news URL provided:
 %1</source>
         <translation>Sljedeći članak nema naveden URL vijesti:
 %1</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="557"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="603"/>
         <source>Please choose a new name for this RSS feed</source>
         <translation>Molimo odaberite novo ime za ovaj RSS feed</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="557"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="603"/>
         <source>New feed name:</source>
         <translation>Naziv novog feeda:</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="565"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="611"/>
         <source>Rename failed</source>
         <translation>Preimenovanje nije uspjelo</translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="745"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="815"/>
         <source>Date: </source>
         <translation>Datum: </translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="747"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="817"/>
         <source>Feed: </source>
         <translation>Sažetak: </translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="749"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="819"/>
         <source>Author: </source>
         <translation>Autor: </translation>
     </message>
     <message>
-        <location filename="../gui/rss/rsswidget.cpp" line="751"/>
+        <location filename="../gui/rss/rsswidget.cpp" line="821"/>
         <source>Open link</source>
         <translation>Otvori link</translation>
     </message>
     <message>
-        <source>Details</source>
-        <translation>Detalji</translation>
-    </message>
-    <message>
+        <location filename="../gui/rss/rsswidget.cpp" line="147"/>
         <source>Details</source>
         <translation>Detalji</translation>
     </message>
@@ -10549,32 +10461,28 @@ Ti dodaci su bili onemogućeni.</translation>
         <translation>Za korištenje pretraživača mora biti instaliran Python.</translation>
     </message>
     <message>
-        <source>Unable to create more than %1 concurrent searches.</source>
-        <translation type="vanished">Nije moguće kreirati više od %1 c trenutnih pretraga.</translation>
-    </message>
-    <message>
         <location filename="../webui/api/searchcontroller.cpp" line="185"/>
         <location filename="../webui/api/searchcontroller.cpp" line="191"/>
         <source>Offset is out of range</source>
         <translation>Pomak je izvan raspona</translation>
     </message>
     <message>
-        <location filename="../webui/api/searchcontroller.cpp" line="294"/>
+        <location filename="../webui/api/searchcontroller.cpp" line="296"/>
         <source>All plugins are already up to date.</source>
         <translation>Svi dodaci su već ažurirani.</translation>
     </message>
     <message>
-        <location filename="../webui/api/searchcontroller.cpp" line="298"/>
+        <location filename="../webui/api/searchcontroller.cpp" line="300"/>
         <source>Updating %1 plugins</source>
         <translation>Ažuriranje %1 dodataka</translation>
     </message>
     <message>
-        <location filename="../webui/api/searchcontroller.cpp" line="303"/>
+        <location filename="../webui/api/searchcontroller.cpp" line="305"/>
         <source>Updating plugin %1</source>
         <translation>Ažuriranje dodatka %1</translation>
     </message>
     <message>
-        <location filename="../webui/api/searchcontroller.cpp" line="312"/>
+        <location filename="../webui/api/searchcontroller.cpp" line="314"/>
         <source>Failed to check for plugin updates: %1</source>
         <translation>Nije uspjela provjera ažuriranja dodataka: %1</translation>
     </message>
@@ -10635,326 +10543,318 @@ Ti dodaci su bili onemogućeni.</translation>
     <message>
         <location filename="../webui/searchjobmanager.cpp" line="135"/>
         <source>Unable to create more than %1 concurrent searches.</source>
-        <translation type="unfinished">Nije moguće kreirati više od %1 c trenutnih pretraga.</translation>
+        <translation>Nije moguće kreirati više od %1 c trenutnih pretraga.</translation>
     </message>
     <message>
         <location filename="../webui/searchjobmanager.cpp" line="250"/>
         <source>Failed to load WebUI search session. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje WebUI sesije pretrage nije uspjelo. Datoteka: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
     </message>
     <message>
         <location filename="../webui/searchjobmanager.cpp" line="260"/>
         <source>Failed to parse WebUI search session. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Obrada WebUI sesije pretrage nije uspjela. Datoteka: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
     </message>
     <message>
         <location filename="../webui/searchjobmanager.cpp" line="330"/>
         <source>Failed to save WebUI search session. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Čuvanje WebUI sesije pretrage nije uspjelo. Datoteka: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
     </message>
     <message>
         <location filename="../webui/searchjobmanager.cpp" line="366"/>
         <source>Failed to save WebUI search results. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Čuvanje rezultata WebUI pretrage nije uspjelo. Datoteka: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
     </message>
 </context>
 <context>
     <name>SearchJobWidget</name>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="19"/>
         <source>Results(xxx)</source>
-        <translation>Rezultati (xxx)</translation>
+        <translation type="vanished">Rezultati (xxx)</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="39"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="40"/>
         <source>Search in:</source>
         <translation>Pretraži u:</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="46"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="47"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Some search engines search in torrent description and in torrent file names too. Whether such results will be shown in the list below is controlled by this mode.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Everywhere &lt;/span&gt;disables filtering and shows everything returned by the search engines.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Torrent names only&lt;/span&gt; shows only torrents whose names match the search query.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Neki pretraživači pretražuju i opis torrenta i nazive torrent datoteka. Ovaj način rada kontrolira hoće li se takvi rezultati prikazati na listi ispod.&lt;/p&gt;&lt;p&gt; &lt;span style=&quot; font-weight:600;&quot;&gt;Opcija &quot;Svugdje&quot;&lt;/span&gt; onemogućava filtriranje i prikazuje sve što su vratili pretraživači.&lt;/p&gt;&lt;p&gt; &lt;span style=&quot; font-weight:600;&quot;&gt;Samo imena torrenta&lt;/span&gt; prikazuju samo torrente čija imena odgovaraju upitu za pretragu.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="69"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="72"/>
         <source>Set minimum and maximum allowed number of seeders</source>
         <translation>Postavite minimalni i maksimalni dozvoljeni broj sejalica</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="79"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="82"/>
         <source>Minimum number of seeds</source>
         <translation>Minimalan broj seeder-a</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="96"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="99"/>
         <source>Maximum number of seeds</source>
         <translation>Maksimalan broj seeder-a</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="125"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="130"/>
         <source>Set minimum and maximum allowed size of a torrent</source>
         <translation>Postavite minimalnu i maksimalnu dozvoljenu veličinu torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="137"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="142"/>
         <source>Minimum torrent size</source>
         <translation>Minimalna veličina torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="161"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="166"/>
         <source>Maximum torrent size</source>
         <translation>Maksimalna veličina torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="72"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="75"/>
         <source>Seeds:</source>
         <translation>Seederi:</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="89"/>
-        <location filename="../gui/search/searchjobwidget.ui" line="152"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="92"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="157"/>
         <source>to</source>
         <translation>do</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="99"/>
-        <location filename="../gui/search/searchjobwidget.ui" line="164"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="102"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="169"/>
         <source>∞</source>
         <translation>∞</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.ui" line="128"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="133"/>
         <source>Size:</source>
         <translation>Veličina:</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="108"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="135"/>
         <source>Name</source>
         <comment>i.e: file name</comment>
         <translation>Ime</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="109"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="136"/>
         <source>Size</source>
         <comment>i.e: file size</comment>
         <translation>Veličina</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="110"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="137"/>
         <source>Seeders</source>
         <comment>i.e: Number of full sources</comment>
         <translation>Seedovi</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="111"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="138"/>
         <source>Leechers</source>
         <comment>i.e: Number of partial sources</comment>
         <translation>Pijavice</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="169"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="201"/>
         <source>Filter search results...</source>
         <translation>Filtriraj rezultate pretrage...</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="350"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="398"/>
         <source>Blocked opening search result description page URL. URL pointing to local file might be malicious behaviour. Name: &quot;%1&quot;. URL: &quot;%2&quot;.</source>
         <translation>Blokirano otvaranje URL-a stranice opisa rezultata pretrage. URL koji pokazuje na lokalnu datoteku može predstavljati maliciozno ponašanje. Naziv: &quot;%1&quot;. URL: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="361"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="409"/>
         <source>Blocked opening search result description page URL. The following result URL is pointing to local file and it may be malicious behaviour:
 %1</source>
         <translation>Blokirano otvaranje URL-a stranice opisa rezultata pretrage. Sljedeći URL rezultata pokazuje na lokalnu datoteku i može predstavljati maliciozno ponašanje:
 %1</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="363"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="411"/>
         <source>There are %1 more results with the same issue.</source>
         <translation>Postoji još %1 rezultata s istim problemom.</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="368"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="416"/>
         <source>Entry &quot;%1&quot; has no description page URL provided.</source>
         <translation>Unos &quot;%1&quot; nema naveden URL stranice opisa.</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="370"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="418"/>
         <source>There are %1 more entries with the same issue.</source>
         <translation>Postoji još %1 unosa s istim problemom.</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="451"/>
         <source>Results (showing &lt;i&gt;%1&lt;/i&gt; out of &lt;i&gt;%2&lt;/i&gt;):</source>
         <comment>i.e: Search results</comment>
-        <translation>Rezultati (prikazuje se &lt;i&gt;%1&lt;/i&gt; od &lt;i&gt;%2&lt;/i&gt; ):</translation>
+        <translation type="vanished">Rezultati (prikazuje se &lt;i&gt;%1&lt;/i&gt; od &lt;i&gt;%2&lt;/i&gt; ):</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="510"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="632"/>
         <source>Torrent names only</source>
         <translation>Samo imena torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="511"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="633"/>
         <source>Everywhere</source>
         <translation>Svugdje</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="533"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="661"/>
         <source>Use regular expressions</source>
         <translation>Koristite regularne izraze</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="548"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="676"/>
         <source>Open download window</source>
         <translation>Otvori prozor za preuzimanje</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="550"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="200"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="678"/>
         <source>Download</source>
         <translation>Preuzimanje</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="552"/>
+        <location filename="../gui/search/searchjobwidget.ui" line="210"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="680"/>
         <source>Open description page</source>
         <translation>Otvori stranicu s opisom</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="556"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="684"/>
         <source>Copy</source>
         <translation>Kopiraj</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="558"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="686"/>
         <source>Name</source>
         <translation>Ime</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="560"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="688"/>
         <source>Download link</source>
         <translation>Link za preuzimanje</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="562"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="690"/>
         <source>Description page URL</source>
         <translation>URL stranice s opisom</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="74"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="79"/>
         <source>Searching...</source>
         <translation>Pretraga...</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="76"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="81"/>
         <source>Search has finished</source>
         <translation>Pretraga je završena</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="78"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="83"/>
         <source>Search aborted</source>
         <translation>Pretraga je prekinuta</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="80"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="85"/>
         <source>An error occurred during search...</source>
         <translation>Došlo je do greške tokom pretrage...</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="82"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="87"/>
         <source>Search returned no results</source>
         <translation>Pretraga nije dala rezultate</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="112"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="139"/>
         <source>Engine</source>
         <translation>Motor</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="113"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="140"/>
         <source>Engine URL</source>
         <translation>URL tražilice</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="114"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="141"/>
         <source>Published On</source>
         <translation>Objavljeno</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="594"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="512"/>
+        <source>%1 of %2 shown (%3 hidden)</source>
+        <comment>i.e: Search results</comment>
+        <translation type="unfinished">Prikazano %1 od %2 (%3 skriveno)</translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="513"/>
+        <source>%1 of %2 shown</source>
+        <comment>i.e: Search results</comment>
+        <translation type="unfinished">Prikazano %1 od %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="534"/>
+        <source>%1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="722"/>
         <source>Column visibility</source>
         <translation>Vidljivost kolone</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="617"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="745"/>
         <source>Resize columns</source>
         <translation>Promjena veličine kolona</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchjobwidget.cpp" line="626"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="754"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>Promijeni veličinu svih kolona koje nisu skrivene na veličinu njihovog sadržaja</translation>
     </message>
     <message>
         <source>%1 of %2 shown (%3 hidden)</source>
-        <translation>Prikazano %1 od %2 (%3 skriveno)</translation>
+        <translation type="vanished">Prikazano %1 od %2 (%3 skriveno)</translation>
     </message>
     <message>
         <source>%1 of %2 shown</source>
-        <translation>Prikazano %1 od %2</translation>
+        <translation type="vanished">Prikazano %1 od %2</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="522"/>
         <source>Searching: %1</source>
         <translation>Pretraga: %1</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="525"/>
         <source>Finished: %1</source>
         <translation>Završeno: %1</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="528"/>
         <source>Search aborted: %1</source>
         <translation>Pretraga prekinuta: %1</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="755"/>
         <source>Reset auto width</source>
         <translation>Poništi automatsku širinu</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="760"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>Ponovo prilagodi sve vidljive kolone njihovom sadržaju i zaboravi ručno postavljene širine</translation>
     </message>
     <message>
-        <source>Unknown</source>
-        <translation>Nepoznato</translation>
-    </message>
-    <message>
-        <source>%1 of %2 shown (%3 hidden)</source>
-        <translation>Prikazano %1 od %2 (%3 skriveno)</translation>
-    </message>
-    <message>
-        <source>%1 of %2 shown</source>
-        <translation>Prikazano %1 od %2</translation>
-    </message>
-    <message>
-        <source>Searching: %1</source>
-        <translation>Pretraga: %1</translation>
-    </message>
-    <message>
-        <source>Finished: %1</source>
-        <translation>Završeno: %1</translation>
-    </message>
-    <message>
-        <source>Search aborted: %1</source>
-        <translation>Pretraga prekinuta: %1</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>Poništi automatsku širinu</translation>
-    </message>
-    <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>Ponovo prilagodi sve vidljive kolone njihovom sadržaju i zaboravi ručno postavljene širine</translation>
-    </message>
-    <message>
+        <location filename="../gui/search/searchjobwidget.cpp" line="807"/>
+        <location filename="../gui/search/searchjobwidget.cpp" line="808"/>
         <source>Unknown</source>
         <translation>Nepoznato</translation>
     </message>
@@ -10967,26 +10867,14 @@ Ti dodaci su bili onemogućeni.</translation>
         <translation>Nepoznati format datoteke dodatka pretraživača.</translation>
     </message>
     <message>
-        <source>Plugin already at version %1, which is greater than %2</source>
-        <translation type="vanished">Dodatak već ima verziju %1, koja je veća od %2</translation>
-    </message>
-    <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="252"/>
         <source>A more recent version of this plugin is already installed.</source>
         <translation>Novija verzija ovog dodatka je već instalirana.</translation>
     </message>
     <message>
-        <source>Plugin %1 is not supported.</source>
-        <translation type="vanished">Dodatak %1 nije podržan.</translation>
-    </message>
-    <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="329"/>
         <source>Plugin is not supported.</source>
         <translation>Dodatak nije podržan.</translation>
-    </message>
-    <message>
-        <source>Plugin %1 has been successfully updated.</source>
-        <translation type="vanished">Dodatak %1 je uspješno ažuriran.</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="405"/>
@@ -11031,22 +10919,22 @@ Ti dodaci su bili onemogućeni.</translation>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="250"/>
         <source>Same or newer version of search plugin is already installed. Plugin name: &quot;%1&quot;. Current version: %2. Incoming version: %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Ista ili novija verzija dodatka za pretragu već je instalirana. Naziv dodatka: &quot;%1&quot;. Trenutna verzija: %2. Nova verzija: %3</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="287"/>
         <source>Search plugin installation failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalacija dodatka za pretragu nije uspjela.</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="304"/>
         <source>Search plugin has been updated. Plugin name: &quot;%1&quot;. Version: %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodatak za pretragu je ažuriran. Naziv dodatka: &quot;%1&quot;. Verzija: %2.</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="311"/>
         <source>Search plugin installation failed. Plugin name: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalacija dodatka za pretragu nije uspjela. Naziv dodatka: &quot;%1&quot;</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="407"/>
@@ -11080,7 +10968,7 @@ Ti dodaci su bili onemogućeni.</translation>
         <translation>Primljene su netačne informacije o ažuriranju za %1 o od %2 dodataka.</translation>
     </message>
     <message>
-        <location filename="../base/search/searchpluginmanager.cpp" line="750"/>
+        <location filename="../base/search/searchpluginmanager.cpp" line="751"/>
         <source>Search plugin &apos;%1&apos; contains invalid version string (&apos;%2&apos;)</source>
         <translation>Dodatak za pretragu &apos;%1&apos; sadrži nevažeći niz verzija (&apos;%2&apos;)</translation>
     </message>
@@ -11090,176 +10978,173 @@ Ti dodaci su bili onemogućeni.</translation>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="17"/>
         <source>Search plugins</source>
-        <translation type="unfinished">Pretraži dodatke</translation>
+        <translation>Pretraži dodatke</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="29"/>
         <source>Installed search plugins:</source>
-        <translation type="unfinished">Instalirani dodaci za pretraživanje:</translation>
+        <translation>Instalirani dodaci za pretraživanje:</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="52"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="57"/>
         <source>Version</source>
-        <translation type="unfinished">Verzija</translation>
+        <translation>Verzija</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="62"/>
         <source>Url</source>
-        <translation type="unfinished">Url</translation>
+        <translation>Url</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="67"/>
-        <location filename="../gui/search/searchpluginselectdialog.ui" line="133"/>
+        <location filename="../gui/search/searchpluginselectdialog.ui" line="140"/>
         <source>Enabled</source>
-        <translation type="unfinished">Omogućeno</translation>
+        <translation>Omogućeno</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="80"/>
         <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation type="unfinished">Upozorenje: Obavezno se pridržavajte zakona o autorskim pravima vaše zemlje prilikom preuzimanja torrenta s bilo koje od ovih tražilica.</translation>
+        <translation>Upozorenje: Obavezno se pridržavajte zakona o autorskim pravima vaše zemlje prilikom preuzimanja torrenta s bilo koje od ovih tražilica.</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="95"/>
         <source>You can get new search engine plugins here: &lt;a href=&quot;https://plugins.qbittorrent.org&quot;&gt;https://plugins.qbittorrent.org&lt;/a&gt;</source>
-        <translation type="unfinished">Nove dodatke za pretraživače možete nabaviti ovdje: &lt;a href=&quot;https://plugins.qbittorrent.org&quot;&gt;https://plugins.qbittorrent.org&lt;/a&gt;</translation>
+        <translation>Nove dodatke za pretraživače možete nabaviti ovdje: &lt;a href=&quot;https://plugins.qbittorrent.org&quot;&gt;https://plugins.qbittorrent.org&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="107"/>
         <source>Install a new one</source>
-        <translation type="unfinished">Instalirajte novi</translation>
-    </message>
-    <message>
-        <location filename="../gui/search/searchpluginselectdialog.ui" line="114"/>
-        <source>Check for updates</source>
-        <translation type="unfinished">Provjeri ažuriranja</translation>
+        <translation>Instalirajte novi</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="121"/>
+        <source>Check for updates</source>
+        <translation>Provjeri ažuriranja</translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchpluginselectdialog.ui" line="128"/>
         <source>Close</source>
-        <translation type="unfinished">Zatvori</translation>
+        <translation>Zatvori</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.ui" line="138"/>
+        <location filename="../gui/search/searchpluginselectdialog.ui" line="145"/>
         <source>Uninstall</source>
-        <translation type="unfinished">Deinstaliraj</translation>
+        <translation>Deinstaliraj</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="160"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="231"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="296"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="166"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="237"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="302"/>
         <source>Yes</source>
-        <translation type="unfinished">Da</translation>
+        <translation>Da</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="165"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="210"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="236"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="301"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="171"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="216"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="242"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="307"/>
         <source>No</source>
-        <translation type="unfinished">Ne</translation>
+        <translation>Ne</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="216"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="222"/>
         <source>Uninstall warning</source>
-        <translation type="unfinished">Upozorenje o deinstalaciji</translation>
+        <translation>Upozorenje o deinstalaciji</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="216"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="222"/>
         <source>Some plugins could not be uninstalled because they are included in qBittorrent. Only the ones you added yourself can be uninstalled.
 Those plugins were disabled.</source>
-        <translation type="unfinished">Neki dodaci nisu mogli biti deinstalirani jer su uključeni u qBittorrent. Samo oni koje ste sami dodali mogu biti deinstalirani.
+        <translation>Neki dodaci nisu mogli biti deinstalirani jer su uključeni u qBittorrent. Samo oni koje ste sami dodali mogu biti deinstalirani.
 Ti dodaci su bili onemogućeni.</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="218"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="224"/>
         <source>Uninstall success</source>
-        <translation type="unfinished">Deinstalacija uspješna</translation>
+        <translation>Deinstalacija uspješna</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="218"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="224"/>
         <source>All selected plugins were uninstalled successfully</source>
-        <translation type="unfinished">Svi odabrani dodaci su uspješno deinstalirani</translation>
+        <translation>Svi odabrani dodaci su uspješno deinstalirani</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="341"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="448"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="463"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="495"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="347"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="454"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="469"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="501"/>
         <source>Search plugin update</source>
-        <translation type="unfinished">Ažuriranje dodatka za pretragu</translation>
+        <translation>Ažuriranje dodatka za pretragu</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="341"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="347"/>
         <source>Plugins installed or updated: %1</source>
-        <translation type="unfinished">Instalirani ili ažurirani dodaci: %1</translation>
+        <translation>Instalirani ili ažurirani dodaci: %1</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="363"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="371"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="369"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="377"/>
         <source>New search engine plugin URL</source>
-        <translation type="unfinished">URL novog dodatka za pretraživač</translation>
+        <translation>URL novog dodatka za pretraživač</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="364"/>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="372"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="370"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="378"/>
         <source>URL:</source>
-        <translation type="unfinished">URL:</translation>
+        <translation>URL:</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="369"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="375"/>
         <source>Invalid link</source>
-        <translation type="unfinished">Nevažeći link</translation>
+        <translation>Nevažeći link</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="369"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="375"/>
         <source>The link doesn&apos;t seem to point to a search engine plugin.</source>
-        <translation type="unfinished">Izgleda da link ne vodi do dodatka za pretraživač.</translation>
+        <translation>Izgleda da link ne vodi do dodatka za pretraživač.</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="386"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="392"/>
         <source>Select search plugins</source>
-        <translation type="unfinished">Odaberite dodatke za pretraživanje</translation>
+        <translation>Odaberite dodatke za pretraživanje</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="387"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="393"/>
         <source>qBittorrent search plugin</source>
-        <translation type="unfinished">qBittorrent dodatak za pretraživanje</translation>
+        <translation>qBittorrent dodatak za pretraživanje</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="448"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="454"/>
         <source>All your plugins are already up to date.</source>
-        <translation type="unfinished">Svi vaši pluginovi su već ažurirani.</translation>
+        <translation>Svi vaši pluginovi su već ažurirani.</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="463"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="469"/>
         <source>Sorry, couldn&apos;t check for plugin updates. %1</source>
-        <translation type="unfinished">Žao mi je, nisam mogao provjeriti ažuriranja dodataka. %1</translation>
+        <translation>Žao mi je, nisam mogao provjeriti ažuriranja dodataka. %1</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="477"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="483"/>
         <source>Search plugin install</source>
-        <translation type="unfinished">Instalacija dodatka za pretragu</translation>
+        <translation>Instalacija dodatka za pretragu</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="478"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="484"/>
         <source>Couldn&apos;t install &quot;%1&quot; search engine plugin. %2</source>
-        <translation type="unfinished">Nije moguće instalirati dodatak za pretraživač &quot;%1&quot;. %2</translation>
+        <translation>Nije moguće instalirati dodatak za pretraživač &quot;%1&quot;. %2</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchpluginselectdialog.cpp" line="496"/>
+        <location filename="../gui/search/searchpluginselectdialog.cpp" line="502"/>
         <source>Couldn&apos;t update &quot;%1&quot; search engine plugin. %2</source>
-        <translation type="unfinished">Nije moguće ažurirati dodatak za pretraživač &quot;%1&quot;. %2</translation>
+        <translation>Nije moguće ažurirati dodatak za pretraživač &quot;%1&quot;. %2</translation>
     </message>
     <message>
-        <source>Install Kettle Plugins</source>
-        <translation>Instaliraj Kettle dodatke</translation>
-    </message>
-    <message>
+        <location filename="../gui/search/searchpluginselectdialog.ui" line="114"/>
         <source>Install Kettle Plugins</source>
         <translation>Instaliraj Kettle dodatke</translation>
     </message>
@@ -11269,221 +11154,190 @@ Ti dodaci su bili onemogućeni.</translation>
     <message>
         <location filename="../gui/search/searchpluginsourcedialog.ui" line="14"/>
         <source>Plugin source</source>
-        <translation type="unfinished">Izvorni kod dodatka</translation>
+        <translation>Izvorni kod dodatka</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginsourcedialog.ui" line="26"/>
         <source>Search plugin source:</source>
-        <translation type="unfinished">Izvor dodatka za pretragu:</translation>
+        <translation>Izvor dodatka za pretragu:</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginsourcedialog.ui" line="35"/>
         <source>Local file</source>
-        <translation type="unfinished">Lokalna datoteka</translation>
+        <translation>Lokalna datoteka</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginsourcedialog.ui" line="42"/>
         <source>Web link</source>
-        <translation type="unfinished">Web link</translation>
+        <translation>Web link</translation>
     </message>
 </context>
 <context>
     <name>SearchWidget</name>
     <message>
         <location filename="../gui/search/searchwidget.ui" line="14"/>
-        <location filename="../gui/search/searchwidget.ui" line="51"/>
+        <location filename="../gui/search/searchwidget.ui" line="146"/>
         <source>Search</source>
         <translation>Pretraga</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.ui" line="86"/>
         <source>There aren&apos;t any search plugins installed.
 Click the &quot;Search plugins...&quot; button at the bottom right of the window to install some.</source>
-        <translation>Nema instaliranih dodataka za pretragu.
+        <translation type="vanished">Nema instaliranih dodataka za pretragu.
 Kliknite na dugme &quot;Pretraži dodatke...&quot; u donjem desnom uglu prozora da biste ih instalirali.</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.ui" line="142"/>
+        <location filename="../gui/search/searchwidget.ui" line="160"/>
         <source>Search plugins...</source>
         <translation>Pretraži dodatke...</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="358"/>
+        <location filename="../gui/search/searchwidget.cpp" line="442"/>
         <source>A phrase to search for.</source>
         <translation>Fraza koju treba pretražiti.</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="359"/>
+        <location filename="../gui/search/searchwidget.cpp" line="443"/>
         <source>Spaces in a search term may be protected by double quotes.</source>
         <translation>Razmaci u pojmu za pretragu mogu biti zaštićeni dvostrukim navodnicima.</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="361"/>
+        <location filename="../gui/search/searchwidget.cpp" line="445"/>
         <source>Example:</source>
         <comment>Search phrase example</comment>
         <translation>Primjer:</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="367"/>
+        <location filename="../gui/search/searchwidget.cpp" line="451"/>
         <source>&lt;b&gt;&amp;quot;foo bar&amp;quot;&lt;/b&gt;: search for &lt;b&gt;foo bar&lt;/b&gt;</source>
         <comment>Search phrase example, illustrates quotes usage, double quotedpair of space delimited words, the whole pair is highlighted</comment>
         <translation>&lt;b&gt;&amp;quot;foo bar&amp;quot;&lt;/b&gt; : pretraži &lt;b&gt;foo bar&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="594"/>
+        <location filename="../gui/search/searchwidget.cpp" line="748"/>
         <source>All plugins</source>
         <translation>Svi dodaci</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="593"/>
+        <location filename="../gui/search/searchwidget.cpp" line="747"/>
         <source>Only enabled</source>
         <translation>Samo omogućeno</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="196"/>
-        <location filename="../gui/search/searchwidget.cpp" line="254"/>
+        <location filename="../gui/search/searchwidget.cpp" line="208"/>
+        <location filename="../gui/search/searchwidget.cpp" line="266"/>
         <source>Invalid data format.</source>
         <translation>Nevažeći format podataka.</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="363"/>
+        <location filename="../gui/search/searchwidget.cpp" line="447"/>
         <source>&lt;b&gt;foo bar&lt;/b&gt;: search for &lt;b&gt;foo&lt;/b&gt; and &lt;b&gt;bar&lt;/b&gt;</source>
         <comment>Search phrase example, illustrates quotes usage, a pair of space delimited words, individual words are highlighted</comment>
         <translation>&lt;b&gt;foo bar&lt;/b&gt; : pretražite &lt;b&gt;foo&lt;/b&gt; i &lt;b&gt;bar&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="849"/>
         <source>Close tab</source>
-        <translation>Zatvori karticu</translation>
+        <translation type="vanished">Zatvori karticu</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="850"/>
         <source>Close all tabs</source>
-        <translation>Zatvori sve kartice</translation>
+        <translation type="vanished">Zatvori sve kartice</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="595"/>
+        <location filename="../gui/search/searchwidget.cpp" line="749"/>
         <source>Select...</source>
         <translation>Odaberite...</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="841"/>
         <source>Refresh tab</source>
-        <translation>Osvježi karticu</translation>
+        <translation type="vanished">Osvježi karticu</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="845"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1080"/>
         <source>Stop search</source>
         <translation>Zaustavi pretragu</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="892"/>
-        <location filename="../gui/search/searchwidget.cpp" line="969"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1127"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1206"/>
         <source>Search Engine</source>
         <translation>Pretraživač</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="892"/>
-        <location filename="../gui/search/searchwidget.cpp" line="969"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1127"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1206"/>
         <source>Please install Python to use the Search Engine.</source>
         <translation>Molimo instalirajte Python da biste koristili pretraživač.</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="886"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1121"/>
         <source>Empty search pattern</source>
         <translation>Prazan obrazac za pretragu</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="886"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1121"/>
         <source>Please type a search pattern first</source>
         <translation>Prvo unesite obrazac za pretragu</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.ui" line="58"/>
+        <location filename="../gui/search/searchwidget.ui" line="153"/>
         <source>Stop</source>
         <translation>Zaustavi</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="45"/>
         <source>Searches</source>
         <translation>Pretrage</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="68"/>
         <source>Close the selected search</source>
         <translation>Zatvori odabranu pretragu</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="71"/>
+        <source>×</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/search/searchwidget.ui" line="107"/>
         <source>Search for torrents...</source>
         <translation>Traži torrente...</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="114"/>
         <source>Category to search in</source>
         <translation>Kategorija za pretragu</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="127"/>
         <source>Search engines to use</source>
         <translation>Pretraživači koji se koriste</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="188"/>
         <source>There aren&apos;t any search plugins installed.
 Click the &quot;Search plugins...&quot; button at the top right of the window to install some.</source>
         <translation>Nema instaliranih dodataka za pretragu.
 Kliknite dugme &quot;Dodaci za pretragu...&quot; u gornjem desnom uglu prozora da ih instalirate.</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.ui" line="214"/>
         <source>Type a search above and press Enter.</source>
         <translation>Upišite pretragu iznad i pritisnite Enter.</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.cpp" line="1076"/>
         <source>Refresh search</source>
         <translation>Osvježi pretragu</translation>
     </message>
     <message>
+        <location filename="../gui/search/searchwidget.cpp" line="1084"/>
         <source>Close search</source>
         <translation>Zatvori pretragu</translation>
     </message>
     <message>
-        <source>Close all searches</source>
-        <translation>Zatvori sve pretrage</translation>
-    </message>
-    <message>
-        <source>Searches</source>
-        <translation>Pretrage</translation>
-    </message>
-    <message>
-        <source>Close the selected search</source>
-        <translation>Zatvori odabranu pretragu</translation>
-    </message>
-    <message>
-        <source>Search for torrents...</source>
-        <translation>Traži torrente...</translation>
-    </message>
-    <message>
-        <source>Category to search in</source>
-        <translation>Kategorija za pretragu</translation>
-    </message>
-    <message>
-        <source>Search engines to use</source>
-        <translation>Pretraživači koji se koriste</translation>
-    </message>
-    <message>
-        <source>There aren&apos;t any search plugins installed.
-Click the &quot;Search plugins...&quot; button at the top right of the window to install some.</source>
-        <translation>Nema instaliranih dodataka za pretragu.
-Kliknite dugme &quot;Dodaci za pretragu...&quot; u gornjem desnom uglu prozora da ih instalirate.</translation>
-    </message>
-    <message>
-        <source>Type a search above and press Enter.</source>
-        <translation>Upišite pretragu iznad i pritisnite Enter.</translation>
-    </message>
-    <message>
-        <source>Refresh search</source>
-        <translation>Osvježi pretragu</translation>
-    </message>
-    <message>
-        <source>Close search</source>
-        <translation>Zatvori pretragu</translation>
-    </message>
-    <message>
+        <location filename="../gui/search/searchwidget.cpp" line="1085"/>
         <source>Close all searches</source>
         <translation>Zatvori sve pretrage</translation>
     </message>
@@ -11491,32 +11345,32 @@ Kliknite dugme &quot;Dodaci za pretragu...&quot; u gornjem desnom uglu prozora d
 <context>
     <name>SearchWidget::DataStorage</name>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="984"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1221"/>
         <source>Failed to load Search UI saved state data. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Nije uspjelo učitavanje podataka o sačuvanom stanju korisničkog interfejsa za pretragu. Datoteka: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1004"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1242"/>
         <source>Failed to load saved search results. Tab: &quot;%1&quot;. File: &quot;%2&quot;. Error: &quot;%3&quot;</source>
         <translation>Nije moguće učitati sačuvane rezultate pretrage. Kartica: &quot;%1&quot;. Datoteka: &quot;%2&quot;. Greška: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1036"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1274"/>
         <source>Failed to save Search UI state. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Nije uspjelo spremanje stanja korisničkog interfejsa za pretragu. Datoteka: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1068"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1306"/>
         <source>Failed to save search results. Tab: &quot;%1&quot;. File: &quot;%2&quot;. Error: &quot;%3&quot;</source>
         <translation>Nije moguće sačuvati rezultate pretrage. Kartica: &quot;%1&quot;. Datoteka: &quot;%2&quot;. Greška: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1084"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1322"/>
         <source>Failed to load Search UI history. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Nije uspjelo učitavanje historije korisničkog interfejsa pretrage. Datoteka: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/search/searchwidget.cpp" line="1098"/>
+        <location filename="../gui/search/searchwidget.cpp" line="1336"/>
         <source>Failed to save search history. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Nije moguće sačuvati historiju pretrage. Datoteka: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
     </message>
@@ -11681,52 +11535,52 @@ Kliknite dugme &quot;Dodaci za pretragu...&quot; u gornjem desnom uglu prozora d
 <context>
     <name>SpeedPlotView</name>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="172"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="177"/>
         <source>Total Upload</source>
         <translation>Ukupno otpremljeno</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="173"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="178"/>
         <source>Total Download</source>
         <translation>Ukupno preuzimanja</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="177"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="182"/>
         <source>Payload Upload</source>
         <translation>Otpremanje korisnog tereta</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="178"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="183"/>
         <source>Payload Download</source>
         <translation>Preuzimanje korisnog tereta</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="182"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="187"/>
         <source>Overhead Upload</source>
         <translation>Otpremanje preko mreže</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="183"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="188"/>
         <source>Overhead Download</source>
         <translation>Preuzimanje preko granica</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="187"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="192"/>
         <source>DHT Upload</source>
         <translation>DHT otpremanje</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="188"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="193"/>
         <source>DHT Download</source>
         <translation>Preuzimanje DHT-a</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="192"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="197"/>
         <source>Tracker Upload</source>
         <translation>Otpremanje trackera</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedplotview.cpp" line="193"/>
+        <location filename="../gui/properties/speedplotview.cpp" line="198"/>
         <source>Tracker Download</source>
         <translation>Preuzimanje trackera</translation>
     </message>
@@ -11734,97 +11588,97 @@ Kliknite dugme &quot;Dodaci za pretragu...&quot; u gornjem desnom uglu prozora d
 <context>
     <name>SpeedWidget</name>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="67"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="70"/>
         <source>Period:</source>
         <translation>Period:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="70"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="73"/>
         <source>1 Minute</source>
         <translation>1 minuta</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="71"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="74"/>
         <source>5 Minutes</source>
         <translation>5 minuta</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="72"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="75"/>
         <source>30 Minutes</source>
         <translation>30 minuta</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="74"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="77"/>
         <source>6 Hours</source>
         <translation>6 sati</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="104"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="107"/>
         <source>Select Graphs</source>
         <translation>Odaberite grafikone</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="82"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="85"/>
         <source>Total Upload</source>
         <translation>Ukupno otpremljeno</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="73"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="76"/>
         <source>3 Hours</source>
         <translation>3 sata</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="75"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="78"/>
         <source>12 Hours</source>
         <translation>12 sati</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="76"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="79"/>
         <source>24 Hours</source>
         <translation>24 sata</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="83"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="86"/>
         <source>Total Download</source>
         <translation>Ukupno preuzimanja</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="84"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="87"/>
         <source>Payload Upload</source>
         <translation>Otpremanje korisnog tereta</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="85"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="88"/>
         <source>Payload Download</source>
         <translation>Preuzimanje korisnog tereta</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="86"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="89"/>
         <source>Overhead Upload</source>
         <translation>Otpremanje preko mreže</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="87"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="90"/>
         <source>Overhead Download</source>
         <translation>Preuzimanje preko granica</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="88"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="91"/>
         <source>DHT Upload</source>
         <translation>DHT otpremanje</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="89"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="92"/>
         <source>DHT Download</source>
         <translation>Preuzimanje DHT-a</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="90"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="93"/>
         <source>Tracker Upload</source>
         <translation>Otpremanje trackera</translation>
     </message>
     <message>
-        <location filename="../gui/properties/speedwidget.cpp" line="91"/>
+        <location filename="../gui/properties/speedwidget.cpp" line="94"/>
         <source>Tracker Download</source>
         <translation>Preuzimanje trackera</translation>
     </message>
@@ -11845,509 +11699,377 @@ Kliknite dugme &quot;Dodaci za pretragu...&quot; u gornjem desnom uglu prozora d
         <translation>Statistika</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="38"/>
         <source>User statistics</source>
-        <translation>Statistika korisnika</translation>
+        <translation type="vanished">Statistika korisnika</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="117"/>
         <source>Cache statistics</source>
-        <translation>Statistika keš memorije</translation>
+        <translation type="vanished">Statistika keš memorije</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="123"/>
+        <location filename="../gui/statsdialog.cpp" line="352"/>
         <source>Read cache hits:</source>
         <translation>Pročitajte pogotke keša:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="202"/>
+        <location filename="../gui/statsdialog.cpp" line="347"/>
         <source>Average time in queue:</source>
         <translation>Prosječno vrijeme u redu:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="230"/>
         <source>The time it takes from receiving a request from a peer until we&apos;re sending the response back on the socket</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Vrijeme od primanja zahtjeva od peera do slanja odgovora natrag preko socketa</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="233"/>
+        <location filename="../gui/statsdialog.cpp" line="349"/>
         <source>Request latency:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kašnjenje zahtjeva:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="250"/>
         <source>Tracker statistics</source>
-        <translation>Statistika trackera</translation>
+        <translation type="vanished">Statistika trackera</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="256"/>
+        <location filename="../gui/statsdialog.cpp" line="357"/>
         <source>Queued tracker announces:</source>
         <translation>Tracker najave u redu čekanja:</translation>
     </message>
     <message>
-        <source>TextLabel</source>
-        <translation type="vanished">Tekstualna oznaka</translation>
-    </message>
-    <message>
-        <location filename="../gui/statsdialog.ui" line="100"/>
+        <location filename="../gui/statsdialog.cpp" line="294"/>
         <source>Connected peers:</source>
         <translation>Povezani peerovi:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="72"/>
         <source>All-time share ratio:</source>
-        <translation>Omjer udjela svih vremena:</translation>
+        <translation type="vanished">Omjer udjela svih vremena:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="58"/>
         <source>All-time download:</source>
-        <translation>Preuzimanje svih vremena:</translation>
+        <translation type="vanished">Preuzimanje svih vremena:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="86"/>
         <source>Session waste:</source>
-        <translation>Otpad sesije:</translation>
+        <translation type="vanished">Otpad sesije:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="44"/>
         <source>All-time upload:</source>
-        <translation>Ukupno otpremljeno:</translation>
+        <translation type="vanished">Ukupno otpremljeno:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="137"/>
+        <location filename="../gui/statsdialog.cpp" line="350"/>
         <source>Total buffer size:</source>
         <translation>Ukupna veličina bafera:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="154"/>
         <source>Performance statistics</source>
-        <translation>Statistika performansi</translation>
+        <translation type="vanished">Statistika performansi</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="188"/>
+        <location filename="../gui/statsdialog.cpp" line="346"/>
         <source>Queued I/O jobs:</source>
         <translation>U redu čekanja za I/O poslove:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="160"/>
         <source>Write cache overload:</source>
-        <translation>Preopterećenje keš memorije za pisanje:</translation>
+        <translation type="vanished">Preopterećenje keš memorije za pisanje:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="174"/>
         <source>Read cache overload:</source>
-        <translation>Preopterećenje keš memorije za čitanje:</translation>
+        <translation type="vanished">Preopterećenje keš memorije za čitanje:</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.ui" line="216"/>
+        <location filename="../gui/statsdialog.cpp" line="348"/>
         <source>Total queued size:</source>
         <translation>Ukupna veličina u redu čekanja:</translation>
     </message>
     <message>
         <source>%1 ms</source>
-        <comment>18 milliseconds</comment>
         <translation type="vanished">%1 ms</translation>
     </message>
     <message>
-        <location filename="../gui/statsdialog.cpp" line="111"/>
-        <source>%1 ms</source>
-        <translation type="unfinished">%1 ms</translation>
-    </message>
-    <message>
+        <location filename="../gui/statsdialog.cpp" line="174"/>
         <source>Copy</source>
         <translation>Kopiraj</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="256"/>
         <source>Overview</source>
         <translation>Pregled</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="258"/>
         <source>Transfer</source>
         <translation>Prijenos</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="264"/>
         <source>This session</source>
         <translation>Ova sesija</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="264"/>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
         <source>All time</source>
         <translation>Cijelo vrijeme</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="281"/>
+        <location filename="../gui/statsdialog.cpp" line="311"/>
         <source>Downloaded:</source>
         <translation>Preuzeto:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="282"/>
+        <location filename="../gui/statsdialog.cpp" line="312"/>
         <source>Uploaded:</source>
         <translation>Poslano:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="283"/>
+        <location filename="../gui/statsdialog.cpp" line="313"/>
         <source>Share ratio:</source>
         <translation>Omjer dijeljenja:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="286"/>
         <source>Current speed:</source>
         <translation>Trenutna brzina:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="289"/>
         <source>Activity</source>
         <translation>Aktivnost</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="290"/>
         <source>Torrents downloading:</source>
         <translation>Torrenti u preuzimanju:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="291"/>
         <source>Torrents seeding:</source>
         <translation>Torrenti u seedanju:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="292"/>
         <source>Torrents stopped:</source>
         <translation>Zaustavljeni torrenti:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="293"/>
         <source>Torrents with errors:</source>
         <translation>Torrenti s greškama:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="295"/>
         <source>Running for:</source>
         <translation>Radi već:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="302"/>
         <source>History</source>
         <translation>Historija</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="304"/>
         <source>Period</source>
         <translation>Period</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
         <source>Today</source>
         <translation>Danas</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
         <source>Last 7 days</source>
         <translation>Zadnjih 7 dana</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
         <source>This month</source>
         <translation>Ovaj mjesec</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
         <source>Last month</source>
         <translation>Prošli mjesec</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="307"/>
         <source>Last 12 months</source>
         <translation>Zadnjih 12 mjeseci</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="314"/>
         <source>Tracking since:</source>
         <translation>Praćenje od:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="316"/>
         <source>By month</source>
         <translation>Po mjesecima</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="320"/>
         <source>Month</source>
         <translation>Mjesec</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="320"/>
         <source>Downloaded</source>
         <translation>Preuzeto</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="320"/>
         <source>Uploaded</source>
         <translation>Poslano</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="320"/>
         <source>Share ratio</source>
         <translation>Omjer dijeljenja</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="331"/>
         <source>WebUI downloads added, this month</source>
         <translation>Preuzimanja dodana preko WebUI-ja ovaj mjesec</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="332"/>
         <source>Counts the requests that added a download. Apps without a login, such as Sonarr and Radarr, are shown as (localhost). Downloads added in the desktop window are not counted.</source>
         <translation>Broji zahtjeve koji su dodali preuzimanje. Aplikacije bez prijave, kao Sonarr i Radarr, prikazuju se kao (localhost). Preuzimanja dodana u desktop prozoru se ne broje.</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="341"/>
         <source>Technical</source>
         <translation>Tehničko</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="343"/>
         <source>Disk</source>
         <translation>Disk</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="344"/>
         <source>Peers waiting on disk writes:</source>
         <translation>Peerovi koji čekaju upis na disk:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="345"/>
         <source>Peers waiting on disk reads:</source>
         <translation>Peerovi koji čekaju čitanje s diska:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="355"/>
         <source>Network</source>
         <translation>Mreža</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="356"/>
         <source>DHT nodes:</source>
         <translation>DHT čvorovi:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="358"/>
         <source>Data discarded this session:</source>
         <translation>Odbačeni podaci u ovoj sesiji:</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="468"/>
         <source>Before tracking began</source>
         <translation>Prije početka praćenja</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="520"/>
         <source>Nothing added yet</source>
         <translation>Još ništa nije dodano</translation>
     </message>
     <message>
+        <location filename="../gui/statsdialog.cpp" line="549"/>
         <source>Off</source>
         <translation>Isključeno</translation>
     </message>
     <message>
-        <source>Copy</source>
-        <translation>Kopiraj</translation>
-    </message>
-    <message>
-        <source>Overview</source>
-        <translation>Pregled</translation>
-    </message>
-    <message>
-        <source>Transfer</source>
-        <translation>Prijenos</translation>
-    </message>
-    <message>
-        <source>This session</source>
-        <translation>Ova sesija</translation>
-    </message>
-    <message>
-        <source>All time</source>
-        <translation>Cijelo vrijeme</translation>
-    </message>
-    <message>
-        <source>Downloaded:</source>
-        <translation>Preuzeto:</translation>
-    </message>
-    <message>
-        <source>Uploaded:</source>
-        <translation>Poslano:</translation>
-    </message>
-    <message>
-        <source>Share ratio:</source>
-        <translation>Omjer dijeljenja:</translation>
-    </message>
-    <message>
-        <source>Current speed:</source>
-        <translation>Trenutna brzina:</translation>
-    </message>
-    <message>
-        <source>Activity</source>
-        <translation>Aktivnost</translation>
-    </message>
-    <message>
-        <source>Torrents downloading:</source>
-        <translation>Torrenti u preuzimanju:</translation>
-    </message>
-    <message>
-        <source>Torrents seeding:</source>
-        <translation>Torrenti u seedanju:</translation>
-    </message>
-    <message>
-        <source>Torrents stopped:</source>
-        <translation>Zaustavljeni torrenti:</translation>
-    </message>
-    <message>
-        <source>Torrents with errors:</source>
-        <translation>Torrenti s greškama:</translation>
-    </message>
-    <message>
-        <source>Running for:</source>
-        <translation>Radi već:</translation>
-    </message>
-    <message>
-        <source>History</source>
-        <translation>Historija</translation>
-    </message>
-    <message>
-        <source>Period</source>
-        <translation>Period</translation>
-    </message>
-    <message>
-        <source>Today</source>
-        <translation>Danas</translation>
-    </message>
-    <message>
-        <source>Last 7 days</source>
-        <translation>Zadnjih 7 dana</translation>
-    </message>
-    <message>
-        <source>This month</source>
-        <translation>Ovaj mjesec</translation>
-    </message>
-    <message>
-        <source>Last month</source>
-        <translation>Prošli mjesec</translation>
-    </message>
-    <message>
-        <source>Last 12 months</source>
-        <translation>Zadnjih 12 mjeseci</translation>
-    </message>
-    <message>
-        <source>Tracking since:</source>
-        <translation>Praćenje od:</translation>
-    </message>
-    <message>
-        <source>By month</source>
-        <translation>Po mjesecima</translation>
-    </message>
-    <message>
-        <source>Month</source>
-        <translation>Mjesec</translation>
-    </message>
-    <message>
-        <source>Downloaded</source>
-        <translation>Preuzeto</translation>
-    </message>
-    <message>
-        <source>Uploaded</source>
-        <translation>Poslano</translation>
-    </message>
-    <message>
-        <source>Share ratio</source>
-        <translation>Omjer dijeljenja</translation>
-    </message>
-    <message>
-        <source>WebUI downloads added, this month</source>
-        <translation>Preuzimanja dodana preko WebUI-ja ovaj mjesec</translation>
-    </message>
-    <message>
-        <source>Counts the requests that added a download. Apps without a login, such as Sonarr and Radarr, are shown as (localhost). Downloads added in the desktop window are not counted.</source>
-        <translation>Broji zahtjeve koji su dodali preuzimanje. Aplikacije bez prijave, kao Sonarr i Radarr, prikazuju se kao (localhost). Preuzimanja dodana u desktop prozoru se ne broje.</translation>
-    </message>
-    <message>
-        <source>Technical</source>
-        <translation>Tehničko</translation>
-    </message>
-    <message>
-        <source>Disk</source>
-        <translation>Disk</translation>
-    </message>
-    <message>
-        <source>Peers waiting on disk writes:</source>
-        <translation>Peerovi koji čekaju upis na disk:</translation>
-    </message>
-    <message>
-        <source>Peers waiting on disk reads:</source>
-        <translation>Peerovi koji čekaju čitanje s diska:</translation>
-    </message>
-    <message>
-        <source>Network</source>
-        <translation>Mreža</translation>
-    </message>
-    <message>
-        <source>DHT nodes:</source>
-        <translation>DHT čvorovi:</translation>
-    </message>
-    <message>
-        <source>Data discarded this session:</source>
-        <translation>Odbačeni podaci u ovoj sesiji:</translation>
-    </message>
-    <message>
-        <source>Before tracking began</source>
-        <translation>Prije početka praćenja</translation>
-    </message>
-    <message>
-        <source>Nothing added yet</source>
-        <translation>Još ništa nije dodano</translation>
-    </message>
-    <message>
-        <source>Off</source>
-        <translation>Isključeno</translation>
+        <location filename="../gui/statsdialog.cpp" line="536"/>
+        <source>%1 μs</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>StatusBar</name>
     <message>
-        <location filename="../gui/statusbar.cpp" line="86"/>
+        <location filename="../gui/statusbar.cpp" line="80"/>
         <source>Connection status:</source>
         <translation>Status veze:</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="87"/>
-        <location filename="../gui/statusbar.cpp" line="192"/>
+        <location filename="../gui/statusbar.cpp" line="81"/>
+        <location filename="../gui/statusbar.cpp" line="242"/>
         <source>No direct connections. This may indicate network configuration problems.</source>
         <translation>Nema direktnih veza. Ovo može ukazivati na probleme s konfiguracijom mreže.</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="96"/>
+        <location filename="../gui/statusbar.cpp" line="102"/>
         <source>Free space: N/A</source>
         <translation>Slobodan prostor: N/A</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="100"/>
-        <location filename="../gui/statusbar.cpp" line="229"/>
+        <location filename="../gui/statusbar.cpp" line="106"/>
+        <location filename="../gui/statusbar.cpp" line="279"/>
         <source>External IP: N/A</source>
         <translation>Vanjska IP adresa: N/A</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="105"/>
-        <location filename="../gui/statusbar.cpp" line="204"/>
+        <location filename="../gui/statusbar.cpp" line="110"/>
+        <location filename="../gui/statusbar.cpp" line="254"/>
         <source>DHT: %1 nodes</source>
         <translation>DHT: %1 čvorova</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="157"/>
+        <location filename="../gui/statusbar.cpp" line="207"/>
         <source>qBittorrent needs to be restarted!</source>
         <translation>qBittorrent treba ponovo pokrenuti!</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="177"/>
-        <location filename="../gui/statusbar.cpp" line="186"/>
-        <location filename="../gui/statusbar.cpp" line="192"/>
+        <location filename="../gui/statusbar.cpp" line="227"/>
+        <location filename="../gui/statusbar.cpp" line="236"/>
+        <location filename="../gui/statusbar.cpp" line="242"/>
         <source>Connection Status:</source>
         <translation>Status veze:</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="177"/>
+        <location filename="../gui/statusbar.cpp" line="227"/>
         <source>Offline. This usually means that qBittorrent failed to listen on the selected port for incoming connections.</source>
         <translation>Van mreže. Ovo obično znači da qBittorrent nije uspio osluškivati odabrani port za dolazne veze.</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="186"/>
+        <location filename="../gui/statusbar.cpp" line="236"/>
         <source>Online</source>
         <translation>Na mreži</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="215"/>
+        <location filename="../gui/statusbar.cpp" line="265"/>
         <source>Free space: </source>
         <translation>Slobodan prostor: </translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="235"/>
+        <location filename="../gui/statusbar.cpp" line="285"/>
         <source>External IPs: %1, %2</source>
         <translation>Vanjske IP adrese: %1, %2</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="237"/>
+        <location filename="../gui/statusbar.cpp" line="287"/>
         <source>External IP: %1%2</source>
         <translation>Vanjska IP adresa: %1%2</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="287"/>
+        <location filename="../gui/statusbar.cpp" line="337"/>
         <source>Click to switch to alternative speed limits</source>
         <translation>Kliknite za prebacivanje na alternativna ograničenja brzine</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar.cpp" line="281"/>
+        <location filename="../gui/statusbar.cpp" line="331"/>
         <source>Click to switch to regular speed limits</source>
         <translation>Kliknite za prelazak na redovna ograničenja brzine</translation>
     </message>
@@ -12463,7 +12185,7 @@ Kliknite dugme &quot;Dodaci za pretragu...&quot; u gornjem desnom uglu prozora d
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="221"/>
         <source>Force start torrents</source>
-        <translation type="unfinished"></translation>
+        <translation>Prisilno pokreni torrente</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="223"/>
@@ -12564,7 +12286,7 @@ Kliknite dugme &quot;Dodaci za pretragu...&quot; u gornjem desnom uglu prozora d
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="122"/>
         <source>Force start torrents</source>
-        <translation type="unfinished"></translation>
+        <translation>Prisilno pokreni torrente</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="124"/>
@@ -12655,27 +12377,27 @@ Kliknite dugme &quot;Dodaci za pretragu...&quot; u gornjem desnom uglu prozora d
         <translation>Sačuvaj putanju:</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="46"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="49"/>
         <source>Choose save path</source>
         <translation>Izaberi put za sačuvanje.</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="49"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="52"/>
         <source>Choose download path</source>
         <translation>Odaberite putanju preuzimanja</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="84"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="90"/>
         <source>New Category</source>
         <translation>Nova kategorija</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="94"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="100"/>
         <source>Invalid category name</source>
         <translation>Nevažeći naziv kategorije</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="95"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="101"/>
         <source>Category name cannot contain &apos;\&apos;.
 Category name cannot start/end with &apos;/&apos;.
 Category name cannot contain &apos;//&apos; sequence.</source>
@@ -12684,12 +12406,12 @@ Naziv kategorije ne može počinjati/završavati sa &apos;/&apos;.
 Naziv kategorije ne može sadržavati niz &apos;//&apos;.</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="102"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="108"/>
         <source>Category creation error</source>
         <translation>Greška pri kreiranju kategorije</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcategorydialog.cpp" line="103"/>
+        <location filename="../gui/torrentcategorydialog.cpp" line="109"/>
         <source>Category with the given name already exists.
 Please choose a different name and try again.</source>
         <translation>Kategorija s navedenim nazivom već postoji.
@@ -12734,37 +12456,37 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.ui" line="14"/>
         <source>Manage Torrent Content</source>
-        <translation type="unfinished"></translation>
+        <translation>Upravljaj sadržajem torrenta</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.ui" line="35"/>
         <source>Common path:</source>
-        <translation type="unfinished"></translation>
+        <translation> Zajednička putanja:</translation>
     </message>
     <message numerus="yes">
         <location filename="../gui/torrentcontentlayoutdialog.cpp" line="122"/>
         <source>There are %n more renaming error(s).</source>
         <comment>There are 5 more renaming errors.</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Postoji još %n grešaka pri preimenovanju.</numerusform>
+            <numerusform>Postoji još %n grešaka pri preimenovanju.</numerusform>
+            <numerusform>Postoji još %n grešaka pri preimenovanju.</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.cpp" line="126"/>
         <source>Rename error</source>
-        <translation type="unfinished">Greška u preimenovanju</translation>
+        <translation>Greška u preimenovanju</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.cpp" line="156"/>
         <source>Resize columns</source>
-        <translation type="unfinished">Promjena veličine kolona</translation>
+        <translation>Promjena veličine kolona</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.cpp" line="166"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
-        <translation type="unfinished">Promijeni veličinu svih kolona koje nisu skrivene na veličinu njihovog sadržaja</translation>
+        <translation>Promijeni veličinu svih kolona koje nisu skrivene na veličinu njihovog sadržaja</translation>
     </message>
 </context>
 <context>
@@ -12772,58 +12494,58 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
     <message>
         <location filename="../gui/torrentcontentlayoutmodel.cpp" line="59"/>
         <source>Index</source>
-        <translation type="unfinished"></translation>
+        <translation>Indeks</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentlayoutmodel.cpp" line="62"/>
         <source>Path</source>
-        <translation type="unfinished">Putanja</translation>
+        <translation>Putanja</translation>
     </message>
 </context>
 <context>
     <name>TorrentContentModel</name>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Name</source>
         <translation>Ime</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Progress</source>
         <translation>Napredak</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Download Priority</source>
         <translation>Prioritet preuzimanja</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Remaining</source>
         <translation>Preostalo</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Availability</source>
         <translation>Dostupnost</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="170"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Total Size</source>
         <translation>Ukupna veličina</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentmodel.cpp" line="308"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="323"/>
         <source>The name is invalid: &quot;%1&quot;</source>
         <translation>Naziv je nevažeći: &quot;%1&quot;</translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/torrentcontentmodel.cpp" line="788"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="791"/>
         <source>Failed to rename folder &apos;%1&apos; to &apos;%2&apos;. There are %n file(s) left in the old folder.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Preimenovanje mape &apos;%1&apos; u &apos;%2&apos; nije uspjelo. U staroj mapi preostalo je %n datoteka.</numerusform>
+            <numerusform>Preimenovanje mape &apos;%1&apos; u &apos;%2&apos; nije uspjelo. U staroj mapi preostalo je %n datoteka.</numerusform>
+            <numerusform>Preimenovanje mape &apos;%1&apos; u &apos;%2&apos; nije uspjelo. U staroj mapi preostalo je %n datoteka.</numerusform>
         </translation>
     </message>
 </context>
@@ -12868,119 +12590,97 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
 <context>
     <name>TorrentContentWidget</name>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="91"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="92"/>
         <source>Rename error</source>
         <translation>Greška u preimenovanju</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="289"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="291"/>
         <source>Renaming</source>
         <translation>Preimenovanje</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="289"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="291"/>
         <source>New name:</source>
         <translation>Novo ime:</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="385"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="387"/>
         <source>Column visibility</source>
         <translation>Vidljivost kolone</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="408"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="410"/>
         <source>Resize columns</source>
         <translation>Promjena veličine kolona</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="418"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="420"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>Promijeni veličinu svih kolona koje nisu skrivene na veličinu njihovog sadržaja</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="438"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="446"/>
         <source>Open</source>
         <translation>Otvorite</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="440"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="448"/>
         <source>Open containing folder</source>
         <translation>Otvori mapu koja sadrži</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="442"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="450"/>
         <source>Copy path</source>
         <translation>Kopiraj putanju</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="445"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="453"/>
         <source>Rename...</source>
         <translation>Preimenuj...</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="449"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="457"/>
         <source>Batch rename...</source>
-        <translation type="unfinished"></translation>
+        <translation>Grupno preimenovanje...</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="453"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="461"/>
         <source>Priority</source>
         <translation>Prioritet</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="454"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="462"/>
         <source>Do not download</source>
         <translation>Nemoj preuzimati</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="458"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="466"/>
         <source>Normal</source>
         <translation>Normalno</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="462"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="470"/>
         <source>High</source>
         <translation>Visoko</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="466"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="474"/>
         <source>Maximum</source>
         <translation>Maksimum</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcontentwidget.cpp" line="471"/>
+        <location filename="../gui/torrentcontentwidget.cpp" line="479"/>
         <source>By shown file order</source>
         <translation>Po prikazanom redoslijedu datoteka</translation>
     </message>
     <message>
-        <source>Normal priority</source>
-        <translation type="vanished">Normalni prioritet</translation>
-    </message>
-    <message>
-        <source>High priority</source>
-        <translation type="vanished">Visoki prioritet</translation>
-    </message>
-    <message>
-        <source>Maximum priority</source>
-        <translation type="vanished">Maksimalni prioritet</translation>
-    </message>
-    <message>
-        <source>Priority by shown file order</source>
-        <translation type="vanished">Prioritet prema prikazanom redoslijedu datoteka</translation>
-    </message>
-    <message>
+        <location filename="../gui/torrentcontentwidget.cpp" line="421"/>
         <source>Reset auto width</source>
         <translation>Poništi automatsku širinu</translation>
     </message>
     <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>Ponovo prilagodi sve vidljive kolone njihovom sadržaju i zaboravi ručno postavljene širine</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>Poništi automatsku širinu</translation>
-    </message>
-    <message>
+        <location filename="../gui/torrentcontentwidget.cpp" line="426"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>Ponovo prilagodi sve vidljive kolone njihovom sadržaju i zaboravi ručno postavljene širine</translation>
     </message>
@@ -13027,13 +12727,13 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="101"/>
-        <location filename="../gui/torrentcreatordialog.cpp" line="182"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="188"/>
         <source>Select file</source>
         <translation>Odaberi datoteku</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="108"/>
-        <location filename="../gui/torrentcreatordialog.cpp" line="174"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="180"/>
         <source>Select folder</source>
         <translation>Odaberite mapu</translation>
     </message>
@@ -13058,7 +12758,7 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
         <translation>Veličina komada:</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="125"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="128"/>
         <source>Auto</source>
         <translation>Auto</translation>
     </message>
@@ -13070,12 +12770,12 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="231"/>
         <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ako je označeno, datoteke čiji naziv počinje tačkom `.` neće biti dodane u kreirani torrent.</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="234"/>
         <source>Ignore dotfiles</source>
-        <translation type="unfinished"></translation>
+        <translation>Zanemari skrivene datoteke</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="244"/>
@@ -13148,68 +12848,68 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
         <translation>Napredak:</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="133"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="136"/>
         <source>Create Torrent</source>
         <translation>Kreiraj torrent</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="238"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="244"/>
         <source>Calculating...</source>
         <translation>Računa se…</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="285"/>
-        <location filename="../gui/torrentcreatordialog.cpp" line="342"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="291"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="348"/>
         <source>Torrent creation failed</source>
         <translation>Kreiranje torrenta nije uspjelo</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="285"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="291"/>
         <source>Reason: Path to file/folder is not readable.</source>
         <translation>Razlog: Putanja do datoteke/mape nije čitljiva.</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="291"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="297"/>
         <source>Select where to save the new torrent</source>
         <translation>Odaberite gdje želite sačuvati novi torrent</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="291"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="297"/>
         <source>Torrent Files (*.torrent)</source>
         <translation>Torrent datoteke (*.torrent)</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="296"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="302"/>
         <source>Invalid file name</source>
         <translation>Nevažeći naziv datoteke</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="296"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="302"/>
         <source>The name is invalid: &quot;%1&quot;</source>
         <translation>Naziv je nevažeći: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="381"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="387"/>
         <source>Add torrent to transfer list failed.</source>
         <translation>Dodavanje torrenta na listu za prenos nije uspjelo.</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="381"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="387"/>
         <source>Reason: &quot;%1&quot;</source>
         <translation>Razlog: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="382"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="388"/>
         <source>Add torrent failed</source>
         <translation>Dodavanje torrenta nije uspjelo</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="351"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="357"/>
         <source>Torrent creator</source>
         <translation>Kreator torrenta</translation>
     </message>
     <message>
-        <location filename="../gui/torrentcreatordialog.cpp" line="352"/>
+        <location filename="../gui/torrentcreatordialog.cpp" line="358"/>
         <source>Torrent created:</source>
         <translation>Torrent kreiran:</translation>
     </message>
@@ -13370,18 +13070,18 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
         <translation>Onemogući LSD za ovaj torrent</translation>
     </message>
     <message>
-        <location filename="../gui/torrentoptionsdialog.cpp" line="64"/>
+        <location filename="../gui/torrentoptionsdialog.cpp" line="66"/>
         <source>Currently used categories</source>
         <translation>Trenutno korištene kategorije</translation>
     </message>
     <message>
-        <location filename="../gui/torrentoptionsdialog.cpp" line="74"/>
-        <location filename="../gui/torrentoptionsdialog.cpp" line="76"/>
+        <location filename="../gui/torrentoptionsdialog.cpp" line="78"/>
+        <location filename="../gui/torrentoptionsdialog.cpp" line="80"/>
         <source>Choose save path</source>
         <translation>Izaberi put za sačuvanje.</translation>
     </message>
     <message>
-        <location filename="../gui/torrentoptionsdialog.cpp" line="339"/>
+        <location filename="../gui/torrentoptionsdialog.cpp" line="343"/>
         <source>Not applicable to private torrents</source>
         <translation>Ne odnosi se na privatne torrente</translation>
     </message>
@@ -13574,7 +13274,7 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
         <location filename="../webui/api/torrentscontroller.cpp" line="1974"/>
         <location filename="../webui/api/torrentscontroller.cpp" line="2013"/>
         <source>&apos;%1&apos; parameter has invalid value</source>
-        <translation type="unfinished"></translation>
+        <translation>Parametar &apos;%1&apos; ima neispravnu vrijednost</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="572"/>
@@ -13709,89 +13409,89 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
         <translation>Nije moguće izvesti torrent datoteku. Greška: %1</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2272"/>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2385"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2277"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2390"/>
         <source>Must specify URI or hash</source>
         <translation>Morate odrediti URI ili heš</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2276"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2281"/>
         <source>downloader must be a valid search plugin</source>
         <translation>downloader mora biti važeći dodatak za pretragu</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2307"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2312"/>
         <source>Unable to download metadata for &apos;%1&apos;</source>
         <translation>Nije moguće preuzeti metapodatke za &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2350"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2355"/>
         <source>Unable to parse &apos;%1&apos;</source>
         <translation>Nije moguće raščlaniti &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2359"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2364"/>
         <source>Must specify torrent file(s)</source>
         <translation>Morate odrediti torrent datoteku(e)</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2320"/>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2372"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2325"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2377"/>
         <source>&apos;%1&apos; is not a valid torrent file.</source>
         <translation>&apos;%1&apos; nije važeća torrent datoteka.</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2401"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2406"/>
         <source>Metadata is not yet available</source>
         <translation>Metapodaci još nisu dostupni</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2405"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2410"/>
         <source>Unable to export torrent metadata. Error: %1</source>
         <translation>Nije moguće izvesti metapodatke torrenta. Greška: %1</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2417"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2422"/>
         <source>Torrent not found</source>
-        <translation type="unfinished"></translation>
+        <translation>Torrent nije pronađen</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2420"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2425"/>
         <source>Torrent metadata not available</source>
-        <translation type="unfinished"></translation>
+        <translation>Metapodaci torrenta nisu dostupni</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2429"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2434"/>
         <source>&quot;%1&quot; is not a valid file index</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; nije važeći indeks datoteke.</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2432"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2437"/>
         <source>File index %1 is out of bounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Indeks datoteke %1 je izvan dozvoljenog raspona</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2448"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2453"/>
         <source>&quot;%1&quot; is not a valid file path</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; nije ispravna putanja datoteke</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2452"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2457"/>
         <source>File not fully downloaded</source>
-        <translation type="unfinished"></translation>
+        <translation>Datoteka nije u potpunosti preuzeta</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2477"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2482"/>
         <source>Parse magnet URI failed. URI: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
         <translation>Raščlanjivanje magnet URI-ja nije uspjelo. URI: &quot;%1&quot;. Greška: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2523"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2528"/>
         <source>Reading downloaded torrent data failed. Data: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
         <translation>Čitanje preuzetih podataka torrenta nije uspjelo. Podaci: &quot;%1&quot;. Greška: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../webui/api/torrentscontroller.cpp" line="2540"/>
+        <location filename="../webui/api/torrentscontroller.cpp" line="2545"/>
         <source>Parse torrent failed. URL: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
         <translation>Raščlanjivanje torrenta nije uspjelo. URL: &quot;%1&quot;. Greška: &quot;%2&quot;</translation>
     </message>
@@ -13997,89 +13697,83 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
         <translation>Ovaj torrent je privatan</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="274"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="276"/>
         <source>Tracker editing</source>
         <translation>Uređivanje trackera</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="274"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="276"/>
         <source>Tracker URL:</source>
         <translation>URL trackera:</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="281"/>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="299"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="283"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="301"/>
         <source>Tracker editing failed</source>
         <translation>Uređivanje trackera nije uspjelo</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="281"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="283"/>
         <source>The tracker URL entered is invalid.</source>
         <translation>Uneseni URL trackera je neispravan.</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="299"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="301"/>
         <source>The tracker URL already exists.</source>
         <translation>URL trackera već postoji.</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="370"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="372"/>
         <source>Edit tracker URL...</source>
         <translation>Uredi URL trackera...</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="372"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="374"/>
         <source>Remove tracker</source>
         <translation>Ukloni tracker</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="374"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="376"/>
         <source>Copy tracker URL</source>
         <translation>Kopiraj URL trackera</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="378"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="380"/>
         <source>Force reannounce to selected trackers</source>
         <translation>Prisilno ponovno najavljivanje odabranim trackera</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="386"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="388"/>
         <source>Force reannounce to all trackers</source>
         <translation>Prisilno ponovno najavljivanje svim trackera</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="451"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="453"/>
         <source>Resize columns</source>
         <translation>Promjena veličine kolona</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="460"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="462"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>Promijeni veličinu svih kolona koje nisu skrivene na veličinu njihovog sadržaja</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="365"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="367"/>
         <source>Add trackers...</source>
         <translation>Dodaj trackere…</translation>
     </message>
     <message>
-        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="428"/>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="430"/>
         <source>Column visibility</source>
         <translation>Vidljivost kolone</translation>
     </message>
     <message>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="463"/>
         <source>Reset auto width</source>
         <translation>Poništi automatsku širinu</translation>
     </message>
     <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>Ponovo prilagodi sve vidljive kolone njihovom sadržaju i zaboravi ručno postavljene širine</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>Poništi automatsku širinu</translation>
-    </message>
-    <message>
+        <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="468"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>Ponovo prilagodi sve vidljive kolone njihovom sadržaju i zaboravi ručno postavljene širine</translation>
     </message>
@@ -14115,7 +13809,7 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
     <message>
         <location filename="../gui/transferlistfilters/trackerstatusfilterwidget.cpp" line="148"/>
         <source>Force start torrents</source>
-        <translation type="unfinished"></translation>
+        <translation>Prisilno pokreni torrente</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackerstatusfilterwidget.cpp" line="150"/>
@@ -14211,7 +13905,7 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="553"/>
         <source>Force start torrents</source>
-        <translation type="unfinished"></translation>
+        <translation>Prisilno pokreni torrente</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="555"/>
@@ -14248,7 +13942,7 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
 <context>
     <name>TransferController</name>
     <message>
-        <location filename="../webui/api/transfercontroller.cpp" line="171"/>
+        <location filename="../webui/api/transfercontroller.cpp" line="193"/>
         <source>&apos;mode&apos;: invalid argument</source>
         <translation>&apos;mod&apos;: nevažeći argument</translation>
     </message>
@@ -14256,27 +13950,27 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
 <context>
     <name>TransferListFiltersWidget</name>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="69"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="80"/>
         <source>Status</source>
         <translation>Stanje</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="90"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="102"/>
         <source>Categories</source>
         <translation>Kategorije</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="113"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="126"/>
         <source>Tags</source>
         <translation>Oznake</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="128"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="142"/>
         <source>Trackers</source>
         <translation>Trackeri</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistfilterswidget.cpp" line="149"/>
+        <location filename="../gui/transferlistfilterswidget.cpp" line="171"/>
         <source>Tracker status</source>
         <translation>Status trackera</translation>
     </message>
@@ -14284,224 +13978,224 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
 <context>
     <name>TransferListModel</name>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="96"/>
+        <location filename="../gui/transferlistmodel.cpp" line="122"/>
         <source>Downloading</source>
         <translation>Preuzima se</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="97"/>
+        <location filename="../gui/transferlistmodel.cpp" line="123"/>
         <source>Stalled</source>
         <comment>Torrent is waiting for download to begin</comment>
         <translation>Zastalo</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="98"/>
+        <location filename="../gui/transferlistmodel.cpp" line="124"/>
         <source>Downloading metadata</source>
         <comment>Used when loading a magnet link</comment>
         <translation>Preuzimanje metapodataka</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="99"/>
+        <location filename="../gui/transferlistmodel.cpp" line="125"/>
         <source>[F] Downloading metadata</source>
         <comment>Used when forced to load a magnet link. You probably shouldn&apos;t translate the F.</comment>
         <translation>[F] Preuzimanje metapodataka</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="100"/>
+        <location filename="../gui/transferlistmodel.cpp" line="126"/>
         <source>[F] Downloading</source>
         <comment>Used when the torrent is forced started. You probably shouldn&apos;t translate the F.</comment>
         <translation>[F] Preuzimanje</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="101"/>
-        <location filename="../gui/transferlistmodel.cpp" line="102"/>
+        <location filename="../gui/transferlistmodel.cpp" line="127"/>
+        <location filename="../gui/transferlistmodel.cpp" line="128"/>
         <source>Seeding</source>
         <comment>Torrent is complete and in upload-only mode</comment>
         <translation>Dijeljenje</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="103"/>
+        <location filename="../gui/transferlistmodel.cpp" line="129"/>
         <source>[F] Seeding</source>
         <comment>Used when the torrent is forced started. You probably shouldn&apos;t translate the F.</comment>
         <translation>[F] Dijeljenje</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="104"/>
-        <location filename="../gui/transferlistmodel.cpp" line="105"/>
+        <location filename="../gui/transferlistmodel.cpp" line="130"/>
+        <location filename="../gui/transferlistmodel.cpp" line="131"/>
         <source>Queued</source>
         <comment>Torrent is queued</comment>
         <translation>U redu čekanja</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="106"/>
-        <location filename="../gui/transferlistmodel.cpp" line="107"/>
+        <location filename="../gui/transferlistmodel.cpp" line="132"/>
+        <location filename="../gui/transferlistmodel.cpp" line="133"/>
         <source>Checking</source>
         <comment>Torrent local data is being checked</comment>
         <translation>Provjera</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="108"/>
+        <location filename="../gui/transferlistmodel.cpp" line="134"/>
         <source>Checking resume data</source>
         <comment>Used when loading the torrents from disk after qbt is launched. It checks the correctness of the .fastresume file. Normally it is completed in a fraction of a second, unless loading many many torrents.</comment>
         <translation>Provjera podataka iz životopisa</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="110"/>
+        <location filename="../gui/transferlistmodel.cpp" line="136"/>
         <source>Completed</source>
         <translation>Završeno</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="111"/>
+        <location filename="../gui/transferlistmodel.cpp" line="137"/>
         <source>Moving</source>
         <comment>Torrent local data are being moved/relocated</comment>
         <translation>Selidba</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="112"/>
+        <location filename="../gui/transferlistmodel.cpp" line="138"/>
         <source>Missing Files</source>
         <translation>Nedostaju datoteke</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="113"/>
+        <location filename="../gui/transferlistmodel.cpp" line="139"/>
         <source>Errored</source>
         <comment>Torrent status, the torrent has an error</comment>
         <translation>Greške</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="163"/>
+        <location filename="../gui/transferlistmodel.cpp" line="189"/>
         <source>Name</source>
         <comment>i.e: torrent name</comment>
         <translation>Naziv</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="164"/>
+        <location filename="../gui/transferlistmodel.cpp" line="190"/>
         <source>Size</source>
         <comment>i.e: torrent size</comment>
         <translation>Veličina</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="165"/>
+        <location filename="../gui/transferlistmodel.cpp" line="191"/>
         <source>Progress</source>
         <comment>% Done</comment>
         <translation>Napredak</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="109"/>
+        <location filename="../gui/transferlistmodel.cpp" line="135"/>
         <source>Stopped</source>
         <translation>Zaustavljeno</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="166"/>
+        <location filename="../gui/transferlistmodel.cpp" line="192"/>
         <source>Status</source>
         <comment>Torrent status (e.g. downloading, seeding, stopped)</comment>
         <translation>Stanje</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="167"/>
+        <location filename="../gui/transferlistmodel.cpp" line="193"/>
         <source>Seeds</source>
         <comment>i.e. full sources (often untranslated)</comment>
         <translation>Seederi</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="168"/>
+        <location filename="../gui/transferlistmodel.cpp" line="194"/>
         <source>Peers</source>
         <comment>i.e. partial sources (often untranslated)</comment>
         <translation>Peerovi</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="169"/>
+        <location filename="../gui/transferlistmodel.cpp" line="195"/>
         <source>Down Speed</source>
         <comment>i.e: Download speed</comment>
         <translation>Brzina skidanja</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="170"/>
+        <location filename="../gui/transferlistmodel.cpp" line="196"/>
         <source>Up Speed</source>
         <comment>i.e: Upload speed</comment>
         <translation>Brzina slanja</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="171"/>
+        <location filename="../gui/transferlistmodel.cpp" line="197"/>
         <source>Ratio</source>
         <comment>Share ratio</comment>
         <translation>Omjer</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="172"/>
+        <location filename="../gui/transferlistmodel.cpp" line="198"/>
         <source>Popularity</source>
         <translation>Popularnost</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="173"/>
+        <location filename="../gui/transferlistmodel.cpp" line="199"/>
         <source>ETA</source>
         <comment>i.e: Estimated Time of Arrival / Time left</comment>
         <translation>Očekivano vrijeme dolaska</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="174"/>
+        <location filename="../gui/transferlistmodel.cpp" line="200"/>
         <source>Category</source>
         <translation>Kategorija</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="175"/>
+        <location filename="../gui/transferlistmodel.cpp" line="201"/>
         <source>Tags</source>
         <translation>Oznake</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="176"/>
+        <location filename="../gui/transferlistmodel.cpp" line="202"/>
         <source>Created On</source>
         <comment>Torrent was initially created on 01/01/2010 08:00</comment>
         <translation>Kreirano</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="177"/>
+        <location filename="../gui/transferlistmodel.cpp" line="203"/>
         <source>Added On</source>
         <comment>Torrent was added to transfer list on 01/01/2010 08:00</comment>
         <translation>Dodat</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="178"/>
+        <location filename="../gui/transferlistmodel.cpp" line="204"/>
         <source>Completed On</source>
         <comment>Torrent was completed on 01/01/2010 08:00</comment>
         <translation>Završeno</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="179"/>
+        <location filename="../gui/transferlistmodel.cpp" line="205"/>
         <source>Tracker</source>
         <translation>Tracker</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="180"/>
+        <location filename="../gui/transferlistmodel.cpp" line="206"/>
         <source>Down Limit</source>
         <comment>i.e: Download limit</comment>
         <translation>Donja granica</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="181"/>
+        <location filename="../gui/transferlistmodel.cpp" line="207"/>
         <source>Up Limit</source>
         <comment>i.e: Upload limit</comment>
         <translation>Gornja granica</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="182"/>
+        <location filename="../gui/transferlistmodel.cpp" line="208"/>
         <source>Downloaded</source>
         <comment>Amount of data downloaded (e.g. in MB)</comment>
         <translation>Preuzeto</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="183"/>
+        <location filename="../gui/transferlistmodel.cpp" line="209"/>
         <source>Uploaded</source>
         <comment>Amount of data uploaded (e.g. in MB)</comment>
         <translation>Otpremljeno</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="186"/>
+        <location filename="../gui/transferlistmodel.cpp" line="212"/>
         <source>Remaining</source>
         <comment>Amount of data left to download (e.g. in MB)</comment>
         <translation>Preostalo</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="187"/>
+        <location filename="../gui/transferlistmodel.cpp" line="213"/>
         <source>Time Active</source>
         <comment>Time (duration) the torrent is active (not stopped)</comment>
         <translation>Vrijeme aktivnosti</translation>
@@ -14517,91 +14211,91 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
         <translation>Ne</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="188"/>
+        <location filename="../gui/transferlistmodel.cpp" line="214"/>
         <source>Save Path</source>
         <comment>Torrent save path</comment>
         <translation>Sačuvaj putanju</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="184"/>
+        <location filename="../gui/transferlistmodel.cpp" line="210"/>
         <source>Session Downloaded</source>
         <comment>Amount of data downloaded since program open (e.g. in MB)</comment>
         <translation>Preuzeto u sesiji</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="185"/>
+        <location filename="../gui/transferlistmodel.cpp" line="211"/>
         <source>Session Uploaded</source>
         <comment>Amount of data uploaded since program open (e.g. in MB)</comment>
         <translation>Poslano u sesiji</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="189"/>
+        <location filename="../gui/transferlistmodel.cpp" line="215"/>
         <source>Incomplete Save Path</source>
         <comment>Torrent incomplete save path</comment>
         <translation>Nepotpuna putanja spremanja</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="190"/>
+        <location filename="../gui/transferlistmodel.cpp" line="216"/>
         <source>Completed</source>
         <comment>Amount of data completed (e.g. in MB)</comment>
         <translation>Završeno</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="191"/>
+        <location filename="../gui/transferlistmodel.cpp" line="217"/>
         <source>Ratio Limit</source>
         <comment>Upload share ratio limit</comment>
         <translation>Ograničenje omjera</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="192"/>
+        <location filename="../gui/transferlistmodel.cpp" line="218"/>
         <source>Last Seen Complete</source>
         <comment>Indicates the time when the torrent was last seen complete/whole</comment>
         <translation>Posljednji put viđeno Završeno</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="193"/>
+        <location filename="../gui/transferlistmodel.cpp" line="219"/>
         <source>Last Activity</source>
         <comment>Time passed since a chunk was downloaded/uploaded</comment>
         <translation>Posljednja aktivnost</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="194"/>
+        <location filename="../gui/transferlistmodel.cpp" line="220"/>
         <source>Total Size</source>
         <comment>i.e. Size including unwanted data</comment>
         <translation>Ukupna veličina</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="195"/>
+        <location filename="../gui/transferlistmodel.cpp" line="221"/>
         <source>Availability</source>
         <comment>The number of distributed copies of the torrent</comment>
         <translation>Dostupnost</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="196"/>
+        <location filename="../gui/transferlistmodel.cpp" line="222"/>
         <source>Info Hash v1</source>
         <comment>i.e: torrent info hash v1</comment>
         <translation>Info heš v1</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="197"/>
+        <location filename="../gui/transferlistmodel.cpp" line="223"/>
         <source>Info Hash v2</source>
         <comment>i.e: torrent info hash v2</comment>
         <translation>Info heš v2</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="198"/>
+        <location filename="../gui/transferlistmodel.cpp" line="224"/>
         <source>Reannounce In</source>
         <comment>Indicates the time until next trackers reannounce</comment>
         <translation>Ponovo najaviti unutra</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="199"/>
+        <location filename="../gui/transferlistmodel.cpp" line="225"/>
         <source>Private</source>
         <comment>Flags private torrents</comment>
         <translation>Privatni</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistmodel.cpp" line="207"/>
+        <location filename="../gui/transferlistmodel.cpp" line="233"/>
         <source>Ratio / Time Active (in months), indicates how popular the torrent is</source>
         <translation>Odnos / Vrijeme aktivnosti (u mjesecima), pokazuje koliko je torrent popularan</translation>
     </message>
@@ -14628,340 +14322,334 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
 <context>
     <name>TransferListWidget</name>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="696"/>
+        <location filename="../gui/transferlistwidget.cpp" line="698"/>
         <source>Column visibility</source>
         <translation>Vidljivost kolone</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="662"/>
+        <location filename="../gui/transferlistwidget.cpp" line="664"/>
         <source>Recheck confirmation</source>
         <translation>Ponovo provjerite potvrdu</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="662"/>
+        <location filename="../gui/transferlistwidget.cpp" line="664"/>
         <source>Are you sure you want to recheck the selected torrent(s)?</source>
         <translation>Jeste li sigurni da želite ponovo provjeriti odabrane torrent(e)?</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="961"/>
+        <location filename="../gui/transferlistwidget.cpp" line="969"/>
         <source>Rename</source>
         <translation>Preimenuj</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="961"/>
+        <location filename="../gui/transferlistwidget.cpp" line="969"/>
         <source>New name:</source>
         <translation>Novo ime:</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="349"/>
+        <location filename="../gui/transferlistwidget.cpp" line="351"/>
         <source>Choose save path</source>
         <translation>Izaberi put za sačuvanje.</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="642"/>
+        <location filename="../gui/transferlistwidget.cpp" line="644"/>
         <source>Unable to preview</source>
         <translation>Pregled nije moguć</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="642"/>
+        <location filename="../gui/transferlistwidget.cpp" line="644"/>
         <source>The selected torrent &quot;%1&quot; does not contain previewable files</source>
         <translation>Odabrani torrent &quot;%1&quot; ne sadrži datoteke za pregled</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="725"/>
+        <location filename="../gui/transferlistwidget.cpp" line="727"/>
         <source>Resize columns</source>
         <translation>Promjena veličine kolona</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="734"/>
+        <location filename="../gui/transferlistwidget.cpp" line="736"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
         <translation>Promijeni veličinu svih kolona koje nisu skrivene na veličinu njihovog sadržaja</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="764"/>
+        <location filename="../gui/transferlistwidget.cpp" line="772"/>
         <source>Enable automatic torrent management</source>
         <translation>Omogući automatsko upravljanje torrentima</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="765"/>
+        <location filename="../gui/transferlistwidget.cpp" line="773"/>
         <source>Are you sure you want to enable Automatic Torrent Management for the selected torrent(s)? They may be relocated.</source>
         <translation>Jeste li sigurni da želite omogućiti automatsko upravljanje torrentima za odabrane torrent(e)? Moguće je da će biti premješteni.</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="846"/>
+        <location filename="../gui/transferlistwidget.cpp" line="854"/>
         <source>Choose folder to save exported .torrent files</source>
         <translation>Odaberite mapu za spremanje izvezenih .torrent datoteka</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="860"/>
+        <location filename="../gui/transferlistwidget.cpp" line="868"/>
         <source>Export .torrent file failed. Torrent: &quot;%1&quot;. Save path: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation>Izvoz .torrent datoteke nije uspio. Torrent: &quot;%1&quot;. Putanja za spremanje: &quot;%2&quot;. Razlog: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="885"/>
+        <location filename="../gui/transferlistwidget.cpp" line="893"/>
         <source>Export .torrent file error</source>
         <translation>Greška pri izvozu .torrent datoteke</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="896"/>
+        <location filename="../gui/transferlistwidget.cpp" line="904"/>
         <source>Remove All Tags</source>
         <translation>Ukloni sve oznake</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="896"/>
+        <location filename="../gui/transferlistwidget.cpp" line="904"/>
         <source>Remove all tags from selected torrents?</source>
         <translation>Ukloniti sve oznake sa odabranih torrenta?</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="911"/>
+        <location filename="../gui/transferlistwidget.cpp" line="919"/>
         <source>Comma-separated tags:</source>
         <translation>Oznake odvojene zarezima:</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="922"/>
+        <location filename="../gui/transferlistwidget.cpp" line="930"/>
         <source>Invalid tag</source>
         <translation>Nevažeća oznaka</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="922"/>
+        <location filename="../gui/transferlistwidget.cpp" line="930"/>
         <source>Tag name: &apos;%1&apos; is invalid</source>
         <translation>Naziv oznake: &apos;%1&apos; je nevažeći</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1010"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1018"/>
         <source>Pre&amp;view file...</source>
         <translation>&amp;Pregledaj datoteku...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1012"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1020"/>
         <source>Torrent &amp;options...</source>
         <translation>Torrent &amp;opcije...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1014"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1022"/>
         <source>Open destination &amp;folder</source>
         <translation>Otvori odredišnu &amp;mapu</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1016"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1024"/>
         <source>Move &amp;up</source>
         <comment>i.e. move up in the queue</comment>
         <translation>Pomakni &amp;gore</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1018"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1026"/>
         <source>Move &amp;down</source>
         <comment>i.e. Move down in the queue</comment>
         <translation>Pomakni &amp;dolje</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1020"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1028"/>
         <source>Move to &amp;top</source>
         <comment>i.e. Move to top of the queue</comment>
         <translation>Premjesti na &amp;vrh</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1022"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1030"/>
         <source>Move to &amp;bottom</source>
         <comment>i.e. Move to bottom of the queue</comment>
         <translation>Premjesti na &amp;dno</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1024"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1032"/>
         <source>Set loc&amp;ation...</source>
         <translation>Postavi &amp;Lokaciju...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1026"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1034"/>
         <source>Force rec&amp;heck</source>
         <translation>Prisilna &amp;provjera</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1028"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1036"/>
         <source>Force r&amp;eannounce</source>
         <translation>Prisilno ponovno &amp;najavljivanje</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1030"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1038"/>
         <source>&amp;Magnet link</source>
         <translation>&amp;Magnetni link</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1032"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1040"/>
         <source>Torrent &amp;ID</source>
         <translation>Torrent &amp;ID</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1034"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1042"/>
         <source>&amp;Comment</source>
         <translation>&amp;Komentar</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1036"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1044"/>
         <source>&amp;Name</source>
         <translation>&amp;Naziv</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1038"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1046"/>
         <source>Info &amp;hash v1</source>
         <translation>Informacije heš v&amp;1</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1040"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1048"/>
         <source>Info h&amp;ash v2</source>
         <translation>Informacije heš v&amp;2</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1042"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1050"/>
         <source>Content &amp;Path</source>
         <translation>&amp;Putanja sadržaja</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1046"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1054"/>
         <source>Re&amp;name...</source>
         <translation>Pre&amp;imenuj...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1048"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1056"/>
         <source>Manage content...</source>
-        <translation type="unfinished"></translation>
+        <translation>Upravljaj sadržajem...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1057"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1065"/>
         <source>Edit trac&amp;kers...</source>
         <translation>Uredi &amp;trackere...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1059"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1067"/>
         <source>E&amp;xport .torrent...</source>
         <translation>&amp;Izvoz .torrent datoteke...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1206"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1214"/>
         <source>Categor&amp;y</source>
         <translation>&amp;Kategorija</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1208"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1216"/>
         <source>&amp;New...</source>
         <comment>New category...</comment>
         <translation>&amp;Novo...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1210"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1218"/>
         <source>&amp;Reset</source>
         <comment>Reset category</comment>
         <translation>&amp;Resetuj</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1228"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1236"/>
         <source>Ta&amp;gs</source>
         <translation>&amp;Oznake</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1230"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1238"/>
         <source>&amp;Add...</source>
         <comment>Add / assign multiple tags...</comment>
         <translation>&amp;Dodaj...</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1232"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1240"/>
         <source>&amp;Remove All</source>
         <comment>Remove all tags</comment>
         <translation>&amp;Ukloni sve</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1308"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1316"/>
         <source>Can not force reannounce if torrent is Stopped/Queued/Errored/Checking</source>
         <translation>Ne može se prisilno ponovo najaviti ako je torrent zaustavljen/u redu čekanja/ima grešku/provjerava se</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1315"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1323"/>
         <source>&amp;Queue</source>
         <translation>&amp;Red čekanja</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1322"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1330"/>
         <source>&amp;Copy</source>
         <translation>&amp;Kopiraj</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1333"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1341"/>
         <source>Exported torrent is not necessarily the same as the imported</source>
         <translation>Izvezeni torrent nije nužno isti kao i uvezeni</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1050"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1058"/>
         <source>Download in sequential order</source>
         <translation>Preuzmi sekvencijalnim redoslijedom</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="783"/>
+        <location filename="../gui/transferlistwidget.cpp" line="791"/>
         <source>Add tags</source>
         <translation>Dodaj oznake</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="886"/>
+        <location filename="../gui/transferlistwidget.cpp" line="894"/>
         <source>Errors occurred when exporting .torrent files. Check execution log for details.</source>
         <translation>Došlo je do grešaka prilikom izvoza .torrent datoteka. Provjerite zapisnik izvršavanja za detalje.</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1002"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1010"/>
         <source>&amp;Start</source>
         <comment>Resume/start the torrent</comment>
         <translation>&amp;Pokreni</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1004"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1012"/>
         <source>Sto&amp;p</source>
         <comment>Stop the torrent</comment>
         <translation>&amp;Zaustavi</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1006"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1014"/>
         <source>Force Star&amp;t</source>
         <comment>Force Resume/start the torrent</comment>
         <translation>&amp;Prisilno pokretanje</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1008"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1016"/>
         <source>&amp;Remove</source>
         <comment>Remove the torrent</comment>
         <translation>&amp;Ukloni</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1052"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1060"/>
         <source>Download first and last pieces first</source>
         <translation>Prvo preuzmite prvi i posljednji dio</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1054"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1062"/>
         <source>Automatic Torrent Management</source>
         <translation>Automatsko upravljanje torrentima</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1055"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1063"/>
         <source>Automatic mode means that various torrent properties (e.g. save path) will be decided by the associated category</source>
         <translation>Automatski način rada znači da će različita svojstva torrenta (npr. putanja spremanja) biti određena pridruženom kategorijom</translation>
     </message>
     <message>
-        <location filename="../gui/transferlistwidget.cpp" line="1044"/>
+        <location filename="../gui/transferlistwidget.cpp" line="1052"/>
         <source>Super seeding mode</source>
         <translation>Super-dijeljenje</translation>
     </message>
     <message>
+        <location filename="../gui/transferlistwidget.cpp" line="737"/>
         <source>Reset auto width</source>
         <translation>Poništi automatsku širinu</translation>
     </message>
     <message>
-        <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
-        <translation>Ponovo prilagodi sve vidljive kolone njihovom sadržaju i zaboravi ručno postavljene širine</translation>
-    </message>
-    <message>
-        <source>Reset auto width</source>
-        <translation>Poništi automatsku širinu</translation>
-    </message>
-    <message>
+        <location filename="../gui/transferlistwidget.cpp" line="742"/>
         <source>Fit all non-hidden columns to their contents again, and forget the widths that were set by hand</source>
         <translation>Ponovo prilagodi sve vidljive kolone njihovom sadržaju i zaboravi ručno postavljene širine</translation>
     </message>
@@ -15040,12 +14728,12 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
 <context>
     <name>UIThemeManager</name>
     <message>
-        <location filename="../gui/uithememanager.cpp" line="98"/>
+        <location filename="../gui/uithememanager.cpp" line="882"/>
         <source>Set app style failed. Unknown style: &quot;%1&quot;</source>
         <translation>Postavljanje stila aplikacije nije uspjelo. Nepoznati stil: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../gui/uithememanager.cpp" line="116"/>
+        <location filename="../gui/uithememanager.cpp" line="792"/>
         <source>Failed to load UI theme from file: &quot;%1&quot;</source>
         <translation>Nije uspjelo učitavanje UI teme iz datoteke: &quot;%1&quot;</translation>
     </message>
@@ -15074,6 +14762,140 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
     </message>
 </context>
 <context>
+    <name>UpdateInstaller</name>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="267"/>
+        <source>%1 is missing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="272"/>
+        <source>no permission to change the files in %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="281"/>
+        <source>%1 could not be copied</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="321"/>
+        <source>the state file could not be written</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="324"/>
+        <source>%1 could not be started</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="332"/>
+        <source>Installing Kettle Edition %1. qBittorrent restarts now.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="336"/>
+        <source>Failed to install Kettle Edition %1. Error: &quot;%2&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="389"/>
+        <source>Kettle Edition %1 was not installed: %2. It is downloaded again later.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="393"/>
+        <source>Update to Kettle Edition %1 failed and was undone: %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="396"/>
+        <source>Kettle Edition %1 did not work, so qBittorrent went back to your previous version. Your settings are unchanged.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="399"/>
+        <source>Kettle Edition update</source>
+        <translation>Kettle Edition nadogradnja</translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="462"/>
+        <source>Kettle Edition %1 was installed but reports itself as %2. It will not be offered again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="468"/>
+        <source>Updated Kettle Edition %1 → %2%3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="475"/>
+        <source>Kettle Edition was updated to %1.</source>
+        <translation>Kettle Edition je nadograđen na %1.</translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="478"/>
+        <source>Kettle Edition updated</source>
+        <translation>Kettle Edition nadograđen</translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="557"/>
+        <location filename="../gui/updateinstaller.cpp" line="571"/>
+        <location filename="../gui/updateinstaller.cpp" line="579"/>
+        <source>Failed to download the Kettle Edition update. Error: &quot;%1&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="557"/>
+        <location filename="../gui/updateinstaller.cpp" line="571"/>
+        <location filename="../gui/updateinstaller.cpp" line="579"/>
+        <source>The release info is not valid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="585"/>
+        <source>Kettle Edition %1 is not downloaded: installing it failed earlier.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="618"/>
+        <source>Downloading Kettle Edition %1 (%2 changed files).</source>
+        <translation>Preuzima se Kettle Edition %1 (izmijenjenih datoteka: %2).</translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="651"/>
+        <source>Failed to download &quot;%1&quot;. Error: &quot;%2&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="658"/>
+        <source>&quot;%1&quot; does not have the expected size.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="663"/>
+        <location filename="../gui/updateinstaller.cpp" line="703"/>
+        <source>&quot;%1&quot; does not match its checksum.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="672"/>
+        <location filename="../gui/updateinstaller.cpp" line="716"/>
+        <source>Failed to save &quot;%1&quot;. Error: &quot;%2&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="682"/>
+        <source>Failed to download Kettle Edition %1. %2 The update is discarded and checked again later.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/updateinstaller.cpp" line="721"/>
+        <source>Kettle Edition %1 is downloaded and ready to install.</source>
+        <translation>Kettle Edition %1 je preuzet i spreman za instalaciju.</translation>
+    </message>
+</context>
+<context>
     <name>Upgrade</name>
     <message>
         <location filename="../app/upgrade.cpp" line="64"/>
@@ -15093,6 +14915,319 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
         <location filename="../app/upgrade.cpp" line="514"/>
         <source>Invalid value found in configuration file, reverting it to default. Key: &quot;%1&quot;. Invalid value: &quot;%2&quot;.</source>
         <translation>U konfiguracijskoj datoteci pronađena je nevažeća vrijednost, vraća se na zadanu vrijednost. Ključ: &quot;%1&quot;. Nevažeća vrijednost: &quot;%2&quot;.</translation>
+    </message>
+</context>
+<context>
+    <name>UserAccountDialog</name>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="14"/>
+        <source>User</source>
+        <translation>Korisnik</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="22"/>
+        <source>Username:</source>
+        <translation>Korisničko ime:</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="39"/>
+        <source>Role:</source>
+        <translation>Uloga:</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="52"/>
+        <source>Password:</source>
+        <translation>Lozinka:</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="69"/>
+        <source>Confirm password:</source>
+        <translation>Potvrdi lozinku:</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.ui" line="86"/>
+        <source>Disable this account</source>
+        <translation>Onemogući ovaj račun</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="59"/>
+        <source>Edit User</source>
+        <translation>Uredi korisnika</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="64"/>
+        <source>Leave empty to keep the current password</source>
+        <translation>Ostavite prazno da zadržite trenutnu lozinku</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="69"/>
+        <source>Add User</source>
+        <translation>Dodaj korisnika</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="70"/>
+        <source>At least %1 characters</source>
+        <translation>Najmanje %1 znakova</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="118"/>
+        <source>Enter a username.</source>
+        <translation>Unesite korisničko ime.</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="123"/>
+        <source>The password must be at least %1 characters long.</source>
+        <translation>Lozinka mora imati najmanje %1 znakova.</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountdialog.cpp" line="128"/>
+        <source>The passwords don&apos;t match.</source>
+        <translation>Lozinke se ne podudaraju.</translation>
+    </message>
+</context>
+<context>
+    <name>UserAccountsWidget</name>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="14"/>
+        <source>User Accounts</source>
+        <translation>Korisnički računi</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="43"/>
+        <location filename="../gui/useraccountswidget.cpp" line="98"/>
+        <source>Users</source>
+        <translation>Korisnici</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="49"/>
+        <location filename="../gui/useraccountswidget.cpp" line="194"/>
+        <source>People who can log in to the WebUI with their own username and password.</source>
+        <translation>Osobe koje se mogu prijaviti na WebUI svojim korisničkim imenom i lozinkom.</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="85"/>
+        <source>Add User...</source>
+        <translation>Dodaj korisnika...</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="92"/>
+        <location filename="../gui/useraccountswidget.ui" line="171"/>
+        <location filename="../gui/useraccountswidget.cpp" line="470"/>
+        <location filename="../gui/useraccountswidget.cpp" line="488"/>
+        <source>Edit...</source>
+        <translation>Uredi...</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="99"/>
+        <location filename="../gui/useraccountswidget.ui" line="178"/>
+        <location filename="../gui/useraccountswidget.cpp" line="477"/>
+        <location filename="../gui/useraccountswidget.cpp" line="490"/>
+        <source>Remove</source>
+        <translation>Ukloni</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="122"/>
+        <source>Roles</source>
+        <translation>Uloge</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="128"/>
+        <source>A role decides what its users are allowed to do.</source>
+        <translation>Uloga određuje šta njeni korisnici smiju raditi.</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="164"/>
+        <source>Add Role...</source>
+        <translation>Dodaj ulogu...</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="201"/>
+        <source>Logged In</source>
+        <translation>Prijavljeni</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="207"/>
+        <source>Browsers and devices where someone is logged in with a user account.</source>
+        <translation>Preglednici i uređaji na kojima je neko prijavljen korisničkim računom.</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.ui" line="246"/>
+        <location filename="../gui/useraccountswidget.cpp" line="501"/>
+        <source>Log Out</source>
+        <translation>Odjavi</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Username</source>
+        <translation>Korisničko ime</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Role</source>
+        <translation>Uloga</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Status</source>
+        <translation>Status</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Last login</source>
+        <translation>Posljednja prijava</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="97"/>
+        <source>Created</source>
+        <translation>Napravljen</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="98"/>
+        <source>Name</source>
+        <translation>Naziv</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="98"/>
+        <source>Description</source>
+        <translation>Opis</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="98"/>
+        <source>Permissions</source>
+        <translation>Dozvole</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>User</source>
+        <translation>Korisnik</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>Browser</source>
+        <translation>Preglednik</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>Logged in</source>
+        <translation>Prijavljen</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>Last active</source>
+        <translation>Zadnja aktivnost</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>Expires</source>
+        <translation>Ističe</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="99"/>
+        <source>IP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="124"/>
+        <source>The user database could not be opened. See the Execution Log for details.</source>
+        <translation>Baza korisnika se nije mogla otvoriti. Pojedinosti pogledajte u dnevniku izvršavanja.</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="180"/>
+        <source>Disabled</source>
+        <translation>Onemogućen</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="180"/>
+        <source>Enabled</source>
+        <translation>Omogućen</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="184"/>
+        <source>Never</source>
+        <translation>Nikad</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="193"/>
+        <source>No accounts yet, so everyone still uses the shared WebUI login. Add an Admin account first.</source>
+        <translation>Još nema računa, pa svi i dalje koriste zajedničku WebUI prijavu. Prvo dodajte Admin račun.</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="275"/>
+        <source>Couldn&apos;t read the user database. %1</source>
+        <translation>Baza korisnika se nije mogla pročitati. %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="380"/>
+        <source>Remove user</source>
+        <translation>Ukloni korisnika</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="381"/>
+        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
+        <translation>Jeste li sigurni da želite ukloniti korisnika &apos;%1&apos;?</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="433"/>
+        <source>Remove role</source>
+        <translation>Ukloni ulogu</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="434"/>
+        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
+        <translation>Jeste li sigurni da želite ukloniti ulogu &apos;%1&apos;?</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="472"/>
+        <source>Enable</source>
+        <translation>Omogući</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="474"/>
+        <source>Disable</source>
+        <translation>Onemogući</translation>
+    </message>
+    <message>
+        <location filename="../gui/useraccountswidget.cpp" line="475"/>
+        <source>Log Out Everywhere</source>
+        <translation>Odjavi svugdje</translation>
+    </message>
+</context>
+<context>
+    <name>UserRoleDialog</name>
+    <message>
+        <location filename="../gui/userroledialog.ui" line="14"/>
+        <source>Role</source>
+        <translation>Uloga</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.ui" line="22"/>
+        <source>Name:</source>
+        <translation>Naziv:</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.ui" line="39"/>
+        <source>Description:</source>
+        <translation>Opis:</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.cpp" line="74"/>
+        <source>Gives control over the PC or qBittorrent itself.</source>
+        <translation>Daje kontrolu nad računarom ili samim qBittorrentom.</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.cpp" line="103"/>
+        <source>Add Role</source>
+        <translation>Dodaj ulogu</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.cpp" line="107"/>
+        <source>Edit Role</source>
+        <translation>Uredi ulogu</translation>
+    </message>
+    <message>
+        <location filename="../gui/userroledialog.cpp" line="145"/>
+        <source>Enter a role name.</source>
+        <translation>Unesite naziv uloge.</translation>
     </message>
 </context>
 <context>
@@ -15210,132 +15345,139 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
 <context>
     <name>WebApplication</name>
     <message>
-        <location filename="../webui/webapplication.cpp" line="229"/>
+        <location filename="../webui/webapplication.cpp" line="268"/>
         <source>Unacceptable file type, only regular file is allowed.</source>
         <translation>Neprihvatljiv tip datoteke, dozvoljena je samo obična datoteka.</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="247"/>
+        <location filename="../webui/webapplication.cpp" line="286"/>
         <source>Symlinks inside alternative UI folder are forbidden.</source>
         <translation>Simbolički linkovi unutar alternativne mape korisničkog interfejsa su zabranjeni.</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="478"/>
+        <location filename="../webui/webapplication.cpp" line="557"/>
         <source>Using built-in WebUI.</source>
         <translation>Korištenje ugrađenog WebUI-ja.</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="480"/>
+        <location filename="../webui/webapplication.cpp" line="559"/>
         <source>Using custom WebUI. Location: &quot;%1&quot;.</source>
         <translation>Korištenje prilagođenog WebUI-ja. Lokacija: &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="492"/>
+        <location filename="../webui/webapplication.cpp" line="571"/>
         <source>WebUI translation for selected locale (%1) has been successfully loaded.</source>
         <translation>Prijevod WebUI-ja za odabranu lokalnu konfiguraciju (%1) je uspješno učitan.</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="497"/>
+        <location filename="../webui/webapplication.cpp" line="576"/>
         <source>Couldn&apos;t load WebUI translation for selected locale (%1).</source>
         <translation>Nije moguće učitati WebUI prijevod za odabranu lokalnu konfiguraciju (%1).</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="564"/>
+        <location filename="../webui/webapplication.cpp" line="643"/>
         <source>Missing &apos;:&apos; separator in WebUI custom HTTP header: &quot;%1&quot;</source>
         <translation>Nedostaje separator &apos;:&apos; u prilagođenom HTTP zaglavlju WebUI-ja: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="635"/>
+        <location filename="../webui/webapplication.cpp" line="714"/>
         <source>Web server error. %1</source>
         <translation>Greška web servera. %1</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="655"/>
+        <location filename="../webui/webapplication.cpp" line="734"/>
         <source>Web server error. Unknown error.</source>
         <translation>Greška web servera. Nepoznata greška.</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1004"/>
-        <source>WebUI: Cross-site request blocked. Source IP: &apos;%1&apos;. Sec-Fetch-Site header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
+        <location filename="../webui/webapplication.cpp" line="832"/>
+        <source>WebUI: request failed. %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1017"/>
+        <location filename="../webui/webapplication.cpp" line="1143"/>
+        <source>WebUI: Cross-site request blocked. Source IP: &apos;%1&apos;. Sec-Fetch-Site header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
+        <translation>WebUI: Zahtjev između različitih web-lokacija je blokiran. Izvorna IP adresa: &apos;%1&apos;. Zaglavlje Sec-Fetch-Site: &apos;%2&apos;. Ciljno porijeklo: &apos;%3&apos;</translation>
+    </message>
+    <message>
+        <location filename="../webui/webapplication.cpp" line="1159"/>
         <source>WebUI: Origin header &amp; Target origin mismatch! Source IP: &apos;%1&apos;. Origin header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
         <translation>WebUI: Neslaganje zaglavlja izvora i ciljnog porijekla! IP adresa izvora: &apos;%1&apos;. Zaglavlje izvora: &apos;%2&apos;. Ciljno porijeklo: &apos;%3&apos;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1029"/>
+        <location filename="../webui/webapplication.cpp" line="1171"/>
         <source>WebUI: Referer header &amp; Target origin mismatch! Source IP: &apos;%1&apos;. Referer header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
         <translation>WebUI: Nepodudaranje zaglavlja upućivača i porijekla cilja! Izvorna IP adresa: &apos;%1&apos;. Zaglavlje upućivača: &apos;%2&apos;. Ciljno porijeklo: &apos;%3&apos;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1048"/>
+        <location filename="../webui/webapplication.cpp" line="1192"/>
         <source>WebUI: Invalid Host header, port mismatch. Request source IP: &apos;%1&apos;. Server port: &apos;%2&apos;. Received Host header: &apos;%3&apos;</source>
         <translation>WebUI: Nevažeći zaglavlje hosta, neusklađenost portova. IP adresa izvora zahtjeva: &apos;%1&apos;. Port servera: &apos;%2&apos;. Primljeno zaglavlje hosta: &apos;%3&apos;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1068"/>
+        <location filename="../webui/webapplication.cpp" line="1212"/>
         <source>WebUI: Invalid Host header. Request source IP: &apos;%1&apos;. Received Host header: &apos;%2&apos;</source>
         <translation>WebUI: Nevažeći zaglavlje hosta. IP adresa izvora zahtjeva: &apos;%1&apos;. Primljeno zaglavlje hosta: &apos;%2&apos;</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1089"/>
+        <location filename="../webui/webapplication.cpp" line="1257"/>
+        <location filename="../webui/webapplication.cpp" line="1585"/>
+        <source>WebUI access: couldn&apos;t write the activity log. %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../webui/webapplication.cpp" line="1270"/>
         <source>WebAPI login failure. Reason: IP has been banned, IP: %1, username: %2</source>
         <translation>Prijava na WebAPI nije uspjela. Razlog: IP adresa je zabranjena, IP: %1, korisničko ime: %2</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1092"/>
+        <location filename="../webui/webapplication.cpp" line="1273"/>
         <source>Your IP address has been banned after too many failed authentication attempts.</source>
         <translation>Vaša IP adresa je zabranjena nakon previše neuspjelih pokušaja autentifikacije.</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1101"/>
+        <location filename="../webui/webapplication.cpp" line="1290"/>
+        <location filename="../webui/webapplication.cpp" line="1295"/>
+        <source>WebAPI login success. IP: %1, user: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../webui/webapplication.cpp" line="1310"/>
+        <source>WebUI access: the user database isn&apos;t open, so the shared WebUI login was accepted without roles or limits. IP: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../webui/webapplication.cpp" line="1316"/>
         <source>WebAPI login success. IP: %1</source>
         <translation>Prijava na WebAPI je uspješna. IP adresa: %1</translation>
     </message>
     <message>
-        <location filename="../webui/webapplication.cpp" line="1109"/>
+        <location filename="../webui/webapplication.cpp" line="1328"/>
         <source>WebAPI login failure. Reason: invalid credentials, attempt count: %1, IP: %2, username: %3</source>
         <translation>Prijava na WebAPI nije uspjela. Razlog: nevažeći akreditivi, broj pokušaja: %1, IP adresa: %2, korisničko ime: %3</translation>
     </message>
     <message>
+        <location filename="../webui/webapplication.cpp" line="836"/>
         <source>Something went wrong on the server. Details are in qBittorrent&apos;s log.</source>
         <translation>Nešto je pošlo po zlu na serveru. Pojedinosti su u qBittorrent dnevniku.</translation>
     </message>
     <message>
+        <location filename="../webui/webapplication.cpp" line="1264"/>
         <source>This account is locked after too many failed login attempts. Try again in %1 minute(s).</source>
         <translation>Ovaj račun je zaključan zbog previše neuspjelih pokušaja prijave. Pokušajte ponovo za %1 min.</translation>
     </message>
     <message>
+        <location filename="../webui/webapplication.cpp" line="1478"/>
         <source>Your role (%1) doesn&apos;t allow this: %2.</source>
         <translation>Vaša uloga (%1) ovo ne dozvoljava: %2.</translation>
     </message>
     <message>
+        <location filename="../webui/webapplication.cpp" line="1516"/>
         <source>Only an admin can remove the tag that says who added a torrent.</source>
         <translation>Samo admin može ukloniti oznaku koja pokazuje ko je dodao torrent.</translation>
     </message>
     <message>
-        <source>Only an admin can clear or replace all tags of a torrent that has a tag saying who added it.</source>
-        <translation>Samo admin može obrisati ili zamijeniti sve oznake torrenta koji ima oznaku ko ga je dodao.</translation>
-    </message>
-    <message>
-        <source>Something went wrong on the server. Details are in qBittorrent&apos;s log.</source>
-        <translation>Nešto je pošlo po zlu na serveru. Pojedinosti su u qBittorrent dnevniku.</translation>
-    </message>
-    <message>
-        <source>This account is locked after too many failed login attempts. Try again in %1 minute(s).</source>
-        <translation>Ovaj račun je zaključan zbog previše neuspjelih pokušaja prijave. Pokušajte ponovo za %1 min.</translation>
-    </message>
-    <message>
-        <source>Your role (%1) doesn&apos;t allow this: %2.</source>
-        <translation>Vaša uloga (%1) ovo ne dozvoljava: %2.</translation>
-    </message>
-    <message>
-        <source>Only an admin can remove the tag that says who added a torrent.</source>
-        <translation>Samo admin može ukloniti oznaku koja pokazuje ko je dodao torrent.</translation>
-    </message>
-    <message>
+        <location filename="../webui/webapplication.cpp" line="1525"/>
         <source>Only an admin can clear or replace all tags of a torrent that has a tag saying who added it.</source>
         <translation>Samo admin može obrisati ili zamijeniti sve oznake torrenta koji ima oznaku ko ga je dodao.</translation>
     </message>
@@ -15369,9 +15511,112 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
     </message>
 </context>
 <context>
+    <name>WebUIActivityWidget</name>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="92"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="93"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="95"/>
+        <source>All</source>
+        <translation>Sve</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="98"/>
+        <source>Filter activity</source>
+        <translation>Filtriraj aktivnost</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="100"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="247"/>
+        <source>Export...</source>
+        <translation>Izvezi...</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="104"/>
+        <source>User:</source>
+        <translation>Korisnik:</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="106"/>
+        <source>Category:</source>
+        <translation>Kategorija:</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="108"/>
+        <source>Result:</source>
+        <translation>Rezultat:</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Time</source>
+        <translation>Vrijeme</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>User</source>
+        <translation>Korisnik</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Role</source>
+        <translation>Uloga</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Category</source>
+        <translation>Kategorija</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Action</source>
+        <translation>Radnja</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>Result</source>
+        <translation>Rezultat</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="113"/>
+        <source>IP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="141"/>
+        <source>The user database could not be opened. See the General tab for details.</source>
+        <translation>Baza korisnika se nije mogla otvoriti. Pojedinosti pogledajte na kartici Općenito.</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="227"/>
+        <source>Results (showing %1 out of %2)</source>
+        <translation>Rezultati (prikazano %1 od %2)</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="246"/>
+        <source>Copy</source>
+        <translation>Kopiraj</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="267"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="283"/>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="290"/>
+        <source>Export WebUI activity</source>
+        <translation>Izvezi WebUI aktivnost</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="268"/>
+        <source>CSV files</source>
+        <translation>CSV datoteke</translation>
+    </message>
+    <message>
+        <location filename="../gui/log/webuiactivitywidget.cpp" line="291"/>
+        <source>Couldn&apos;t save the file. Reason: %1</source>
+        <translation>Datoteka se nije mogla sačuvati. Razlog: %1</translation>
+    </message>
+</context>
+<context>
     <name>fs</name>
     <message>
-        <location filename="../base/utils/fs.cpp" line="453"/>
+        <location filename="../base/utils/fs.cpp" line="463"/>
         <source>Unknown error</source>
         <translation>Nepoznata greška</translation>
     </message>
@@ -15379,86 +15624,86 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
 <context>
     <name>misc</name>
     <message>
-        <location filename="../base/utils/misc.cpp" line="59"/>
+        <location filename="../base/utils/misc.cpp" line="62"/>
         <source>B</source>
         <comment>bytes</comment>
         <translation>B</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="60"/>
+        <location filename="../base/utils/misc.cpp" line="63"/>
         <source>KiB</source>
         <comment>kibibytes (1024 bytes)</comment>
         <translation>KiB</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="61"/>
+        <location filename="../base/utils/misc.cpp" line="64"/>
         <source>MiB</source>
         <comment>mebibytes (1024 kibibytes)</comment>
         <translation>MiB</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="62"/>
+        <location filename="../base/utils/misc.cpp" line="65"/>
         <source>GiB</source>
         <comment>gibibytes (1024 mibibytes)</comment>
         <translation>GiB</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="63"/>
+        <location filename="../base/utils/misc.cpp" line="66"/>
         <source>TiB</source>
         <comment>tebibytes (1024 gibibytes)</comment>
         <translation>TiB</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="64"/>
+        <location filename="../base/utils/misc.cpp" line="67"/>
         <source>PiB</source>
         <comment>pebibytes (1024 tebibytes)</comment>
         <translation>PiB</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="65"/>
+        <location filename="../base/utils/misc.cpp" line="68"/>
         <source>EiB</source>
         <comment>exbibytes (1024 pebibytes)</comment>
         <translation>EiB</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="101"/>
+        <location filename="../base/utils/misc.cpp" line="104"/>
         <source>/s</source>
         <comment>per second</comment>
         <translation>/s</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="239"/>
+        <location filename="../base/utils/misc.cpp" line="242"/>
         <source>%1s</source>
         <comment>e.g: 10 seconds</comment>
         <translation>%1s</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="244"/>
+        <location filename="../base/utils/misc.cpp" line="247"/>
         <source>%1m</source>
         <comment>e.g: 10 minutes</comment>
         <translation>%1m</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="250"/>
+        <location filename="../base/utils/misc.cpp" line="253"/>
         <source>%1h %2m</source>
         <comment>e.g: 3 hours 5 minutes</comment>
         <translation>%1h %2m</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="257"/>
+        <location filename="../base/utils/misc.cpp" line="260"/>
         <source>%1d %2h</source>
         <comment>e.g: 2 days 10 hours</comment>
         <translation>%1d %2h</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="262"/>
+        <location filename="../base/utils/misc.cpp" line="265"/>
         <source>%1y %2d</source>
         <comment>e.g: 2 years 10 days</comment>
         <translation>%1g %2d</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="109"/>
-        <location filename="../base/utils/misc.cpp" line="121"/>
+        <location filename="../base/utils/misc.cpp" line="112"/>
+        <location filename="../base/utils/misc.cpp" line="124"/>
         <source>Unknown</source>
         <comment>Unknown (size)</comment>
         <translation>Nepoznato</translation>
@@ -15474,673 +15719,10 @@ Molimo odaberite drugi naziv i pokušajte ponovo.</translation>
         <translation>qBittorrent će sada ponovo pokrenuti računar jer su svi preuzimanja završena.</translation>
     </message>
     <message>
-        <location filename="../base/utils/misc.cpp" line="237"/>
+        <location filename="../base/utils/misc.cpp" line="240"/>
         <source>&lt; 1m</source>
         <comment>&lt; 1 minute</comment>
         <translation>&lt; 1 m</translation>
-    </message>
-</context>
-<context>
-    <name>UpdateInstaller</name>
-    <message>
-        <source>Kettle Edition update</source>
-        <translation>Kettle Edition nadogradnja</translation>
-    </message>
-    <message>
-        <source>Kettle Edition was updated to %1.</source>
-        <translation>Kettle Edition je nadograđen na %1.</translation>
-    </message>
-    <message>
-        <source>Kettle Edition updated</source>
-        <translation>Kettle Edition nadograđen</translation>
-    </message>
-    <message>
-        <source>Downloading Kettle Edition %1 (%2 changed files).</source>
-        <translation>Preuzima se Kettle Edition %1 (izmijenjenih datoteka: %2).</translation>
-    </message>
-    <message>
-        <source>Kettle Edition %1 is downloaded and ready to install.</source>
-        <translation>Kettle Edition %1 je preuzet i spreman za instalaciju.</translation>
-    </message>
-    <message>
-        <source>Kettle Edition update</source>
-        <translation>Kettle Edition nadogradnja</translation>
-    </message>
-    <message>
-        <source>Kettle Edition was updated to %1.</source>
-        <translation>Kettle Edition je nadograđen na %1.</translation>
-    </message>
-    <message>
-        <source>Kettle Edition updated</source>
-        <translation>Kettle Edition nadograđen</translation>
-    </message>
-    <message>
-        <source>Downloading Kettle Edition %1 (%2 changed files).</source>
-        <translation>Preuzima se Kettle Edition %1 (izmijenjenih datoteka: %2).</translation>
-    </message>
-    <message>
-        <source>Kettle Edition %1 is downloaded and ready to install.</source>
-        <translation>Kettle Edition %1 je preuzet i spreman za instalaciju.</translation>
-    </message>
-</context>
-<context>
-    <name>UserAccountDialog</name>
-    <message>
-        <source>User</source>
-        <translation>Korisnik</translation>
-    </message>
-    <message>
-        <source>Username:</source>
-        <translation>Korisničko ime:</translation>
-    </message>
-    <message>
-        <source>Role:</source>
-        <translation>Uloga:</translation>
-    </message>
-    <message>
-        <source>Password:</source>
-        <translation>Lozinka:</translation>
-    </message>
-    <message>
-        <source>Confirm password:</source>
-        <translation>Potvrdi lozinku:</translation>
-    </message>
-    <message>
-        <source>Disable this account</source>
-        <translation>Onemogući ovaj račun</translation>
-    </message>
-    <message>
-        <source>Edit User</source>
-        <translation>Uredi korisnika</translation>
-    </message>
-    <message>
-        <source>Leave empty to keep the current password</source>
-        <translation>Ostavite prazno da zadržite trenutnu lozinku</translation>
-    </message>
-    <message>
-        <source>Add User</source>
-        <translation>Dodaj korisnika</translation>
-    </message>
-    <message>
-        <source>At least %1 characters</source>
-        <translation>Najmanje %1 znakova</translation>
-    </message>
-    <message>
-        <source>Enter a username.</source>
-        <translation>Unesite korisničko ime.</translation>
-    </message>
-    <message>
-        <source>The password must be at least %1 characters long.</source>
-        <translation>Lozinka mora imati najmanje %1 znakova.</translation>
-    </message>
-    <message>
-        <source>The passwords don&apos;t match.</source>
-        <translation>Lozinke se ne podudaraju.</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>Korisnik</translation>
-    </message>
-    <message>
-        <source>Username:</source>
-        <translation>Korisničko ime:</translation>
-    </message>
-    <message>
-        <source>Role:</source>
-        <translation>Uloga:</translation>
-    </message>
-    <message>
-        <source>Password:</source>
-        <translation>Lozinka:</translation>
-    </message>
-    <message>
-        <source>Confirm password:</source>
-        <translation>Potvrdi lozinku:</translation>
-    </message>
-    <message>
-        <source>Disable this account</source>
-        <translation>Onemogući ovaj račun</translation>
-    </message>
-    <message>
-        <source>Edit User</source>
-        <translation>Uredi korisnika</translation>
-    </message>
-    <message>
-        <source>Leave empty to keep the current password</source>
-        <translation>Ostavite prazno da zadržite trenutnu lozinku</translation>
-    </message>
-    <message>
-        <source>Add User</source>
-        <translation>Dodaj korisnika</translation>
-    </message>
-    <message>
-        <source>At least %1 characters</source>
-        <translation>Najmanje %1 znakova</translation>
-    </message>
-    <message>
-        <source>Enter a username.</source>
-        <translation>Unesite korisničko ime.</translation>
-    </message>
-    <message>
-        <source>The password must be at least %1 characters long.</source>
-        <translation>Lozinka mora imati najmanje %1 znakova.</translation>
-    </message>
-    <message>
-        <source>The passwords don&apos;t match.</source>
-        <translation>Lozinke se ne podudaraju.</translation>
-    </message>
-</context>
-<context>
-    <name>UserAccountsWidget</name>
-    <message>
-        <source>User Accounts</source>
-        <translation>Korisnički računi</translation>
-    </message>
-    <message>
-        <source>Users</source>
-        <translation>Korisnici</translation>
-    </message>
-    <message>
-        <source>People who can log in to the WebUI with their own username and password.</source>
-        <translation>Osobe koje se mogu prijaviti na WebUI svojim korisničkim imenom i lozinkom.</translation>
-    </message>
-    <message>
-        <source>Add User...</source>
-        <translation>Dodaj korisnika...</translation>
-    </message>
-    <message>
-        <source>Edit...</source>
-        <translation>Uredi...</translation>
-    </message>
-    <message>
-        <source>Remove</source>
-        <translation>Ukloni</translation>
-    </message>
-    <message>
-        <source>Roles</source>
-        <translation>Uloge</translation>
-    </message>
-    <message>
-        <source>A role decides what its users are allowed to do.</source>
-        <translation>Uloga određuje šta njeni korisnici smiju raditi.</translation>
-    </message>
-    <message>
-        <source>Add Role...</source>
-        <translation>Dodaj ulogu...</translation>
-    </message>
-    <message>
-        <source>Logged In</source>
-        <translation>Prijavljeni</translation>
-    </message>
-    <message>
-        <source>Browsers and devices where someone is logged in with a user account.</source>
-        <translation>Preglednici i uređaji na kojima je neko prijavljen korisničkim računom.</translation>
-    </message>
-    <message>
-        <source>Log Out</source>
-        <translation>Odjavi</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation>Korisničko ime</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>Uloga</translation>
-    </message>
-    <message>
-        <source>Status</source>
-        <translation>Status</translation>
-    </message>
-    <message>
-        <source>Last login</source>
-        <translation>Posljednja prijava</translation>
-    </message>
-    <message>
-        <source>Created</source>
-        <translation>Napravljen</translation>
-    </message>
-    <message>
-        <source>Name</source>
-        <translation>Naziv</translation>
-    </message>
-    <message>
-        <source>Description</source>
-        <translation>Opis</translation>
-    </message>
-    <message>
-        <source>Permissions</source>
-        <translation>Dozvole</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>Korisnik</translation>
-    </message>
-    <message>
-        <source>Browser</source>
-        <translation>Preglednik</translation>
-    </message>
-    <message>
-        <source>Logged in</source>
-        <translation>Prijavljen</translation>
-    </message>
-    <message>
-        <source>Last active</source>
-        <translation>Zadnja aktivnost</translation>
-    </message>
-    <message>
-        <source>Expires</source>
-        <translation>Ističe</translation>
-    </message>
-    <message>
-        <source>The user database could not be opened. See the Execution Log for details.</source>
-        <translation>Baza korisnika se nije mogla otvoriti. Pojedinosti pogledajte u dnevniku izvršavanja.</translation>
-    </message>
-    <message>
-        <source>Disabled</source>
-        <translation>Onemogućen</translation>
-    </message>
-    <message>
-        <source>Enabled</source>
-        <translation>Omogućen</translation>
-    </message>
-    <message>
-        <source>Never</source>
-        <translation>Nikad</translation>
-    </message>
-    <message>
-        <source>No accounts yet, so everyone still uses the shared WebUI login. Add an Admin account first.</source>
-        <translation>Još nema računa, pa svi i dalje koriste zajedničku WebUI prijavu. Prvo dodajte Admin račun.</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t read the user database. %1</source>
-        <translation>Baza korisnika se nije mogla pročitati. %1</translation>
-    </message>
-    <message>
-        <source>Remove user</source>
-        <translation>Ukloni korisnika</translation>
-    </message>
-    <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>Jeste li sigurni da želite ukloniti korisnika &apos;%1&apos;?</translation>
-    </message>
-    <message>
-        <source>Remove role</source>
-        <translation>Ukloni ulogu</translation>
-    </message>
-    <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>Jeste li sigurni da želite ukloniti ulogu &apos;%1&apos;?</translation>
-    </message>
-    <message>
-        <source>Enable</source>
-        <translation>Omogući</translation>
-    </message>
-    <message>
-        <source>Disable</source>
-        <translation>Onemogući</translation>
-    </message>
-    <message>
-        <source>Log Out Everywhere</source>
-        <translation>Odjavi svugdje</translation>
-    </message>
-    <message>
-        <source>User Accounts</source>
-        <translation>Korisnički računi</translation>
-    </message>
-    <message>
-        <source>Users</source>
-        <translation>Korisnici</translation>
-    </message>
-    <message>
-        <source>People who can log in to the WebUI with their own username and password.</source>
-        <translation>Osobe koje se mogu prijaviti na WebUI svojim korisničkim imenom i lozinkom.</translation>
-    </message>
-    <message>
-        <source>Add User...</source>
-        <translation>Dodaj korisnika...</translation>
-    </message>
-    <message>
-        <source>Edit...</source>
-        <translation>Uredi...</translation>
-    </message>
-    <message>
-        <source>Remove</source>
-        <translation>Ukloni</translation>
-    </message>
-    <message>
-        <source>Roles</source>
-        <translation>Uloge</translation>
-    </message>
-    <message>
-        <source>A role decides what its users are allowed to do.</source>
-        <translation>Uloga određuje šta njeni korisnici smiju raditi.</translation>
-    </message>
-    <message>
-        <source>Add Role...</source>
-        <translation>Dodaj ulogu...</translation>
-    </message>
-    <message>
-        <source>Logged In</source>
-        <translation>Prijavljeni</translation>
-    </message>
-    <message>
-        <source>Browsers and devices where someone is logged in with a user account.</source>
-        <translation>Preglednici i uređaji na kojima je neko prijavljen korisničkim računom.</translation>
-    </message>
-    <message>
-        <source>Log Out</source>
-        <translation>Odjavi</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation>Korisničko ime</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>Uloga</translation>
-    </message>
-    <message>
-        <source>Status</source>
-        <translation>Status</translation>
-    </message>
-    <message>
-        <source>Last login</source>
-        <translation>Posljednja prijava</translation>
-    </message>
-    <message>
-        <source>Created</source>
-        <translation>Napravljen</translation>
-    </message>
-    <message>
-        <source>Name</source>
-        <translation>Naziv</translation>
-    </message>
-    <message>
-        <source>Description</source>
-        <translation>Opis</translation>
-    </message>
-    <message>
-        <source>Permissions</source>
-        <translation>Dozvole</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>Korisnik</translation>
-    </message>
-    <message>
-        <source>Browser</source>
-        <translation>Preglednik</translation>
-    </message>
-    <message>
-        <source>Logged in</source>
-        <translation>Prijavljen</translation>
-    </message>
-    <message>
-        <source>Last active</source>
-        <translation>Zadnja aktivnost</translation>
-    </message>
-    <message>
-        <source>Expires</source>
-        <translation>Ističe</translation>
-    </message>
-    <message>
-        <source>The user database could not be opened. See the Execution Log for details.</source>
-        <translation>Baza korisnika se nije mogla otvoriti. Pojedinosti pogledajte u dnevniku izvršavanja.</translation>
-    </message>
-    <message>
-        <source>Disabled</source>
-        <translation>Onemogućen</translation>
-    </message>
-    <message>
-        <source>Enabled</source>
-        <translation>Omogućen</translation>
-    </message>
-    <message>
-        <source>Never</source>
-        <translation>Nikad</translation>
-    </message>
-    <message>
-        <source>No accounts yet, so everyone still uses the shared WebUI login. Add an Admin account first.</source>
-        <translation>Još nema računa, pa svi i dalje koriste zajedničku WebUI prijavu. Prvo dodajte Admin račun.</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t read the user database. %1</source>
-        <translation>Baza korisnika se nije mogla pročitati. %1</translation>
-    </message>
-    <message>
-        <source>Remove user</source>
-        <translation>Ukloni korisnika</translation>
-    </message>
-    <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>Jeste li sigurni da želite ukloniti korisnika &apos;%1&apos;?</translation>
-    </message>
-    <message>
-        <source>Remove role</source>
-        <translation>Ukloni ulogu</translation>
-    </message>
-    <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>Jeste li sigurni da želite ukloniti ulogu &apos;%1&apos;?</translation>
-    </message>
-    <message>
-        <source>Enable</source>
-        <translation>Omogući</translation>
-    </message>
-    <message>
-        <source>Disable</source>
-        <translation>Onemogući</translation>
-    </message>
-    <message>
-        <source>Log Out Everywhere</source>
-        <translation>Odjavi svugdje</translation>
-    </message>
-</context>
-<context>
-    <name>UserRoleDialog</name>
-    <message>
-        <source>Role</source>
-        <translation>Uloga</translation>
-    </message>
-    <message>
-        <source>Name:</source>
-        <translation>Naziv:</translation>
-    </message>
-    <message>
-        <source>Description:</source>
-        <translation>Opis:</translation>
-    </message>
-    <message>
-        <source>Gives control over the PC or qBittorrent itself.</source>
-        <translation>Daje kontrolu nad računarom ili samim qBittorrentom.</translation>
-    </message>
-    <message>
-        <source>Add Role</source>
-        <translation>Dodaj ulogu</translation>
-    </message>
-    <message>
-        <source>Edit Role</source>
-        <translation>Uredi ulogu</translation>
-    </message>
-    <message>
-        <source>Enter a role name.</source>
-        <translation>Unesite naziv uloge.</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>Uloga</translation>
-    </message>
-    <message>
-        <source>Name:</source>
-        <translation>Naziv:</translation>
-    </message>
-    <message>
-        <source>Description:</source>
-        <translation>Opis:</translation>
-    </message>
-    <message>
-        <source>Gives control over the PC or qBittorrent itself.</source>
-        <translation>Daje kontrolu nad računarom ili samim qBittorrentom.</translation>
-    </message>
-    <message>
-        <source>Add Role</source>
-        <translation>Dodaj ulogu</translation>
-    </message>
-    <message>
-        <source>Edit Role</source>
-        <translation>Uredi ulogu</translation>
-    </message>
-    <message>
-        <source>Enter a role name.</source>
-        <translation>Unesite naziv uloge.</translation>
-    </message>
-</context>
-<context>
-    <name>WebUIActivityWidget</name>
-    <message>
-        <source>All</source>
-        <translation>Sve</translation>
-    </message>
-    <message>
-        <source>Filter activity</source>
-        <translation>Filtriraj aktivnost</translation>
-    </message>
-    <message>
-        <source>Export...</source>
-        <translation>Izvezi...</translation>
-    </message>
-    <message>
-        <source>User:</source>
-        <translation>Korisnik:</translation>
-    </message>
-    <message>
-        <source>Category:</source>
-        <translation>Kategorija:</translation>
-    </message>
-    <message>
-        <source>Result:</source>
-        <translation>Rezultat:</translation>
-    </message>
-    <message>
-        <source>Time</source>
-        <translation>Vrijeme</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>Korisnik</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>Uloga</translation>
-    </message>
-    <message>
-        <source>Category</source>
-        <translation>Kategorija</translation>
-    </message>
-    <message>
-        <source>Action</source>
-        <translation>Radnja</translation>
-    </message>
-    <message>
-        <source>Result</source>
-        <translation>Rezultat</translation>
-    </message>
-    <message>
-        <source>The user database could not be opened. See the General tab for details.</source>
-        <translation>Baza korisnika se nije mogla otvoriti. Pojedinosti pogledajte na kartici Općenito.</translation>
-    </message>
-    <message>
-        <source>Results (showing %1 out of %2)</source>
-        <translation>Rezultati (prikazano %1 od %2)</translation>
-    </message>
-    <message>
-        <source>Copy</source>
-        <translation>Kopiraj</translation>
-    </message>
-    <message>
-        <source>Export WebUI activity</source>
-        <translation>Izvezi WebUI aktivnost</translation>
-    </message>
-    <message>
-        <source>CSV files</source>
-        <translation>CSV datoteke</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t save the file. Reason: %1</source>
-        <translation>Datoteka se nije mogla sačuvati. Razlog: %1</translation>
-    </message>
-    <message>
-        <source>All</source>
-        <translation>Sve</translation>
-    </message>
-    <message>
-        <source>Filter activity</source>
-        <translation>Filtriraj aktivnost</translation>
-    </message>
-    <message>
-        <source>Export...</source>
-        <translation>Izvezi...</translation>
-    </message>
-    <message>
-        <source>User:</source>
-        <translation>Korisnik:</translation>
-    </message>
-    <message>
-        <source>Category:</source>
-        <translation>Kategorija:</translation>
-    </message>
-    <message>
-        <source>Result:</source>
-        <translation>Rezultat:</translation>
-    </message>
-    <message>
-        <source>Time</source>
-        <translation>Vrijeme</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>Korisnik</translation>
-    </message>
-    <message>
-        <source>Role</source>
-        <translation>Uloga</translation>
-    </message>
-    <message>
-        <source>Category</source>
-        <translation>Kategorija</translation>
-    </message>
-    <message>
-        <source>Action</source>
-        <translation>Radnja</translation>
-    </message>
-    <message>
-        <source>Result</source>
-        <translation>Rezultat</translation>
-    </message>
-    <message>
-        <source>The user database could not be opened. See the General tab for details.</source>
-        <translation>Baza korisnika se nije mogla otvoriti. Pojedinosti pogledajte na kartici Općenito.</translation>
-    </message>
-    <message>
-        <source>Results (showing %1 out of %2)</source>
-        <translation>Rezultati (prikazano %1 od %2)</translation>
-    </message>
-    <message>
-        <source>Copy</source>
-        <translation>Kopiraj</translation>
-    </message>
-    <message>
-        <source>Export WebUI activity</source>
-        <translation>Izvezi WebUI aktivnost</translation>
-    </message>
-    <message>
-        <source>CSV files</source>
-        <translation>CSV datoteke</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t save the file. Reason: %1</source>
-        <translation>Datoteka se nije mogla sačuvati. Razlog: %1</translation>
     </message>
 </context>
 </TS>

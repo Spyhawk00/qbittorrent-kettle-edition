@@ -19,10 +19,6 @@
         <translation>토렌트 시작</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">해시 검사 건너뛰기</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>토렌트 관리 모드:</translation>
     </message>
@@ -40,7 +36,7 @@
     </message>
     <message>
         <source>Don't create subfolder</source>
-        <translation>하위폴더 만들지 않기</translation>
+        <translation>하위 폴더 만들지 않음</translation>
     </message>
     <message>
         <source>Manual</source>
@@ -73,10 +69,6 @@
     <message>
         <source>Download in sequential order</source>
         <translation>순차적으로 다운로드</translation>
-    </message>
-    <message>
-        <source>Size:</source>
-        <translation type="vanished">크기:</translation>
     </message>
     <message>
         <source>Save at</source>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>토렌트 설정</translation>
+        <translation type="vanished">토렌트 설정</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -137,10 +129,6 @@
     <message>
         <source>Filter files...</source>
         <translation>파일 필터링...</translation>
-    </message>
-    <message>
-        <source>Add Torrent</source>
-        <translation type="vanished">토렌트 추가</translation>
     </message>
     <message>
         <source>Use another path for incomplete torrent</source>
@@ -192,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>파일</translation>
+        <translation type="vanished">파일</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>다운로드 속도 제한</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (디스크 남은 용량: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -209,27 +193,24 @@
     <message>
         <source>If set, qBittorrent will assume that all files are present for this torrent and that they all match the hashes in the torrent file. The use case for this mode is if a torrent is created and seeded, or if the user already knows that all the files are complete, this is a way to perform only basic file checks and skip initial hash checks.
 The piece hash will be checked when it is requested for the first time by a peer. If a hash check fails, all files in this torrent will be rechecked.</source>
-        <translation type="unfinished" />
+        <translation>이 옵션을 설정하면 qBittorrent는 해당 토렌트의 모든 파일이 존재하며, 그 파일들이 토렌트 파일에 기록된 해시값과 일치한다고 간주합니다. 이 모드는 토렌트를 직접 생성하여 시딩을 시작하는 경우나, 사용자가 이미 모든 파일이 온전하게 갖춰져 있음을 알고 있는 경우에 유용합니다. 이 방식을 사용하면 초기 해시 검사 과정을 건너뛰고 기본적인 파일 확인만 수행하게 됩니다
+피어가 특정 조각을 처음으로 요청할 때 해당 조각의 해시값이 검사됩니다. 만약 해시 검사에 실패하면, 해당 토렌트에 포함된 모든 파일을 다시 검사하게 됩니다.</translation>
     </message>
     <message>
         <source>Seed mode</source>
-        <translation type="unfinished" />
+        <translation>시드 모드</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation type="vanished">다운로드</translation>
     </message>
     <message>
         <source>%1 free</source>
-        <translation type="unfinished" />
+        <translation type="vanished">%1 남음</translation>
     </message>
     <message>
         <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>하위 폴더 만들지 않음</translation>
+        <translation type="vanished">%1 필요 · %2 남음</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -247,64 +228,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>현재 역할은 토렌트를 기본 폴더에 저장합니다.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>일반</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>네트워크</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>저장소</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>피어 및 트래커</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>프로그램 동작</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>표시 및 알림</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>네트워크 연결</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>보안 및 개인정보</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>연결 조정</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>저장 및 토렌트 파일</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>디스크 및 메모리</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>트래커</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>피어 및 시딩</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT 및 I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -358,7 +300,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>토렌트 강제 시작</translation>
     </message>
 </context>
 <context>
@@ -504,7 +446,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>저장 관리</translation>
+        <translation type="vanished">저장 관리</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -524,7 +466,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Name cannot be empty</source>
-        <translation>이름을 꼭 입력해야 합니다.</translation>
+        <translation>이름이 비어 있을 수 없습니다</translation>
     </message>
     <message>
         <source>Name is unchanged</source>
@@ -556,7 +498,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>JavaScript Required! You must enable JavaScript for the WebUI to work properly</source>
-        <translation>자바스크립트가 필요합니다! WebUI가 올바르게 작동하려면 자바스크립트를 활성화가 요구됨</translation>
+        <translation>JavaScript가 필요합니다! WebUI가 제대로 작동하려면 JavaScript를 활성화해야 합니다</translation>
     </message>
     <message>
         <source>External IP: N/A</source>
@@ -568,7 +510,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>선택 기억</translation>
+        <translation type="vanished">선택 기억</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -632,11 +574,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Seeding time limit must not have a negative value.</source>
-        <translation>배포 시간 제한은 음수 값을 가질 수 없습니다.</translation>
+        <translation>시딩 시간 제한은 음수 값을 가질 수 없습니다.</translation>
     </message>
     <message>
         <source>Share ratio limit must not have a negative value.</source>
-        <translation>공유 비율 제한은 음수 값이 없어야 합니다.</translation>
+        <translation>공유 비율 제한은 음수 값을 가질 수 없습니다.</translation>
     </message>
     <message>
         <source>Peer turnover interval must be greater than or equal to 0.</source>
@@ -683,28 +625,24 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>오류:</translation>
     </message>
     <message>
-        <source>Could not contact qBittorrent.</source>
-        <translation type="vanished">qBittorrent에 연락할 수 없습니다.</translation>
-    </message>
-    <message>
         <source>BitTorrent session shutdown timeout must be between -1 and 2147483647.</source>
-        <translation type="unfinished" />
+        <translation>BitTorrent 세션 종료 타임아웃은 -1과 2147483647 사이여야 합니다.</translation>
     </message>
     <message>
         <source>Unable to resume the session.</source>
-        <translation type="unfinished" />
+        <translation>세션을 다시 시작할 수 없습니다.</translation>
     </message>
     <message>
         <source>Unable to force start torrents.</source>
-        <translation type="unfinished" />
+        <translation>토렌트를 강제로 시작할 수 없습니다.</translation>
     </message>
     <message>
         <source>Invalid path to Python executable. Path contains unnecessary leading and trailing quotes.</source>
-        <translation type="unfinished" />
+        <translation>Python 실행 파일의 올바르지 않은 경로입니다. 경로에 불필요한 앞뒤 따옴표가 포함되어 있습니다.</translation>
     </message>
     <message>
         <source>Unable to pause the session.</source>
-        <translation type="unfinished" />
+        <translation>세션을 일시 중지할 수 없습니다.</translation>
     </message>
     <message>
         <source>More</source>
@@ -717,6 +655,10 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Signed in as</source>
         <translation>로그인한 사용자</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -787,15 +729,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>No</source>
-        <translation>아니오</translation>
-    </message>
-    <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">전역 업로드 속도 제한</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">전역 다운로드 속도 제한</translation>
+        <translation>아니요</translation>
     </message>
     <message>
         <source>Are you sure you want to quit qBittorrent?</source>
@@ -803,7 +737,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>대체 속도 제한</translation>
+        <translation type="vanished">대체 속도 제한</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -991,11 +925,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remove torrent and content</source>
-        <translation>토렌트 및 콘텐츠 제거</translation>
+        <translation type="vanished">토렌트 및 콘텐츠 제거</translation>
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation>토렌트 제거</translation>
+        <translation type="vanished">토렌트 제거</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -1003,55 +937,31 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>세션 재개</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[일시 정지]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>전역 속도 제한</translation>
     </message>
     <message>
-        <source>Pause Session</source>
-        <translation>세션 일시 중지</translation>
+        <source>Pause session</source>
+        <translation>세션 일시 정지</translation>
     </message>
     <message>
-        <source>Pause session</source>
-        <translation>세션 일시 중지</translation>
+        <source>Pause Session</source>
+        <translation>세션 일시 정지</translation>
     </message>
     <message>
         <source>Resume Session</source>
-        <translation>세션 다시 시작</translation>
+        <translation>세션 재개</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>세션 다시 시작</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>이 계정은 토렌트를 추가할 수 없습니다.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[일시 중지됨]</translation>
     </message>
 </context>
 <context>
@@ -1119,18 +1029,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>동적 도메인 이름 갱신</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>완료못한  토렌트 보관 위치:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">.torrent 파일 복사 위치:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">.torrent 파일을 복사하여 다운로드 완료 위치:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1404,7 +1302,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., "%N")</source>
-        <translation>팁: 텍스트가 공백때문에 잘리지 않게 하려면 변수를 따옴표로 감싸세요 (예, "%N")</translation>
+        <translation>도움말: 텍스트가 공백에서 잘리지 않게 하려면 변수를 따옴표로 감싸십시오. (예: "%N")</translation>
     </message>
     <message>
         <source>minutes</source>
@@ -1424,7 +1322,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>다운로드한 후 .torrent 파일 삭제</translation>
+        <translation type="vanished">다운로드한 후 .torrent 파일 삭제</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1476,7 +1374,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>기본 저장 경로를 바꿨을 때:</translation>
+        <translation type="vanished">기본 저장 경로를 바꿨을 때:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1568,7 +1466,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Always announce to all tiers:</source>
-        <translation>모든 계층에 항상 알리기:</translation>
+        <translation>항상 모든 계층에 공지:</translation>
     </message>
     <message>
         <source>Embedded tracker port:</source>
@@ -1668,11 +1566,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>이어받기 데이터 저장 간격:</translation>
+        <translation type="vanished">이어받기 데이터 저장 간격:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
-        <translation>계층 내 모든 트래커에 항상 알리기:</translation>
+        <translation>항상 동일 계층 내의 모든 트래커에게 공지:</translation>
     </message>
     <message>
         <source>Session timeout:</source>
@@ -1772,7 +1670,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>HTTPS 트래커 인증서 유효성 검사</translation>
+        <translation type="vanished">HTTPS 트래커 인증서 유효성 검사</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1792,7 +1690,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Don't create subfolder</source>
-        <translation>하위폴더 만들지 않기</translation>
+        <translation>하위 폴더 만들지 않음</translation>
     </message>
     <message>
         <source>Outgoing connections per second:</source>
@@ -1808,7 +1706,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Reannounce to all trackers when IP or port changed:</source>
-        <translation>IP 또는 포트가 변경되면 모든 트래커에게 다시 알림:</translation>
+        <translation>IP 또는 포트가 변경되면 모든 트래커에게 다시 공지:</translation>
     </message>
     <message>
         <source>Trusted proxies list:</source>
@@ -1852,7 +1750,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Max active checking torrents:</source>
-        <translation>최대 활성 점검 토런트:</translation>
+        <translation type="vanished">최대 활성 점검 토런트:</translation>
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -2144,7 +2042,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>I2P (Experimental)</source>
-        <translation>I2P(실험적)</translation>
+        <translation type="vanished">I2P(실험적)</translation>
     </message>
     <message>
         <source>Disk IO type (requires restart):</source>
@@ -2195,10 +2093,6 @@ DNS 재결합 공격을 방어하기 위해
         <translation>색 구성표 :</translation>
     </message>
     <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">상태 표시줄에 외부 IP 표시</translation>
-    </message>
-    <message>
         <source>Fetched trackers</source>
         <translation>가져온 트래커</translation>
     </message>
@@ -2235,12 +2129,8 @@ DNS 재결합 공격을 방어하기 위해
         <translation>URL:</translation>
     </message>
     <message>
-        <source>Transfer list</source>
-        <translation type="vanished">전송 목록</translation>
-    </message>
-    <message>
         <source>The announce port must be between 0 and 65535.</source>
-        <translation>알림 포트는 0에서 65535 사이여야 합니다.</translation>
+        <translation>공지 포트는 0에서 65535 사이여야 합니다.</translation>
     </message>
     <message>
         <source>Light</source>
@@ -2276,7 +2166,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Save statistics interval:</source>
-        <translation>통계 간격 저장:</translation>
+        <translation type="vanished">통계 간격 저장:</translation>
     </message>
     <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
@@ -2320,7 +2210,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>User interface language:</source>
-        <translation>사용자 인터페이스 언어:</translation>
+        <translation type="vanished">사용자 인터페이스 언어:</translation>
     </message>
     <message>
         <source>Merge trackers to existing torrent</source>
@@ -2451,10 +2341,6 @@ DNS 재결합 공격을 방어하기 위해
         <translation>SMTP 암호화:</translation>
     </message>
     <message>
-        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
-        <translation type="vanished">테스트 이메일을 보내려고 했습니다.\n받은 편지함을 확인하여 성공 여부를 확인하세요.\n실행 로그에 오류가 있는지 확인합니다.</translation>
-    </message>
-    <message>
         <source>Default port</source>
         <translation>기본 포트</translation>
     </message>
@@ -2504,7 +2390,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Localization</source>
-        <translation>지역화</translation>
+        <translation type="vanished">지역화</translation>
     </message>
     <message>
         <source>(best choice if supported)</source>
@@ -2512,143 +2398,139 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Provide the sending email address.</source>
-        <translation type="unfinished" />
+        <translation>발신 이메일 주소를 입력해 주세요.</translation>
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
+        <translation>더 많은 피어를 찾을 수 있도록 I2P 피어 교환 (I2P PeX)을 활성화합니다 (재시작 필요).</translation>
     </message>
     <message>
         <source>Status bar</source>
-        <translation type="unfinished" />
+        <translation type="vanished">상태 표시줄</translation>
     </message>
     <message>
         <source>Notification</source>
-        <translation type="unfinished" />
+        <translation>알림</translation>
     </message>
     <message>
         <source>Could not contact qBittorrent.</source>
-        <translation type="unfinished" />
+        <translation>qBittorrent에 연락할 수 없습니다.</translation>
     </message>
     <message>
         <source>Separate multiple emails with a semicolon.</source>
-        <translation type="unfinished" />
+        <translation>여러 이메일은 세미콜론으로 구분하세요.</translation>
     </message>
     <message>
         <source>Allow multiple connections from the same Peer ID:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
+        <translation>동일한 피어 ID로 여러 연결 허용:</translation>
     </message>
     <message>
         <source>Sessions count limit:</source>
-        <translation type="unfinished" />
+        <translation>세션 수 제한:</translation>
     </message>
     <message>
         <source>I2P outbound length variance:</source>
-        <translation type="unfinished" />
+        <translation>I2P 아웃바운드 길이 변동:</translation>
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>전송 목록</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
-        <translation type="unfinished" />
+        <translation>일시 정지 상태로 BitTorrent 세션 시작:</translation>
     </message>
     <message>
         <source>Store backup in:</source>
-        <translation type="unfinished" />
+        <translation>백업을 다음에 저장:</translation>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>검색 탭 저장</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
-        <translation type="unfinished" />
+        <translation>백업 .torrent 파일 저장</translation>
     </message>
     <message>
         <source>Note: b@y.com &amp; c@z.com will both see each other's email addresses, whereas a@x.com will not see them nor be seen.</source>
-        <translation type="unfinished" />
+        <translation>참고: b@y.com과 c@z.com은 서로의 이메일 주소를 볼 수 있는 반면, a@x.com은 상대방의 이메일 주소를 볼 수 없을 뿐만 아니라 자신의 이메일 주소도 상대방에게 노출되지 않습니다.</translation>
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>토런트 내용과 몇 가지 옵션 보기</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
-        <translation type="unfinished" />
+        <translation>각 이메일 안의 여러 이메일 주소는 쉼표로 구분해 주세요.</translation>
     </message>
     <message>
         <source>Provide the recipient email address or addresses.</source>
-        <translation type="unfinished" />
+        <translation>수신자 이메일 주소 또는 여러 주소를 입력해 주세요.</translation>
     </message>
     <message>
         <source>Show external IP</source>
-        <translation type="unfinished" />
+        <translation type="vanished">외부 IP 표시</translation>
     </message>
     <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">검색</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
-        <translation type="unfinished" />
+        <translation>BitTorrent 세션 종료 타임아웃 [-1: 무제한]:</translation>
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>예시:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
-        <translation type="unfinished" />
+        <translation>이메일 알림을 전송하기 위한 SMTP 서버 주소를 제공합니다.</translation>
     </message>
     <message>
         <source>smtp.example.com:465 - connect to server smtp.example.com on port 465</source>
-        <translation type="unfinished" />
+        <translation>smtp.example.com:465 - 포트 465의 smtp.example.com 서버에 연결</translation>
     </message>
     <message>
         <source>Maximum outstanding block requests from a peer:</source>
-        <translation type="unfinished" />
+        <translation>피어의 최대 미처리 블록 요청 수:</translation>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>검색 결과도 저장</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
-        <translation type="unfinished" />
+        <translation>I2P 인바운드 길이 분산:</translation>
     </message>
     <message>
         <source>To manually specify the server port, add a colon and then the port number to the end.</source>
-        <translation type="unfinished" />
+        <translation>서버 포트를 수동으로 지정하려면 끝에 콜론을 추가한 다음 포트 번호를 붙이세요.</translation>
     </message>
     <message>
         <source>Remove backup when removing torrent</source>
-        <translation type="unfinished" />
+        <translation>토렌트를 제거할 때 백업 제거</translation>
     </message>
     <message>
         <source>When torrent finished move backup to:</source>
-        <translation type="unfinished" />
+        <translation>토렌트 다운로드가 완료되면 백업 파일을 다음으로 이동:</translation>
     </message>
     <message>
         <source>STUN server for WebTorrent NAT traversal:</source>
-        <translation type="unfinished" />
+        <translation>WebTorrent NAT 우회를 위한 STUN 서버:</translation>
     </message>
     <message>
         <source>The server address can be entered either as a DNS name or an IP address (DNS name recommended).</source>
-        <translation type="unfinished" />
+        <translation>서버 주소는 DNS 이름 또는 IP 주소로 입력할 수 있습니다 (DNS 이름 권장).</translation>
     </message>
     <message>
         <source>Allow outgoing connections when seeding:</source>
-        <translation type="unfinished" />
+        <translation>시딩 시 발신 연결 허용:</translation>
     </message>
     <message>
         <source>a@x.com;b@y.com,c@z.com - send two emails: the first to just a@x.com, the second to both b@y.com and c@z.com</source>
-        <translation type="unfinished" />
+        <translation>a@x.com;b@y.com,c@z.com - 이메일 두 통을 보냅니다: 첫 번째는 a@x.com으로만, 두 번째는 b@y.com과 c@z.com 모두로 보냅니다</translation>
     </message>
     <message>
         <source>0 means users are logged out after the session timeout.</source>
@@ -2659,20 +2541,8 @@ DNS 재결합 공격을 방어하기 위해
         <translation>접근</translation>
     </message>
     <message>
-        <source>All the above</source>
-        <translation>위의 모든 것들</translation>
-    </message>
-    <message>
-        <source>Allow this login when user accounts exist</source>
-        <translation>사용자 계정이 있을 때도 이 로그인 허용</translation>
-    </message>
-    <message>
-        <source>Also save search results</source>
-        <translation>검색 결과도 저장</translation>
-    </message>
-    <message>
-        <source>Also when addition is cancelled</source>
-        <translation>또한 추가가 취소된 경우에도 삭제</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation>모든 토렌트에서 트래커 제거 확인:</translation>
     </message>
     <message>
         <source>Any of the above</source>
@@ -2687,24 +2557,12 @@ DNS 재결합 공격을 방어하기 위해
         <translation>사용자, 역할, 로그인 변경은 즉시 적용됩니다.</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>하위 폴더 만들지 않음</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>예시:</translation>
-    </message>
-    <message>
         <source>I2P (experimental)</source>
         <translation>I2P (실험적)</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
         <translation>WebUI 활동 로그 보관 기간:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>선택하지 않은 파일을 &quot;.unwanted&quot; 폴더에 보관하기</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2743,10 +2601,6 @@ DNS 재결합 공격을 방어하기 위해
         <translation>프로세스 메모리 우선순위:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>검색 탭 저장</translation>
-    </message>
-    <message>
         <source>Search UI</source>
         <translation>검색 UI</translation>
     </message>
@@ -2767,10 +2621,6 @@ DNS 재결합 공격을 방어하기 위해
         <translation>토렌트를 추가할 때 창 표시</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>전달된 클라이언트 주소(X-Forwarded-헤더의 경우)를 사용하려면 역방향 프록시 IP(또는 서브넷, 예: 0.0.0.0/24)를 지정합니다. 여러 항목을 분할하려면 &apos;;&apos;를 사용하십시오.</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>상태 표시줄 및 로그</translation>
     </message>
@@ -2781,14 +2631,6 @@ DNS 재결합 공격을 방어하기 위해
     <message>
         <source>The settings below apply with OK or Apply.</source>
         <translation>아래 설정은 확인 또는 적용을 누르면 적용됩니다.</translation>
-    </message>
-    <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>도움말: 텍스트가 공백에서 잘리지 않게 하려면 변수를 따옴표로 감싸십시오. (예: &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>전송 목록</translation>
     </message>
     <message>
         <source>Until the first user account is created, this login always works.</source>
@@ -2815,24 +2657,80 @@ DNS 재결합 공격을 방어하기 위해
         <translation>기본 저장/불완전 경로가 변경된 경우:</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>HTTP 호스트 헤더 필터링에 대한 허용 목록입니다.
-DNS 재결합 공격을 방어하기 위해
-웹 UI 서버가 사용하는 도메인 이름을 넣어야 합니다.
-
-&apos;;&apos;를 사용해서 항목을 구분하며 와일드카드 &apos;*&apos;를 사용할 수 있습니다.</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>WebUI의 주소, 포트 또는 HTTPS 설정을 변경했습니다. 저장하면 WebUI가 이동하므로 옵션은 확인과 같이 저장하고 닫은 뒤 페이지를 다시 불러옵니다. 페이지가 돌아오지 않으면 새 주소로 WebUI를 여세요.\n\n그래도 저장하시겠습니까?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>잠금 시간:</translation>
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation>위의 모든 것들</translation>
+    </message>
+    <message>
+        <source>Allow this login when user accounts exist</source>
+        <translation>사용자 계정이 있을 때도 이 로그인 허용</translation>
+    </message>
+    <message>
+        <source>Also when addition is cancelled</source>
+        <translation>또한 추가가 취소된 경우에도 삭제</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">또한 추가가 취소된 .torrent 파일을 삭제합니다</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>불완전한 토렌트에 다른 경로 사용:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation>모든 태그 제거 확인:</translation>
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation>테스트 이메일을 보내려고 했습니다.\n받은 편지함을 확인하여 성공 여부를 확인하세요.\n실행 로그에 오류가 있는지 확인합니다.</translation>
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -2919,7 +2817,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Contribution</source>
-        <translation type="unfinished" />
+        <translation>기여</translation>
     </message>
 </context>
 <context>
@@ -3040,7 +2938,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Reannounce In:</source>
-        <translation>다시 알림 시간:</translation>
+        <translation>다시 공지 시간:</translation>
     </message>
     <message>
         <source>Last Seen Complete:</source>
@@ -3252,19 +3150,15 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Copy path</source>
-        <translation type="unfinished" />
+        <translation>복사 경로</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>다운로드</translation>
     </message>
     <message>
         <source>Copy download URL</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Copy path</source>
-        <translation>복사 경로</translation>
+        <translation>다운로드 URL 복사</translation>
     </message>
 </context>
 <context>
@@ -3305,15 +3199,15 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>User statistics</source>
-        <translation>사용자 통계</translation>
+        <translation type="vanished">사용자 통계</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>캐시 통계</translation>
+        <translation type="vanished">캐시 통계</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>읽기 캐시 적중률:</translation>
+        <translation type="vanished">읽기 캐시 적중률:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3325,19 +3219,19 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>전체 시간 공유 비율:</translation>
+        <translation type="vanished">전체 시간 공유 비율:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>전체 시간 다운로드:</translation>
+        <translation type="vanished">전체 시간 다운로드:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>세션 낭비:</translation>
+        <translation type="vanished">세션 낭비:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>전체 시간 업로드:</translation>
+        <translation type="vanished">전체 시간 업로드:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3345,7 +3239,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>성능 통계</translation>
+        <translation type="vanished">성능 통계</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3353,11 +3247,11 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>쓰기 캐시 과부하:</translation>
+        <translation type="vanished">쓰기 캐시 과부하:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>읽기 캐시 과부하:</translation>
+        <translation type="vanished">읽기 캐시 과부하:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
@@ -3365,19 +3259,19 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation>트래커 통계</translation>
+        <translation type="vanished">트래커 통계</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation>대기 중인 트래커가 알림을 보냅니다:</translation>
+        <translation>대기 중인 트래커가 공지:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>요청 지연 시간:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>피어로부터 요청을 받은 시점부터 소켓으로 응답을 다시 전송하기까지 걸리는 시간</translation>
     </message>
     <message>
         <source>Activity</source>
@@ -3460,10 +3354,6 @@ DNS 재결합 공격을 방어하기 위해
         <translation>기간</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>요청 지연 시간:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>실행 시간:</translation>
     </message>
@@ -3514,6 +3404,34 @@ DNS 재결합 공격을 방어하기 위해
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>WebUI로 추가된 다운로드, 이번 달</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3652,7 +3570,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>토렌트 강제 시작</translation>
     </message>
 </context>
 <context>
@@ -3793,7 +3711,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Reannounce In</source>
-        <translation>재공지</translation>
+        <translation>다시 공지</translation>
     </message>
     <message>
         <source>Private</source>
@@ -3948,7 +3866,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>URL/Announce Endpoint</source>
-        <translation>URL/Announce 엔드포인트</translation>
+        <translation>URL/공지 엔드포인트</translation>
     </message>
     <message>
         <source>BT Protocol</source>
@@ -3956,7 +3874,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Next Announce</source>
-        <translation>다음 갱신</translation>
+        <translation>다음 공지</translation>
     </message>
     <message>
         <source>Tier:</source>
@@ -3972,15 +3890,15 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Force reannounce to selected tracker(s)</source>
-        <translation>선택된 트래커에 다시 알림 강제 실행</translation>
+        <translation>선택된 트래커에 재공지 강제 실행</translation>
     </message>
     <message>
         <source>Min Announce</source>
-        <translation>최소 갱신</translation>
+        <translation>최소 공지</translation>
     </message>
     <message>
         <source>Force reannounce to all trackers</source>
-        <translation>모든 트래커에 강제로 다시 알리기</translation>
+        <translation>모든 트래커에 강제로 다시 공지</translation>
     </message>
 </context>
 <context>
@@ -4199,7 +4117,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Force reannounce</source>
-        <translation>다시 알림 강제 적용</translation>
+        <translation>강제 다시 공지</translation>
     </message>
     <message>
         <source>Edit Category</source>
@@ -4359,6 +4277,14 @@ DNS 재결합 공격을 방어하기 위해
     <message>
         <source>Action when the limit is reached</source>
         <translation>한계치에 도달했을 때의 조치</translation>
+    </message>
+    <message>
+        <source>Mode</source>
+        <translation>모드</translation>
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation>기본값 (어떤 제한이든 일치)</translation>
     </message>
     <message>
         <source>Match all the limits</source>
@@ -4536,7 +4462,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Filter</source>
-        <translation>필터</translation>
+        <translation type="vanished">필터</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4548,7 +4474,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>out of</source>
-        <translation>벗어남</translation>
+        <translation type="vanished">벗어남</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4556,11 +4482,11 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Warning</source>
-        <translation>경고</translation>
+        <translation type="vanished">경고</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>창 너비를 늘려 추가 필터 표시</translation>
+        <translation type="vanished">창 너비를 늘려 추가 필터 표시</translation>
     </message>
     <message>
         <source>to</source>
@@ -4568,15 +4494,15 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Results</source>
-        <translation>결과</translation>
+        <translation type="vanished">결과</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>표시</translation>
+        <translation type="vanished">표시</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>일부를 설치하려면 창의 오른쪽 하단에 있는 "플러그인 검색..." 버튼을 클릭하십시오.</translation>
+        <translation type="vanished">일부를 설치하려면 창의 오른쪽 하단에 있는 "플러그인 검색..." 버튼을 클릭하십시오.</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4592,7 +4518,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Start a search above.</source>
-        <translation>위에서 검색을 시작하세요.</translation>
+        <translation type="vanished">위에서 검색을 시작하세요.</translation>
     </message>
     <message>
         <source>Max size prefix</source>
@@ -4630,6 +4556,18 @@ DNS 재결합 공격을 방어하기 위해
         <source>Type a search above and press Enter.</source>
         <translation>위에 검색어를 입력하고 Enter를 누르세요.</translation>
     </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>PluginSelectDlg</name>
@@ -4659,7 +4597,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Warning: Be sure to comply with your country's copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>경고: 검색 엔진으로 토렌트를 다운로드할 때는 해당 국가의 저작권법을 준수해야 합니다.</translation>
+        <translation>경고: 검색 엔진에서 토렌트를 다운로드할 때 해당 국가의 저작권법을 준수해야 합니다.</translation>
     </message>
     <message>
         <source>Check for updates</source>
@@ -4668,10 +4606,6 @@ DNS 재결합 공격을 방어하기 위해
     <message>
         <source>Search plugins</source>
         <translation>검색 플러그인</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>경고: 검색 엔진에서 토렌트를 다운로드할 때 해당 국가의 저작권법을 준수해야 합니다.</translation>
     </message>
 </context>
 <context>
@@ -4795,7 +4729,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>토렌트 강제 시작</translation>
     </message>
 </context>
 <context>
@@ -4821,7 +4755,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Forum:</source>
-        <translation>포럼:</translation>
+        <translation type="vanished">포럼:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4865,7 +4799,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent는 다음 라이브러리로 만들었습니다:</translation>
+        <translation type="vanished">qBittorrent는 다음 라이브러리로 만들었습니다:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4919,6 +4853,14 @@ DNS 재결합 공격을 방어하기 위해
         <source>qBittorrent project:</source>
         <translation>qBittorrent 프로젝트:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4971,7 +4913,7 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Close tab</source>
-        <translation>탭 닫기</translation>
+        <translation type="vanished">탭 닫기</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4983,11 +4925,11 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>모든 탭 닫기</translation>
+        <translation type="vanished">모든 탭 닫기</translation>
     </message>
     <message>
         <source>Refresh tab</source>
-        <translation>탭 새로 고침</translation>
+        <translation type="vanished">탭 새로 고침</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5003,23 +4945,23 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Blocked opening search result description page URL. Only http:// and https:// links can be opened.</source>
-        <translation type="unfinished" />
+        <translation>검색 결과 설명 페이지 URL이 열려 있지 않습니다. http:// 및 https:// 링크만 열 수 있습니다.</translation>
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>%1 토렌트 추가</translation>
     </message>
     <message>
         <source>Search results are no longer available</source>
-        <translation type="unfinished" />
+        <translation>검색 결과를 더 이상 사용할 수 없습니다</translation>
     </message>
     <message>
         <source>Open separate download windows</source>
-        <translation type="unfinished" />
+        <translation>별도의 다운로드 창 열기</translation>
     </message>
     <message>
         <source>Open shared download window</source>
-        <translation type="unfinished" />
+        <translation>공유 다운로드 창 열기</translation>
     </message>
     <message>
         <source>%1 of %2 shown</source>
@@ -5060,6 +5002,10 @@ DNS 재결합 공격을 방어하기 위해
     <message>
         <source>Searching: %1</source>
         <translation>검색 중: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5197,11 +5143,23 @@ DNS 재결합 공격을 방어하기 위해
     </message>
     <message>
         <source>Blocked opening RSS article URL. Only http:// and https:// links can be opened.</source>
-        <translation type="unfinished" />
+        <translation>열기 차단됨 RSS 문서 URL. http:// 및 https:// 링크만 열 수 있습니다.</translation>
     </message>
     <message>
         <source>Details</source>
         <translation>세부 정보</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation>%1 토렌트 추가</translation>
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation>공유 다운로드 창 열기</translation>
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation>별도의 다운로드 창 열기</translation>
     </message>
 </context>
 <context>
@@ -5442,7 +5400,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Don't create subfolder</source>
-        <translation>하위폴더 만들지 않기</translation>
+        <translation>하위 폴더 만들지 않음</translation>
     </message>
     <message>
         <source>Add Tags:</source>
@@ -5474,15 +5432,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Export</source>
-        <translation type="unfinished" />
+        <translation>내보내기</translation>
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>하위 폴더 만들지 않음</translation>
+        <translation>가져오기</translation>
     </message>
 </context>
 <context>
@@ -5525,7 +5479,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>토렌트 강제 시작</translation>
     </message>
 </context>
 <context>
@@ -5693,6 +5647,10 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <source>WebUI Activity</source>
         <translation>WebUI 활동</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5758,10 +5716,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Category does not exist</source>
         <translation>카테고리가 존재하지 않습니다</translation>
-    </message>
-    <message>
-        <source>Torrent share limits</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Torrent share limits</source>
@@ -5833,7 +5787,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>탭 닫기</translation>
+        <translation type="vanished">탭 닫기</translation>
     </message>
 </context>
 <context>
@@ -5898,12 +5852,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>토렌트를 만들 수 없습니다.</translation>
     </message>
     <message>
-        <source>Private
-                torrent (Won't distribute on DHT network)</source>
-        <translation type="vanished">비공개
-                토렌트 (DHT 네트워크로 배포 불가)</translation>
-    </message>
-    <message>
         <source>Unable to export torrent file</source>
         <translation>토렌트 파일을 내보낼 수 없습니다</translation>
     </message>
@@ -5952,11 +5900,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>상태</translation>
     </message>
     <message>
-        <source>Align to piece boundary for files larger
-                than:</source>
-        <translation type="vanished">조각 경계로 정렬할 최소 파일 크기:</translation>
-    </message>
-    <message>
         <source>Select file/folder to share:</source>
         <translation>공유할 파일/폴더 선택:</translation>
     </message>
@@ -5979,12 +5922,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Unable to load torrent creation tasks</source>
         <translation>토렌트 생성 작업을 불러올 수 없음</translation>
-    </message>
-    <message>
-        <source>Optimize
-                    alignment</source>
-        <translation type="vanished">정렬
-                    최적화</translation>
     </message>
     <message>
         <source>N/A</source>
@@ -6017,14 +5954,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Web Seeds</source>
         <translation>웹 시드</translation>
-    </message>
-    <message>
-        <source>Start
-                seeding
-                immediately</source>
-        <translation type="vanished">즉시
-                시딩
-                시작하기</translation>
     </message>
     <message>
         <source>Format</source>
@@ -6076,63 +6005,43 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>예</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Ignore Dotfiles</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
+        <translation>점 파일 무시</translation>
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
         <translation>조각 경계로 정렬할 최소 파일 크기:</translation>
     </message>
     <message>
-        <source>Optimize alignment</source>
-        <translation>정렬 최적화</translation>
+        <source>Private torrent (Won't distribute on DHT network)</source>
+        <translation>비공개 토렌트 (DHT 네트워크로 배포 불가)</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>비공개 토렌트 (DHT 네트워크로 배포 불가)</translation>
+        <source>Ignore Dotfiles</source>
+        <translation>점 파일 무시</translation>
     </message>
     <message>
         <source>Start seeding immediately</source>
         <translation>즉시 시딩 시작</translation>
     </message>
+    <message>
+        <source>Optimize alignment</source>
+        <translation>정렬 최적화</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>아니요</translation>
+    </message>
+    <message>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation>선택하면 마침표 구두점 `.`로 시작하는 파일 이름이 생성된 토렌트에 추가되지 않습니다.</translation>
+    </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">다운로드</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>마그넷 링크</translation>
@@ -6155,23 +6064,23 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>%1 토렌트 추가</translation>
     </message>
     <message>
         <source>Open separate dialog for each torrent</source>
-        <translation type="unfinished" />
+        <translation>각 토렌트마다 별도의 대화 상자 열기</translation>
     </message>
     <message>
         <source>Add Torrents</source>
-        <translation type="unfinished" />
+        <translation>토렌트 추가</translation>
     </message>
     <message>
         <source>Continue</source>
-        <translation type="unfinished" />
+        <translation>계속</translation>
     </message>
     <message>
         <source>All torrents will use a single options dialog. Check below to configure each one separately.</source>
-        <translation type="unfinished" />
+        <translation>모든 토렌트는 단일 옵션 대화상자를 사용합니다. 각 항목을 개별적으로 구성하려면 아래에서 확인해 주세요.</translation>
     </message>
 </context>
 <context>
@@ -6198,47 +6107,43 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Upload speed</source>
-        <translation type="unfinished" />
+        <translation>업로드 속도</translation>
     </message>
     <message>
         <source>Download speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative download speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative upload speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Apply</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Upload:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative speed limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Download:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Failed to set speed limits</source>
-        <translation type="unfinished" />
+        <translation>다운로드 속도</translation>
     </message>
     <message>
         <source>Speed limits</source>
         <translation>속도 제한</translation>
+    </message>
+    <message>
+        <source>Alternative download speed</source>
+        <translation>대체 다운로드 속도</translation>
+    </message>
+    <message>
+        <source>Alternative upload speed</source>
+        <translation>대체 업로드 속도</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>적용</translation>
+    </message>
+    <message>
+        <source>Upload:</source>
+        <translation>업로드:</translation>
+    </message>
+    <message>
+        <source>Alternative speed limits</source>
+        <translation>대체 속도 제한</translation>
+    </message>
+    <message>
+        <source>Download:</source>
+        <translation>다운로드:</translation>
+    </message>
+    <message>
+        <source>Failed to set speed limits</source>
+        <translation>속도 제한 설정에 실패했습니다</translation>
     </message>
 </context>
 <context>
@@ -6269,10 +6174,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
         <translation>API 키를 변경하시겠습니까? 현재 키는 즉시 작동을 멈추고 새 키가 생성됩니다.</translation>
-    </message>
-    <message>
-        <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
-        <translation>API 키를 생성하시겠습니까? 이 키는 qBittorrent의 API와 상호 작용하는 데 사용할 수 있습니다.</translation>
     </message>
 </context>
 <context>
@@ -6314,95 +6215,15 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>분</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>기본</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Inactive seeding time:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Match all the limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Ratio:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Match any limit</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Share limit values cannot be empty or invalid.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>From category (%1)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Set to</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>From category</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Default (%1)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Seeding time:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Unlimited</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Stop torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation>한계에 도달했을 때의 조치 :</translation>
-    </message>
-    <message>
-        <source>Default (%1)</source>
-        <translation>기본값 (%1)</translation>
-    </message>
-    <message>
-        <source>From category</source>
-        <translation>카테고리에서</translation>
-    </message>
-    <message>
-        <source>From category (%1)</source>
-        <translation>카테고리 (%1)에서</translation>
+        <translation>토렌트에 대해 슈퍼 시딩 활성화</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
@@ -6413,39 +6234,130 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>모든 제한에 맞추기</translation>
     </message>
     <message>
-        <source>Match any limit</source>
-        <translation>임의의 제한에 맞추기</translation>
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation>모드:</translation>
-    </message>
-    <message>
         <source>Ratio:</source>
         <translation>비율 :</translation>
     </message>
     <message>
-        <source>Seeding time:</source>
-        <translation>시딩 시간 :</translation>
+        <source>Match any limit</source>
+        <translation>임의의 제한에 맞추기</translation>
+    </message>
+    <message>
+        <source>Remove torrent and its content</source>
+        <translation>토렌트 및 해당 내용물 제거</translation>
+    </message>
+    <message>
+        <source>Share limit values cannot be empty or invalid.</source>
+        <translation>공유 제한 값은 비어 있거나 유효하지 않을 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>Action when the limit is reached:</source>
+        <translation>한계에 도달했을 때의 조치 :</translation>
+    </message>
+    <message>
+        <source>From category (%1)</source>
+        <translation>범주 (%1)에서</translation>
     </message>
     <message>
         <source>Set to</source>
         <translation>다음으로 설정</translation>
     </message>
     <message>
+        <source>From category</source>
+        <translation>범주에서</translation>
+    </message>
+    <message>
+        <source>Default (%1)</source>
+        <translation>기본값 (%1)</translation>
+    </message>
+    <message>
+        <source>Seeding time:</source>
+        <translation>시딩 시간 :</translation>
+    </message>
+    <message>
         <source>Unlimited</source>
         <translation>무제한</translation>
+    </message>
+    <message>
+        <source>Stop torrent</source>
+        <translation>토렌트 정지</translation>
+    </message>
+    <message>
+        <source>Mode:</source>
+        <translation>모드:</translation>
+    </message>
+    <message>
+        <source>Remove torrent</source>
+        <translation>토렌트 제거</translation>
     </message>
 </context>
 <context>
     <name>TorrentContent</name>
     <message>
         <source>Unavailable until all selected files are downloaded</source>
-        <translation type="unfinished" />
+        <translation>선택한 모든 파일이 다운로드될 때까지 이용할 수 없습니다</translation>
     </message>
     <message>
         <source>Not available for folders</source>
-        <translation type="unfinished" />
+        <translation>폴더에는 사용할 수 없습니다</translation>
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>일반</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>네트워크</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>저장소</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>피어 및 트래커</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>프로그램 동작</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>표시 및 알림</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>네트워크 연결</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>보안 및 개인정보</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>연결 조정</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>저장 및 토렌트 파일</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>디스크 및 메모리</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>트래커</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>피어 및 시딩</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT 및 I2P</translation>
     </message>
 </context>
 <context>
@@ -6475,12 +6387,12 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>사용자 추가...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>역할 &apos;%1&apos;을(를) 제거하시겠습니까?</translation>
+        <source>Are you sure you want to remove the role '%1'?</source>
+        <translation>역할 '%1'을(를) 제거하시겠습니까?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>사용자 &apos;%1&apos;을(를) 제거하시겠습니까?</translation>
+        <source>Are you sure you want to remove the user '%1'?</source>
+        <translation>사용자 '%1'을(를) 제거하시겠습니까?</translation>
     </message>
     <message>
         <source>At least %1 characters</source>
@@ -6619,7 +6531,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>비밀번호는 %1자 이상이어야 합니다.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>비밀번호가 일치하지 않습니다.</translation>
     </message>
     <message>
@@ -6629,6 +6541,58 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>비밀번호가 변경되었습니다. 로그인해 있던 다른 브라우저와 기기는 로그아웃되었습니다.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6648,6 +6612,18 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Time</source>
         <translation>시간</translation>
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

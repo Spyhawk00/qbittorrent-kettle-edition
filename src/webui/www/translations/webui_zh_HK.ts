@@ -19,10 +19,6 @@
         <translation>開始Torrent</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">略過驗證碼檢查</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Torrent管理模式：</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>按順序下載</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">大小：</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>儲存於</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Torrent設定</translation>
+        <translation type="vanished">Torrent設定</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -188,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>檔案</translation>
+        <translation type="vanished">檔案</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>限制下載速度</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1（硬碟上的可用空間：%2）</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -213,19 +201,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>不要建立子資料夾</translation>
+        <translation type="vanished">下載</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -239,64 +215,29 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>您的角色會把 torrent 儲存到預設資料夾。</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>一般</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>網路</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>儲存空間</translation>
+        <source>Torrent options</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>同路人與追蹤器</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>程式行為</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Display and notifications</source>
-        <translation>顯示與通知</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>網路連線</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>安全性與私隱</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>連接調校</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>儲存與種子檔案</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>磁碟與記憶體</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>追蹤器</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>同路人與做種</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT 與 I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -496,7 +437,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>存檔管理</translation>
+        <translation type="vanished">存檔管理</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -560,7 +501,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>記住選擇</translation>
+        <translation type="vanished">記住選擇</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -706,6 +647,10 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Signed in as</source>
         <translation>登入身分</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -778,20 +723,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>否</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">整體上載速度限制</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">整體下載速度限制</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>確定離開qBittorrent嗎？</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>特別速度限制</translation>
+        <translation type="vanished">特別速度限制</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -978,12 +915,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>選取全部</translation>
     </message>
     <message>
-        <source>Remove torrent and content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Remove torrent</source>
-        <translation>移除 torrent</translation>
+        <translation type="vanished">移除 torrent</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -991,38 +924,22 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>繼續工作階段</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[已暫停]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>全域速度限制</translation>
     </message>
     <message>
-        <source>Pause Session</source>
+        <source>Pause session</source>
         <translation>暫停工作階段</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>暫停工作階段</translation>
     </message>
     <message>
@@ -1030,16 +947,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>繼續工作階段</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>繼續工作階段</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>您的帳號無法新增 torrent。</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[已暫停]</translation>
     </message>
 </context>
 <context>
@@ -1107,18 +1016,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>更新動態域名</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>未完成Torrent存放於：</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">複製「.torrent」檔到：</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">複製完成下載的「.torrent」檔到：</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1412,7 +1309,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>往後再清除Torrent檔</translation>
+        <translation type="vanished">往後再清除Torrent檔</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1464,7 +1361,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>預設儲存路徑更改時：</translation>
+        <translation type="vanished">預設儲存路徑更改時：</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1655,10 +1552,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Save resume data interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Always announce to all trackers in a tier:</source>
         <translation type="unfinished" />
     </message>
@@ -1760,7 +1653,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>驗證 HTTPS 追蹤器憑證：</translation>
+        <translation type="vanished">驗證 HTTPS 追蹤器憑證：</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1836,10 +1729,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Maximum outstanding requests to a single peer:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Max active checking torrents:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2131,10 +2020,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>I2P (Experimental)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Disk IO type (requires restart):</source>
         <translation type="unfinished" />
     </message>
@@ -2255,10 +2140,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>按兩下鼠鍵的行動</translation>
     </message>
     <message>
-        <source>Save statistics interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
         <translation>Torrent 刪除時顯示確認對話框</translation>
     </message>
@@ -2296,10 +2177,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Port reported to trackers (requires restart) [0: listening port]:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>User interface language:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2384,7 +2261,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>User</source>
-        <translation type="unfinished" />
+        <translation>用戶</translation>
     </message>
     <message>
         <source>Reset filter selection</source>
@@ -2479,10 +2356,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Localization</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>(best choice if supported)</source>
         <translation type="unfinished" />
     </message>
@@ -2492,10 +2365,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Status bar</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2515,10 +2384,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Sessions count limit:</source>
         <translation type="unfinished" />
     </message>
@@ -2528,7 +2393,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>傳輸清單</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2540,7 +2405,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>儲存搜尋分頁</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2552,7 +2417,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>顯示Torrent內容和其他選項</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
@@ -2563,12 +2428,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">搜尋</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2576,7 +2437,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>例子：</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2592,7 +2453,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>同時儲存搜尋結果</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2639,8 +2500,16 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>存在用戶帳號時仍允許此登入</translation>
     </message>
     <message>
-        <source>Also save search results</source>
-        <translation>同時儲存搜尋結果</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <source>Also when addition is cancelled</source>
@@ -2653,14 +2522,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Changes to users, roles and logins apply at once.</source>
         <translation>對用戶、角色與登入的變更會立即生效。</translation>
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>不要建立子資料夾</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>例子：</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
@@ -2703,10 +2564,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>處理程序記憶體優先順序：</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>儲存搜尋分頁</translation>
-    </message>
-    <message>
         <source>Search settings</source>
         <translation>搜尋設定</translation>
     </message>
@@ -2723,10 +2580,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>新增 torrent 時顯示視窗</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>指定反向代理 IP（或子網路，例如 0.0.0.0/24）以使用轉發的客戶端位置（X-Forwarded-For 標頭）。使用 &apos;;&apos; 來分隔多個項目。</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>狀態列與記錄</translation>
     </message>
@@ -2739,20 +2592,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>下方的設定在按下「確定」或「套用」後生效。</translation>
     </message>
     <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>提示：以引號包起參數可避免於空格被切斷（例如：&quot;%N&quot;）</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>傳輸清單</translation>
-    </message>
-    <message>
         <source>Until the first user account is created, this login always works.</source>
         <translation>在建立第一個用戶帳號之前，此登入一律可用。</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>用戶</translation>
     </message>
     <message>
         <source>User Accounts</source>
@@ -2775,24 +2616,76 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>當預設儲存／不完整路徑變更時：</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>過濾HTTP主機標頭值的白名單。
-為了防禦DNS重新扣連攻擊，
-請放入Web UI遠端控制伺服器的域名。
-
-使用「;」分開多個項目。可使用萬用字元「*」。</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>您變更了 WebUI 的位址、連接埠或 HTTPS 設定。儲存會移動 WebUI，因此選項會像按下「確定」一樣儲存、關閉並重新載入頁面。如果頁面沒有恢復，請在新位址開啟 WebUI。\n\n仍要儲存嗎？</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>鎖定時間：</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">取消「加入」Torrent動作時，同時刪除相關Torrent檔</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>使用其他路徑取得不完整的 torrents：</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Search UI</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>I2P (experimental)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3216,7 +3109,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>下載</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3261,15 +3154,15 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>User statistics</source>
-        <translation>用戶統計</translation>
+        <translation type="vanished">用戶統計</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>快存統計</translation>
+        <translation type="vanished">快存統計</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>讀取快存次數：</translation>
+        <translation type="vanished">讀取快存次數：</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3281,19 +3174,19 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>歷年總分享率：</translation>
+        <translation type="vanished">歷年總分享率：</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>歷年總下載：</translation>
+        <translation type="vanished">歷年總下載：</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>本階段丟棄：</translation>
+        <translation type="vanished">本階段丟棄：</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>歷年總上載：</translation>
+        <translation type="vanished">歷年總上載：</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3301,7 +3194,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>表現統計</translation>
+        <translation type="vanished">表現統計</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3309,19 +3202,15 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>寫入超額快存：</translation>
+        <translation type="vanished">寫入超額快存：</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>讀取超額快存：</translation>
+        <translation type="vanished">讀取超額快存：</translation>
     </message>
     <message>
         <source>Total queued size:</source>
         <translation>總排程大小：</translation>
-    </message>
-    <message>
-        <source>Tracker statistics</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3329,7 +3218,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>請求延遲：</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3416,10 +3305,6 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
         <translation>期間</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>請求延遲：</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>已執行：</translation>
     </message>
@@ -3470,6 +3355,34 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>透過 WebUI 新增的下載，本月</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4316,6 +4229,22 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
         <source>Action when the limit is reached</source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>about</name>
@@ -4484,7 +4413,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Filter</source>
-        <translation>過濾器</translation>
+        <translation type="vanished">過濾器</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4496,7 +4425,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>out of</source>
-        <translation>其中</translation>
+        <translation type="vanished">其中</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4504,11 +4433,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Warning</source>
-        <translation>警告</translation>
-    </message>
-    <message>
-        <source>Increase window width to display additional filters</source>
-        <translation type="unfinished" />
+        <translation type="vanished">警告</translation>
     </message>
     <message>
         <source>to</source>
@@ -4516,15 +4441,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Results</source>
-        <translation>結果</translation>
-    </message>
-    <message>
-        <source>showing</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation type="unfinished" />
+        <translation type="vanished">結果</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4536,10 +4453,6 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Min size prefix</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start a search above.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -4577,6 +4490,18 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>請在上方輸入搜尋內容並按 Enter。</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4616,10 +4541,6 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Search plugins</source>
         <translation>搜尋附加元件</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>警告：請確保從此等搜尋器下載Torrent時遵守你所在地的版權規定。</translation>
     </message>
 </context>
 <context>
@@ -4769,7 +4690,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Forum:</source>
-        <translation>論壇：</translation>
+        <translation type="vanished">論壇：</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4813,7 +4734,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent使用下列函式庫建立：</translation>
+        <translation type="vanished">qBittorrent使用下列函式庫建立：</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4867,6 +4788,14 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
         <source>qBittorrent project:</source>
         <translation>qBittorrent 專案：</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4919,7 +4848,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Close tab</source>
-        <translation>關閉分頁</translation>
+        <translation type="vanished">關閉分頁</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4931,11 +4860,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>關閉所有分頁</translation>
-    </message>
-    <message>
-        <source>Refresh tab</source>
-        <translation type="unfinished" />
+        <translation type="vanished">關閉所有分頁</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5008,6 +4933,10 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Searching: %1</source>
         <translation>正在搜尋：%1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5150,6 +5079,18 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Details</source>
         <translation>詳細資料</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5426,11 +5367,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>不要建立子資料夾</translation>
+        <translation>匯入</translation>
     </message>
 </context>
 <context>
@@ -5641,6 +5578,10 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <source>WebUI Activity</source>
         <translation>WebUI 活動</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5705,10 +5646,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Category does not exist</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Torrent share limits</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -5781,7 +5718,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>關閉分頁</translation>
+        <translation type="vanished">關閉分頁</translation>
     </message>
 </context>
 <context>
@@ -5999,7 +5936,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>是</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -6007,11 +5944,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
+        <translation>對齊大於以下內容的檔案邊界：</translation>
     </message>
     <message>
         <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
+        <translation>私人Torrent（不會發佈到DHT分散式網絡）</translation>
     </message>
     <message>
         <source>Ignore Dotfiles</source>
@@ -6019,43 +5956,23 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation>對齊大於以下內容的檔案邊界：</translation>
+        <translation>立即開始做種</translation>
     </message>
     <message>
         <source>Optimize alignment</source>
         <translation>最佳化對齊</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>私人Torrent（不會發佈到DHT分散式網絡）</translation>
+        <source>No</source>
+        <translation>否</translation>
     </message>
     <message>
-        <source>Start seeding immediately</source>
-        <translation>立即開始做種</translation>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">下載</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>磁性連結</translation>
@@ -6129,7 +6046,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Speed limits</source>
-        <translation type="unfinished" />
+        <translation>速度限制</translation>
     </message>
     <message>
         <source>Alternative download speed</source>
@@ -6141,27 +6058,23 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>套用</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>上載：</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation type="unfinished" />
+        <translation>特別速度限制</translation>
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>下載：</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation>速度限制</translation>
     </message>
 </context>
 <context>
@@ -6237,11 +6150,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>預設</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
+        <translation>為 torrent 啟用超級做種</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
@@ -6305,7 +6218,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation type="unfinished" />
+        <translation>移除 torrent</translation>
     </message>
 </context>
 <context>
@@ -6317,6 +6230,65 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>一般</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>網路</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>儲存空間</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>同路人與追蹤器</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>程式行為</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>顯示與通知</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>網路連線</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>安全性與私隱</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>連接調校</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>儲存與種子檔案</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>磁碟與記憶體</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>追蹤器</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>同路人與做種</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT 與 I2P</translation>
     </message>
 </context>
 <context>
@@ -6346,11 +6318,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>新增用戶...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the role '%1'?</source>
         <translation>確定要移除角色「%1」嗎？</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the user '%1'?</source>
         <translation>確定要移除用戶「%1」嗎？</translation>
     </message>
     <message>
@@ -6490,7 +6462,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>密碼長度至少為 %1 個字元。</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>兩次輸入的密碼不一致。</translation>
     </message>
     <message>
@@ -6504,6 +6476,54 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>您的密碼已變更。您在其他瀏覽器與裝置上的登入已被登出。</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6527,6 +6547,14 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>User</source>
         <translation>用戶</translation>
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

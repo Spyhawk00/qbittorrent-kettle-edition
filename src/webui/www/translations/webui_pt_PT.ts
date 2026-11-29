@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.1" language="pt_PT">
+<TS version="2.1" language="pt">
 <context>
     <name>AboutDlg</name>
     <message>
         <source>About</source>
-        <translation type="vanished">Sobre</translation>
+        <translation type="vanished">Acerca</translation>
     </message>
 </context>
 <context>
@@ -17,10 +17,6 @@
     <message>
         <source>Start torrent</source>
         <translation>Iniciar torrent</translation>
-    </message>
-    <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Ignorar verificação do hash</translation>
     </message>
     <message>
         <source>Torrent Management Mode:</source>
@@ -75,10 +71,6 @@
         <translation>Transferir sequencialmente</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">Tamanho:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>Guardar em</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Definições do torrent</translation>
+        <translation type="vanished">Definições do torrent</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -137,10 +129,6 @@
     <message>
         <source>Filter files...</source>
         <translation>Filtrar ficheiros...</translation>
-    </message>
-    <message>
-        <source>Add Torrent</source>
-        <translation type="vanished">Adicionar torrent</translation>
     </message>
     <message>
         <source>Use another path for incomplete torrent</source>
@@ -192,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Ficheiros</translation>
+        <translation type="vanished">Ficheiros</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>Limitar velocidade de download</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (Espaço livre no disco: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -217,19 +201,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Não criar subpasta</translation>
+        <translation type="vanished">Descarregar</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -247,64 +219,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>A sua função guarda os torrents nas pastas predefinidas.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>Geral</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Rede</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Armazenamento</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Pares e trackers</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Comportamento do programa</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>Visualização e notificações</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Ligação de rede</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Segurança e privacidade</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Ajuste da ligação</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Gravação e ficheiros torrent</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Disco e memória</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Trackers</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Pares e partilha</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT e I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -504,7 +437,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>Gestão de gravação</translation>
+        <translation type="vanished">Gestão de gravação</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -568,7 +501,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Memorizar escolha</translation>
+        <translation type="vanished">Memorizar escolha</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -683,10 +616,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Erro:</translation>
     </message>
     <message>
-        <source>Could not contact qBittorrent.</source>
-        <translation type="vanished">Não foi possível contactar o qBittorrent.</translation>
-    </message>
-    <message>
         <source>BitTorrent session shutdown timeout must be between -1 and 2147483647.</source>
         <translation type="unfinished" />
     </message>
@@ -717,6 +646,10 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Signed in as</source>
         <translation>Sessão iniciada como</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -790,20 +723,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Não</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Limite global da velocidade para os uploads</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Limite global da velocidade para os downloads</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>Tem a certeza que deseja sair do qBittorrent?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>Limites alternativos de velocidade</translation>
+        <translation type="vanished">Limites alternativos de velocidade</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -991,11 +916,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remove torrent and content</source>
-        <translation>Remover torrent e conteúdo</translation>
+        <translation type="vanished">Remover torrent e conteúdo</translation>
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation>Remover torrent</translation>
+        <translation type="vanished">Remover torrent</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -1003,38 +928,22 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Retomar sessão</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[EM PAUSA]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>Limite global de velocidade</translation>
     </message>
     <message>
-        <source>Pause Session</source>
+        <source>Pause session</source>
         <translation>Pausar sessão</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>Pausar sessão</translation>
     </message>
     <message>
@@ -1042,16 +951,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Retomar sessão</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Retomar sessão</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>A sua conta não pode adicionar torrents.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[EM PAUSA]</translation>
     </message>
 </context>
 <context>
@@ -1119,18 +1020,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>Atualizar o nome de domínio dinâmico</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Guardar os torrents incompletos em:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Copiar os ficheiros .torrent para:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">Copiar os ficheiros .torrent das transferências terminadas para:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1404,7 +1293,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., "%N")</source>
-        <translation>Dica: Encapsule o parâmetro entre aspas para evitar que sejam cortados os espaços em branco do texto (ex: "%N")</translation>
+        <translation>Dica: Encapsule o parâmetro entre aspas para evitar que sejam cortados os espaços em branco do texto (ex.: "%N")</translation>
     </message>
     <message>
         <source>minutes</source>
@@ -1424,7 +1313,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>Eliminar mais tarde os ficheiros .torrent</translation>
+        <translation type="vanished">Eliminar mais tarde os ficheiros .torrent</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1476,7 +1365,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>Quando o caminho de gravação predefinido for alterado:</translation>
+        <translation type="vanished">Quando o caminho de gravação predefinido for alterado:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1668,7 +1557,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>Guardar o intervalo de dados do retomar:</translation>
+        <translation type="vanished">Guardar o intervalo de dados do retomar:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1772,7 +1661,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>Validar certificado HTTPS do tracker:</translation>
+        <translation type="vanished">Validar certificado HTTPS do tracker:</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1852,7 +1741,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Max active checking torrents:</source>
-        <translation>Máximo de torrents ativos em verificação:</translation>
+        <translation type="vanished">Máximo de torrents ativos em verificação:</translation>
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -1916,11 +1805,11 @@ In order to defend against DNS rebinding attack,
 you should put in domain names used by WebUI server.
 
 Use ';' to split multiple entries. Can use wildcard '*'.</source>
-        <translation>Lista branca para filtrar os valores do cabeçalho HTTP Host.
-Para proteção contra ataques de DNS rebinding,
-deve indicar os nomes de domínio utilizados pelo servidor da WebUI.
+        <translation>Lista branca para filtrar os valores do cabeçalho de hosts HTTP.
+Para se defender contra ataques de reinserção de DNS,
+deve colocar os nomes de domínio usados pelo servidor da WebUI.
 
-Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '*'.</translation>
+Utilize ';' para dividir várias entradas. Pode usar o asterisco '*'.</translation>
     </message>
     <message>
         <source>HTTPS certificate should not be empty</source>
@@ -1928,7 +1817,7 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
     </message>
     <message>
         <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use ';' to split multiple entries.</source>
-        <translation>Especifique os IPs dos proxies reversos (ou sub-redes, ex.: 0.0.0.0/24) para utilizar o endereço do cliente encaminhado (cabeçalho X-Forwarded-For). Utilize ';' para separar várias entradas.</translation>
+        <translation>Especifique IPs de proxies reversos (ou sub-máscaras, ex.: 0.0.0.0/24) para utilizar no endereço do cliente encaminhado (atributo X-Forwarded-For). Utilize ';' para dividir múltiplas entradas.</translation>
     </message>
     <message>
         <source>HTTPS key should not be empty</source>
@@ -2144,7 +2033,7 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
     </message>
     <message>
         <source>I2P (Experimental)</source>
-        <translation>I2P (Experimental)</translation>
+        <translation type="vanished">I2P (Experimental)</translation>
     </message>
     <message>
         <source>Disk IO type (requires restart):</source>
@@ -2195,10 +2084,6 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
         <translation>Esquema de cor:</translation>
     </message>
     <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">Mostrar IP externo na barra de status</translation>
-    </message>
-    <message>
         <source>Fetched trackers</source>
         <translation>Trackers obtidos</translation>
     </message>
@@ -2233,10 +2118,6 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
     <message>
         <source>URL:</source>
         <translation>URL:</translation>
-    </message>
-    <message>
-        <source>Transfer list</source>
-        <translation type="vanished">Lista de transferências</translation>
     </message>
     <message>
         <source>The announce port must be between 0 and 65535.</source>
@@ -2276,7 +2157,7 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
     </message>
     <message>
         <source>Save statistics interval:</source>
-        <translation>Intervalo para gravar estatísticas:</translation>
+        <translation type="vanished">Intervalo para gravar estatísticas:</translation>
     </message>
     <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
@@ -2320,7 +2201,7 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
     </message>
     <message>
         <source>User interface language:</source>
-        <translation>Idioma da interface do utilizador:</translation>
+        <translation type="vanished">Idioma da interface do utilizador:</translation>
     </message>
     <message>
         <source>Merge trackers to existing torrent</source>
@@ -2451,10 +2332,6 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
         <translation>Encriptação SMTP:</translation>
     </message>
     <message>
-        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
-        <translation type="vanished">Tentativa de envio de e-mail de teste.\nVerifique a caixa de entrada para confirmar se foi enviado com sucesso.\nConsulte o registo de execução para ver eventuais erros.</translation>
-    </message>
-    <message>
         <source>Default port</source>
         <translation>Porta predefinida</translation>
     </message>
@@ -2504,7 +2381,7 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
     </message>
     <message>
         <source>Localization</source>
-        <translation>Localização</translation>
+        <translation type="vanished">Localização</translation>
     </message>
     <message>
         <source>(best choice if supported)</source>
@@ -2519,16 +2396,12 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Status bar</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Notification</source>
         <translation type="unfinished" />
     </message>
     <message>
         <source>Could not contact qBittorrent.</source>
-        <translation type="unfinished" />
+        <translation>Não foi possível contactar o qBittorrent.</translation>
     </message>
     <message>
         <source>Separate multiple emails with a semicolon.</source>
@@ -2536,10 +2409,6 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
     </message>
     <message>
         <source>Allow multiple connections from the same Peer ID:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2552,7 +2421,7 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Lista de transferências</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2564,7 +2433,7 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Guardar separadores de pesquisa</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2576,7 +2445,7 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>Exibir o conteúdo do torrent e algumas opções</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
@@ -2587,12 +2456,8 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Procurar</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2600,7 +2465,7 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Exemplo:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2616,7 +2481,7 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Guardar também os resultados da pesquisa</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2659,20 +2524,8 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
         <translation>Acesso</translation>
     </message>
     <message>
-        <source>All the above</source>
-        <translation>Todas as opções acima</translation>
-    </message>
-    <message>
-        <source>Allow this login when user accounts exist</source>
-        <translation>Permitir este início de sessão quando existirem contas de utilizador</translation>
-    </message>
-    <message>
-        <source>Also save search results</source>
-        <translation>Guardar também os resultados da pesquisa</translation>
-    </message>
-    <message>
-        <source>Also when addition is cancelled</source>
-        <translation>Também quando a adição for cancelada</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <source>Any of the above</source>
@@ -2687,24 +2540,12 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
         <translation>As alterações a utilizadores, funções e inícios de sessão aplicam-se de imediato.</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Não criar subpasta</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Exemplo:</translation>
-    </message>
-    <message>
         <source>I2P (experimental)</source>
         <translation>I2P (experimental)</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
         <translation>Manter o registo de atividade da WebUI durante:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>Manter ficheiros não selecionados na pasta &quot;.unwanted&quot;</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2743,10 +2584,6 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
         <translation>Prioridade de memória do processo:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Guardar separadores de pesquisa</translation>
-    </message>
-    <message>
         <source>Search UI</source>
         <translation>Interface de pesquisa</translation>
     </message>
@@ -2767,10 +2604,6 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
         <translation>Mostrar a janela ao adicionar um torrent</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>Especifique IPs de proxies reversos (ou sub-máscaras, ex.: 0.0.0.0/24) para utilizar no endereço do cliente encaminhado (atributo X-Forwarded-For). Utilize &apos;;&apos; para dividir múltiplas entradas.</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>Barra de estado e registo</translation>
     </message>
@@ -2781,14 +2614,6 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
     <message>
         <source>The settings below apply with OK or Apply.</source>
         <translation>As definições abaixo aplicam-se com OK ou Aplicar.</translation>
-    </message>
-    <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Dica: Encapsule o parâmetro entre aspas para evitar que sejam cortados os espaços em branco do texto (ex.: &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Lista de transferências</translation>
     </message>
     <message>
         <source>Until the first user account is created, this login always works.</source>
@@ -2815,24 +2640,80 @@ Utilize ';' para separar várias entradas. Pode utilizar o carácter universal '
         <translation>Quando o caminho predefinido para Guardar/Incompleto mudar:</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>Lista branca para filtrar os valores do cabeçalho de hosts HTTP.
-Para se defender contra ataques de reinserção de DNS,
-deve colocar os nomes de domínio usados pelo servidor da WebUI.
-
-Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos;*&apos;.</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>Alterou o endereço, a porta ou a definição HTTPS da WebUI. Guardar move a WebUI, por isso as Opções vão guardar, fechar e recarregar a página, como com OK. Se a página não voltar, abra a WebUI no novo endereço.\n\nGuardar mesmo assim?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>bloquear durante:</translation>
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation>Todas as opções acima</translation>
+    </message>
+    <message>
+        <source>Allow this login when user accounts exist</source>
+        <translation>Permitir este início de sessão quando existirem contas de utilizador</translation>
+    </message>
+    <message>
+        <source>Also when addition is cancelled</source>
+        <translation>Também quando a adição for cancelada</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">Eliminar também os ficheiros .torrent cuja adição foi cancelada</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>Usar outro caminho para os torrents incompletos:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3252,19 +3133,15 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>Copy path</source>
-        <translation type="unfinished" />
+        <translation>Copiar caminho</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Descarregar</translation>
     </message>
     <message>
         <source>Copy download URL</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Copy path</source>
-        <translation>Copiar caminho</translation>
     </message>
 </context>
 <context>
@@ -3305,15 +3182,15 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Estatísticas do utilizador</translation>
+        <translation type="vanished">Estatísticas do utilizador</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Estatísticas de cache</translation>
+        <translation type="vanished">Estatísticas de cache</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Tops de leituras da cache:</translation>
+        <translation type="vanished">Tops de leituras da cache:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3325,19 +3202,19 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>Taxa de partilha global:</translation>
+        <translation type="vanished">Taxa de partilha global:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>Downloads globais:</translation>
+        <translation type="vanished">Downloads globais:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>Desperdício da sessão:</translation>
+        <translation type="vanished">Desperdício da sessão:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>Uploads globais:</translation>
+        <translation type="vanished">Uploads globais:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3345,7 +3222,7 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Estatísticas de desempenho</translation>
+        <translation type="vanished">Estatísticas de desempenho</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3353,11 +3230,11 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Excesso de escrita em cache:</translation>
+        <translation type="vanished">Excesso de escrita em cache:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Excesso de leitura em cache:</translation>
+        <translation type="vanished">Excesso de leitura em cache:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
@@ -3365,7 +3242,7 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation>Estatísticas dos trackers</translation>
+        <translation type="vanished">Estatísticas dos trackers</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3373,7 +3250,7 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Latência do pedido:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3460,10 +3337,6 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
         <translation>Período</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>Latência do pedido:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>Em execução há:</translation>
     </message>
@@ -3514,6 +3387,34 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>Transferências adicionadas pela WebUI, este mês</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4361,6 +4262,14 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
         <translation>Ação ao atingir o limite</translation>
     </message>
     <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
         <source>Match all the limits</source>
         <translation>Corresponder a todos os limites</translation>
     </message>
@@ -4536,7 +4445,7 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>Filter</source>
-        <translation>Filtro</translation>
+        <translation type="vanished">Filtro</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4548,7 +4457,7 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>out of</source>
-        <translation>fora de</translation>
+        <translation type="vanished">fora de</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4556,11 +4465,11 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>Warning</source>
-        <translation>Aviso</translation>
+        <translation type="vanished">Aviso</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>Aumentar largura da janela para mostrar filtros adicionais</translation>
+        <translation type="vanished">Aumentar largura da janela para mostrar filtros adicionais</translation>
     </message>
     <message>
         <source>to</source>
@@ -4568,15 +4477,15 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>Results</source>
-        <translation>Resultados</translation>
+        <translation type="vanished">Resultados</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>a mostrar</translation>
+        <translation type="vanished">a mostrar</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>Clique em "Plugins de pesquisa..." na parte inferior da janela para instalar alguns.</translation>
+        <translation type="vanished">Clique em "Plugins de pesquisa..." na parte inferior da janela para instalar alguns.</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4592,7 +4501,7 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>Start a search above.</source>
-        <translation>Inicie uma pesquisa acima.</translation>
+        <translation type="vanished">Inicie uma pesquisa acima.</translation>
     </message>
     <message>
         <source>Max size prefix</source>
@@ -4629,6 +4538,18 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Escreva uma pesquisa acima e prima Enter.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4668,10 +4589,6 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     <message>
         <source>Search plugins</source>
         <translation>Plugins de procura</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Aviso: Certifique-se que cumpre as leis de direitos de autor do seu país ao fazer a transferência de torrents a partir de qualquer um destes motores de pesquisa.</translation>
     </message>
 </context>
 <context>
@@ -4821,7 +4738,7 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Fórum:</translation>
+        <translation type="vanished">Fórum:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4865,7 +4782,7 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>O qBittorrent foi criado com as seguintes bibliotecas:</translation>
+        <translation type="vanished">O qBittorrent foi criado com as seguintes bibliotecas:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4919,6 +4836,14 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
         <source>qBittorrent project:</source>
         <translation>Projeto qBittorrent:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4971,7 +4896,7 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>Close tab</source>
-        <translation>Fechar separador</translation>
+        <translation type="vanished">Fechar separador</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4983,11 +4908,11 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>Fechar todos os separadores</translation>
+        <translation type="vanished">Fechar todos os separadores</translation>
     </message>
     <message>
         <source>Refresh tab</source>
-        <translation>Atualizar separador</translation>
+        <translation type="vanished">Atualizar separador</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5060,6 +4985,10 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     <message>
         <source>Searching: %1</source>
         <translation>A pesquisar: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5202,6 +5131,18 @@ Utilize &apos;;&apos; para dividir várias entradas. Pode usar o asterisco &apos
     <message>
         <source>Details</source>
         <translation>Detalhes</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5478,11 +5419,7 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Não criar subpasta</translation>
+        <translation>Importar</translation>
     </message>
 </context>
 <context>
@@ -5693,6 +5630,10 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
         <source>WebUI Activity</source>
         <translation>Atividade da WebUI</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5758,10 +5699,6 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
     <message>
         <source>Category does not exist</source>
         <translation>A categoria não existe</translation>
-    </message>
-    <message>
-        <source>Torrent share limits</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Torrent share limits</source>
@@ -5833,7 +5770,7 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>Fechar separador</translation>
+        <translation type="vanished">Fechar separador</translation>
     </message>
 </context>
 <context>
@@ -5898,12 +5835,6 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
         <translation>Não foi possível criar o torrent.</translation>
     </message>
     <message>
-        <source>Private
-                torrent (Won't distribute on DHT network)</source>
-        <translation type="vanished">Torrent privado
-                (não será distribuído na rede DHT)</translation>
-    </message>
-    <message>
         <source>Unable to export torrent file</source>
         <translation>Não foi possível exportar o ficheiro torrent</translation>
     </message>
@@ -5952,12 +5883,6 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
         <translation>Estado</translation>
     </message>
     <message>
-        <source>Align to piece boundary for files larger
-                than:</source>
-        <translation type="vanished">Alinhar ao limite da peça para ficheiros maiores
-                do que:</translation>
-    </message>
-    <message>
         <source>Select file/folder to share:</source>
         <translation>Selecionar ficheiro/pasta a partilhar:</translation>
     </message>
@@ -5980,12 +5905,6 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
     <message>
         <source>Unable to load torrent creation tasks</source>
         <translation>Não foi possível carregar as tarefas de criação de torrents</translation>
-    </message>
-    <message>
-        <source>Optimize
-                    alignment</source>
-        <translation type="vanished">Otimizar
-                    alinhamento</translation>
     </message>
     <message>
         <source>N/A</source>
@@ -6018,14 +5937,6 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
     <message>
         <source>Web Seeds</source>
         <translation>Web seeds</translation>
-    </message>
-    <message>
-        <source>Start
-                seeding
-                immediately</source>
-        <translation type="vanished">Iniciar
-                seed
-                imediatamente</translation>
     </message>
     <message>
         <source>Format</source>
@@ -6077,7 +5988,7 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Sim</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -6085,11 +5996,11 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
+        <translation>Alinhar os limites da peça para ficheiros maiores que:</translation>
     </message>
     <message>
         <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
+        <translation>Torrent privado (Não distribuir em redes DHT)</translation>
     </message>
     <message>
         <source>Ignore Dotfiles</source>
@@ -6097,43 +6008,23 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
     </message>
     <message>
         <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation>Alinhar os limites da peça para ficheiros maiores que:</translation>
+        <translation>Começar a seed imediatamente</translation>
     </message>
     <message>
         <source>Optimize alignment</source>
         <translation>Otimizar alinhamento</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Torrent privado (Não distribuir em redes DHT)</translation>
+        <source>No</source>
+        <translation>Não</translation>
     </message>
     <message>
-        <source>Start seeding immediately</source>
-        <translation>Começar a seed imediatamente</translation>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Transferir</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Ligação magnet</translation>
@@ -6207,7 +6098,7 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
     </message>
     <message>
         <source>Speed limits</source>
-        <translation type="unfinished" />
+        <translation>Limites de velocidade</translation>
     </message>
     <message>
         <source>Alternative download speed</source>
@@ -6219,27 +6110,23 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>Aplicar</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>Envio:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation type="unfinished" />
+        <translation>Limites alternativos de velocidade</translation>
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>Transferência:</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation>Limites de velocidade</translation>
     </message>
 </context>
 <context>
@@ -6260,10 +6147,6 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
 <context>
     <name>confirmRotateAPIKeyDialog</name>
     <message>
-        <source>Generate an API key? This key can be used to interact with qBittorrent's API.</source>
-        <translation>Gerar uma chave API? Esta chave pode ser utilizada para interagir com a API do qBittorrent.</translation>
-    </message>
-    <message>
         <source>Delete this API key? The current key will immediately stop working.</source>
         <translation>Eliminar esta chave API? A chave atual deixará imediatamente de funcionar.</translation>
     </message>
@@ -6272,7 +6155,7 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
         <translation>Regenerar esta chave API? A chave atual deixará imediatamente de funcionar e será gerada uma nova chave.</translation>
     </message>
     <message>
-        <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
+        <source>Generate an API key? This key can be used to interact with qBittorrent's API.</source>
         <translation>Gerar uma chave API? Esta chave pode ser utilizada para interagir com a API do qBitTorrent.</translation>
     </message>
 </context>
@@ -6315,95 +6198,15 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>min</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Predefinido</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Inactive seeding time:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Match all the limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Ratio:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Match any limit</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Share limit values cannot be empty or invalid.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>From category (%1)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Set to</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>From category</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Default (%1)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Seeding time:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Unlimited</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Stop torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation>Ação ao atingir o limite:</translation>
-    </message>
-    <message>
-        <source>Default (%1)</source>
-        <translation>Predefinido (%1)</translation>
-    </message>
-    <message>
-        <source>From category</source>
-        <translation>Da categoria</translation>
-    </message>
-    <message>
-        <source>From category (%1)</source>
-        <translation>Da categoria (%1)</translation>
+        <translation>Ativar o super-seeding para o torrent</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
@@ -6414,28 +6217,60 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
         <translation>Corresponder a todos os limites</translation>
     </message>
     <message>
-        <source>Match any limit</source>
-        <translation>Corresponder a qualquer limite</translation>
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation>Modo:</translation>
-    </message>
-    <message>
         <source>Ratio:</source>
         <translation>Rácio:</translation>
     </message>
     <message>
-        <source>Seeding time:</source>
-        <translation>Tempo de seed:</translation>
+        <source>Match any limit</source>
+        <translation>Corresponder a qualquer limite</translation>
+    </message>
+    <message>
+        <source>Remove torrent and its content</source>
+        <translation>Remover o torrent e o respetivo conteúdo</translation>
+    </message>
+    <message>
+        <source>Share limit values cannot be empty or invalid.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Action when the limit is reached:</source>
+        <translation>Ação ao atingir o limite:</translation>
+    </message>
+    <message>
+        <source>From category (%1)</source>
+        <translation>Da categoria (%1)</translation>
     </message>
     <message>
         <source>Set to</source>
         <translation>Definir como</translation>
     </message>
     <message>
+        <source>From category</source>
+        <translation>Da categoria</translation>
+    </message>
+    <message>
+        <source>Default (%1)</source>
+        <translation>Predefinido (%1)</translation>
+    </message>
+    <message>
+        <source>Seeding time:</source>
+        <translation>Tempo de seed:</translation>
+    </message>
+    <message>
         <source>Unlimited</source>
         <translation>Ilimitado</translation>
+    </message>
+    <message>
+        <source>Stop torrent</source>
+        <translation>Parar torrent</translation>
+    </message>
+    <message>
+        <source>Mode:</source>
+        <translation>Modo:</translation>
+    </message>
+    <message>
+        <source>Remove torrent</source>
+        <translation>Remover torrent</translation>
     </message>
 </context>
 <context>
@@ -6447,6 +6282,65 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>Geral</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Rede</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Armazenamento</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Pares e trackers</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Comportamento do programa</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Visualização e notificações</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Ligação de rede</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Segurança e privacidade</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Ajuste da ligação</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Gravação e ficheiros torrent</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Disco e memória</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Trackers</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Pares e partilha</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT e I2P</translation>
     </message>
 </context>
 <context>
@@ -6476,12 +6370,12 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
         <translation>Adicionar utilizador...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>Tem a certeza de que quer remover a função &apos;%1&apos;?</translation>
+        <source>Are you sure you want to remove the role '%1'?</source>
+        <translation>Tem a certeza de que quer remover a função '%1'?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>Tem a certeza de que quer remover o utilizador &apos;%1&apos;?</translation>
+        <source>Are you sure you want to remove the user '%1'?</source>
+        <translation>Tem a certeza de que quer remover o utilizador '%1'?</translation>
     </message>
     <message>
         <source>At least %1 characters</source>
@@ -6620,7 +6514,7 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
         <translation>A palavra-passe deve ter pelo menos %1 carateres.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>As palavras-passe não coincidem.</translation>
     </message>
     <message>
@@ -6630,6 +6524,58 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>A sua palavra-passe foi alterada. Os outros navegadores e dispositivos onde tinha sessão iniciada foram desligados.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6649,6 +6595,18 @@ Suporta os formatos: S01E01, 1x1, 2017.12.31 e 31.12.2017 (Suporte também para 
     <message>
         <source>Time</source>
         <translation>Hora</translation>
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

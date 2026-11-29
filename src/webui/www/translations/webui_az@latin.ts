@@ -19,10 +19,6 @@
         <translation>Torrenti başlatmaq</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Heş yoxlamasını ötürmək</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Torrent İdarəetmə Rejimi:</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>Ardıcıl şəkildə yüklə</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">Ölçü:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>Saxlama yeri</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Torrent parametrləri</translation>
+        <translation type="vanished">Torrent parametrləri</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -137,10 +129,6 @@
     <message>
         <source>Filter files...</source>
         <translation>Faylları süzgəclə...</translation>
-    </message>
-    <message>
-        <source>Add Torrent</source>
-        <translation type="vanished">Torrent əlavə edin</translation>
     </message>
     <message>
         <source>Use another path for incomplete torrent</source>
@@ -192,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Fayllar</translation>
+        <translation type="vanished">Fayllar</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>Endirmə nisbəti limiti</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (Diskin boş sahəsi: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -217,19 +201,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Alt qovluq yaratmamaq</translation>
+        <translation type="vanished">Endirmək</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -247,64 +219,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>Rolunuz torrentləri standart qovluqlarda saxlayır.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>Əsas</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Şəbəkə</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Yaddaş</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>İştirakçılar və izləyicilər</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Proqramın davranışı</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>Görünüş və bildirişlər</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Şəbəkə bağlantısı</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Təhlükəsizlik və məxfilik</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Bağlantının tənzimlənməsi</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Saxlama və torrent faylları</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Disk və yaddaş</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>İzləyicilər</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>İştirakçılar və göndərmə</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT və I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -504,7 +437,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>Yaddaşa yazılmanın idarə edilməsi</translation>
+        <translation type="vanished">Yaddaşa yazılmanın idarə edilməsi</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -568,7 +501,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Seçimi yadda saxlamaq</translation>
+        <translation type="vanished">Seçimi yadda saxlamaq</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -683,10 +616,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Xəta</translation>
     </message>
     <message>
-        <source>Could not contact qBittorrent.</source>
-        <translation type="vanished">qBitorent ilə əlaqə mümkün olmadı</translation>
-    </message>
-    <message>
         <source>BitTorrent session shutdown timeout must be between -1 and 2147483647.</source>
         <translation type="unfinished" />
     </message>
@@ -717,6 +646,10 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Signed in as</source>
         <translation>Daxil olan istifadəçi</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -790,20 +723,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Xeyr</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Ümumi göndərmə sürəti limiti</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Ümumi yükləmə sürəti limiti</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>qBittorent'dən çıxmaq istədiyinizə əminsiniz?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>Alternativ sürət hədləri</translation>
+        <translation type="vanished">Alternativ sürət hədləri</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -990,12 +915,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Hamısını seçin</translation>
     </message>
     <message>
-        <source>Remove torrent and content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Remove torrent</source>
-        <translation>Torrenti silmək</translation>
+        <translation type="vanished">Torrenti silmək</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -1003,38 +924,22 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Sessiyanı davam etdir</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[FASİLƏDƏ]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>Ümumi sürət limitləri</translation>
     </message>
     <message>
-        <source>Pause Session</source>
+        <source>Pause session</source>
         <translation>Sessiyanı fasilə ver</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>Sessiyanı fasilə ver</translation>
     </message>
     <message>
@@ -1042,16 +947,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Sessiyanı davam etdir</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Sessiyanı davam etdir</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>Hesabınız torrent əlavə edə bilməz.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[FASİLƏDƏ]</translation>
     </message>
 </context>
 <context>
@@ -1119,18 +1016,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>Dinamik domen adını yeniləmək</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Tamamlanmamış torrentləri burada tutmaq:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Torrent fayllarını buraya kopyalamaq:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">Bitmiş yükləmələr üçün .torrent fayllarını buraya kopyalamq:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1424,7 +1309,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>Əlavə edildikdən sonra torrent fayllarını silmək</translation>
+        <translation type="vanished">Əlavə edildikdən sonra torrent fayllarını silmək</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1476,7 +1361,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>Standart saxlama yolu dəyişdirildiyində:</translation>
+        <translation type="vanished">Standart saxlama yolu dəyişdirildiyində:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1668,7 +1553,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>Davam etmə veriləninin saxlanılması tezliyi:</translation>
+        <translation type="vanished">Davam etmə veriləninin saxlanılması tezliyi:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1772,7 +1657,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>HTTPS izləyici sertifikatlarını təsdiq etmək</translation>
+        <translation type="vanished">HTTPS izləyici sertifikatlarını təsdiq etmək</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1852,7 +1737,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Max active checking torrents:</source>
-        <translation>Ən çox aktiv torrent yoxlaması:</translation>
+        <translation type="vanished">Ən çox aktiv torrent yoxlaması:</translation>
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -1917,7 +1802,7 @@ you should put in domain names used by WebUI server.
 
 Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>HTTP Host başlıqlarının göstəricilərini filtrləmək üçün ağ siyahı.
-DNS ilə təkrar bağlantı hücumundan qorunmaq üçün WebUI 
+DNS ilə təkrar bağlantı hücumundan qorunmaq üçün WebUI
 serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
 
 Çoxsaylı elementləri bölmək üçün ';' istifadə edin. '*' ümumi nişanından istifadə edə bilərsiniz</translation>
@@ -2104,7 +1989,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Keep unselected files in ".unwanted" folder</source>
-        <translation>Seçilməmiş faylları "baxılmamışlar" qovluğunda tiutun</translation>
+        <translation>Seçilməmiş faylları "baxılmamışlar" qovluğunda saxlamaq</translation>
     </message>
     <message>
         <source>Enable Mark-of-the-Web (MOTW) for downloaded files (require macOS or Windows):</source>
@@ -2144,7 +2029,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>I2P (Experimental)</source>
-        <translation>I2P (təcrübə üçün)</translation>
+        <translation type="vanished">I2P (təcrübə üçün)</translation>
     </message>
     <message>
         <source>Disk IO type (requires restart):</source>
@@ -2195,10 +2080,6 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
         <translation>Rəng sxemi:</translation>
     </message>
     <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">Xarici İP-ni vəziyyət çubuğunda göstərmək</translation>
-    </message>
-    <message>
         <source>Fetched trackers</source>
         <translation>İzləyicilər alındı</translation>
     </message>
@@ -2233,10 +2114,6 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     <message>
         <source>URL:</source>
         <translation>URL:</translation>
-    </message>
-    <message>
-        <source>Transfer list</source>
-        <translation type="vanished">Köçürmə siyahısı</translation>
     </message>
     <message>
         <source>The announce port must be between 0 and 65535.</source>
@@ -2276,7 +2153,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Save statistics interval:</source>
-        <translation>Statistika aralığını saxlamaq:</translation>
+        <translation type="vanished">Statistika aralığını saxlamaq:</translation>
     </message>
     <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
@@ -2320,7 +2197,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>User interface language:</source>
-        <translation>İstifadəçi interfeysi dili:</translation>
+        <translation type="vanished">İstifadəçi interfeysi dili:</translation>
     </message>
     <message>
         <source>Merge trackers to existing torrent</source>
@@ -2499,10 +2376,6 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Localization</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>(best choice if supported)</source>
         <translation type="unfinished" />
     </message>
@@ -2515,16 +2388,12 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Status bar</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Notification</source>
         <translation type="unfinished" />
     </message>
     <message>
         <source>Could not contact qBittorrent.</source>
-        <translation type="unfinished" />
+        <translation>qBitorent ilə əlaqə mümkün olmadı</translation>
     </message>
     <message>
         <source>Separate multiple emails with a semicolon.</source>
@@ -2532,10 +2401,6 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Allow multiple connections from the same Peer ID:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2548,7 +2413,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Köçürmə siyahısı</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2560,7 +2425,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Axtarış nişanlarını saxla</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2583,12 +2448,8 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Axtarış</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2596,7 +2457,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Nümunə:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2612,7 +2473,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Axtarış nəticələrini də saxla</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2659,8 +2520,16 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
         <translation>İstifadəçi hesabları olduqda bu girişə icazə ver</translation>
     </message>
     <message>
-        <source>Also save search results</source>
-        <translation>Axtarış nəticələrini də saxla</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <source>Also when addition is cancelled</source>
@@ -2675,24 +2544,12 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
         <translation>İstifadəçilər, rollar və girişlərdə dəyişikliklər dərhal tətbiq olunur.</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Alt qovluq yaratmamaq</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Nümunə:</translation>
-    </message>
-    <message>
         <source>I2P (experimental)</source>
         <translation>I2P (təcrübə üçün)</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
         <translation>WebUI fəaliyyət jurnalını saxla:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>Seçilməmiş faylları &quot;baxılmamışlar&quot; qovluğunda saxlamaq</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2731,10 +2588,6 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
         <translation>Proses yaddaşı üstünlüyü:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Axtarış nişanlarını saxla</translation>
-    </message>
-    <message>
         <source>Search UI</source>
         <translation>Axtarış interfeysi</translation>
     </message>
@@ -2755,10 +2608,6 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
         <translation>Torrent əlavə edərkən pəncərəni göstər</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>Yönləndirilmiş müştəri ünvanından (X-Forwarded-For header) istifadə etmək üçün əks proxy IP-lərini (və ya alt şəbəkələri, məs., 0.0.0.0/24) göstərin. Birdən çox girişi bölmək üçün &apos;;&apos; işarəsindən istifadə edin.</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>Vəziyyət çubuğu və jurnal</translation>
     </message>
@@ -2769,14 +2618,6 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     <message>
         <source>The settings below apply with OK or Apply.</source>
         <translation>Aşağıdakı parametrlər Tamam və ya Tətbiq et ilə tətbiq olunur.</translation>
-    </message>
-    <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Növ: Mətni, ara boşluğunda kəsilmələrndən qorumaq üçün parametrləri dırnaq işarəsinə alın (məs., &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Köçürmə siyahısı</translation>
     </message>
     <message>
         <source>Until the first user account is created, this login always works.</source>
@@ -2803,24 +2644,68 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
         <translation>Standart saxlam/tamamlanmamış yolu dəyişdirildiyi zaman:</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>HTTP Host başlıqlarının göstəricilərini filtrləmək üçün ağ siyahı.
-DNS ilə təkrar bağlantı hücumundan qorunmaq üçün WebUI
-serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
-
-Çoxsaylı elementləri bölmək üçün &apos;;&apos; istifadə edin. &apos;*&apos; ümumi nişanından istifadə edə bilərsiniz</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>WebUI-nin ünvanını, portunu və ya HTTPS parametrini dəyişdiniz. Saxlamaq WebUI-ni köçürür, ona görə Seçimlər Tamam kimi saxlayacaq, bağlayacaq və səhifəni yenidən yükləyəcək. Səhifə qayıtmasa, WebUI-ni yeni ünvanında açın.\n\nYenə də saxlanılsın?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>kilid müddəti:</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">Həmçinin əlavə edilməsi ləğv olunan .torrent fayllarını silmək</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>Tamamlanmamış torrentlər üçün başqa yoldan istifadə edin:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3244,7 +3129,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Endirmək</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3289,15 +3174,15 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>User statistics</source>
-        <translation>İstifadəçi statistikası</translation>
+        <translation type="vanished">İstifadəçi statistikası</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Keş statistikası</translation>
+        <translation type="vanished">Keş statistikası</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Keş oxunuşuna düşənlər:</translation>
+        <translation type="vanished">Keş oxunuşuna düşənlər:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3309,19 +3194,19 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>Ümumi paylaşım nisbəti:</translation>
+        <translation type="vanished">Ümumi paylaşım nisbəti:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>İndiyədək yüklənən:</translation>
+        <translation type="vanished">İndiyədək yüklənən:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>Sesiyada itirilən:</translation>
+        <translation type="vanished">Sesiyada itirilən:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>İndiyədək göndərilən:</translation>
+        <translation type="vanished">İndiyədək göndərilən:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3329,7 +3214,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Məhsuldarlığı</translation>
+        <translation type="vanished">Məhsuldarlığı</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3337,19 +3222,15 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Keşin artıq yüklənməsini qeyd etmək:</translation>
+        <translation type="vanished">Keşin artıq yüklənməsini qeyd etmək:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Yazma keşinin çox yüklənməsi:</translation>
+        <translation type="vanished">Yazma keşinin çox yüklənməsi:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
         <translation>Ümumi növbə ölçüsü:</translation>
-    </message>
-    <message>
-        <source>Tracker statistics</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3357,7 +3238,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Sorğu gecikməsi:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3444,10 +3325,6 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
         <translation>Dövr</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>Sorğu gecikməsi:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>İşləmə müddəti:</translation>
     </message>
@@ -3498,6 +3375,34 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>Bu ay WebUI ilə əlavə edilən endirmələr</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4344,6 +4249,22 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
         <source>Action when the limit is reached</source>
         <translation>Limitə çatdıqda fəaliyyət</translation>
     </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>about</name>
@@ -4512,7 +4433,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Filter</source>
-        <translation>Filtr</translation>
+        <translation type="vanished">Filtr</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4524,7 +4445,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>out of</source>
-        <translation>kənarında</translation>
+        <translation type="vanished">kənarında</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4532,11 +4453,11 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Warning</source>
-        <translation>Xəbərdarlıq</translation>
+        <translation type="vanished">Xəbərdarlıq</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>Əlavə filtrləri göstərmək üçün pəncərəni eninə böyüdün</translation>
+        <translation type="vanished">Əlavə filtrləri göstərmək üçün pəncərəni eninə böyüdün</translation>
     </message>
     <message>
         <source>to</source>
@@ -4544,15 +4465,15 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Results</source>
-        <translation>Nəticələr</translation>
+        <translation type="vanished">Nəticələr</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>göstərərək</translation>
+        <translation type="vanished">göstərərək</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>Pəncərənin aşağı sağındakı "Axtarış plaqinləri..." düyməsinə vuraraq onlardan birini quraşdırın.</translation>
+        <translation type="vanished">Pəncərənin aşağı sağındakı "Axtarış plaqinləri..." düyməsinə vuraraq onlardan birini quraşdırın.</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4568,7 +4489,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Start a search above.</source>
-        <translation>Yuxarıda axtarış edin</translation>
+        <translation type="vanished">Yuxarıda axtarış edin</translation>
     </message>
     <message>
         <source>Max size prefix</source>
@@ -4605,6 +4526,18 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Yuxarıda axtarış yazın və Enter basın.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4644,10 +4577,6 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     <message>
         <source>Search plugins</source>
         <translation>Axtarış qoşmaları</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Xəbərdarlıq: Bu axtarış sistemlərinin hər hansı birindən istifadə edərək torrentləri yükləyərkən, mütləq ölkənizin müəllif hüquqları haqqında qanununa rəayət edin.</translation>
     </message>
 </context>
 <context>
@@ -4797,7 +4726,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Forum:</translation>
+        <translation type="vanished">Forum:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4841,7 +4770,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent aşağıdakı kitabxanalar ilə hazılandı:</translation>
+        <translation type="vanished">qBittorrent aşağıdakı kitabxanalar ilə hazılandı:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4895,6 +4824,14 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
         <source>qBittorrent project:</source>
         <translation>qBittorrent layihəsi:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4947,7 +4884,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Close tab</source>
-        <translation>Vərəqi bağlayın</translation>
+        <translation type="vanished">Vərəqi bağlayın</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4959,11 +4896,11 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>Bütün vərəqləri bağlayın</translation>
+        <translation type="vanished">Bütün vərəqləri bağlayın</translation>
     </message>
     <message>
         <source>Refresh tab</source>
-        <translation>Vərəqi yeniləyin</translation>
+        <translation type="vanished">Vərəqi yeniləyin</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5036,6 +4973,10 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     <message>
         <source>Searching: %1</source>
         <translation>Axtarılır: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5178,6 +5119,18 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     <message>
         <source>Details</source>
         <translation>Təfərrüatlar</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5456,10 +5409,6 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
         <source>Import</source>
         <translation type="unfinished" />
     </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Alt qovluq yaratmamaq</translation>
-    </message>
 </context>
 <context>
     <name>TrackerFiltersList</name>
@@ -5669,6 +5618,10 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
         <source>WebUI Activity</source>
         <translation>WebUI fəaliyyəti</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5733,10 +5686,6 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     </message>
     <message>
         <source>Category does not exist</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Torrent share limits</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -5809,7 +5758,7 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>Vərəqi bağlayın</translation>
+        <translation type="vanished">Vərəqi bağlayın</translation>
     </message>
 </context>
 <context>
@@ -5874,12 +5823,6 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
         <translation>Torrent yaratmaq mümkün olmadı</translation>
     </message>
     <message>
-        <source>Private
-                torrent (Won't distribute on DHT network)</source>
-        <translation type="vanished">Məxfi
-               torrent (DHT şəbəkəsində paylaşılmayacaq)</translation>
-    </message>
-    <message>
         <source>Unable to export torrent file</source>
         <translation>Torrent faylları ixrac etmk mümkün deyil</translation>
     </message>
@@ -5928,12 +5871,6 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
         <translation>Vəziyyət</translation>
     </message>
     <message>
-        <source>Align to piece boundary for files larger
-                than:</source>
-        <translation type="vanished">Bundan böyük hissə üçün həddi  nizamlamaq
-                  &lt;:</translation>
-    </message>
-    <message>
         <source>Select file/folder to share:</source>
         <translation>Paylaşılacaq faylı/qovluğu seçmək:</translation>
     </message>
@@ -5956,12 +5893,6 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     <message>
         <source>Unable to load torrent creation tasks</source>
         <translation>Torrent yaratma tapşırığını yükləmək mümkün olmadı</translation>
-    </message>
-    <message>
-        <source>Optimize
-                    alignment</source>
-        <translation type="vanished">Nizamlamanı
-                  optimallaşdırmaq</translation>
     </message>
     <message>
         <source>N/A</source>
@@ -5994,14 +5925,6 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     <message>
         <source>Web Seeds</source>
         <translation>Veb göndərişlər</translation>
-    </message>
-    <message>
-        <source>Start
-                seeding
-                immediately</source>
-        <translation type="vanished">Göndərişi
-                dərhal
-                başlatmaq</translation>
     </message>
     <message>
         <source>Format</source>
@@ -6053,7 +5976,7 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Bəli</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -6061,11 +5984,11 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
+        <translation>Bundan böyük fayl hissələrini bu ölçüyə görə nizamlamaq:</translation>
     </message>
     <message>
         <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
+        <translation>Məxfi torrent (DHT şəbəkəsində paylaşılmayacaq)</translation>
     </message>
     <message>
         <source>Ignore Dotfiles</source>
@@ -6073,43 +5996,23 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     </message>
     <message>
         <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation>Bundan böyük fayl hissələrini bu ölçüyə görə nizamlamaq:</translation>
+        <translation>Paylaşımı dərhal başlatmaq</translation>
     </message>
     <message>
         <source>Optimize alignment</source>
         <translation>Faylların nizamalanmasını optimallaşdırmaq</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Məxfi torrent (DHT şəbəkəsində paylaşılmayacaq)</translation>
+        <source>No</source>
+        <translation>Xeyr</translation>
     </message>
     <message>
-        <source>Start seeding immediately</source>
-        <translation>Paylaşımı dərhal başlatmaq</translation>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Endirmək</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Maqnit keçidi</translation>
@@ -6183,7 +6086,7 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     </message>
     <message>
         <source>Speed limits</source>
-        <translation type="unfinished" />
+        <translation>Sürət limitləri</translation>
     </message>
     <message>
         <source>Alternative download speed</source>
@@ -6195,27 +6098,23 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>Tətbiq etmək</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>Göndərmə:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation type="unfinished" />
+        <translation>Alternativ sürət hədləri</translation>
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>Endirmə:</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation>Sürət limitləri</translation>
     </message>
 </context>
 <context>
@@ -6246,10 +6145,6 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     <message>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
         <translation>Bu API açarı döndərək? Bu açar dərhal işini dayandıracaq və yeni bir açar yaradılacaq.</translation>
-    </message>
-    <message>
-        <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
-        <translation>Bir API açarı yaradaq? Bu açar qBittorrent ilə işləmək üçün istifadə oluna bilər.</translation>
     </message>
 </context>
 <context>
@@ -6291,19 +6186,19 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation> dəq</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Standart</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
+        <translation>Torrent üçün super göndərişi aktivləşdirmək</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
-        <translation type="unfinished" />
+        <translation>Qeyri-aktiv paylama vaxtı:</translation>
     </message>
     <message>
         <source>Match all the limits</source>
@@ -6311,7 +6206,7 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     </message>
     <message>
         <source>Ratio:</source>
-        <translation type="unfinished" />
+        <translation>Nisbət:</translation>
     </message>
     <message>
         <source>Match any limit</source>
@@ -6319,7 +6214,7 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     </message>
     <message>
         <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
+        <translation>Torrenti və onun tərkiblərini silmək</translation>
     </message>
     <message>
         <source>Share limit values cannot be empty or invalid.</source>
@@ -6327,35 +6222,35 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     </message>
     <message>
         <source>Action when the limit is reached:</source>
-        <translation type="unfinished" />
+        <translation>Limitə çatdlıqda fəaliyyət:</translation>
     </message>
     <message>
         <source>From category (%1)</source>
-        <translation type="unfinished" />
+        <translation>(%1) kateqoriyasından</translation>
     </message>
     <message>
         <source>Set to</source>
-        <translation type="unfinished" />
+        <translation>Təyin edin</translation>
     </message>
     <message>
         <source>From category</source>
-        <translation type="unfinished" />
+        <translation>Kateqoriyadan</translation>
     </message>
     <message>
         <source>Default (%1)</source>
-        <translation type="unfinished" />
+        <translation>Standart (%1)</translation>
     </message>
     <message>
         <source>Seeding time:</source>
-        <translation type="unfinished" />
+        <translation>Paylama vaxtı:</translation>
     </message>
     <message>
         <source>Unlimited</source>
-        <translation type="unfinished" />
+        <translation>Limitsiz</translation>
     </message>
     <message>
         <source>Stop torrent</source>
-        <translation type="unfinished" />
+        <translation>Torrenti dayandırmaq</translation>
     </message>
     <message>
         <source>Mode:</source>
@@ -6363,43 +6258,7 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation>Limitə çatdlıqda fəaliyyət:</translation>
-    </message>
-    <message>
-        <source>Default (%1)</source>
-        <translation>Standart (%1)</translation>
-    </message>
-    <message>
-        <source>From category</source>
-        <translation>Kateqoriyadan</translation>
-    </message>
-    <message>
-        <source>From category (%1)</source>
-        <translation>(%1) kateqoriyasından</translation>
-    </message>
-    <message>
-        <source>Inactive seeding time:</source>
-        <translation>Qeyri-aktiv paylama vaxtı:</translation>
-    </message>
-    <message>
-        <source>Ratio:</source>
-        <translation>Nisbət:</translation>
-    </message>
-    <message>
-        <source>Seeding time:</source>
-        <translation>Paylama vaxtı:</translation>
-    </message>
-    <message>
-        <source>Set to</source>
-        <translation>Təyin edin</translation>
-    </message>
-    <message>
-        <source>Unlimited</source>
-        <translation>Limitsiz</translation>
+        <translation>Torrenti silmək</translation>
     </message>
 </context>
 <context>
@@ -6411,6 +6270,65 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>Əsas</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Şəbəkə</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Yaddaş</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>İştirakçılar və izləyicilər</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Proqramın davranışı</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Görünüş və bildirişlər</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Şəbəkə bağlantısı</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Təhlükəsizlik və məxfilik</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Bağlantının tənzimlənməsi</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Saxlama və torrent faylları</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Disk və yaddaş</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>İzləyicilər</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>İştirakçılar və göndərmə</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT və I2P</translation>
     </message>
 </context>
 <context>
@@ -6440,12 +6358,12 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
         <translation>İstifadəçi əlavə et...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>&apos;%1&apos; rolunu silmək istədiyinizə əminsiniz?</translation>
+        <source>Are you sure you want to remove the role '%1'?</source>
+        <translation>'%1' rolunu silmək istədiyinizə əminsiniz?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>&apos;%1&apos; istifadəçisini silmək istədiyinizə əminsiniz?</translation>
+        <source>Are you sure you want to remove the user '%1'?</source>
+        <translation>'%1' istifadəçisini silmək istədiyinizə əminsiniz?</translation>
     </message>
     <message>
         <source>At least %1 characters</source>
@@ -6584,7 +6502,7 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
         <translation>Parol ən azı %1 simvol uzunluğunda olmalıdır.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>Parollar uyğun gəlmir.</translation>
     </message>
     <message>
@@ -6594,6 +6512,58 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>Parolunuz dəyişdirildi. Daxil olduğunuz digər brauzerlər və cihazlardan çıxış edildi.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6613,6 +6583,18 @@ Bu formatlar dəstəklənir: S01E01, 1x1, 2017.12.31 və 31.12.2017 (Həmçinin 
     <message>
         <source>Time</source>
         <translation>Vaxt</translation>
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

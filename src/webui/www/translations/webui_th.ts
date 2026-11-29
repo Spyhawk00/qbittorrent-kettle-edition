@@ -19,10 +19,6 @@
         <translation>เริ่มทอร์เรนต์</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">ข้ามการตรวจสอบแฮช</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>โหมดการจัดการทอร์เรนต์:</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>ดาวน์โหลดตามลำดับ</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">ขนาด:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>บันทึกที่</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>การตั้งค่าทอร์เรนต์</translation>
+        <translation type="vanished">การตั้งค่าทอร์เรนต์</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -188,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>ไฟล์</translation>
+        <translation type="vanished">ไฟล์</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>จำกัดอัตราการดาวน์โหลด</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (พื้นที่เหลือบนไดรฟ์: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -213,19 +201,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>ไม่ต้องสร้างโฟลเดอร์ย่อย</translation>
+        <translation type="vanished">ดาวน์โหลด</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -243,64 +219,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>บทบาทของคุณบันทึกทอร์เรนต์ลงโฟลเดอร์เริ่มต้น</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>ทั่วไป</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>เครือข่าย</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>ที่เก็บข้อมูล</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>เพียร์และแทร็กเกอร์</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>พฤติกรรมของโปรแกรม</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>การแสดงผลและการแจ้งเตือน</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>การเชื่อมต่อเครือข่าย</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>ความปลอดภัยและความเป็นส่วนตัว</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>การปรับแต่งการเชื่อมต่อ</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>การบันทึกและไฟล์ทอร์เรนต์</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>ดิสก์และหน่วยความจำ</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>แทร็กเกอร์</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>เพียร์และการซีด</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT และ I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -499,10 +436,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>ตัวจับเวลาไม่ใช้งานทอร์เรนต์ต้องมากกว่า 0</translation>
     </message>
     <message>
-        <source>Saving Management</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Download rate threshold must be greater than 0.</source>
         <translation>เกณฑ์อัตราการดาวน์โหลดต้องมากกว่า 0</translation>
     </message>
@@ -564,7 +497,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>จำตัวเลือก</translation>
+        <translation type="vanished">จำตัวเลือก</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -710,6 +643,10 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Signed in as</source>
         <translation>เข้าสู่ระบบในชื่อ</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -782,20 +719,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>ไม่</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">ตั้งค่าขีดจำกัดการส่งต่อสำหรับทั่วโลก.</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">ตั้งค่าขีดจำกัดการดาวน์โหลดสำหรับทั่วโลก.</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>คุณแน่ใจหรือว่าต้องการออกจาก qBittorrent?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>ถ้าเป็นไปได้ให้จำกัดความเร็ว</translation>
+        <translation type="vanished">ถ้าเป็นไปได้ให้จำกัดความเร็ว</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -983,11 +912,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remove torrent and content</source>
-        <translation>ลบไฟล์ทอร์เรนต์และเนื้อหา</translation>
+        <translation type="vanished">ลบไฟล์ทอร์เรนต์และเนื้อหา</translation>
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation>ลบทอร์เรนต์</translation>
+        <translation type="vanished">ลบทอร์เรนต์</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -995,38 +924,22 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>ทำเซสชันต่อ</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[หยุดชั่วคราว]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>ขีดจำกัดความเร็วทั่วโลก</translation>
     </message>
     <message>
-        <source>Pause Session</source>
+        <source>Pause session</source>
         <translation>หยุดเซสชันชั่วคราว</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>หยุดเซสชันชั่วคราว</translation>
     </message>
     <message>
@@ -1034,16 +947,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>ทำเซสชันต่อ</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>ทำเซสชันต่อ</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>บัญชีของคุณเพิ่มทอร์เรนต์ไม่ได้</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[หยุดชั่วคราว]</translation>
     </message>
 </context>
 <context>
@@ -1111,18 +1016,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>อัปเดตชื่อโดเมนแบบไดนามิกของฉัน</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>เก็บทอร์เรนต์ที่ไม่สมบูรณ์ใน:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">คัดลอกไฟล์ .torrent ไปที่:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">คัดลอกไฟล์ .torrent เพื่อดาวน์โหลดเสร็จแล้วไปที่:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1416,7 +1309,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>ลบไฟล์นามสกุล .torrent เมื่อเสร็จสิ้น</translation>
+        <translation type="vanished">ลบไฟล์นามสกุล .torrent เมื่อเสร็จสิ้น</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1465,10 +1358,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Relocate torrent</source>
         <translation>ย้ายตำแหน่งทอร์เรนต์</translation>
-    </message>
-    <message>
-        <source>When Default Save Path changed:</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1659,10 +1548,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Save resume data interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Always announce to all trackers in a tier:</source>
         <translation type="unfinished" />
     </message>
@@ -1763,10 +1648,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Validate HTTPS tracker certificate:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Peer connection protocol:</source>
         <translation>โปรโตคอลการเชื่อมต่อแบบเพียร์:</translation>
     </message>
@@ -1840,10 +1721,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Maximum outstanding requests to a single peer:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Max active checking torrents:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2131,10 +2008,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>I2P (Experimental)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Disk IO type (requires restart):</source>
         <translation type="unfinished" />
     </message>
@@ -2255,10 +2128,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>การดำเนินการเมื่อดับเบิลคลิก</translation>
     </message>
     <message>
-        <source>Save statistics interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
         <translation type="unfinished" />
     </message>
@@ -2296,10 +2165,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Port reported to trackers (requires restart) [0: listening port]:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>User interface language:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2384,7 +2249,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>User</source>
-        <translation type="unfinished" />
+        <translation>ผู้ใช้</translation>
     </message>
     <message>
         <source>Reset filter selection</source>
@@ -2479,10 +2344,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Localization</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>(best choice if supported)</source>
         <translation type="unfinished" />
     </message>
@@ -2492,10 +2353,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Status bar</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2515,10 +2372,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Sessions count limit:</source>
         <translation type="unfinished" />
     </message>
@@ -2528,7 +2381,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>รายชื่อการถ่ายโอน</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2540,7 +2393,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>บันทึกแท็บค้นหา</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2563,12 +2416,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">ค้นหา</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2576,7 +2425,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>ตัวอย่าง:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2592,7 +2441,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>บันทึกผลการค้นหาด้วย</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2639,10 +2488,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>อนุญาตการเข้าสู่ระบบนี้เมื่อมีบัญชีผู้ใช้</translation>
     </message>
     <message>
-        <source>Also save search results</source>
-        <translation>บันทึกผลการค้นหาด้วย</translation>
-    </message>
-    <message>
         <source>Below normal</source>
         <translation>ต่ำกว่าปกติ</translation>
     </message>
@@ -2651,20 +2496,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>การเปลี่ยนแปลงผู้ใช้ บทบาท และการเข้าสู่ระบบมีผลทันที</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>ไม่ต้องสร้างโฟลเดอร์ย่อย</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>ตัวอย่าง:</translation>
-    </message>
-    <message>
         <source>Keep WebUI activity log for:</source>
         <translation>เก็บบันทึกกิจกรรม WebUI นาน:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>เก็บไฟล์ที่ไม่ได้เลือกไว้ในโฟลเดอร์ &quot;.unwanted&quot;</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2699,10 +2532,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>ลำดับความสำคัญหน่วยความจำของโปรเซส:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>บันทึกแท็บค้นหา</translation>
-    </message>
-    <message>
         <source>Search settings</source>
         <translation>ค้นหาการตั้งค่า</translation>
     </message>
@@ -2727,16 +2556,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>การตั้งค่าด้านล่างมีผลเมื่อกดตกลงหรือใช้</translation>
     </message>
     <message>
-        <source>Transfer List</source>
-        <translation>รายชื่อการถ่ายโอน</translation>
-    </message>
-    <message>
         <source>Until the first user account is created, this login always works.</source>
         <translation>จนกว่าจะสร้างบัญชีผู้ใช้แรก การเข้าสู่ระบบนี้จะใช้งานได้เสมอ</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>ผู้ใช้</translation>
     </message>
     <message>
         <source>User Accounts</source>
@@ -2751,12 +2572,108 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>ช้ามาก</translation>
     </message>
     <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>คุณเปลี่ยนที่อยู่ พอร์ต หรือการตั้งค่า HTTPS ของ WebUI การบันทึกจะย้าย WebUI ตัวเลือกจึงจะบันทึก ปิด และโหลดหน้าใหม่เหมือนกดตกลง หากหน้าไม่กลับมา ให้เปิด WebUI ที่ที่อยู่ใหม่\n\nบันทึกต่อไปหรือไม่?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>ล็อกนาน:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Also when addition is cancelled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">ลบไฟล์ .torrent ที่มีการยกเลิกการเพิ่มด้วย</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>ใช้เส้นทางอื่นสำหรับทอร์เรนต์ที่ไม่สมบูรณ์:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Search UI</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Maximum active checking torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Warning! Data loss possible!</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show console window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>I2P (experimental)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>When Default Save/Incomplete Path changed:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3180,7 +3097,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>ดาวน์โหลด</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3225,15 +3142,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>User statistics</source>
-        <translation>สถิติผู้ใช้</translation>
+        <translation type="vanished">สถิติผู้ใช้</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>สถิติแคช</translation>
-    </message>
-    <message>
-        <source>Read cache hits:</source>
-        <translation type="unfinished" />
+        <translation type="vanished">สถิติแคช</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3244,20 +3157,16 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>เพียร์ที่เชื่อมต่อ:</translation>
     </message>
     <message>
-        <source>All-time share ratio:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>All-time download:</source>
-        <translation>เวลาดาวน์โหลดทั้งหมด:</translation>
+        <translation type="vanished">เวลาดาวน์โหลดทั้งหมด:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>เซสชันเสีย:</translation>
+        <translation type="vanished">เซสชันเสีย:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>เวลาอัปโหลดทั้งหมด:</translation>
+        <translation type="vanished">เวลาอัปโหลดทั้งหมด:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3265,27 +3174,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>สถิติการใช้งาน</translation>
+        <translation type="vanished">สถิติการใช้งาน</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
         <translation>งาน I/O ที่อยู่ในคิว</translation>
     </message>
     <message>
-        <source>Write cache overload:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Read cache overload:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Total queued size:</source>
         <translation>ขนาดคิวทั้งหมด:</translation>
-    </message>
-    <message>
-        <source>Tracker statistics</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3293,7 +3190,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>ความหน่วงของคำขอ:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3380,10 +3277,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>ช่วงเวลา</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>ความหน่วงของคำขอ:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>ทำงานมาแล้ว:</translation>
     </message>
@@ -3434,6 +3327,34 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>การดาวน์โหลดที่เพิ่มผ่าน WebUI เดือนนี้</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4280,6 +4201,22 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <source>Action when the limit is reached</source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>about</name>
@@ -4448,7 +4385,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Filter</source>
-        <translation>ตัวกรอง</translation>
+        <translation type="vanished">ตัวกรอง</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4460,7 +4397,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>out of</source>
-        <translation>จาก</translation>
+        <translation type="vanished">จาก</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4468,11 +4405,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Warning</source>
-        <translation>ระวัง</translation>
-    </message>
-    <message>
-        <source>Increase window width to display additional filters</source>
-        <translation type="unfinished" />
+        <translation type="vanished">ระวัง</translation>
     </message>
     <message>
         <source>to</source>
@@ -4480,15 +4413,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Results</source>
-        <translation>ผลลัพธ์</translation>
-    </message>
-    <message>
-        <source>showing</source>
-        <translation type="unfinished" />
+        <translation type="vanished">ผลลัพธ์</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>คลิกปุ่ม "ค้นหาปลั๊กอิน..." ที่ด้านล่างขวาของหน้าต่างเพื่อติดตั้งปลั๊กอิน</translation>
+        <translation type="vanished">คลิกปุ่ม "ค้นหาปลั๊กอิน..." ที่ด้านล่างขวาของหน้าต่างเพื่อติดตั้งปลั๊กอิน</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4500,10 +4429,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Min size prefix</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start a search above.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -4537,6 +4462,22 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>พิมพ์คำค้นด้านบนแล้วกด Enter</translation>
+    </message>
+    <message>
+        <source>Empty search pattern</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4725,7 +4666,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Forum:</source>
-        <translation>ฟอรั่ม</translation>
+        <translation type="vanished">ฟอรั่ม</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4769,7 +4710,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent ถูกสร้างขึ้นด้วยไลบรารีต่อไปนี้:</translation>
+        <translation type="vanished">qBittorrent ถูกสร้างขึ้นด้วยไลบรารีต่อไปนี้:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4823,6 +4764,14 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <source>qBittorrent project:</source>
         <translation>โปรเจกต์ qBittorrent:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4875,7 +4824,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Close tab</source>
-        <translation>ปิดแท็บ</translation>
+        <translation type="vanished">ปิดแท็บ</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4887,11 +4836,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>ปิดทุกแท็บ</translation>
-    </message>
-    <message>
-        <source>Refresh tab</source>
-        <translation type="unfinished" />
+        <translation type="vanished">ปิดทุกแท็บ</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -4956,6 +4901,18 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Searching: %1</source>
         <translation>กำลังค้นหา: %1</translation>
+    </message>
+    <message>
+        <source>Search returned no results</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Filter search results...</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5098,6 +5055,18 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Details</source>
         <translation>รายละเอียด</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5376,10 +5345,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <source>Import</source>
         <translation type="unfinished" />
     </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>ไม่ต้องสร้างโฟลเดอร์ย่อย</translation>
-    </message>
 </context>
 <context>
     <name>TrackerFiltersList</name>
@@ -5589,6 +5554,10 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <source>WebUI Activity</source>
         <translation>กิจกรรม WebUI</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5653,10 +5622,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Category does not exist</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Torrent share limits</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -5729,7 +5694,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>ปิดแท็บ</translation>
+        <translation type="vanished">ปิดแท็บ</translation>
     </message>
 </context>
 <context>
@@ -5947,7 +5912,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>ใช่</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -5967,7 +5932,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Start seeding immediately</source>
-        <translation type="unfinished" />
+        <translation>เริ่มการหว่านทันที</translation>
     </message>
     <message>
         <source>Optimize alignment</source>
@@ -5975,23 +5940,15 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>No</source>
-        <translation type="unfinished" />
+        <translation>ไม่</translation>
     </message>
     <message>
         <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
         <translation type="unfinished" />
     </message>
-    <message>
-        <source>Start seeding immediately</source>
-        <translation>เริ่มการหว่านทันที</translation>
-    </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">ดาวน์โหลด</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>ลิงค์แม่เหล็ก</translation>
@@ -6065,7 +6022,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Speed limits</source>
-        <translation type="unfinished" />
+        <translation>จำกัดการส่งต่อ</translation>
     </message>
     <message>
         <source>Alternative download speed</source>
@@ -6077,27 +6034,23 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>นำไปใช้</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>อัพโหลด:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation type="unfinished" />
+        <translation>ถ้าเป็นไปได้ให้จำกัดความเร็ว</translation>
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>ดาวน์โหลด:</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation>จำกัดการส่งต่อ</translation>
     </message>
 </context>
 <context>
@@ -6169,15 +6122,15 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>นาที</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>ค่าเริ่มต้น</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
+        <translation>เปิดใช้งานการส่งต่อขั้นสูงสำหรับทอร์เรนต์</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
@@ -6233,7 +6186,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Stop torrent</source>
-        <translation type="unfinished" />
+        <translation>หยุดทอร์เรนต์</translation>
     </message>
     <message>
         <source>Mode:</source>
@@ -6241,7 +6194,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation type="unfinished" />
+        <translation>ลบทอร์เรนต์</translation>
     </message>
 </context>
 <context>
@@ -6253,6 +6206,65 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>ทั่วไป</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>เครือข่าย</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>ที่เก็บข้อมูล</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>เพียร์และแทร็กเกอร์</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>พฤติกรรมของโปรแกรม</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>การแสดงผลและการแจ้งเตือน</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>การเชื่อมต่อเครือข่าย</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>ความปลอดภัยและความเป็นส่วนตัว</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>การปรับแต่งการเชื่อมต่อ</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>การบันทึกและไฟล์ทอร์เรนต์</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>ดิสก์และหน่วยความจำ</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>แทร็กเกอร์</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>เพียร์และการซีด</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT และ I2P</translation>
     </message>
 </context>
 <context>
@@ -6282,12 +6294,12 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>เพิ่มผู้ใช้...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>คุณแน่ใจหรือไม่ว่าต้องการลบบทบาท &apos;%1&apos;?</translation>
+        <source>Are you sure you want to remove the role '%1'?</source>
+        <translation>คุณแน่ใจหรือไม่ว่าต้องการลบบทบาท '%1'?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>คุณแน่ใจหรือไม่ว่าต้องการลบผู้ใช้ &apos;%1&apos;?</translation>
+        <source>Are you sure you want to remove the user '%1'?</source>
+        <translation>คุณแน่ใจหรือไม่ว่าต้องการลบผู้ใช้ '%1'?</translation>
     </message>
     <message>
         <source>At least %1 characters</source>
@@ -6426,7 +6438,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>รหัสผ่านต้องยาวอย่างน้อย %1 ตัวอักษร</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>รหัสผ่านไม่ตรงกัน</translation>
     </message>
     <message>
@@ -6440,6 +6452,54 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>เปลี่ยนรหัสผ่านของคุณแล้ว เบราว์เซอร์และอุปกรณ์อื่นที่คุณเข้าสู่ระบบอยู่ถูกออกจากระบบแล้ว</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6463,6 +6523,14 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>User</source>
         <translation>ผู้ใช้</translation>
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

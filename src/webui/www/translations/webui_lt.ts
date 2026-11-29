@@ -19,10 +19,6 @@
         <translation>Paleisti torentą</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Praleisti maišos tikrinimą</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Torento tvarkymo veiksena:</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>Siųsti dalis iš eilės</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">Dydis:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>Išsaugoti į</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Torento nuostatos</translation>
+        <translation type="vanished">Torento nuostatos</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -188,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Failai</translation>
+        <translation type="vanished">Failai</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>Apriboti atsiuntimo greitį</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (Laisva vieta diske: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -213,19 +201,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Nesukurti poaplankio</translation>
+        <translation type="vanished">Atsisiųsti</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -239,64 +215,29 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>Jūsų vaidmuo išsaugo torrentus numatytuosiuose aplankuose.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>Bendra</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Tinklas</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Saugykla</translation>
+        <source>Torrent options</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Siuntėjai ir sekliai</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Programos elgsena</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Display and notifications</source>
-        <translation>Vaizdas ir pranešimai</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Tinklo jungiamumas</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Saugumas ir privatumas</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Jungiamumo derinimas</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Įrašymas ir torrent failai</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Diskas ir atmintis</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Sekliai</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Siuntėjai ir skleidimas</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT ir I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -496,7 +437,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>Išsaugojimo tvarkymas</translation>
+        <translation type="vanished">Išsaugojimo tvarkymas</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -560,7 +501,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Atsiminti pasirinkimą</translation>
+        <translation type="vanished">Atsiminti pasirinkimą</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -706,6 +647,10 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Signed in as</source>
         <translation>Prisijungta kaip</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -778,20 +723,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Ne</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Visuotinis išsiuntimo greičio apribojimas</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Visuotinis atsiuntimo greičio apribojimas</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>Ar tikrai norite išeiti iš qBittorrent?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>Alternatyvūs greičio apribojimai</translation>
+        <translation type="vanished">Alternatyvūs greičio apribojimai</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -979,11 +916,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remove torrent and content</source>
-        <translation>Pašalinti torentą ir turinį</translation>
+        <translation type="vanished">Pašalinti torentą ir turinį</translation>
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation>Šalinti torentą</translation>
+        <translation type="vanished">Šalinti torentą</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -991,11 +928,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Tęsti seansą</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
+        <translation>[PRISTABDYTA]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
@@ -1003,22 +940,10 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
         <translation>Pristabdyti seansą</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>Pristabdyti seansą</translation>
     </message>
     <message>
@@ -1026,16 +951,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Tęsti seansą</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Tęsti seansą</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>Jūsų paskyra negali pridėti torrentų.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[PRISTABDYTA]</translation>
     </message>
 </context>
 <context>
@@ -1103,18 +1020,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>Atnaujinti mano dinaminį domeno vardą</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Nebaigtus siuntimus laikyti čia:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Kopijuoti .torrent failus į:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">Kopijuoti baigtų atsiuntimų .torrent failus į:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1408,7 +1313,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>Po to ištrinti .torrent failus</translation>
+        <translation type="vanished">Po to ištrinti .torrent failus</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1460,7 +1365,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>Kai pasikeičia numatytasis išsaugojimo kelias:</translation>
+        <translation type="vanished">Kai pasikeičia numatytasis išsaugojimo kelias:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1651,10 +1556,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Save resume data interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Always announce to all trackers in a tier:</source>
         <translation type="unfinished" />
     </message>
@@ -1755,10 +1656,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>RSS išmanusis epizodų filtras</translation>
     </message>
     <message>
-        <source>Validate HTTPS tracker certificate:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Peer connection protocol:</source>
         <translation>Peer ryšio protokolas:</translation>
     </message>
@@ -1832,10 +1729,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Maximum outstanding requests to a single peer:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Max active checking torrents:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2130,7 +2023,7 @@ pakaitos simbolį "*".</translation>
     </message>
     <message>
         <source>I2P (Experimental)</source>
-        <translation>I2P (Eksperimentinis)</translation>
+        <translation type="vanished">I2P (Eksperimentinis)</translation>
     </message>
     <message>
         <source>Disk IO type (requires restart):</source>
@@ -2253,10 +2146,6 @@ pakaitos simbolį "*".</translation>
         <translation>Veiksmas, atliekamas du kartus spustelėjus</translation>
     </message>
     <message>
-        <source>Save statistics interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
         <translation type="unfinished" />
     </message>
@@ -2294,10 +2183,6 @@ pakaitos simbolį "*".</translation>
     </message>
     <message>
         <source>Port reported to trackers (requires restart) [0: listening port]:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>User interface language:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2382,7 +2267,7 @@ pakaitos simbolį "*".</translation>
     </message>
     <message>
         <source>User</source>
-        <translation type="unfinished" />
+        <translation>Naudotojas</translation>
     </message>
     <message>
         <source>Reset filter selection</source>
@@ -2477,10 +2362,6 @@ pakaitos simbolį "*".</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Localization</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>(best choice if supported)</source>
         <translation type="unfinished" />
     </message>
@@ -2490,10 +2371,6 @@ pakaitos simbolį "*".</translation>
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Status bar</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2513,10 +2390,6 @@ pakaitos simbolį "*".</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Sessions count limit:</source>
         <translation type="unfinished" />
     </message>
@@ -2526,7 +2399,7 @@ pakaitos simbolį "*".</translation>
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Siuntimų sąrašas</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2538,7 +2411,7 @@ pakaitos simbolį "*".</translation>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Išsaugoti paieškos skirtukus</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2550,7 +2423,7 @@ pakaitos simbolį "*".</translation>
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>Rodyti torento turinį ir keletą parinkčių</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
@@ -2561,12 +2434,8 @@ pakaitos simbolį "*".</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Paieška</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2574,7 +2443,7 @@ pakaitos simbolį "*".</translation>
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Pavyzdys:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2590,7 +2459,7 @@ pakaitos simbolį "*".</translation>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Taip pat išsaugoti paieškos rezultatus</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2637,8 +2506,16 @@ pakaitos simbolį "*".</translation>
         <translation>Leisti šį prisijungimą, kai yra naudotojų paskyrų</translation>
     </message>
     <message>
-        <source>Also save search results</source>
-        <translation>Taip pat išsaugoti paieškos rezultatus</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <source>Also when addition is cancelled</source>
@@ -2651,14 +2528,6 @@ pakaitos simbolį "*".</translation>
     <message>
         <source>Changes to users, roles and logins apply at once.</source>
         <translation>Naudotojų, vaidmenų ir prisijungimų pakeitimai pritaikomi iškart.</translation>
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Nesukurti poaplankio</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Pavyzdys:</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
@@ -2697,10 +2566,6 @@ pakaitos simbolį "*".</translation>
         <translation>Proceso atminties prioritetas:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Išsaugoti paieškos skirtukus</translation>
-    </message>
-    <message>
         <source>Search settings</source>
         <translation>Ieškoti nustatymuose</translation>
     </message>
@@ -2729,20 +2594,8 @@ pakaitos simbolį "*".</translation>
         <translation>Toliau pateikti nustatymai pritaikomi su Gerai arba Taikyti.</translation>
     </message>
     <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Patarimas: Tam, kad tekstas nebūtų apkirptas ties tarpais, rašykite parametrą kabutėse (pvz., &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Siuntimų sąrašas</translation>
-    </message>
-    <message>
         <source>Until the first user account is created, this login always works.</source>
         <translation>Kol nesukurta pirmoji naudotojo paskyra, šis prisijungimas visada veikia.</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>Naudotojas</translation>
     </message>
     <message>
         <source>User Accounts</source>
@@ -2761,26 +2614,84 @@ pakaitos simbolį "*".</translation>
         <translation>Įspėjimas! Galimas duomenų praradimas!</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>HTTP serverio antraščių reikšmių filtravimo baltasis sąrašas.
-Norėdami apsisaugoti nuo DNS atnaujinto susiejimo atakos,
-turėtumėte įvesti tinklo sąsajos serverio naudojamus domenų
-pavadinimus.
-
-Norėdami atskirti kelias reikšmes, naudokite &quot;;&quot;. Galima naudoti
-pakaitos simbolį &quot;*&quot;.</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>Pakeitėte WebUI adresą, prievadą arba HTTPS nustatymą. Išsaugojus WebUI perkeliamas, todėl Parinktys išsaugos, užsidarys ir iš naujo įkels puslapį, kaip su Gerai. Jei puslapis negrįžta, atidarykite WebUI naujuoju adresu.\n\nVis tiek išsaugoti?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>užrakinti:</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">Taip pat ištrinti .torrent failus, kurių pridėjimas buvo atšauktas</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>Naudokite kitą kelią neužbaigtiems torentams:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Search UI</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Maximum active checking torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>I2P (experimental)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>When Default Save/Incomplete Path changed:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3200,19 +3111,15 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>Copy path</source>
-        <translation type="unfinished" />
+        <translation>Kopijuoti kelią</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Atsisiųsti</translation>
     </message>
     <message>
         <source>Copy download URL</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Copy path</source>
-        <translation>Kopijuoti kelią</translation>
     </message>
 </context>
 <context>
@@ -3253,15 +3160,15 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Naudotojo statistika</translation>
+        <translation type="vanished">Naudotojo statistika</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Podėlio statistika</translation>
+        <translation type="vanished">Podėlio statistika</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Kreipiniai į skaitymo podėlį:</translation>
+        <translation type="vanished">Kreipiniai į skaitymo podėlį:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3273,19 +3180,19 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>Viso laikotarpio dalijimosi santykis:</translation>
+        <translation type="vanished">Viso laikotarpio dalijimosi santykis:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>Viso laikotarpio atsiuntimas:</translation>
+        <translation type="vanished">Viso laikotarpio atsiuntimas:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>Iššvaistyta per seansą:</translation>
+        <translation type="vanished">Iššvaistyta per seansą:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>Viso laikotarpio išsiuntimas:</translation>
+        <translation type="vanished">Viso laikotarpio išsiuntimas:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3293,7 +3200,7 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Greitaveikos statistika</translation>
+        <translation type="vanished">Greitaveikos statistika</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3301,19 +3208,15 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Rašymo podėlio perkrova:</translation>
+        <translation type="vanished">Rašymo podėlio perkrova:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Skaitymo podėlio perkrova:</translation>
+        <translation type="vanished">Skaitymo podėlio perkrova:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
         <translation>Bendras eilės dydis:</translation>
-    </message>
-    <message>
-        <source>Tracker statistics</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3321,7 +3224,7 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Užklausos vėlinimas:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3408,10 +3311,6 @@ pakaitos simbolį &quot;*&quot;.</translation>
         <translation>Laikotarpis</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>Užklausos vėlinimas:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>Veikia:</translation>
     </message>
@@ -3462,6 +3361,34 @@ pakaitos simbolį &quot;*&quot;.</translation>
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>Per WebUI pridėti atsisiuntimai, šį mėnesį</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4308,6 +4235,22 @@ pakaitos simbolį &quot;*&quot;.</translation>
         <source>Action when the limit is reached</source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>about</name>
@@ -4476,7 +4419,7 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>Filter</source>
-        <translation>Filtras</translation>
+        <translation type="vanished">Filtras</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4488,7 +4431,7 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>out of</source>
-        <translation>iš</translation>
+        <translation type="vanished">iš</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4496,11 +4439,7 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>Warning</source>
-        <translation>Įspėjimas</translation>
-    </message>
-    <message>
-        <source>Increase window width to display additional filters</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Įspėjimas</translation>
     </message>
     <message>
         <source>to</source>
@@ -4508,15 +4447,11 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>Results</source>
-        <translation>Rezultatai</translation>
-    </message>
-    <message>
-        <source>showing</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Rezultatai</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>Norėdami juos įdiegti, spustelėkite lango apatinėje dešinėje mygtuką „Paieškos papildiniai...“.</translation>
+        <translation type="vanished">Norėdami juos įdiegti, spustelėkite lango apatinėje dešinėje mygtuką „Paieškos papildiniai...“.</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4528,10 +4463,6 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>Min size prefix</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start a search above.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -4569,6 +4500,18 @@ pakaitos simbolį &quot;*&quot;.</translation>
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Įveskite paiešką aukščiau ir paspauskite Enter.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4608,10 +4551,6 @@ pakaitos simbolį &quot;*&quot;.</translation>
     <message>
         <source>Search plugins</source>
         <translation>Paieškos papildiniai</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Įspėjimas: Atsisiųsdami failus iš šių paieškos sistemų, būkite susipažinę su savo šalies autorių teisių įstatymais.</translation>
     </message>
 </context>
 <context>
@@ -4761,7 +4700,7 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Diskusijų forumas:</translation>
+        <translation type="vanished">Diskusijų forumas:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4805,7 +4744,7 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent buvo sukurta su šiomis bibliotekomis:</translation>
+        <translation type="vanished">qBittorrent buvo sukurta su šiomis bibliotekomis:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4859,6 +4798,14 @@ pakaitos simbolį &quot;*&quot;.</translation>
         <source>qBittorrent project:</source>
         <translation>qBittorrent projektas:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4911,7 +4858,7 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>Close tab</source>
-        <translation>Užverti kortelę</translation>
+        <translation type="vanished">Užverti kortelę</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4923,11 +4870,7 @@ pakaitos simbolį &quot;*&quot;.</translation>
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>Užverti visas korteles</translation>
-    </message>
-    <message>
-        <source>Refresh tab</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Užverti visas korteles</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5000,6 +4943,10 @@ pakaitos simbolį &quot;*&quot;.</translation>
     <message>
         <source>Searching: %1</source>
         <translation>Ieškoma: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5142,6 +5089,18 @@ pakaitos simbolį &quot;*&quot;.</translation>
     <message>
         <source>Details</source>
         <translation>Išsamiau</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5418,11 +5377,7 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Nesukurti poaplankio</translation>
+        <translation>Įkelti</translation>
     </message>
 </context>
 <context>
@@ -5633,6 +5588,10 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
         <source>WebUI Activity</source>
         <translation>WebUI veikla</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5769,7 +5728,7 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>Užverti kortelę</translation>
+        <translation type="vanished">Užverti kortelę</translation>
     </message>
 </context>
 <context>
@@ -5987,7 +5946,7 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Taip</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -5999,7 +5958,7 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
     </message>
     <message>
         <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
+        <translation>Privatus torentas (Nebus platinamas DHT tinkle)</translation>
     </message>
     <message>
         <source>Ignore Dotfiles</source>
@@ -6007,39 +5966,23 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
     </message>
     <message>
         <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
+        <translation>Nedelsiant pradėti skleisti</translation>
     </message>
     <message>
         <source>Optimize alignment</source>
         <translation>Optimizuoti failų išdėstymą</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Privatus torentas (Nebus platinamas DHT tinkle)</translation>
+        <source>No</source>
+        <translation>Ne</translation>
     </message>
     <message>
-        <source>Start seeding immediately</source>
-        <translation>Nedelsiant pradėti skleisti</translation>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Atsiųsti</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Magnet nuoroda</translation>
@@ -6113,7 +6056,7 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
     </message>
     <message>
         <source>Speed limits</source>
-        <translation type="unfinished" />
+        <translation>Greičio apribojimai</translation>
     </message>
     <message>
         <source>Alternative download speed</source>
@@ -6125,27 +6068,23 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>Taikyti</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>Išsiuntimo:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation type="unfinished" />
+        <translation>Alternatyvūs greičio apribojimai</translation>
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>Atsiuntimo:</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation>Greičio apribojimai</translation>
     </message>
 </context>
 <context>
@@ -6217,15 +6156,15 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>min.</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Numatytasis</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
+        <translation>Įgalinti super atidavimą torentui</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
@@ -6237,7 +6176,7 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
     </message>
     <message>
         <source>Ratio:</source>
-        <translation type="unfinished" />
+        <translation>Santykis:</translation>
     </message>
     <message>
         <source>Match any limit</source>
@@ -6281,23 +6220,15 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
     </message>
     <message>
         <source>Stop torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent</source>
-        <translation type="unfinished" />
+        <translation>Stabdyti torentą</translation>
     </message>
     <message>
         <source>Mode:</source>
         <translation>Veiksena:</translation>
     </message>
     <message>
-        <source>Ratio:</source>
-        <translation>Santykis:</translation>
+        <source>Remove torrent</source>
+        <translation>Šalinti torentą</translation>
     </message>
 </context>
 <context>
@@ -6309,6 +6240,65 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>Bendra</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Tinklas</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Saugykla</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Siuntėjai ir sekliai</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Programos elgsena</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Vaizdas ir pranešimai</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Tinklo jungiamumas</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Saugumas ir privatumas</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Jungiamumo derinimas</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Įrašymas ir torrent failai</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Diskas ir atmintis</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Sekliai</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Siuntėjai ir skleidimas</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT ir I2P</translation>
     </message>
 </context>
 <context>
@@ -6338,11 +6328,11 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
         <translation>Pridėti naudotoją...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the role '%1'?</source>
         <translation>Ar tikrai norite pašalinti vaidmenį „%1“?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the user '%1'?</source>
         <translation>Ar tikrai norite pašalinti naudotoją „%1“?</translation>
     </message>
     <message>
@@ -6482,7 +6472,7 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
         <translation>Slaptažodį turi sudaryti bent %1 simboliai.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>Slaptažodžiai nesutampa.</translation>
     </message>
     <message>
@@ -6496,6 +6486,54 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>Jūsų slaptažodis pakeistas. Kitos naršyklės ir įrenginiai, kuriuose buvote prisijungę, buvo atjungti.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6519,6 +6557,14 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
     <message>
         <source>User</source>
         <translation>Naudotojas</translation>
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

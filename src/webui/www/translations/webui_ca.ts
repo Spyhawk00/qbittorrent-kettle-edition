@@ -19,10 +19,6 @@
         <translation>Inicia el torrent</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Omet la comprovació del resum</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Mode de gestió de torrents:</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>Baixa en ordre seqüencial</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">Mida:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>Desa a</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Configuració del torrent</translation>
+        <translation type="vanished">Configuració del torrent</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -137,10 +129,6 @@
     <message>
         <source>Filter files...</source>
         <translation>Filtra els fitxers...</translation>
-    </message>
-    <message>
-        <source>Add Torrent</source>
-        <translation type="vanished">Afegeix un torrent</translation>
     </message>
     <message>
         <source>Use another path for incomplete torrent</source>
@@ -192,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Fitxers</translation>
+        <translation type="vanished">Fitxers</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>Limita la velocitat de baixada</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (Espai lliure al disc: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -209,27 +193,24 @@
     <message>
         <source>If set, qBittorrent will assume that all files are present for this torrent and that they all match the hashes in the torrent file. The use case for this mode is if a torrent is created and seeded, or if the user already knows that all the files are complete, this is a way to perform only basic file checks and skip initial hash checks.
 The piece hash will be checked when it is requested for the first time by a peer. If a hash check fails, all files in this torrent will be rechecked.</source>
-        <translation type="unfinished" />
+        <translation>Si s'activa aquesta opció, el qBittorrent assumirà que tots els fitxers d'aquest torrent hi són presents i que coincideixen amb els valors de resum especificats al fitxer. Aquest mode és útil quan es crea i es comparteix un torrent, o quan l'usuari ja sap que tots els fitxers estan complets; permet fer només comprovacions bàsiques dels fitxers i ometre les verificacions inicials dels resums.
+El resum de cada fragment es verificarà quan un altre client el sol·liciti per primera vegada. Si la verificació d'un resum falla, es tornaran a comprovar tots els fitxers d'aquest torrent.</translation>
     </message>
     <message>
         <source>Seed mode</source>
-        <translation type="unfinished" />
+        <translation>Mode de sembra</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Baixa</translation>
     </message>
     <message>
         <source>%1 free</source>
-        <translation type="unfinished" />
+        <translation type="vanished">%1 lliure</translation>
     </message>
     <message>
         <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>No creïs una subcarpeta</translation>
+        <translation type="vanished">%1 necessari · %2 lliure</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -247,64 +228,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>El vostre rol desa els torrents a les carpetes per defecte.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>General</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Xarxa</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Emmagatzematge</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Clients i rastrejadors</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Comportament del programa</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>Pantalla i notificacions</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Connexió de xarxa</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Seguretat i privadesa</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Ajust de la connexió</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Desament i fitxers de torrents</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Disc i memòria</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Rastrejadors</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Clients i sembra</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT i I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -358,7 +300,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Força l'inici dels torrents</translation>
     </message>
 </context>
 <context>
@@ -504,7 +446,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>Gestió de l'acció de desar</translation>
+        <translation type="vanished">Gestió de l'acció de desar</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -568,7 +510,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Recorda sempre aquesta tria</translation>
+        <translation type="vanished">Recorda sempre aquesta tria</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -683,28 +625,24 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Error:</translation>
     </message>
     <message>
-        <source>Could not contact qBittorrent.</source>
-        <translation type="vanished">No s'ha pogut contactar amb qBittorrent.</translation>
-    </message>
-    <message>
         <source>BitTorrent session shutdown timeout must be between -1 and 2147483647.</source>
-        <translation type="unfinished" />
+        <translation>El temps d'espera per al tancament de la sessió de BitTorrent ha d'estar entre -1 i 2147483647.</translation>
     </message>
     <message>
         <source>Unable to resume the session.</source>
-        <translation type="unfinished" />
+        <translation>No s'ha pogut reprendre la sessió.</translation>
     </message>
     <message>
         <source>Unable to force start torrents.</source>
-        <translation type="unfinished" />
+        <translation>No es pot forçar l'inici dels torrents.</translation>
     </message>
     <message>
         <source>Invalid path to Python executable. Path contains unnecessary leading and trailing quotes.</source>
-        <translation type="unfinished" />
+        <translation>Camí no vàlid cap a l'executable de Python. El camí conté cometes inicials i finals innecessàries.</translation>
     </message>
     <message>
         <source>Unable to pause the session.</source>
-        <translation type="unfinished" />
+        <translation>No s'ha pogut interrompre la sessió.</translation>
     </message>
     <message>
         <source>More</source>
@@ -717,6 +655,10 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Signed in as</source>
         <translation>Sessió iniciada com a</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -790,20 +732,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>No</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Velocitat límit global de pujada</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Velocitat límit global de baixada</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>Segur que voleu sortir del qBittorrent?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>Límits de velocitat alternatius</translation>
+        <translation type="vanished">Límits de velocitat alternatius</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -991,11 +925,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remove torrent and content</source>
-        <translation>Suprimeix el torrent i el contingut</translation>
+        <translation type="vanished">Suprimeix el torrent i el contingut</translation>
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation>Suprimeix el torrent</translation>
+        <translation type="vanished">Suprimeix el torrent</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -1003,55 +937,31 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Reprèn la sessió</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[EN PAUSA]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>Límits de velocitat globals</translation>
     </message>
     <message>
-        <source>Pause Session</source>
-        <translation>Posa la sessió en pausa</translation>
+        <source>Pause session</source>
+        <translation>Interromp la sessió</translation>
     </message>
     <message>
-        <source>Pause session</source>
-        <translation>Posa la sessió en pausa</translation>
+        <source>Pause Session</source>
+        <translation>Interromp la sessió</translation>
     </message>
     <message>
         <source>Resume Session</source>
         <translation>Reprèn la sessió</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Reprèn la sessió</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>El vostre compte no pot afegir torrents.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[EN PAUSA]</translation>
     </message>
 </context>
 <context>
@@ -1119,18 +1029,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>Actualitza el meu nom de domini dinàmic</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Manté els torrents incomplets a:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Copieu els fitxers torrent a:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">Copia els fitxers .torrent de les baixades acabades a:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1424,7 +1322,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>Suprimeix els fitxers .torrent després</translation>
+        <translation type="vanished">Suprimeix els fitxers .torrent després</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1476,7 +1374,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>En canviar el camí on desar-ho per defecte:</translation>
+        <translation type="vanished">En canviar el camí on desar-ho per defecte:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1668,7 +1566,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>Interval per desar la represa de dades:</translation>
+        <translation type="vanished">Interval per desar la represa de dades:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1772,7 +1670,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>Valida els certificats del rastrejador d'HTTPS:</translation>
+        <translation type="vanished">Valida els certificats del rastrejador d'HTTPS:</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1852,7 +1750,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Max active checking torrents:</source>
-        <translation>Màxim de torrents actius de comprovació:</translation>
+        <translation type="vanished">Màxim de torrents actius de comprovació:</translation>
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -2144,7 +2042,7 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
     </message>
     <message>
         <source>I2P (Experimental)</source>
-        <translation>I2P (experimental)</translation>
+        <translation type="vanished">I2P (experimental)</translation>
     </message>
     <message>
         <source>Disk IO type (requires restart):</source>
@@ -2195,10 +2093,6 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
         <translation>Esquema de color:</translation>
     </message>
     <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">Mostra l'adreça IP externa a la barra d'estat</translation>
-    </message>
-    <message>
         <source>Fetched trackers</source>
         <translation>Rastredors obtinguts</translation>
     </message>
@@ -2233,10 +2127,6 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
     <message>
         <source>URL:</source>
         <translation>URL:</translation>
-    </message>
-    <message>
-        <source>Transfer list</source>
-        <translation type="vanished">Llista de transferència</translation>
     </message>
     <message>
         <source>The announce port must be between 0 and 65535.</source>
@@ -2276,7 +2166,7 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
     </message>
     <message>
         <source>Save statistics interval:</source>
-        <translation>Desa l'interval d'estadístiques:</translation>
+        <translation type="vanished">Desa l'interval d'estadístiques:</translation>
     </message>
     <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
@@ -2320,7 +2210,7 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
     </message>
     <message>
         <source>User interface language:</source>
-        <translation>Llengua de la interfície d'usuari:</translation>
+        <translation type="vanished">Llengua de la interfície d'usuari:</translation>
     </message>
     <message>
         <source>Merge trackers to existing torrent</source>
@@ -2451,10 +2341,6 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
         <translation>Encriptació SMTP:</translation>
     </message>
     <message>
-        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
-        <translation type="vanished">S'ha intentat enviar un correu electrònic de prova.\nReviseu la safata d'entrada per confirmar-ne l'èxit.\nReviseu el registre d'execució per detectar-ne errors.</translation>
-    </message>
-    <message>
         <source>Default port</source>
         <translation>Port per defecte</translation>
     </message>
@@ -2504,7 +2390,7 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
     </message>
     <message>
         <source>Localization</source>
-        <translation>Localització</translation>
+        <translation type="vanished">Localització</translation>
     </message>
     <message>
         <source>(best choice if supported)</source>
@@ -2512,143 +2398,139 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
     </message>
     <message>
         <source>Provide the sending email address.</source>
-        <translation type="unfinished" />
+        <translation>Proporcioneu l'adreça de correu electrònic d'enviament.</translation>
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
+        <translation>Activa l'intercanvi de clients I2P (I2P PeX) per trobar-ne més (cal reiniciar)</translation>
     </message>
     <message>
         <source>Status bar</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Barra d'estat</translation>
     </message>
     <message>
         <source>Notification</source>
-        <translation type="unfinished" />
+        <translation>Notificació</translation>
     </message>
     <message>
         <source>Could not contact qBittorrent.</source>
-        <translation type="unfinished" />
+        <translation>No s'ha pogut contactar amb qBittorrent.</translation>
     </message>
     <message>
         <source>Separate multiple emails with a semicolon.</source>
-        <translation type="unfinished" />
+        <translation>Separeu les diverses adreces de correu electrònic amb un punt i coma.</translation>
     </message>
     <message>
         <source>Allow multiple connections from the same Peer ID:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
+        <translation>Permet múltiples connexions des del mateix ID de client:</translation>
     </message>
     <message>
         <source>Sessions count limit:</source>
-        <translation type="unfinished" />
+        <translation>Límit de nombre de sessions:</translation>
     </message>
     <message>
         <source>I2P outbound length variance:</source>
-        <translation type="unfinished" />
+        <translation>Variància de la longitud de sortida d'I2P:</translation>
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Llista de transferència</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
-        <translation type="unfinished" />
+        <translation>Inicia la sessió de BitTorrent en estat de pausa:</translation>
     </message>
     <message>
         <source>Store backup in:</source>
-        <translation type="unfinished" />
+        <translation>Desa la còpia de seguretat a:</translation>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Desa les pestanyes de cerca</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
-        <translation type="unfinished" />
+        <translation>Desa el fitxer .torrent de còpia de seguretat</translation>
     </message>
     <message>
         <source>Note: b@y.com &amp; c@z.com will both see each other's email addresses, whereas a@x.com will not see them nor be seen.</source>
-        <translation type="unfinished" />
+        <translation>Nota: b@y.com i c@z.com veuran les adreces de correu electrònic l'un de l'altre, mentre que a@x.com no les veurà ni serà vist.</translation>
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>Mostreu el contingut del Torrent i opcions</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
-        <translation type="unfinished" />
+        <translation>Separeu amb una coma les diverses adreces de correu electrònic dins de cada correu.</translation>
     </message>
     <message>
         <source>Provide the recipient email address or addresses.</source>
-        <translation type="unfinished" />
+        <translation>Proporcioneu l'adreça o les adreces de correu electrònic del destinatari.</translation>
     </message>
     <message>
         <source>Show external IP</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Mostra l'adreça IP externa</translation>
     </message>
     <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Cerca</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
-        <translation type="unfinished" />
+        <translation>Temps d'espera per al tancament de la sessió BitTorrent [-1: il·limitat]:</translation>
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Exemple:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
-        <translation type="unfinished" />
+        <translation>Faciliteu l'adreça del servidor SMTP per enviar notificacions per correu electrònic.</translation>
     </message>
     <message>
         <source>smtp.example.com:465 - connect to server smtp.example.com on port 465</source>
-        <translation type="unfinished" />
+        <translation>smtp.exemple.com:465 - connecta al servidor smtp.exemple.com al port 465</translation>
     </message>
     <message>
         <source>Maximum outstanding block requests from a peer:</source>
-        <translation type="unfinished" />
+        <translation>Nombre màxim de sol·licituds de blocs pendents d'un client:</translation>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Desa també els resultats de la cerca</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
-        <translation type="unfinished" />
+        <translation>Variància de la longitud d'entrada d'I2P:</translation>
     </message>
     <message>
         <source>To manually specify the server port, add a colon and then the port number to the end.</source>
-        <translation type="unfinished" />
+        <translation>Per especificar manualment el port del servidor, afegiu dos punts i, a continuació, el número de port al final.</translation>
     </message>
     <message>
         <source>Remove backup when removing torrent</source>
-        <translation type="unfinished" />
+        <translation>Suprimeix la còpia de seguretat en suprimir el torrent</translation>
     </message>
     <message>
         <source>When torrent finished move backup to:</source>
-        <translation type="unfinished" />
+        <translation>Quan el torrent hagi acabat, mou la còpia de seguretat a:</translation>
     </message>
     <message>
         <source>STUN server for WebTorrent NAT traversal:</source>
-        <translation type="unfinished" />
+        <translation>Servidor STUN per al travessament NAT de WebTorrent:</translation>
     </message>
     <message>
         <source>The server address can be entered either as a DNS name or an IP address (DNS name recommended).</source>
-        <translation type="unfinished" />
+        <translation>L'adreça del servidor es pot introduir com a nom DNS o com a adreça IP (es recomana el nom DNS).</translation>
     </message>
     <message>
         <source>Allow outgoing connections when seeding:</source>
-        <translation type="unfinished" />
+        <translation>Permet connexions sortints en sembrar:</translation>
     </message>
     <message>
         <source>a@x.com;b@y.com,c@z.com - send two emails: the first to just a@x.com, the second to both b@y.com and c@z.com</source>
-        <translation type="unfinished" />
+        <translation>a@x.com;b@y.com,c@z.com - envia dos missatges de correu electrònics: el primer només a a@x.com, el segon tant a b@y.com com a c@z.com</translation>
     </message>
     <message>
         <source>0 means users are logged out after the session timeout.</source>
@@ -2659,20 +2541,8 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
         <translation>Accés</translation>
     </message>
     <message>
-        <source>All the above</source>
-        <translation>Tots els anteriors</translation>
-    </message>
-    <message>
-        <source>Allow this login when user accounts exist</source>
-        <translation>Permet aquest inici de sessió quan hi ha comptes d&apos;usuari</translation>
-    </message>
-    <message>
-        <source>Also save search results</source>
-        <translation>Desa també els resultats de la cerca</translation>
-    </message>
-    <message>
-        <source>Also when addition is cancelled</source>
-        <translation>També quan hagi estat cancel·lada l&apos;addició.</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation>Confirmeu la supressió del rastrejador de tots els torrents:</translation>
     </message>
     <message>
         <source>Any of the above</source>
@@ -2684,15 +2554,7 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
     </message>
     <message>
         <source>Changes to users, roles and logins apply at once.</source>
-        <translation>Els canvis a usuaris, rols i inicis de sessió s&apos;apliquen a l&apos;instant.</translation>
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>No creïs una subcarpeta</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Exemple:</translation>
+        <translation>Els canvis a usuaris, rols i inicis de sessió s'apliquen a l'instant.</translation>
     </message>
     <message>
         <source>I2P (experimental)</source>
@@ -2700,11 +2562,7 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
-        <translation>Conserva el registre d&apos;activitat de la WebUI durant:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>Conserva els fitxers no seleccionats a la carpeta &quot;.unwanted&quot;.</translation>
+        <translation>Conserva el registre d'activitat de la WebUI durant:</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2720,7 +2578,7 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
     </message>
     <message>
         <source>Logins and Activity Log</source>
-        <translation>Inicis de sessió i registre d&apos;activitat</translation>
+        <translation>Inicis de sessió i registre d'activitat</translation>
     </message>
     <message>
         <source>Low</source>
@@ -2743,12 +2601,8 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
         <translation>Prioritat de memòria del procés:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Desa les pestanyes de cerca</translation>
-    </message>
-    <message>
         <source>Search UI</source>
-        <translation>Cerca d&apos;IU</translation>
+        <translation>Cerca d'IU</translation>
     </message>
     <message>
         <source>Search settings</source>
@@ -2767,36 +2621,24 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
         <translation>Mostra la finestra en afegir un torrent</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>Especifiqueu les adreces IP del servidor invers (o subxarxes, per exemple, 0.0.0.0/24) per usar l&apos;adreça de client reenviada (capçalera X-Forwarded-For). Useu &quot;;&quot; per dividir diverses entrades.</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
-        <translation>Barra d&apos;estat i registre</translation>
+        <translation>Barra d'estat i registre</translation>
     </message>
     <message>
         <source>The WebUI activity log can be kept for 1 to 3650 days.</source>
-        <translation>El registre d&apos;activitat de la WebUI es pot conservar d&apos;1 a 3650 dies.</translation>
+        <translation>El registre d'activitat de la WebUI es pot conservar d'1 a 3650 dies.</translation>
     </message>
     <message>
         <source>The settings below apply with OK or Apply.</source>
-        <translation>La configuració de sota s&apos;aplica amb D&apos;acord o Aplica.</translation>
-    </message>
-    <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Tip: emmarqueu el paràmetre amb cometes per evitar que el text es talli a l&apos;espai en blanc (p.e., &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Llista de transferència</translation>
+        <translation>La configuració de sota s'aplica amb D'acord o Aplica.</translation>
     </message>
     <message>
         <source>Until the first user account is created, this login always works.</source>
-        <translation>Fins que es creï el primer compte d&apos;usuari, aquest inici de sessió sempre funciona.</translation>
+        <translation>Fins que es creï el primer compte d'usuari, aquest inici de sessió sempre funciona.</translation>
     </message>
     <message>
         <source>User Accounts</source>
-        <translation>Comptes d&apos;usuari</translation>
+        <translation>Comptes d'usuari</translation>
     </message>
     <message>
         <source>Users can be kept logged in for 0 to 365 days.</source>
@@ -2812,27 +2654,83 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
     </message>
     <message>
         <source>When Default Save/Incomplete Path changed:</source>
-        <translation>Quan s&apos;ha canviat el camí on desar-ho / incomplet per defecte:</translation>
+        <translation>Quan s'ha canviat el camí on desar-ho / incomplet per defecte:</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>Llista blanca per a filtrar els valors de la capçalera de l&apos;amfitrió HTTP.
-Per tal de defensar-se contra atacs de revinculació de DNS, hauríeu
-d&apos;introduir noms de domini usats pel servidor d&apos;interfície d&apos;usuari de xarxa.
-
-Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;.</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
-        <translation>Heu canviat l&apos;adreça, el port o l&apos;ajust HTTPS de la WebUI. En desar, la WebUI es mou, així que Opcions desarà, tancarà i recarregarà la pàgina, igual que D&apos;acord. Si la pàgina no torna, obriu la WebUI a la nova adreça.\n\nDesar igualment?</translation>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <translation>Heu canviat l'adreça, el port o l'ajust HTTPS de la WebUI. En desar, la WebUI es mou, així que Opcions desarà, tancarà i recarregarà la pàgina, igual que D'acord. Si la pàgina no torna, obriu la WebUI a la nova adreça.\n\nDesar igualment?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>bloqueja durant:</translation>
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation>Tots els anteriors</translation>
+    </message>
+    <message>
+        <source>Allow this login when user accounts exist</source>
+        <translation>Permet aquest inici de sessió quan hi ha comptes d'usuari</translation>
+    </message>
+    <message>
+        <source>Also when addition is cancelled</source>
+        <translation>També quan hagi estat cancel·lada l'addició.</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">Suprimeix també els fitxers .torrent dels quals n'hàgiu cancel·lat l'addició.</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>Usa un altre camí per als torrents incomplets:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation>Confirmeu la supressió de totes les etiquetes:</translation>
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation>S'ha intentat enviar un correu electrònic de prova.\nReviseu la safata d'entrada per confirmar-ne l'èxit.\nReviseu el registre d'execució per detectar-ne errors.</translation>
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -2919,7 +2817,7 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Contribution</source>
-        <translation type="unfinished" />
+        <translation>Contribució</translation>
     </message>
 </context>
 <context>
@@ -3252,19 +3150,15 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Copy path</source>
-        <translation type="unfinished" />
+        <translation>Copia'n el camí</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Baixa</translation>
     </message>
     <message>
         <source>Copy download URL</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Copy path</source>
-        <translation>Copia&apos;n el camí</translation>
+        <translation>Copia l'URL de baixada</translation>
     </message>
 </context>
 <context>
@@ -3305,15 +3199,15 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Estadístiques d'usuari</translation>
+        <translation type="vanished">Estadístiques d'usuari</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Estadístiques de memòria cau</translation>
+        <translation type="vanished">Estadístiques de memòria cau</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Resultats de lectura de la memòria cau:</translation>
+        <translation type="vanished">Resultats de lectura de la memòria cau:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3325,19 +3219,19 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>Ràtio de compartició de sempre:</translation>
+        <translation type="vanished">Ràtio de compartició de sempre:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>Baixada de sempre:</translation>
+        <translation type="vanished">Baixada de sempre:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>Sessió malgastada:</translation>
+        <translation type="vanished">Sessió malgastada:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>Pujada de sempre:</translation>
+        <translation type="vanished">Pujada de sempre:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3345,7 +3239,7 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Estadístiques de rendiment</translation>
+        <translation type="vanished">Estadístiques de rendiment</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3353,11 +3247,11 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Escriure memòria cau sobrecarregada:</translation>
+        <translation type="vanished">Escriure memòria cau sobrecarregada:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Llegir memòria cau sobrecarregada:</translation>
+        <translation type="vanished">Llegir memòria cau sobrecarregada:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
@@ -3365,7 +3259,7 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation>Estadístiques del rastrejador</translation>
+        <translation type="vanished">Estadístiques del rastrejador</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3373,11 +3267,11 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Latència de la sol·licitud:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>El temps que transcorre des que es rep una sol·licitud d'un client fins que s'envia la resposta a través del sòcol.</translation>
     </message>
     <message>
         <source>Activity</source>
@@ -3397,7 +3291,7 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Counts the requests that added a download. Apps without a login, such as Sonarr and Radarr, are shown as (localhost). Downloads added in the desktop window are not counted.</source>
-        <translation>Compta les peticions que han afegit una baixada. Les aplicacions sense inici de sessió, com Sonarr i Radarr, es mostren com (localhost). Les baixades afegides a la finestra d&apos;escriptori no es compten.</translation>
+        <translation>Compta les peticions que han afegit una baixada. Les aplicacions sense inici de sessió, com Sonarr i Radarr, es mostren com (localhost). Les baixades afegides a la finestra d'escriptori no es compten.</translation>
     </message>
     <message>
         <source>Current speed:</source>
@@ -3437,7 +3331,7 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Nothing added yet</source>
-        <translation>Encara no s&apos;ha afegit res</translation>
+        <translation>Encara no s'ha afegit res</translation>
     </message>
     <message>
         <source>Off</source>
@@ -3458,10 +3352,6 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     <message>
         <source>Period</source>
         <translation>Període</translation>
-    </message>
-    <message>
-        <source>Request latency:</source>
-        <translation>Latència de la petició:</translation>
     </message>
     <message>
         <source>Running for:</source>
@@ -3514,6 +3404,34 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>Baixades afegides per la WebUI, aquest mes</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3652,7 +3570,7 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Força l'inici dels torrents</translation>
     </message>
 </context>
 <context>
@@ -4361,6 +4279,14 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
         <translation>Acció quan s'assoleix el límit</translation>
     </message>
     <message>
+        <source>Mode</source>
+        <translation>Mode</translation>
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation>Per defecte (coincideix amb qualsevol límit)</translation>
+    </message>
+    <message>
         <source>Match all the limits</source>
         <translation>Coincideix amb tots els límits</translation>
     </message>
@@ -4536,7 +4462,7 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Filter</source>
-        <translation>Filtre</translation>
+        <translation type="vanished">Filtre</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4548,7 +4474,7 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>out of</source>
-        <translation>fora de</translation>
+        <translation type="vanished">fora de</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4556,11 +4482,11 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Warning</source>
-        <translation>Avís</translation>
+        <translation type="vanished">Avís</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>Augmenta l'amplada de la finestra per mostrar els filtres addicionals</translation>
+        <translation type="vanished">Augmenta l'amplada de la finestra per mostrar els filtres addicionals</translation>
     </message>
     <message>
         <source>to</source>
@@ -4568,15 +4494,15 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Results</source>
-        <translation>Resultats</translation>
+        <translation type="vanished">Resultats</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>es mostra/en</translation>
+        <translation type="vanished">es mostra/en</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>Clique al botó "Cerca connectors..." a la part inferior dreta de la finestra per instal·lar-ne alguns.</translation>
+        <translation type="vanished">Clique al botó "Cerca connectors..." a la part inferior dreta de la finestra per instal·lar-ne alguns.</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4592,7 +4518,7 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Start a search above.</source>
-        <translation>Inicia una cerca amunt.</translation>
+        <translation type="vanished">Inicia una cerca amunt.</translation>
     </message>
     <message>
         <source>Max size prefix</source>
@@ -4629,6 +4555,18 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Escriviu una cerca a dalt i premeu Retorn.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4668,10 +4606,6 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     <message>
         <source>Search plugins</source>
         <translation>Connectors de cerca</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Avís: assegureu-vos que compliu les lleis de dret de còpia del vostre país quan baixeu torrents des de qualsevol d&apos;aquests motors de cerca.</translation>
     </message>
 </context>
 <context>
@@ -4795,7 +4729,7 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Força l'inici dels torrents</translation>
     </message>
 </context>
 <context>
@@ -4821,7 +4755,7 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Fòrum:</translation>
+        <translation type="vanished">Fòrum:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4865,7 +4799,7 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>El qBittorrent s'ha construït amb les biblioteques següents:</translation>
+        <translation type="vanished">El qBittorrent s'ha construït amb les biblioteques següents:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4901,11 +4835,11 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Edition version:</source>
-        <translation>Versió de l&apos;edició:</translation>
+        <translation>Versió de l'edició:</translation>
     </message>
     <message>
         <source>Kettle Edition is a personal build of qBittorrent that adds user accounts with roles for the WebUI and the desktop app, an activity log, and an installable WebUI with a phone layout. A kettle is a group of hawks soaring together. This is an unofficial build, not affiliated with the qBittorrent project.</source>
-        <translation>Kettle Edition és una versió personal de qBittorrent que afegeix comptes d&apos;usuari amb rols per a la WebUI i l&apos;aplicació d&apos;escriptori, un registre d&apos;activitat i una WebUI instal·lable amb disseny per a telèfon. Un kettle és un grup de falcons planejant junts. Aquesta és una versió no oficial, sense relació amb el projecte qBittorrent.</translation>
+        <translation>Kettle Edition és una versió personal de qBittorrent que afegeix comptes d'usuari amb rols per a la WebUI i l'aplicació d'escriptori, un registre d'activitat i una WebUI instal·lable amb disseny per a telèfon. Un kettle és un grup de falcons planejant junts. Aquesta és una versió no oficial, sense relació amb el projecte qBittorrent.</translation>
     </message>
     <message>
         <source>Maintainer:</source>
@@ -4918,6 +4852,14 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     <message>
         <source>qBittorrent project:</source>
         <translation>Projecte qBittorrent:</translation>
+    </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4971,7 +4913,7 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Close tab</source>
-        <translation>Tanca la pestanya</translation>
+        <translation type="vanished">Tanca la pestanya</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4983,11 +4925,11 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>Tanca totes les pestanyes</translation>
+        <translation type="vanished">Tanca totes les pestanyes</translation>
     </message>
     <message>
         <source>Refresh tab</source>
-        <translation>Refresca la pestanya</translation>
+        <translation type="vanished">Refresca la pestanya</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5003,23 +4945,23 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Blocked opening search result description page URL. Only http:// and https:// links can be opened.</source>
-        <translation type="unfinished" />
+        <translation>S'ha blocat l'obertura de l'URL de la pàgina de descripció del resultat de la cerca. Només es poden obrir enllaços http:// i https://.</translation>
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>Afegeix %1 torrents</translation>
     </message>
     <message>
         <source>Search results are no longer available</source>
-        <translation type="unfinished" />
+        <translation>Els resultats de la cerca ja no estan disponibles.</translation>
     </message>
     <message>
         <source>Open separate download windows</source>
-        <translation type="unfinished" />
+        <translation>Obre finestres de baixada separades</translation>
     </message>
     <message>
         <source>Open shared download window</source>
-        <translation type="unfinished" />
+        <translation>Obre la finestra de baixada compartida</translation>
     </message>
     <message>
         <source>%1 of %2 shown</source>
@@ -5060,6 +5002,10 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     <message>
         <source>Searching: %1</source>
         <translation>Cercant: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5197,11 +5143,23 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <source>Blocked opening RSS article URL. Only http:// and https:// links can be opened.</source>
-        <translation type="unfinished" />
+        <translation>S'ha blocat l'obertura de l'URL de l'article RSS. Només es poden obrir enllaços http:// i https://.</translation>
     </message>
     <message>
         <source>Details</source>
         <translation>Detalls</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation>Afegeix %1 torrents</translation>
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation>Obre la finestra de baixada compartida</translation>
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation>Obre finestres de baixada separades</translation>
     </message>
 </context>
 <context>
@@ -5474,15 +5432,11 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     </message>
     <message>
         <source>Export</source>
-        <translation type="unfinished" />
+        <translation>Exporta</translation>
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>No creïs una subcarpeta</translation>
+        <translation>Importa</translation>
     </message>
 </context>
 <context>
@@ -5525,7 +5479,7 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Força l'inici dels torrents</translation>
     </message>
 </context>
 <context>
@@ -5679,7 +5633,7 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     </message>
     <message>
         <source>Filter activity</source>
-        <translation>Filtra l&apos;activitat</translation>
+        <translation>Filtra l'activitat</translation>
     </message>
     <message>
         <source>Result:</source>
@@ -5692,6 +5646,10 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     <message>
         <source>WebUI Activity</source>
         <translation>Activitat de la WebUI</translation>
+    </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5758,10 +5716,6 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     <message>
         <source>Category does not exist</source>
         <translation>La categoria no existeix.</translation>
-    </message>
-    <message>
-        <source>Torrent share limits</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Torrent share limits</source>
@@ -5833,7 +5787,7 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>Tanca la pestanya</translation>
+        <translation type="vanished">Tanca la pestanya</translation>
     </message>
 </context>
 <context>
@@ -5898,12 +5852,6 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
         <translation>No es pot crear el torrent.</translation>
     </message>
     <message>
-        <source>Private
-                torrent (Won't distribute on DHT network)</source>
-        <translation type="vanished">Torrent privat
-               (no es distribuirà a la xarxa DHT)</translation>
-    </message>
-    <message>
         <source>Unable to export torrent file</source>
         <translation>No es pot exportar el fitxer de torrent.</translation>
     </message>
@@ -5952,12 +5900,6 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
         <translation>Estat</translation>
     </message>
     <message>
-        <source>Align to piece boundary for files larger
-                than:</source>
-        <translation type="vanished">Alineea al límit del tros per a fitxers més grossos
-                de</translation>
-    </message>
-    <message>
         <source>Select file/folder to share:</source>
         <translation>Seleccioneu un fitxer o una carpeta per compartir:</translation>
     </message>
@@ -5980,12 +5922,6 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     <message>
         <source>Unable to load torrent creation tasks</source>
         <translation>No es poden carregar les tasques de creació de torrents.</translation>
-    </message>
-    <message>
-        <source>Optimize
-                    alignment</source>
-        <translation type="vanished">Optimitza
-                    l'alineació</translation>
     </message>
     <message>
         <source>N/A</source>
@@ -6018,14 +5954,6 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     <message>
         <source>Web Seeds</source>
         <translation>Llavors web</translation>
-    </message>
-    <message>
-        <source>Start
-                seeding
-                immediately</source>
-        <translation type="vanished">Inicia
-                la sembra
-                immediatament</translation>
     </message>
     <message>
         <source>Format</source>
@@ -6077,63 +6005,43 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Sí</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Ignore Dotfiles</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
+        <translation>Ignora els fitxers amb punt</translation>
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
         <translation>Alinea al límit del tros per a fitxers superiors a:</translation>
     </message>
     <message>
-        <source>Optimize alignment</source>
-        <translation>Optimitza l&apos;alineació</translation>
+        <source>Private torrent (Won't distribute on DHT network)</source>
+        <translation>Torrent privat (no es distribuirà per xarxa DHT)</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Torrent privat (no es distribuirà per xarxa DHT)</translation>
+        <source>Ignore Dotfiles</source>
+        <translation>Ignora els fitxers amb punt</translation>
     </message>
     <message>
         <source>Start seeding immediately</source>
         <translation>Inicia la sembra immediatament</translation>
     </message>
+    <message>
+        <source>Optimize alignment</source>
+        <translation>Optimitza l'alineació</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>No</translation>
+    </message>
+    <message>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation>Si es marca aquesta opció, els noms de fitxer que comencin per un punt no s'afegiran al torrent creat.</translation>
+    </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Baixa</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Enllaç magnètic</translation>
@@ -6156,23 +6064,23 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>Afegeix %1 torrents</translation>
     </message>
     <message>
         <source>Open separate dialog for each torrent</source>
-        <translation type="unfinished" />
+        <translation>Obre un quadre de diàleg separat per a cada torrent</translation>
     </message>
     <message>
         <source>Add Torrents</source>
-        <translation type="unfinished" />
+        <translation>Afegeix torrents</translation>
     </message>
     <message>
         <source>Continue</source>
-        <translation type="unfinished" />
+        <translation>Continua</translation>
     </message>
     <message>
         <source>All torrents will use a single options dialog. Check below to configure each one separately.</source>
-        <translation type="unfinished" />
+        <translation>Tots els torrents usaran un únic quadre de diàleg d'opcions. Consulteu-los a continuació per configurar-los individualment.</translation>
     </message>
 </context>
 <context>
@@ -6199,47 +6107,43 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     </message>
     <message>
         <source>Upload speed</source>
-        <translation type="unfinished" />
+        <translation>Velocitat de pujada</translation>
     </message>
     <message>
         <source>Download speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative download speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative upload speed</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Apply</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Upload:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative speed limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Download:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Failed to set speed limits</source>
-        <translation type="unfinished" />
+        <translation>Velocitat de baixada</translation>
     </message>
     <message>
         <source>Speed limits</source>
         <translation>Límits de velocitat</translation>
+    </message>
+    <message>
+        <source>Alternative download speed</source>
+        <translation>Velocitat de baixada alternativa</translation>
+    </message>
+    <message>
+        <source>Alternative upload speed</source>
+        <translation>Velocitat de pujada alternativa</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>Aplica</translation>
+    </message>
+    <message>
+        <source>Upload:</source>
+        <translation>Pujada:</translation>
+    </message>
+    <message>
+        <source>Alternative speed limits</source>
+        <translation>Límits de velocitat alternatius</translation>
+    </message>
+    <message>
+        <source>Download:</source>
+        <translation>Baixada:</translation>
+    </message>
+    <message>
+        <source>Failed to set speed limits</source>
+        <translation>No s'han pogut establir els límits de velocitat.</translation>
     </message>
 </context>
 <context>
@@ -6254,7 +6158,7 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     </message>
     <message>
         <source>Reset Auto Width</source>
-        <translation>Restableix l&apos;amplada automàtica</translation>
+        <translation>Restableix l'amplada automàtica</translation>
     </message>
 </context>
 <context>
@@ -6270,10 +6174,6 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     <message>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
         <translation>Voleu girar aquesta clau d'API? La clau actual deixarà de funcionar immediatament i se'n generarà una de nova.</translation>
-    </message>
-    <message>
-        <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
-        <translation>Voleu generar una clau d&apos;API? Aquesta clau es pot usar per interactuar amb l&apos;API de qBittorrent.</translation>
     </message>
 </context>
 <context>
@@ -6315,95 +6215,15 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation> min.</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Per defecte</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Inactive seeding time:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Match all the limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Ratio:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Match any limit</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Share limit values cannot be empty or invalid.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>From category (%1)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Set to</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>From category</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Default (%1)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Seeding time:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Unlimited</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Stop torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation>Acció quan s&apos;arriba al límit:</translation>
-    </message>
-    <message>
-        <source>Default (%1)</source>
-        <translation>Per defecte (%1)</translation>
-    </message>
-    <message>
-        <source>From category</source>
-        <translation>Des de la categoria</translation>
-    </message>
-    <message>
-        <source>From category (%1)</source>
-        <translation>Des de la categoria (%1)</translation>
+        <translation>Habilita la supersembra per al torrent</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
@@ -6414,39 +6234,130 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
         <translation>Coincideix amb tots els límits</translation>
     </message>
     <message>
-        <source>Match any limit</source>
-        <translation>Coincideix amb qualsevol límit</translation>
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation>Mode:</translation>
-    </message>
-    <message>
         <source>Ratio:</source>
         <translation>Ràtio</translation>
     </message>
     <message>
-        <source>Seeding time:</source>
-        <translation>Temps de sembra:</translation>
+        <source>Match any limit</source>
+        <translation>Coincideix amb qualsevol límit</translation>
+    </message>
+    <message>
+        <source>Remove torrent and its content</source>
+        <translation>Suprimeix el torrent i el contingut</translation>
+    </message>
+    <message>
+        <source>Share limit values cannot be empty or invalid.</source>
+        <translation>Els valors de límit de compartició no poden ser buits ni invàlids.</translation>
+    </message>
+    <message>
+        <source>Action when the limit is reached:</source>
+        <translation>Acció quan s'arriba al límit:</translation>
+    </message>
+    <message>
+        <source>From category (%1)</source>
+        <translation>Des de la categoria (%1)</translation>
     </message>
     <message>
         <source>Set to</source>
         <translation>Establert a</translation>
     </message>
     <message>
+        <source>From category</source>
+        <translation>Des de la categoria</translation>
+    </message>
+    <message>
+        <source>Default (%1)</source>
+        <translation>Per defecte (%1)</translation>
+    </message>
+    <message>
+        <source>Seeding time:</source>
+        <translation>Temps de sembra:</translation>
+    </message>
+    <message>
         <source>Unlimited</source>
         <translation>Sense límit</translation>
+    </message>
+    <message>
+        <source>Stop torrent</source>
+        <translation>Interromp el torrent</translation>
+    </message>
+    <message>
+        <source>Mode:</source>
+        <translation>Mode:</translation>
+    </message>
+    <message>
+        <source>Remove torrent</source>
+        <translation>Suprimeix el torrent</translation>
     </message>
 </context>
 <context>
     <name>TorrentContent</name>
     <message>
         <source>Unavailable until all selected files are downloaded</source>
-        <translation type="unfinished" />
+        <translation>No disponible fins que s'hagin baixat tots els fitxers seleccionats.</translation>
     </message>
     <message>
         <source>Not available for folders</source>
-        <translation type="unfinished" />
+        <translation>No disponible per a carpetes</translation>
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>General</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Xarxa</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Emmagatzematge</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Clients i rastrejadors</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Comportament del programa</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Pantalla i notificacions</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Connexió de xarxa</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Seguretat i privadesa</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Ajust de la connexió</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Desament i fitxers de torrents</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Disc i memòria</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Rastrejadors</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Clients i sembra</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT i I2P</translation>
     </message>
 </context>
 <context>
@@ -6476,12 +6387,12 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
         <translation>Afegeix un usuari...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the role '%1'?</source>
         <translation>Segur que voleu eliminar el rol «%1»?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>Segur que voleu eliminar l&apos;usuari «%1»?</translation>
+        <source>Are you sure you want to remove the user '%1'?</source>
+        <translation>Segur que voleu eliminar l'usuari «%1»?</translation>
     </message>
     <message>
         <source>At least %1 characters</source>
@@ -6493,7 +6404,7 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     </message>
     <message>
         <source>Browsers and devices where someone is logged in with a user account.</source>
-        <translation>Navegadors i dispositius on algú ha iniciat sessió amb un compte d&apos;usuari.</translation>
+        <translation>Navegadors i dispositius on algú ha iniciat sessió amb un compte d'usuari.</translation>
     </message>
     <message>
         <source>Change Password</source>
@@ -6533,7 +6444,7 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     </message>
     <message>
         <source>Edit User</source>
-        <translation>Edita l&apos;usuari</translation>
+        <translation>Edita l'usuari</translation>
     </message>
     <message>
         <source>Edit...</source>
@@ -6549,7 +6460,7 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     </message>
     <message>
         <source>Enter a username.</source>
-        <translation>Introduïu un nom d&apos;usuari.</translation>
+        <translation>Introduïu un nom d'usuari.</translation>
     </message>
     <message>
         <source>Expires</source>
@@ -6593,11 +6504,11 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     </message>
     <message>
         <source>No accounts yet, so everyone still uses the shared WebUI login. Add an Admin account first.</source>
-        <translation>Encara no hi ha comptes, així que tothom fa servir encara l&apos;inici de sessió compartit de la WebUI. Afegiu primer un compte d&apos;administrador.</translation>
+        <translation>Encara no hi ha comptes, així que tothom fa servir encara l'inici de sessió compartit de la WebUI. Afegiu primer un compte d'administrador.</translation>
     </message>
     <message>
         <source>People who can log in to the WebUI with their own username and password.</source>
-        <translation>Persones que poden iniciar sessió a la WebUI amb el seu propi nom d&apos;usuari i contrasenya.</translation>
+        <translation>Persones que poden iniciar sessió a la WebUI amb el seu propi nom d'usuari i contrasenya.</translation>
     </message>
     <message>
         <source>Permissions</source>
@@ -6620,7 +6531,7 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
         <translation>La contrasenya ha de tenir almenys %1 caràcters.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>Les contrasenyes no coincideixen.</translation>
     </message>
     <message>
@@ -6629,7 +6540,59 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     </message>
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
-        <translation>S&apos;ha canviat la contrasenya. S&apos;ha tancat la sessió als altres navegadors i dispositius on estàveu connectat.</translation>
+        <translation>S'ha canviat la contrasenya. S'ha tancat la sessió als altres navegadors i dispositius on estàveu connectat.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6649,6 +6612,18 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
     <message>
         <source>Time</source>
         <translation>Hora</translation>
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

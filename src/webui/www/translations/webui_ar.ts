@@ -19,10 +19,6 @@
         <translation>بدء التورنت</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">تخطي التحقق من البيانات (الهاش)</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>نمط إدارة التورنت:</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>تنزيل بترتيب تسلسلي</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">الحجم:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>حفظ في</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>إعدادات التورنت</translation>
+        <translation type="vanished">إعدادات التورنت</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -188,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>الملفات</translation>
+        <translation type="vanished">الملفات</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>حد معدل التنزيل</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (المساحة الخالية من القرص: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -213,19 +201,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>لا تقم بإنشاء مجلد فرعي</translation>
+        <translation type="vanished">تنزيل</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -243,64 +219,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>دورك يحفظ التورنتات في المجلدات الافتراضية.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>عام</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>الشبكة</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>التخزين</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>الأقران والمتتبعات</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>سلوك البرنامج</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>العرض والإشعارات</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>اتصال الشبكة</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>الأمان والخصوصية</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>ضبط الاتصال</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>الحفظ وملفات التورنت</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>القرص والذاكرة</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>المتتبعات</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>الأقران والبذر</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT وI2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -500,7 +437,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>إدارة التوفير</translation>
+        <translation type="vanished">إدارة التوفير</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -564,7 +501,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>تذكر الاختيار</translation>
+        <translation type="vanished">تذكر الاختيار</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -710,6 +647,10 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Signed in as</source>
         <translation>مسجل الدخول باسم</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -782,20 +723,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>لا</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">حد سرعة الرفع العامة</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">حد سرعة التنزيل العامة</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>هل أنت متأكد من رغبتك في إغلاق كيوبت‎تورنت؟</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>حدود السرعة البديلة</translation>
+        <translation type="vanished">حدود السرعة البديلة</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -982,12 +915,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>اختيار الكل</translation>
     </message>
     <message>
-        <source>Remove torrent and content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Remove torrent</source>
-        <translation>إزالة التورنت</translation>
+        <translation type="vanished">إزالة التورنت</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -995,38 +924,22 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>استئناف الجلسة</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[متوقف مؤقتًا]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>حدود السرعة العامة</translation>
     </message>
     <message>
-        <source>Pause Session</source>
+        <source>Pause session</source>
         <translation>إيقاف الجلسة مؤقتًا</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>إيقاف الجلسة مؤقتًا</translation>
     </message>
     <message>
@@ -1034,16 +947,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>استئناف الجلسة</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>استئناف الجلسة</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>لا يمكن لحسابك إضافة تورنتات.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[متوقف مؤقتًا]</translation>
     </message>
 </context>
 <context>
@@ -1111,18 +1016,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>تحديث اسم النطاق الديناميكي الخاص بي</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>إبقاء الملفات الغير مكتملة في:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">نسخ ملفات torrent. إلى:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">نسخ ملفات .torrent للتنزيلات المنتهية إلى:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1416,7 +1309,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>حذف ملفات .torrent بعد ذلك</translation>
+        <translation type="vanished">حذف ملفات .torrent بعد ذلك</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1468,7 +1361,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>عند تغيير مسار الحفظ الافتراضي:</translation>
+        <translation type="vanished">عند تغيير مسار الحفظ الافتراضي:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1660,7 +1553,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>حفظ فترة استئناف البيانات:</translation>
+        <translation type="vanished">حفظ فترة استئناف البيانات:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1764,7 +1657,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>تحقق من صحة شهادات متتبع HTTPS:</translation>
+        <translation type="vanished">تحقق من صحة شهادات متتبع HTTPS:</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1841,10 +1734,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Maximum outstanding requests to a single peer:</source>
         <translation>الحد الأقصى من الطلبات المعلقة لقرين واحد:</translation>
-    </message>
-    <message>
-        <source>Max active checking torrents:</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -2135,10 +2024,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>I2P (Experimental)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Disk IO type (requires restart):</source>
         <translation type="unfinished" />
     </message>
@@ -2259,10 +2144,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>الإجراء عند النقر المزدوج</translation>
     </message>
     <message>
-        <source>Save statistics interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
         <translation>عرض مربع حوار لتأكيد حذف التورنت</translation>
     </message>
@@ -2300,10 +2181,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Port reported to trackers (requires restart) [0: listening port]:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>User interface language:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2388,7 +2265,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>User</source>
-        <translation type="unfinished" />
+        <translation>مستخدم</translation>
     </message>
     <message>
         <source>Reset filter selection</source>
@@ -2483,10 +2360,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Localization</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>(best choice if supported)</source>
         <translation type="unfinished" />
     </message>
@@ -2496,10 +2369,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Status bar</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2519,10 +2388,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Sessions count limit:</source>
         <translation type="unfinished" />
     </message>
@@ -2532,7 +2397,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>قائمة النقل</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2544,7 +2409,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>حفظ علامات تبويب البحث</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2556,7 +2421,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>عرض محتويات التورنت وبعض الخيارات</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
@@ -2567,12 +2432,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">البحث</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2580,7 +2441,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>المثال:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2596,7 +2457,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>حفظ نتائج البحث أيضًا</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2643,8 +2504,16 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>السماح بتسجيل الدخول هذا عند وجود حسابات مستخدمين</translation>
     </message>
     <message>
-        <source>Also save search results</source>
-        <translation>حفظ نتائج البحث أيضًا</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <source>Also when addition is cancelled</source>
@@ -2657,14 +2526,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Changes to users, roles and logins apply at once.</source>
         <translation>التغييرات على المستخدمين والأدوار وتسجيلات الدخول تُطبَّق فورًا.</translation>
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>لا تقم بإنشاء مجلد فرعي</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>المثال:</translation>
     </message>
     <message>
         <source>I2P (experimental)</source>
@@ -2711,10 +2572,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>أولوية ذاكرة العملية:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>حفظ علامات تبويب البحث</translation>
-    </message>
-    <message>
         <source>Search UI</source>
         <translation>واجهة البحث</translation>
     </message>
@@ -2735,10 +2592,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>إظهار النافذة عند إضافة تورنت</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>حدد عناوين IP للوكيل العكسي (أو الشبكات الفرعية، على سبيل المثال 0.0.0.0/24) لاستخدام عنوان العميل المُعاد توجيهه (رأس X-Forwarded-For). يستخدم &apos;؛&apos; لتقسيم إدخالات متعددة.</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>شريط الحالة والسجل</translation>
     </message>
@@ -2751,20 +2604,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>الإعدادات أدناه تُطبَّق عند الضغط على موافق أو تطبيق.</translation>
     </message>
     <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>نصيحة: غلف المعلمات بعلامات اقتباس لتجنب قطع النص عند مسافة بيضاء (على سبيل المثال، &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>قائمة النقل</translation>
-    </message>
-    <message>
         <source>Until the first user account is created, this login always works.</source>
         <translation>إلى أن يتم إنشاء أول حساب مستخدم، يعمل تسجيل الدخول هذا دائمًا.</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>مستخدم</translation>
     </message>
     <message>
         <source>User Accounts</source>
@@ -2787,24 +2628,68 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>عند تغيير مسار الحفظ/غير الكامل الافتراضي:</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>القائمة البيضاء لتصفية قيم رأس خادم HTTP.
-من أجل الدفاع ضد هجوم ارتداد DNS ،
-يجب عليك إدخال أسماء المجالات التي يستخدمها خادم واجهة الوِب الرسومية.
-
-استعمال &apos;;&apos; لتقسيم عدة إدخالات. يمكن استخدام حرف البدل &apos;*&apos;.</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>غيّرت عنوان واجهة الويب أو منفذها أو إعداد HTTPS. الحفظ ينقل واجهة الويب، لذا ستحفظ الخيارات وتغلق وتعيد تحميل الصفحة كما يفعل موافق. إذا لم تعد الصفحة، افتح واجهة الويب على عنوانها الجديد.\n\nهل تريد الحفظ على أي حال؟</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>القفل لمدة:</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">احذف أيضًا ملفات .torrent التي تم إلغاء إضافتها</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>استخدم مسارًا آخر للتورنتات غير المكتملة:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3228,7 +3113,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>تنزيل</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3273,15 +3158,15 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>User statistics</source>
-        <translation>إحصائيات المستخدم</translation>
+        <translation type="vanished">إحصائيات المستخدم</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>إحصائيات المخبأة</translation>
+        <translation type="vanished">إحصائيات المخبأة</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>قراءة نتائج ذاكرة التخزين المؤقت:</translation>
+        <translation type="vanished">قراءة نتائج ذاكرة التخزين المؤقت:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3293,19 +3178,19 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>إجمالي نسبة المشاركة كل الوقت:</translation>
+        <translation type="vanished">إجمالي نسبة المشاركة كل الوقت:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>إجمالي التنزيل كل الوقت:</translation>
+        <translation type="vanished">إجمالي التنزيل كل الوقت:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>مخلفات الجلسة:</translation>
+        <translation type="vanished">مخلفات الجلسة:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>إجمالي الرفع كل الوقت:</translation>
+        <translation type="vanished">إجمالي الرفع كل الوقت:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3313,7 +3198,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>إحصائيات الأداء</translation>
+        <translation type="vanished">إحصائيات الأداء</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3321,19 +3206,15 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>مخبأة الكتابة الزائدة:</translation>
+        <translation type="vanished">مخبأة الكتابة الزائدة:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>مخبأة القراءة الزائدة:</translation>
+        <translation type="vanished">مخبأة القراءة الزائدة:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
         <translation>إجمالي حجم الانتظار:</translation>
-    </message>
-    <message>
-        <source>Tracker statistics</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3341,7 +3222,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>زمن استجابة الطلب:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3428,10 +3309,6 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
         <translation>الفترة</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>زمن استجابة الطلب:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>مدة التشغيل:</translation>
     </message>
@@ -3482,6 +3359,34 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>التنزيلات المضافة عبر واجهة الويب هذا الشهر</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4328,6 +4233,22 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
         <source>Action when the limit is reached</source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>about</name>
@@ -4496,7 +4417,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Filter</source>
-        <translation>تصفية</translation>
+        <translation type="vanished">تصفية</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4508,7 +4429,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>out of</source>
-        <translation>بعيد عن</translation>
+        <translation type="vanished">بعيد عن</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4516,11 +4437,11 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Warning</source>
-        <translation>تحذير</translation>
+        <translation type="vanished">تحذير</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>قم بزيادة عرض النافذة لعرض عوامل تصفية إضافية</translation>
+        <translation type="vanished">قم بزيادة عرض النافذة لعرض عوامل تصفية إضافية</translation>
     </message>
     <message>
         <source>to</source>
@@ -4528,15 +4449,11 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Results</source>
-        <translation>النتائج</translation>
+        <translation type="vanished">النتائج</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>عرض</translation>
-    </message>
-    <message>
-        <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation type="unfinished" />
+        <translation type="vanished">عرض</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4548,10 +4465,6 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Min size prefix</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start a search above.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -4589,6 +4502,18 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>اكتب عملية بحث أعلاه واضغط Enter.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4628,10 +4553,6 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Search plugins</source>
         <translation>ملحقات البحث</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>تحذير: تأكد من الامتثال لقوانين حقوق الطبع والنشر في بلدك عند تنزيل التورنت من أي من محركات البحث هذه.</translation>
     </message>
 </context>
 <context>
@@ -4781,7 +4702,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Forum:</source>
-        <translation>المنتدى:</translation>
+        <translation type="vanished">المنتدى:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4825,7 +4746,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>تم بناء كيوبت‎تورنت باستخدام المكتبات التالية:</translation>
+        <translation type="vanished">تم بناء كيوبت‎تورنت باستخدام المكتبات التالية:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4879,6 +4800,14 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
         <source>qBittorrent project:</source>
         <translation>مشروع qBittorrent:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4931,7 +4860,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Close tab</source>
-        <translation>إغلاق علامة التبويب</translation>
+        <translation type="vanished">إغلاق علامة التبويب</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4943,11 +4872,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>أغلق كل علامات التبويب</translation>
-    </message>
-    <message>
-        <source>Refresh tab</source>
-        <translation type="unfinished" />
+        <translation type="vanished">أغلق كل علامات التبويب</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5020,6 +4945,10 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Searching: %1</source>
         <translation>جارٍ البحث: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5162,6 +5091,18 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     <message>
         <source>Details</source>
         <translation>التفاصيل</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5438,11 +5379,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>لا تقم بإنشاء مجلد فرعي</translation>
+        <translation>استيراد</translation>
     </message>
 </context>
 <context>
@@ -5653,6 +5590,10 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <source>WebUI Activity</source>
         <translation>نشاط واجهة الويب</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5717,10 +5658,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Category does not exist</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Torrent share limits</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -5793,7 +5730,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>إغلاق علامة التبويب</translation>
+        <translation type="vanished">إغلاق علامة التبويب</translation>
     </message>
 </context>
 <context>
@@ -6011,7 +5948,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>نعم</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -6019,11 +5956,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
+        <translation>محاذاة حدود القطعة للملفات الأكبر من:</translation>
     </message>
     <message>
         <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
+        <translation>تورنت خاص (لن توزع على شبكة DHT)</translation>
     </message>
     <message>
         <source>Ignore Dotfiles</source>
@@ -6031,43 +5968,23 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation>محاذاة حدود القطعة للملفات الأكبر من:</translation>
+        <translation>بدء البذر على الفور</translation>
     </message>
     <message>
         <source>Optimize alignment</source>
         <translation>تحسين التوافق</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>تورنت خاص (لن توزع على شبكة DHT)</translation>
+        <source>No</source>
+        <translation>لا</translation>
     </message>
     <message>
-        <source>Start seeding immediately</source>
-        <translation>بدء البذر على الفور</translation>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">تنزيل</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>رابط مغناطيسي</translation>
@@ -6141,7 +6058,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Speed limits</source>
-        <translation type="unfinished" />
+        <translation>حدود السرعة</translation>
     </message>
     <message>
         <source>Alternative download speed</source>
@@ -6153,27 +6070,23 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>تطبيق</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>الرفع:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation type="unfinished" />
+        <translation>حدود السرعة البديلة</translation>
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>التنزيل:</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation>حدود السرعة</translation>
     </message>
 </context>
 <context>
@@ -6245,15 +6158,15 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>د</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>إهمال</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
+        <translation>تفعيل البذر الخارق للتورنت</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
@@ -6309,7 +6222,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Stop torrent</source>
-        <translation type="unfinished" />
+        <translation>أوقف التورنت</translation>
     </message>
     <message>
         <source>Mode:</source>
@@ -6317,7 +6230,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation type="unfinished" />
+        <translation>إزالة التورنت</translation>
     </message>
 </context>
 <context>
@@ -6329,6 +6242,65 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>عام</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>الشبكة</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>التخزين</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>الأقران والمتتبعات</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>سلوك البرنامج</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>العرض والإشعارات</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>اتصال الشبكة</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>الأمان والخصوصية</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>ضبط الاتصال</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>الحفظ وملفات التورنت</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>القرص والذاكرة</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>المتتبعات</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>الأقران والبذر</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT وI2P</translation>
     </message>
 </context>
 <context>
@@ -6358,12 +6330,12 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>إضافة مستخدم...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>هل أنت متأكد من إزالة الدور &apos;%1&apos;؟</translation>
+        <source>Are you sure you want to remove the role '%1'?</source>
+        <translation>هل أنت متأكد من إزالة الدور '%1'؟</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>هل أنت متأكد من إزالة المستخدم &apos;%1&apos;؟</translation>
+        <source>Are you sure you want to remove the user '%1'?</source>
+        <translation>هل أنت متأكد من إزالة المستخدم '%1'؟</translation>
     </message>
     <message>
         <source>At least %1 characters</source>
@@ -6502,7 +6474,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>يجب ألا تقل كلمة المرور عن %1 أحرف.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>كلمتا المرور غير متطابقتين.</translation>
     </message>
     <message>
@@ -6516,6 +6488,54 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>تم تغيير كلمة المرور. تم تسجيل الخروج من المتصفحات والأجهزة الأخرى التي كنت مسجلًا الدخول عليها.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6539,6 +6559,14 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>User</source>
         <translation>مستخدم</translation>
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

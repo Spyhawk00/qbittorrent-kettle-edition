@@ -19,10 +19,6 @@
         <translation>Spustiť torrent</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Preskočiť kontrolu hash</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Magnet mód torrentu</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>Stiahnuť v sekvenčnom poradí</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">Veľkosť:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>Uložiť do</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Nastavenia torrentu</translation>
+        <translation type="vanished">Nastavenia torrentu</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -137,10 +129,6 @@
     <message>
         <source>Filter files...</source>
         <translation>Filtruj súbory...</translation>
-    </message>
-    <message>
-        <source>Add Torrent</source>
-        <translation type="vanished">Pridať torrent</translation>
     </message>
     <message>
         <source>Use another path for incomplete torrent</source>
@@ -192,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Súbory</translation>
+        <translation type="vanished">Súbory</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>Obmedziť rýchlosť sťahovania</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (Volné miesto na disku: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -209,27 +193,16 @@
     <message>
         <source>If set, qBittorrent will assume that all files are present for this torrent and that they all match the hashes in the torrent file. The use case for this mode is if a torrent is created and seeded, or if the user already knows that all the files are complete, this is a way to perform only basic file checks and skip initial hash checks.
 The piece hash will be checked when it is requested for the first time by a peer. If a hash check fails, all files in this torrent will be rechecked.</source>
-        <translation type="unfinished" />
+        <translation>Ak je tento režim zapnutý, qBittorrent bude predpokladať, že všetky súbory pre tento torrent sú dostupné a že sa všetky zhodujú s hashmi v súbore torrentu. Príkladom použitia tohto režimu je, ak torrent je vytvorený a seedovaný, alebo ak už používateľ vie, že všetky súbory sú dokončené, tak toto je spôsob ako vykonať iba základnú kontrolu súborov a preskočiť úvodnú kontrolu hashov.
+Hash istej časti bude skontrolovaný pri prvom vyžiadaní peerom. Ak kontrola hashu zlyhá, všetky súbory v tomto torrente budú opätovne skontrolované.</translation>
     </message>
     <message>
         <source>Seed mode</source>
-        <translation type="unfinished" />
+        <translation>Režim seedovania</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Nevytvárať podpriečinok</translation>
+        <translation type="vanished">Stiahnuť</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -247,64 +220,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>Vaša rola ukladá torrenty do predvolených priečinkov.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>Všeobecné</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Sieť</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Úložisko</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Peery a trackery</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Správanie programu</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>Zobrazenie a oznámenia</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Sieťové spojenie</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Zabezpečenie a súkromie</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Ladenie spojenia</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Ukladanie a súbory torrentov</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Disk a pamäť</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Trackery</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Peery a seedovanie</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT a I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -358,7 +292,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Vynútiť spustenie torrentov</translation>
     </message>
 </context>
 <context>
@@ -504,7 +438,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>Správa ukladania</translation>
+        <translation type="vanished">Správa ukladania</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -568,7 +502,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Pamätať si voľbu</translation>
+        <translation type="vanished">Pamätať si voľbu</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -714,6 +648,10 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Signed in as</source>
         <translation>Prihlásený ako</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -775,7 +713,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Add Torrent Link...</source>
-        <translation>Pridať torrentový súbor...</translation>
+        <translation>Pridať odkaz na torrent...</translation>
     </message>
     <message>
         <source>Yes</source>
@@ -786,20 +724,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Nie</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Globálne rýchlostné obmedzenie nahrávania</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Globálne rýchlostné obmedzenie sťahovania</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>Ste si istý, že chcete ukončiť qBittorrent?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>Alternatívne rýchlostné obmedzenia</translation>
+        <translation type="vanished">Alternatívne rýchlostné obmedzenia</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -987,11 +917,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remove torrent and content</source>
-        <translation>Odstrániť torrent a obsah</translation>
+        <translation type="vanished">Odstrániť torrent a obsah</translation>
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation>Odstrániť torrent</translation>
+        <translation type="vanished">Odstrániť torrent</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -999,38 +929,22 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Obnoviť reláciu</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[POZASTAVENÉ]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>Globálne rýchlostné limity</translation>
     </message>
     <message>
-        <source>Pause Session</source>
+        <source>Pause session</source>
         <translation>Pozastaviť reláciu</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>Pozastaviť reláciu</translation>
     </message>
     <message>
@@ -1038,16 +952,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Obnoviť reláciu</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Obnoviť reláciu</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>Váš účet nemôže pridávať torrenty.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[POZASTAVENÉ]</translation>
     </message>
 </context>
 <context>
@@ -1115,18 +1021,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>Aktualizovať môj dynamický doménový názov</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Ponechať neúplné torrenty v:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Kopírovať .torrent súbory do:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">Kopírovať .torrent súbory po dokončení sťahovania do:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1420,7 +1314,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>Vymazať .torrent súbory po pridaní</translation>
+        <translation type="vanished">Vymazať .torrent súbory po pridaní</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1472,7 +1366,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>Ak sa zmení predvolená cesta pre ukladanie:</translation>
+        <translation type="vanished">Ak sa zmení predvolená cesta pre ukladanie:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1664,7 +1558,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>Interval uloženia dát obnovenia:</translation>
+        <translation type="vanished">Interval uloženia dát obnovenia:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1768,7 +1662,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>Overenie certifikátu sledovania HTTPS:</translation>
+        <translation type="vanished">Overenie certifikátu sledovania HTTPS:</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1788,7 +1682,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Don't create subfolder</source>
-        <translation>Nevytvárajte podpriečinok</translation>
+        <translation>Nevytvárať podpriečinok</translation>
     </message>
     <message>
         <source>Outgoing connections per second:</source>
@@ -1848,7 +1742,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Max active checking torrents:</source>
-        <translation>Maximum súbežne kontrolovaných torrentov:</translation>
+        <translation type="vanished">Maximum súbežne kontrolovaných torrentov:</translation>
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -2140,7 +2034,7 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
     </message>
     <message>
         <source>I2P (Experimental)</source>
-        <translation>I2P (experimentálne)</translation>
+        <translation type="vanished">I2P (experimentálne)</translation>
     </message>
     <message>
         <source>Disk IO type (requires restart):</source>
@@ -2191,10 +2085,6 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
         <translation>Schéma farieb:</translation>
     </message>
     <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">Zobraziť externú IP adresu v stavovom riadku</translation>
-    </message>
-    <message>
         <source>Fetched trackers</source>
         <translation>Získané trackery</translation>
     </message>
@@ -2229,10 +2119,6 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
     <message>
         <source>URL:</source>
         <translation>URL:</translation>
-    </message>
-    <message>
-        <source>Transfer list</source>
-        <translation type="vanished">Zoznam prenosov</translation>
     </message>
     <message>
         <source>The announce port must be between 0 and 65535.</source>
@@ -2272,7 +2158,7 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
     </message>
     <message>
         <source>Save statistics interval:</source>
-        <translation>Interval ukladania štatistík:</translation>
+        <translation type="vanished">Interval ukladania štatistík:</translation>
     </message>
     <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
@@ -2316,7 +2202,7 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
     </message>
     <message>
         <source>User interface language:</source>
-        <translation>Jazyk užívateľského rozhrania:</translation>
+        <translation type="vanished">Jazyk užívateľského rozhrania:</translation>
     </message>
     <message>
         <source>Merge trackers to existing torrent</source>
@@ -2496,7 +2382,7 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
     </message>
     <message>
         <source>Localization</source>
-        <translation>Lokalizácia</translation>
+        <translation type="vanished">Lokalizácia</translation>
     </message>
     <message>
         <source>(best choice if supported)</source>
@@ -2508,10 +2394,6 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Status bar</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2531,10 +2413,6 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Sessions count limit:</source>
         <translation type="unfinished" />
     </message>
@@ -2544,7 +2422,7 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Zoznam prenosov</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2556,7 +2434,7 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Ukladať karty hľadania</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2568,7 +2446,7 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>Zobraziť obsah torrentu a ďalšie voľby</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
@@ -2579,12 +2457,8 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Vyhľadávanie</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2592,7 +2466,7 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Príklad:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2608,7 +2482,7 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Ukladať aj výsledky hľadania</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2655,8 +2529,16 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
         <translation>Povoliť toto prihlásenie, keď existujú používateľské účty</translation>
     </message>
     <message>
-        <source>Also save search results</source>
-        <translation>Ukladať aj výsledky hľadania</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <source>Also when addition is cancelled</source>
@@ -2671,24 +2553,12 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
         <translation>Zmeny používateľov, rolí a prihlásení sa použijú okamžite.</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Nevytvárať podpriečinok</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Príklad:</translation>
-    </message>
-    <message>
         <source>I2P (experimental)</source>
         <translation>I2P (experimentálne)</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
         <translation>Uchovávať protokol aktivity WebUI počas:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>Ponechať neoznačené súbory v adresári &quot;.unwanted&quot;</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2727,10 +2597,6 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
         <translation>Priorita pamäte procesu:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Ukladať karty hľadania</translation>
-    </message>
-    <message>
         <source>Search UI</source>
         <translation>Prehľadávať UI</translation>
     </message>
@@ -2751,10 +2617,6 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
         <translation>Zobraziť okno pri pridaní torrentu</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>Uveďte IP adresy (alebo podsiete, napr. 0.0.0.0/24) reverzného proxy pre preposlanie adresy klienta (hlavička X-Forwarded-For). Použite &apos;;&apos; pre rozdelenie viacerých položiek.</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>Stavový riadok a protokol</translation>
     </message>
@@ -2765,14 +2627,6 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
     <message>
         <source>The settings below apply with OK or Apply.</source>
         <translation>Nastavenia nižšie sa použijú tlačidlom OK alebo Použiť.</translation>
-    </message>
-    <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Tip: Ohraničiť parameter úvodzovkami, aby nedošlo k odstrihnutiu textu za medzerou (napr. &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Zoznam prenosov</translation>
     </message>
     <message>
         <source>Until the first user account is created, this login always works.</source>
@@ -2799,24 +2653,68 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
         <translation>Keď sa zmení východzia cesta uloženia/nekompletných:</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>Zoznam povolených pre filtrovanie hodnôt HTTP hlaviček hostiteľa.
-Pre obranu proti DNS rebinding útokom,
-mali vložiť doménové názvy použité pre WebUI server.
-
-Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť masku &apos;*&apos;.</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>Zmenili ste adresu, port alebo nastavenie HTTPS WebUI. Uložením sa WebUI presunie, takže Možnosti uložia, zatvoria a znova načítajú stránku, rovnako ako OK. Ak sa stránka nevráti, otvorte WebUI na novej adrese.\n\nUložiť aj tak?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>zamknúť na:</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">Vymazať tiež .torrent súbory, ktorých pridanie zlyhalo</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>Pre nedokončené torrenty použiť inú cestu:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3240,7 +3138,7 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Stiahnuť</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3285,15 +3183,15 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Štatistika používateľa</translation>
+        <translation type="vanished">Štatistika používateľa</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Štatistika vyrovnávacej pamäte</translation>
+        <translation type="vanished">Štatistika vyrovnávacej pamäte</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Čítaní z vyrovnávacej pamäte:</translation>
+        <translation type="vanished">Čítaní z vyrovnávacej pamäte:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3305,19 +3203,19 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>Celkové ratio:</translation>
+        <translation type="vanished">Celkové ratio:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>Celkovo stiahnuté:</translation>
+        <translation type="vanished">Celkovo stiahnuté:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>Zahodené od spustenia:</translation>
+        <translation type="vanished">Zahodené od spustenia:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>Celkovo odoslané:</translation>
+        <translation type="vanished">Celkovo odoslané:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3325,7 +3223,7 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Štatistika činnosti</translation>
+        <translation type="vanished">Štatistika činnosti</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3333,11 +3231,11 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Preťaženie vyrovnávacej pamäte zápisu:</translation>
+        <translation type="vanished">Preťaženie vyrovnávacej pamäte zápisu:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Preťaženie vyrovnávacej pamäte čítania:</translation>
+        <translation type="vanished">Preťaženie vyrovnávacej pamäte čítania:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
@@ -3345,7 +3243,7 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Štatistika trackera</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3353,7 +3251,7 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Oneskorenie požiadavky:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3440,10 +3338,6 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
         <translation>Obdobie</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>Oneskorenie požiadavky:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>Beží:</translation>
     </message>
@@ -3494,6 +3388,34 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>Sťahovania pridané cez WebUI, tento mesiac</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3632,7 +3554,7 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Vynútiť spustenie torrentov</translation>
     </message>
 </context>
 <context>
@@ -4340,6 +4262,22 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
         <source>Action when the limit is reached</source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>about</name>
@@ -4508,7 +4446,7 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>Filter</source>
-        <translation>Filter</translation>
+        <translation type="vanished">Filter</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4520,7 +4458,7 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>out of</source>
-        <translation>mimo</translation>
+        <translation type="vanished">mimo</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4528,11 +4466,11 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>Warning</source>
-        <translation>Upozornenie</translation>
+        <translation type="vanished">Upozornenie</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>Zväčšite šírku okna pre zobrazenie ďalších filtrov</translation>
+        <translation type="vanished">Zväčšite šírku okna pre zobrazenie ďalších filtrov</translation>
     </message>
     <message>
         <source>to</source>
@@ -4540,15 +4478,15 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>Results</source>
-        <translation>Výsledky</translation>
+        <translation type="vanished">Výsledky</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>zobrazené</translation>
+        <translation type="vanished">zobrazené</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>Kliknite na tlačidlo "Vyhľadať pluginy..." vpravo dole v okne, aby ste nejaké nainštalovali.</translation>
+        <translation type="vanished">Kliknite na tlačidlo "Vyhľadať pluginy..." vpravo dole v okne, aby ste nejaké nainštalovali.</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4560,10 +4498,6 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>Min size prefix</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start a search above.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -4601,6 +4535,18 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Zadajte hľadanie vyššie a stlačte Enter.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4640,10 +4586,6 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     <message>
         <source>Search plugins</source>
         <translation>Pluginy vyhľadávania</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Varovanie: Uistite sa, že dodržiavate zákony Vašej krajiny o ochrane duševného vlastníctva keď sťahujete torrenty z ktoréhokoľvek z týchto vyhľadávačov.</translation>
     </message>
 </context>
 <context>
@@ -4767,7 +4709,7 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Vynútiť spustenie torrentov</translation>
     </message>
 </context>
 <context>
@@ -4793,7 +4735,7 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Fórum:</translation>
+        <translation type="vanished">Fórum:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4837,7 +4779,7 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent bol vytvorený s následujúcimi knižnicami:</translation>
+        <translation type="vanished">qBittorrent bol vytvorený s následujúcimi knižnicami:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4849,7 +4791,7 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>The free IP to Country Lite database by DB-IP is used for resolving the countries of peers. The database is licensed under the Creative Commons Attribution 4.0 International License</source>
-        <translation>Bezplatná databáza IP to Country Lite od DB-IP sa používa na riešenie krajín peerov. Databáza je licencovaná podľa medzinárodnej licencie Creative Commons Attribution 4.0</translation>
+        <translation>Bezplatná databáza IP to Country Lite od DB-IP sa používa na zisťovanie krajín peerov. Databáza je licencovaná podľa medzinárodnej licencie Creative Commons Attribution 4.0</translation>
     </message>
     <message>
         <source>Authors</source>
@@ -4890,6 +4832,14 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     <message>
         <source>qBittorrent project:</source>
         <translation>Projekt qBittorrent:</translation>
+    </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4943,7 +4893,7 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>Close tab</source>
-        <translation>Zatvoriť kartu</translation>
+        <translation type="vanished">Zatvoriť kartu</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4955,11 +4905,11 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>Zatvoriť všetky karty</translation>
+        <translation type="vanished">Zatvoriť všetky karty</translation>
     </message>
     <message>
         <source>Refresh tab</source>
-        <translation>Obnoviť kartu</translation>
+        <translation type="vanished">Obnoviť kartu</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5032,6 +4982,10 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     <message>
         <source>Searching: %1</source>
         <translation>Hľadá sa: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5174,6 +5128,18 @@ Použite &apos;;&apos; pre oddelenie viacerých položiek. Môžete použiť mas
     <message>
         <source>Details</source>
         <translation>Podrobnosti</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5414,7 +5380,7 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     </message>
     <message>
         <source>Don't create subfolder</source>
-        <translation>Nevytvárať podzložku</translation>
+        <translation>Nevytvárať podpriečinok</translation>
     </message>
     <message>
         <source>Add Tags:</source>
@@ -5450,11 +5416,7 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Nevytvárať podpriečinok</translation>
+        <translation>Importovať</translation>
     </message>
 </context>
 <context>
@@ -5497,7 +5459,7 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Vynútiť spustenie torrentov</translation>
     </message>
 </context>
 <context>
@@ -5665,6 +5627,10 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
         <source>WebUI Activity</source>
         <translation>Aktivita WebUI</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5730,10 +5696,6 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     <message>
         <source>Category does not exist</source>
         <translation>Kategória neexistuje</translation>
-    </message>
-    <message>
-        <source>Torrent share limits</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Torrent share limits</source>
@@ -5805,7 +5767,7 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>Zatvoriť kartu</translation>
+        <translation type="vanished">Zatvoriť kartu</translation>
     </message>
 </context>
 <context>
@@ -5868,12 +5830,6 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     <message>
         <source>Unable to create torrent.</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Private
-                torrent (Won't distribute on DHT network)</source>
-        <translation type="vanished">Súkromný
-                torrent (nebude sa šíriť pomocou siete DHT)</translation>
     </message>
     <message>
         <source>Unable to export torrent file</source>
@@ -5980,14 +5936,6 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
         <translation>Webové Seedy</translation>
     </message>
     <message>
-        <source>Start
-                seeding
-                immediately</source>
-        <translation type="vanished">Začať
-                seedovať
-                okamžite</translation>
-    </message>
-    <message>
         <source>Format</source>
         <translation type="unfinished" />
     </message>
@@ -6037,7 +5985,7 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Áno</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -6045,11 +5993,11 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
+        <translation>Nastavte veľkosť dielčích súborov pre súbory väčšie ako:</translation>
     </message>
     <message>
         <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
+        <translation>Súkromný torrent (nebude sa šíriť pomocou siete DHT)</translation>
     </message>
     <message>
         <source>Ignore Dotfiles</source>
@@ -6057,43 +6005,23 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     </message>
     <message>
         <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation>Nastavte veľkosť dielčích súborov pre súbory väčšie ako:</translation>
+        <translation>Začať seedovať ihneď</translation>
     </message>
     <message>
         <source>Optimize alignment</source>
         <translation>Optimalizovať radenie súborov</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Súkromný torrent (nebude sa šíriť pomocou siete DHT)</translation>
+        <source>No</source>
+        <translation>Nie</translation>
     </message>
     <message>
-        <source>Start seeding immediately</source>
-        <translation>Začať seedovať ihneď</translation>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Stiahnuť</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Magnet link</translation>
@@ -6108,7 +6036,7 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     </message>
     <message>
         <source>URLs</source>
-        <translation type="unfinished" />
+        <translation>URL adresy</translation>
     </message>
     <message>
         <source>Add Torrent Links</source>
@@ -6167,7 +6095,7 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     </message>
     <message>
         <source>Speed limits</source>
-        <translation type="unfinished" />
+        <translation>Rýchlostné obmedzenia</translation>
     </message>
     <message>
         <source>Alternative download speed</source>
@@ -6179,27 +6107,23 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>Použiť</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>Odosielanie:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation type="unfinished" />
+        <translation>Alternatívne rýchlostné obmedzenia</translation>
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>Sťahovanie:</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation>Rýchlostné obmedzenia</translation>
     </message>
 </context>
 <context>
@@ -6230,10 +6154,6 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     <message>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
         <translation>Vymeniť tento API kľúč? Súčasný kľúč prestane okamžite fungovať a vygeneruje sa nový kľúč.</translation>
-    </message>
-    <message>
-        <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
-        <translation>Vygenerovať API kľúč? Tento kľúč bude možné použiť na komunikáciu s qBittorrent API.</translation>
     </message>
 </context>
 <context>
@@ -6275,19 +6195,19 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>min</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Predvolený</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
+        <translation>Povoliť super seeding pre torrent</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
-        <translation type="unfinished" />
+        <translation>Čas neaktívneho seedovania:</translation>
     </message>
     <message>
         <source>Match all the limits</source>
@@ -6295,7 +6215,7 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     </message>
     <message>
         <source>Ratio:</source>
-        <translation type="unfinished" />
+        <translation>Pomer:</translation>
     </message>
     <message>
         <source>Match any limit</source>
@@ -6303,7 +6223,7 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     </message>
     <message>
         <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
+        <translation>Odstrániť torrent a jeho obsah</translation>
     </message>
     <message>
         <source>Share limit values cannot be empty or invalid.</source>
@@ -6311,7 +6231,7 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     </message>
     <message>
         <source>Action when the limit is reached:</source>
-        <translation type="unfinished" />
+        <translation>Akcia pri dosiahnutí limitu:</translation>
     </message>
     <message>
         <source>From category (%1)</source>
@@ -6319,7 +6239,7 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     </message>
     <message>
         <source>Set to</source>
-        <translation type="unfinished" />
+        <translation>Nastaviť na</translation>
     </message>
     <message>
         <source>From category</source>
@@ -6327,59 +6247,27 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     </message>
     <message>
         <source>Default (%1)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Seeding time:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Unlimited</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Stop torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation>Akcia pri dosiahnutí limitu:</translation>
-    </message>
-    <message>
-        <source>Default (%1)</source>
         <translation>Predvolená (%1)</translation>
-    </message>
-    <message>
-        <source>Inactive seeding time:</source>
-        <translation>Čas neaktívneho seedovania:</translation>
-    </message>
-    <message>
-        <source>Mode:</source>
-        <translation>Režim:</translation>
-    </message>
-    <message>
-        <source>Ratio:</source>
-        <translation>Pomer:</translation>
     </message>
     <message>
         <source>Seeding time:</source>
         <translation>Čas seedovania:</translation>
     </message>
     <message>
-        <source>Set to</source>
-        <translation>Nastaviť na</translation>
-    </message>
-    <message>
         <source>Unlimited</source>
         <translation>Neobmedzené</translation>
+    </message>
+    <message>
+        <source>Stop torrent</source>
+        <translation>Zastaviť torrent</translation>
+    </message>
+    <message>
+        <source>Mode:</source>
+        <translation>Režim:</translation>
+    </message>
+    <message>
+        <source>Remove torrent</source>
+        <translation>Odstrániť torrent</translation>
     </message>
 </context>
 <context>
@@ -6391,6 +6279,65 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>Všeobecné</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Sieť</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Úložisko</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Peery a trackery</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Správanie programu</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Zobrazenie a oznámenia</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Sieťové spojenie</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Zabezpečenie a súkromie</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Ladenie spojenia</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Ukladanie a súbory torrentov</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Disk a pamäť</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Trackery</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Peery a seedovanie</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT a I2P</translation>
     </message>
 </context>
 <context>
@@ -6420,11 +6367,11 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
         <translation>Pridať používateľa...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the role '%1'?</source>
         <translation>Naozaj chcete odstrániť rolu „%1“?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the user '%1'?</source>
         <translation>Naozaj chcete odstrániť používateľa „%1“?</translation>
     </message>
     <message>
@@ -6564,7 +6511,7 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
         <translation>Heslo musí mať aspoň %1 znakov.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>Heslá sa nezhodujú.</translation>
     </message>
     <message>
@@ -6574,6 +6521,58 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>Vaše heslo bolo zmenené. Ostatné prehliadače a zariadenia, kde ste boli prihlásení, boli odhlásené.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6593,6 +6592,18 @@ Podporuje formáty: S01E01, 1x1, 2017.12.31 a 31.12.2017 (podporuje aj formáty 
     <message>
         <source>Time</source>
         <translation>Čas</translation>
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

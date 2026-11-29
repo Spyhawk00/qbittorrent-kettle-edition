@@ -19,10 +19,6 @@
         <translation>Käynnistä torrent</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Ohita tarkistussumman lasku</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Torrentien hallintatila:</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>Lataa järjestyksessä</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">Koko:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>Tallennuskohde</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Torrentin asetukset</translation>
+        <translation type="vanished">Torrentin asetukset</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -137,10 +129,6 @@
     <message>
         <source>Filter files...</source>
         <translation>Suodata tiedostoja...</translation>
-    </message>
-    <message>
-        <source>Add Torrent</source>
-        <translation type="vanished">Lisää torrent</translation>
     </message>
     <message>
         <source>Use another path for incomplete torrent</source>
@@ -192,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Tiedostot</translation>
+        <translation type="vanished">Tiedostot</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>Rajoita latausnopeutta</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (Vapaata levytilaa: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -217,19 +201,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Älä luo alikansiota</translation>
+        <translation type="vanished">Lataa</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -247,64 +219,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>Roolisi tallentaa torrentit oletuskansioihin.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>Yleiset</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Verkko</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Tallennus</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Vertaiset ja seurantapalvelimet</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Ohjelman toiminta</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>Näyttö ja ilmoitukset</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Verkkoyhteys</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Turvallisuus ja yksityisyys</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Yhteyden hienosäätö</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Tallennus ja torrent-tiedostot</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Levy ja muisti</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Seurantapalvelimet</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Vertaiset ja jakaminen</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT ja I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -504,7 +437,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>Tallennuksen hallinta</translation>
+        <translation type="vanished">Tallennuksen hallinta</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -568,7 +501,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Muista valinta</translation>
+        <translation type="vanished">Muista valinta</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -683,10 +616,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Virhe:</translation>
     </message>
     <message>
-        <source>Could not contact qBittorrent.</source>
-        <translation type="vanished">qBittorrentiin ei saatu yhteyttä.</translation>
-    </message>
-    <message>
         <source>BitTorrent session shutdown timeout must be between -1 and 2147483647.</source>
         <translation type="unfinished" />
     </message>
@@ -717,6 +646,10 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Signed in as</source>
         <translation>Kirjautunut käyttäjänä</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -790,20 +723,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Ei</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Yleinen lähetysnopeusrajoitus</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Yleinen latausnopeusrajoitus</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>Haluatko varmasti lopettaa qBittorrentin?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>Vaihtoehtoiset nopeusrajoitukset</translation>
+        <translation type="vanished">Vaihtoehtoiset nopeusrajoitukset</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -991,11 +916,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remove torrent and content</source>
-        <translation>Poista Torrent and content</translation>
+        <translation type="vanished">Poista Torrent and content</translation>
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation>Poista torrentti</translation>
+        <translation type="vanished">Poista torrentti</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -1003,38 +928,22 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Jatka istuntoa</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[KESKEYTETTY]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>Yleiset nopeusrajoitukset</translation>
     </message>
     <message>
-        <source>Pause Session</source>
+        <source>Pause session</source>
         <translation>Keskeytä istunto</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>Keskeytä istunto</translation>
     </message>
     <message>
@@ -1042,16 +951,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Jatka istuntoa</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Jatka istuntoa</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>Tilisi ei voi lisätä torrentteja.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[KESKEYTETTY]</translation>
     </message>
 </context>
 <context>
@@ -1119,18 +1020,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>Päivitä dynaamisen verkkotunnukseni nimi</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Säilytä keskeneräiset torrentit kohteeseen:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Kopioi .torrent-tiedostot kohteeseen:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">Kopioi valmistuneiden latausten .torrent-tiedostot kohteeseen:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1424,7 +1313,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>Poista .torrent-tiedostot lisäämisen jälkeen</translation>
+        <translation type="vanished">Poista .torrent-tiedostot lisäämisen jälkeen</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1476,7 +1365,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>Tallennuksen oletussijainnin muuttuessa:</translation>
+        <translation type="vanished">Tallennuksen oletussijainnin muuttuessa:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1668,7 +1557,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>Tallenna resume tiedot interval:</translation>
+        <translation type="vanished">Tallenna resume tiedot interval:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1772,7 +1661,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>Validate HTTPS seurantapalvelin certificate:</translation>
+        <translation type="vanished">Validate HTTPS seurantapalvelin certificate:</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1852,7 +1741,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Max active checking torrents:</source>
-        <translation>Max aktiivinen tarkistus torrents:</translation>
+        <translation type="vanished">Max aktiivinen tarkistus torrents:</translation>
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -2144,7 +2033,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     </message>
     <message>
         <source>I2P (Experimental)</source>
-        <translation>I2P (kokeellinen)</translation>
+        <translation type="vanished">I2P (kokeellinen)</translation>
     </message>
     <message>
         <source>Disk IO type (requires restart):</source>
@@ -2195,10 +2084,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
         <translation>Väriteema:</translation>
     </message>
     <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">Näytä ulkoinen IP tilarivillä</translation>
-    </message>
-    <message>
         <source>Fetched trackers</source>
         <translation>Noudetut seurantapalvelimet</translation>
     </message>
@@ -2233,10 +2118,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     <message>
         <source>URL:</source>
         <translation>URL:</translation>
-    </message>
-    <message>
-        <source>Transfer list</source>
-        <translation type="vanished">Siirtoluettelo</translation>
     </message>
     <message>
         <source>The announce port must be between 0 and 65535.</source>
@@ -2276,7 +2157,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     </message>
     <message>
         <source>Save statistics interval:</source>
-        <translation>Tallenna statistics interval:</translation>
+        <translation type="vanished">Tallenna statistics interval:</translation>
     </message>
     <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
@@ -2320,7 +2201,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     </message>
     <message>
         <source>User interface language:</source>
-        <translation>Käyttöliittymän kieli:</translation>
+        <translation type="vanished">Käyttöliittymän kieli:</translation>
     </message>
     <message>
         <source>Merge trackers to existing torrent</source>
@@ -2451,10 +2332,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
         <translation>SMTP-salaus:</translation>
     </message>
     <message>
-        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
-        <translation type="vanished">Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</translation>
-    </message>
-    <message>
         <source>Default port</source>
         <translation>Oletusportti</translation>
     </message>
@@ -2504,7 +2381,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     </message>
     <message>
         <source>Localization</source>
-        <translation>Lokalisointi</translation>
+        <translation type="vanished">Lokalisointi</translation>
     </message>
     <message>
         <source>(best choice if supported)</source>
@@ -2519,16 +2396,12 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Status bar</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Notification</source>
         <translation type="unfinished" />
     </message>
     <message>
         <source>Could not contact qBittorrent.</source>
-        <translation type="unfinished" />
+        <translation>qBittorrentiin ei saatu yhteyttä.</translation>
     </message>
     <message>
         <source>Separate multiple emails with a semicolon.</source>
@@ -2536,10 +2409,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     </message>
     <message>
         <source>Allow multiple connections from the same Peer ID:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2552,7 +2421,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Siirtolista</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2564,7 +2433,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Tallenna hakuvälilehdet</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2576,7 +2445,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>Näytä torrentin sisältö ja valinnat</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
@@ -2587,12 +2456,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Etsi</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2600,7 +2465,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Esimerkki:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2616,7 +2481,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Tallenna myös hakutulokset</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2663,8 +2528,16 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
         <translation>Salli tämä kirjautuminen, kun käyttäjätilejä on</translation>
     </message>
     <message>
-        <source>Also save search results</source>
-        <translation>Tallenna myös hakutulokset</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <source>Also when addition is cancelled</source>
@@ -2679,24 +2552,12 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
         <translation>Käyttäjien, roolien ja kirjautumisten muutokset tulevat voimaan heti.</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Älä luo alikansiota</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Esimerkki:</translation>
-    </message>
-    <message>
         <source>I2P (experimental)</source>
         <translation>I2P (kokeellinen)</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
         <translation>Säilytä WebUI-toimintaloki:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>Säilytä valitsemattomat tiedostot &quot;.unwanted&quot;-kansiossa</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2731,10 +2592,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
         <translation>Prosessin muistin prioriteetti:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Tallenna hakuvälilehdet</translation>
-    </message>
-    <message>
         <source>Search settings</source>
         <translation>Etsi asetuksista</translation>
     </message>
@@ -2751,10 +2608,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
         <translation>Näytä ikkuna torrentia lisättäessä</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>Tilapalkki ja loki</translation>
     </message>
@@ -2765,14 +2618,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     <message>
         <source>The settings below apply with OK or Apply.</source>
         <translation>Alla olevat asetukset tulevat voimaan OK- tai Käytä-painikkeella.</translation>
-    </message>
-    <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Siirtolista</translation>
     </message>
     <message>
         <source>Until the first user account is created, this login always works.</source>
@@ -2795,24 +2640,80 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
         <translation>Varoitus! Tietojen menetys on mahdollista!</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>Muutit WebUI:n osoitetta, porttia tai HTTPS-asetusta. Tallennus siirtää WebUI:n, joten Asetukset tallentaa, sulkeutuu ja lataa sivun uudelleen kuten OK. Jos sivu ei palaa, avaa WebUI uudessa osoitteessa.\n\nTallennetaanko silti?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>lukitse:</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">Poista myös torrent-tiedostot, joiden lisääminen peruutettiin</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>Käytä keskeneräisille torrenteille eri sijaintia:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</translation>
+    </message>
+    <message>
+        <source>Search UI</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Maximum active checking torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>When Default Save/Incomplete Path changed:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3236,7 +3137,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Lataa</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3281,15 +3182,15 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Käyttäjätilastot</translation>
+        <translation type="vanished">Käyttäjätilastot</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Välimuistitilastot</translation>
+        <translation type="vanished">Välimuistitilastot</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Luetut välimuistin osumat:</translation>
+        <translation type="vanished">Luetut välimuistin osumat:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3301,19 +3202,19 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>Jakosuhde yhteensä:</translation>
+        <translation type="vanished">Jakosuhde yhteensä:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>Yhteensä ladattu:</translation>
+        <translation type="vanished">Yhteensä ladattu:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>Hukattu tässä istunnossa:</translation>
+        <translation type="vanished">Hukattu tässä istunnossa:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>Lähetetty kaikkiaan:</translation>
+        <translation type="vanished">Lähetetty kaikkiaan:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3321,7 +3222,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Suorituskykytilastot</translation>
+        <translation type="vanished">Suorituskykytilastot</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3329,11 +3230,11 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Kirjoitusvälimuistin ylikuormitus:</translation>
+        <translation type="vanished">Kirjoitusvälimuistin ylikuormitus:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Lukuvälimuistin ylikuormitus:</translation>
+        <translation type="vanished">Lukuvälimuistin ylikuormitus:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
@@ -3341,7 +3242,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation>Seurantapalvelimen tilastot</translation>
+        <translation type="vanished">Seurantapalvelimen tilastot</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3349,7 +3250,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Pyynnön viive:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3436,10 +3337,6 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
         <translation>Ajanjakso</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>Pyynnön viive:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>Käynnissä:</translation>
     </message>
@@ -3490,6 +3387,34 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>WebUI:n kautta lisätyt lataukset, tässä kuussa</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4336,6 +4261,22 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
         <source>Action when the limit is reached</source>
         <translation>Toiminto rajan täyttyessä</translation>
     </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>about</name>
@@ -4504,7 +4445,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>Filter</source>
-        <translation>Suodatin</translation>
+        <translation type="vanished">Suodatin</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4516,7 +4457,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>out of</source>
-        <translation>/</translation>
+        <translation type="vanished">/</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4524,11 +4465,11 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>Warning</source>
-        <translation>Varoitus</translation>
+        <translation type="vanished">Varoitus</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>Levennä ikkunaa nähdäksesi lisäsuodattimet</translation>
+        <translation type="vanished">Levennä ikkunaa nähdäksesi lisäsuodattimet</translation>
     </message>
     <message>
         <source>to</source>
@@ -4536,15 +4477,15 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>Results</source>
-        <translation>Tulokset</translation>
+        <translation type="vanished">Tulokset</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>näytetään</translation>
+        <translation type="vanished">näytetään</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>Click the "haku plugins..." button at the bottom right of the window to install some.</translation>
+        <translation type="vanished">Click the "haku plugins..." button at the bottom right of the window to install some.</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4560,7 +4501,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>Start a search above.</source>
-        <translation>Aloita haku yllä.</translation>
+        <translation type="vanished">Aloita haku yllä.</translation>
     </message>
     <message>
         <source>Max size prefix</source>
@@ -4597,6 +4538,18 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Kirjoita haku yläpuolelle ja paina Enter.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4636,10 +4589,6 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     <message>
         <source>Search plugins</source>
         <translation>Hakuliitännäiset</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Varoitus: Muista noudattaa maasi tekijänoikeuslakeja, kun lataat torrentteja mistä tahansa näistä hakukoneista.</translation>
     </message>
 </context>
 <context>
@@ -4789,7 +4738,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Foorumi:</translation>
+        <translation type="vanished">Foorumi:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4833,7 +4782,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent rakennettiin käyttäen seuraavia kirjastoja:</translation>
+        <translation type="vanished">qBittorrent rakennettiin käyttäen seuraavia kirjastoja:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4887,6 +4836,14 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
         <source>qBittorrent project:</source>
         <translation>qBittorrent-projekti:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4939,7 +4896,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>Close tab</source>
-        <translation>Sulje välilehti</translation>
+        <translation type="vanished">Sulje välilehti</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4951,11 +4908,11 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>Sulje kaikki välilehdet</translation>
+        <translation type="vanished">Sulje kaikki välilehdet</translation>
     </message>
     <message>
         <source>Refresh tab</source>
-        <translation>Päivitä välilehti</translation>
+        <translation type="vanished">Päivitä välilehti</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5028,6 +4985,10 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     <message>
         <source>Searching: %1</source>
         <translation>Haetaan: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5170,6 +5131,18 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</tr
     <message>
         <source>Details</source>
         <translation>Tiedot</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5446,11 +5419,7 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Älä luo alikansiota</translation>
+        <translation>Tuo</translation>
     </message>
 </context>
 <context>
@@ -5661,6 +5630,10 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
         <source>WebUI Activity</source>
         <translation>WebUI-toiminta</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5726,10 +5699,6 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     <message>
         <source>Category does not exist</source>
         <translation>Category does not exist</translation>
-    </message>
-    <message>
-        <source>Torrent share limits</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Torrent share limits</source>
@@ -5801,7 +5770,7 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>Sulje välilehti</translation>
+        <translation type="vanished">Sulje välilehti</translation>
     </message>
 </context>
 <context>
@@ -5866,12 +5835,6 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
         <translation>Torrentia ei voitu luoda.</translation>
     </message>
     <message>
-        <source>Private
-                torrent (Won't distribute on DHT network)</source>
-        <translation type="vanished">Yksityinen
-                torrent (ei jaeta DHT-verkossa)</translation>
-    </message>
-    <message>
         <source>Unable to export torrent file</source>
         <translation>Torrent-tiedostoa ei voitu viedä</translation>
     </message>
@@ -5920,12 +5883,6 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
         <translation>Tila</translation>
     </message>
     <message>
-        <source>Align to piece boundary for files larger
-                than:</source>
-        <translation type="vanished">Align to piece boundary for files larger
-                than:</translation>
-    </message>
-    <message>
         <source>Select file/folder to share:</source>
         <translation>Valitse jaettava tiedosto tai kansio:</translation>
     </message>
@@ -5948,12 +5905,6 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     <message>
         <source>Unable to load torrent creation tasks</source>
         <translation>Torrentin luontitehtäviä ei voitu ladata</translation>
-    </message>
-    <message>
-        <source>Optimize
-                    alignment</source>
-        <translation type="vanished">Optimize
-                    alignment</translation>
     </message>
     <message>
         <source>N/A</source>
@@ -5986,14 +5937,6 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     <message>
         <source>Web Seeds</source>
         <translation>Web-jakolähteet</translation>
-    </message>
-    <message>
-        <source>Start
-                seeding
-                immediately</source>
-        <translation type="vanished">Aloita
-                jakaminen
-                heti</translation>
     </message>
     <message>
         <source>Format</source>
@@ -6045,7 +5988,7 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Kyllä</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -6057,7 +6000,7 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     </message>
     <message>
         <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
+        <translation>Yksityinen torrent (Ei jaeta DHT-verkossa)</translation>
     </message>
     <message>
         <source>Ignore Dotfiles</source>
@@ -6065,39 +6008,23 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     </message>
     <message>
         <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
+        <translation>Käynnistä jako välittömästi</translation>
     </message>
     <message>
         <source>Optimize alignment</source>
         <translation>Optimoi kohdistus</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Yksityinen torrent (Ei jaeta DHT-verkossa)</translation>
+        <source>No</source>
+        <translation>Ei</translation>
     </message>
     <message>
-        <source>Start seeding immediately</source>
-        <translation>Käynnistä jako välittömästi</translation>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Lataa</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Magnet-linkki</translation>
@@ -6171,7 +6098,7 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     </message>
     <message>
         <source>Speed limits</source>
-        <translation type="unfinished" />
+        <translation>Nopeusrajoitukset</translation>
     </message>
     <message>
         <source>Alternative download speed</source>
@@ -6183,27 +6110,23 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>Toteuta</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>Lähetys:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation type="unfinished" />
+        <translation>Vaihtoehtoiset nopeusrajoitukset</translation>
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>Lataus:</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation>Nopeusrajoitukset</translation>
     </message>
 </context>
 <context>
@@ -6224,10 +6147,6 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
 <context>
     <name>confirmRotateAPIKeyDialog</name>
     <message>
-        <source>Generate an API key? This key can be used to interact with qBittorrent's API.</source>
-        <translation>Luodaanko API-avain? Tätä avainta voidaan käyttää qBittorrentin API-rajapinnan käyttämiseen.</translation>
-    </message>
-    <message>
         <source>Delete this API key? The current key will immediately stop working.</source>
         <translation>Poistetaanko tämä API-avain? Nykyinen avain lakkaa välittömästi toimimasta.</translation>
     </message>
@@ -6236,8 +6155,8 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
         <translation>Rotate this API avain? The current avain will immediately stop working and a new avain will be generated.</translation>
     </message>
     <message>
-        <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
-        <translation>luo an API avain? This avain can be used to interact with qBittorrent&apos;s API.</translation>
+        <source>Generate an API key? This key can be used to interact with qBittorrent's API.</source>
+        <translation>luo an API avain? This avain can be used to interact with qBittorrent's API.</translation>
     </message>
 </context>
 <context>
@@ -6279,15 +6198,15 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>min</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Oletus</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
+        <translation>Käytä torrentille superjakoa</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
@@ -6299,7 +6218,7 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     </message>
     <message>
         <source>Ratio:</source>
-        <translation type="unfinished" />
+        <translation>Jakosuhde:</translation>
     </message>
     <message>
         <source>Match any limit</source>
@@ -6307,7 +6226,7 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     </message>
     <message>
         <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
+        <translation>Poista torrent ja sen sisältö</translation>
     </message>
     <message>
         <source>Share limit values cannot be empty or invalid.</source>
@@ -6343,7 +6262,7 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     </message>
     <message>
         <source>Stop torrent</source>
-        <translation type="unfinished" />
+        <translation>Pysäytä torrent</translation>
     </message>
     <message>
         <source>Mode:</source>
@@ -6351,11 +6270,7 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Ratio:</source>
-        <translation>Jakosuhde:</translation>
+        <translation>Poista torrentti</translation>
     </message>
 </context>
 <context>
@@ -6367,6 +6282,65 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>Yleiset</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Verkko</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Tallennus</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Vertaiset ja seurantapalvelimet</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Ohjelman toiminta</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Näyttö ja ilmoitukset</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Verkkoyhteys</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Turvallisuus ja yksityisyys</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Yhteyden hienosäätö</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Tallennus ja torrent-tiedostot</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Levy ja muisti</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Seurantapalvelimet</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Vertaiset ja jakaminen</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT ja I2P</translation>
     </message>
 </context>
 <context>
@@ -6396,11 +6370,11 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
         <translation>Lisää käyttäjä...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the role '%1'?</source>
         <translation>Haluatko varmasti poistaa roolin ”%1”?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the user '%1'?</source>
         <translation>Haluatko varmasti poistaa käyttäjän ”%1”?</translation>
     </message>
     <message>
@@ -6540,7 +6514,7 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
         <translation>Salasanan on oltava vähintään %1 merkkiä pitkä.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>Salasanat eivät täsmää.</translation>
     </message>
     <message>
@@ -6550,6 +6524,58 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>Salasanasi vaihdettiin. Muut selaimet ja laitteet, joissa olit kirjautuneena, kirjattiin ulos.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6569,6 +6595,18 @@ Nämä muodot ovat tuetut: S01E01, 1x1, 2017.12.31 ja 31.12.2017 (päiväysmuodo
     <message>
         <source>Time</source>
         <translation>Aika</translation>
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

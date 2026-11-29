@@ -19,10 +19,6 @@
         <translation>Aviar lo torrent</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Verificar pas las donadas del torrent</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Mòde de gestion de torrent :</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>Telecargament sequencial</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">Talha :</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>Enregistrar jos</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Paramètres del torrent</translation>
+        <translation type="vanished">Paramètres del torrent</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -188,7 +180,7 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Fichièrs</translation>
+        <translation type="vanished">Fichièrs</translation>
     </message>
     <message>
         <source>Limit download rate</source>
@@ -209,15 +201,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Telecargar</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -231,64 +215,29 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>Vòstre ròtle enregistra los torrents dins los dossièrs per defaut.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>General</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Ret</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Emmagazinatge</translation>
+        <source>Torrent options</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Pars e trackers</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Compòrtament del programa</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Display and notifications</source>
-        <translation>Afichatge e notificacions</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Connexion de ret</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Seguretat e vida privada</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Reglatge de la connexion</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Enregistrament e fichièrs torrent</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Disc e memòria</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Trackers</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Pars e partiment</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT e I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -487,10 +436,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Saving Management</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Download rate threshold must be greater than 0.</source>
         <translation type="unfinished" />
     </message>
@@ -552,7 +497,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Se remembrar de la causida</translation>
+        <translation type="vanished">Se remembrar de la causida</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -698,6 +643,10 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Signed in as</source>
         <translation>Connectat coma</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -770,19 +719,7 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Non</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Limit global de la velocitat de mandadís</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Limit global de la velocitat de recepcion</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Alternative speed limits</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -887,7 +824,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remove</source>
-        <translation type="unfinished" />
+        <translation>Levar</translation>
     </message>
     <message>
         <source>Execution Log</source>
@@ -970,24 +907,16 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Seleccionar tot</translation>
     </message>
     <message>
-        <source>Remove torrent and content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Info Hash v2</source>
         <translation type="unfinished" />
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Reprene la session</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
+        <translation>[EN PAUSA]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
@@ -995,43 +924,19 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>Metre la session en pausa</translation>
     </message>
     <message>
         <source>Pause Session</source>
         <translation>Metre la session en pausa</translation>
     </message>
     <message>
-        <source>Pause session</source>
-        <translation>Metre la session en pausa</translation>
-    </message>
-    <message>
-        <source>Remove</source>
-        <translation>Levar</translation>
-    </message>
-    <message>
         <source>Resume Session</source>
         <translation>Reprene la session</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Reprene la session</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>Vòstre compte pòt pas apondre de torrents.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[EN PAUSA]</translation>
     </message>
 </context>
 <context>
@@ -1098,10 +1003,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Update my dynamic domain name</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -1395,10 +1296,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Delete .torrent files afterwards</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Download rate threshold:</source>
         <translation type="unfinished" />
     </message>
@@ -1444,10 +1341,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Relocate torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>When Default Save Path changed:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -1639,10 +1532,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Save resume data interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Always announce to all trackers in a tier:</source>
         <translation type="unfinished" />
     </message>
@@ -1743,10 +1632,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Validate HTTPS tracker certificate:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Peer connection protocol:</source>
         <translation type="unfinished" />
     </message>
@@ -1820,10 +1705,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Maximum outstanding requests to a single peer:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Max active checking torrents:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2111,10 +1992,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>I2P (Experimental)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Disk IO type (requires restart):</source>
         <translation type="unfinished" />
     </message>
@@ -2235,10 +2112,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Save statistics interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
         <translation type="unfinished" />
     </message>
@@ -2276,10 +2149,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Port reported to trackers (requires restart) [0: listening port]:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>User interface language:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2364,7 +2233,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>User</source>
-        <translation type="unfinished" />
+        <translation>Utilizaire</translation>
     </message>
     <message>
         <source>Reset filter selection</source>
@@ -2459,10 +2328,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Localization</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>(best choice if supported)</source>
         <translation type="unfinished" />
     </message>
@@ -2472,10 +2337,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Status bar</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2495,10 +2356,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Sessions count limit:</source>
         <translation type="unfinished" />
     </message>
@@ -2508,7 +2365,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Lista dels transferiments</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2520,7 +2377,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Enregistrar los onglets de recèrca</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2543,12 +2400,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Recèrca</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2556,7 +2409,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Exemple :</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2572,7 +2425,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Enregistrar tanben los resultats de recèrca</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2616,23 +2469,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Allow this login when user accounts exist</source>
-        <translation>Autorizar aquesta connexion quand existisson de comptes d&apos;utilizaire</translation>
-    </message>
-    <message>
-        <source>Also save search results</source>
-        <translation>Enregistrar tanben los resultats de recèrca</translation>
+        <translation>Autorizar aquesta connexion quand existisson de comptes d'utilizaire</translation>
     </message>
     <message>
         <source>Changes to users, roles and logins apply at once.</source>
-        <translation>Los cambiaments dels utilizaires, ròtles e connexions s&apos;aplicam d&apos;immediat.</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Exemple :</translation>
+        <translation>Los cambiaments dels utilizaires, ròtles e connexions s'aplicam d'immediat.</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
-        <translation>Gardar lo jornal d&apos;activitat de la WebUI pendent :</translation>
+        <translation>Gardar lo jornal d'activitat de la WebUI pendent :</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2640,11 +2485,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Lock account after consecutive failures:</source>
-        <translation>Varrolhar lo compte aprèp d&apos;escasenças consecutivas :</translation>
+        <translation>Varrolhar lo compte aprèp d'escasenças consecutivas :</translation>
     </message>
     <message>
         <source>Logins and Activity Log</source>
-        <translation>Connexions e jornal d&apos;activitat</translation>
+        <translation>Connexions e jornal d'activitat</translation>
     </message>
     <message>
         <source>No settings match</source>
@@ -2653,10 +2498,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Process memory priority:</source>
         <translation>Prioritat memòria del processús :</translation>
-    </message>
-    <message>
-        <source>Save search tabs</source>
-        <translation>Enregistrar los onglets de recèrca</translation>
     </message>
     <message>
         <source>Search settings</source>
@@ -2668,47 +2509,151 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Show the window when adding a torrent</source>
-        <translation>Mostrar la fenèstra quand s&apos;apond un torrent</translation>
+        <translation>Mostrar la fenèstra quand s'apond un torrent</translation>
     </message>
     <message>
         <source>Status bar and log</source>
-        <translation>Barra d&apos;estat e jornal</translation>
+        <translation>Barra d'estat e jornal</translation>
     </message>
     <message>
         <source>The WebUI activity log can be kept for 1 to 3650 days.</source>
-        <translation>Lo jornal d&apos;activitat de la WebUI pòt èsser gardat de 1 a 3650 jorns.</translation>
+        <translation>Lo jornal d'activitat de la WebUI pòt èsser gardat de 1 a 3650 jorns.</translation>
     </message>
     <message>
         <source>The settings below apply with OK or Apply.</source>
-        <translation>Los paramètres çai-jos s&apos;aplicam amb D&apos;acòrdi o Aplicar.</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Lista dels transferiments</translation>
+        <translation>Los paramètres çai-jos s'aplicam amb D'acòrdi o Aplicar.</translation>
     </message>
     <message>
         <source>Until the first user account is created, this login always works.</source>
-        <translation>Tant que lo primièr compte d&apos;utilizaire es pas creat, aquesta connexion fonciona totjorn.</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>Utilizaire</translation>
+        <translation>Tant que lo primièr compte d'utilizaire es pas creat, aquesta connexion fonciona totjorn.</translation>
     </message>
     <message>
         <source>User Accounts</source>
-        <translation>Comptes d&apos;utilizaire</translation>
+        <translation>Comptes d'utilizaire</translation>
     </message>
     <message>
         <source>Users can be kept logged in for 0 to 365 days.</source>
         <translation>Los utilizaires pòdon demorar connectats de 0 a 365 jorns.</translation>
     </message>
     <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
-        <translation>Avètz modificat l&apos;adreça, lo pòrt o lo paramètre HTTPS de la WebUI. L&apos;enregistrament desplaça la WebUI, doncas las Opcions enregistraràn, se barraràn e tornaràn cargar la pagina, coma amb D&apos;acòrdi. Se la pagina torna pas, dobrissètz la WebUI a sa novèla adreça.\n\nSalvar quand même ?</translation>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <translation>Avètz modificat l'adreça, lo pòrt o lo paramètre HTTPS de la WebUI. L'enregistrament desplaça la WebUI, doncas las Opcions enregistraràn, se barraràn e tornaràn cargar la pagina, coma amb D'acòrdi. Se la pagina torna pas, dobrissètz la WebUI a sa novèla adreça.\n\nSalvar quand même ?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>varrolhar pendent :</translation>
+    </message>
+    <message>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Also when addition is cancelled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Search UI</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Medium</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Maximum active checking torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Very low</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Language:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Below normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Warning! Data loss possible!</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Low</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show console window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>I2P (experimental)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>When Default Save/Incomplete Path changed:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3132,7 +3077,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Telecargar</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3177,15 +3122,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Estatisticas utilizaire</translation>
+        <translation type="vanished">Estatisticas utilizaire</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Estatisticas del tampon</translation>
+        <translation type="vanished">Estatisticas del tampon</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Succès de tampon en lectura :</translation>
+        <translation type="vanished">Succès de tampon en lectura :</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3196,28 +3141,12 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>All-time share ratio:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>All-time download:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Session waste:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>All-time upload:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Total buffer size:</source>
         <translation type="unfinished" />
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Estatisticas de performància</translation>
+        <translation type="vanished">Estatisticas de performància</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3225,19 +3154,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Subrecarga del tampon d'escritura :</translation>
+        <translation type="vanished">Subrecarga del tampon d'escritura :</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Subrecarga del tampon de lectura :</translation>
+        <translation type="vanished">Subrecarga del tampon de lectura :</translation>
     </message>
     <message>
         <source>Total queued size:</source>
         <translation>Talha totala dels fichièrs en fila d'espèra :</translation>
-    </message>
-    <message>
-        <source>Tracker statistics</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3245,7 +3170,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Latencia de la requèsta :</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3269,7 +3194,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Counts the requests that added a download. Apps without a login, such as Sonarr and Radarr, are shown as (localhost). Downloads added in the desktop window are not counted.</source>
-        <translation>Compta las requèstas qu&apos;an apondut un telecargament. Las aplicacions sens connexion, coma Sonarr e Radarr, apareisson coma (localhost). Los telecargaments aponduts dins la fenèstra de burèu son pas comptats.</translation>
+        <translation>Compta las requèstas qu'an apondut un telecargament. Las aplicacions sens connexion, coma Sonarr e Radarr, apareisson coma (localhost). Los telecargaments aponduts dins la fenèstra de burèu son pas comptats.</translation>
     </message>
     <message>
         <source>Current speed:</source>
@@ -3309,7 +3234,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Nothing added yet</source>
-        <translation>Res d&apos;aponduit pel moment</translation>
+        <translation>Res d'aponduit pel moment</translation>
     </message>
     <message>
         <source>Off</source>
@@ -3317,7 +3242,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Overview</source>
-        <translation>Vista d&apos;ensemble</translation>
+        <translation>Vista d'ensemble</translation>
     </message>
     <message>
         <source>Peers waiting on disk reads:</source>
@@ -3325,15 +3250,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Peers waiting on disk writes:</source>
-        <translation>Pars en espèra d&apos;escritura sul disc :</translation>
+        <translation>Pars en espèra d'escritura sul disc :</translation>
     </message>
     <message>
         <source>Period</source>
         <translation>Periòde</translation>
-    </message>
-    <message>
-        <source>Request latency:</source>
-        <translation>Latencia de la requèsta :</translation>
     </message>
     <message>
         <source>Running for:</source>
@@ -3386,6 +3307,34 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>Telecargaments aponduts via la WebUI, aqueste mes</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4127,7 +4076,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Remove</source>
-        <translation type="unfinished" />
+        <translation>Levar</translation>
     </message>
     <message>
         <source>Rename Files...</source>
@@ -4174,8 +4123,8 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Remove</source>
-        <translation>Levar</translation>
+        <source>Remove all tags from selected torrents?</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4230,6 +4179,22 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Action when the limit is reached</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
         <translation type="unfinished" />
     </message>
 </context>
@@ -4399,10 +4364,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Recercar dins :</translation>
     </message>
     <message>
-        <source>Filter</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Torrent names only</source>
         <translation>Noms de torrent solament</translation>
     </message>
@@ -4411,36 +4372,12 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Unicament activat(s)</translation>
     </message>
     <message>
-        <source>out of</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Everywhere</source>
         <translation>Pertot</translation>
     </message>
     <message>
-        <source>Warning</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Increase window width to display additional filters</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>to</source>
         <translation>a</translation>
-    </message>
-    <message>
-        <source>Results</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>showing</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4452,10 +4389,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Min size prefix</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start a search above.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -4480,7 +4413,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Search engines to use</source>
-        <translation>Motors de recèrca d&apos;utilizar</translation>
+        <translation>Motors de recèrca d'utilizar</translation>
     </message>
     <message>
         <source>Search for torrents...</source>
@@ -4493,6 +4426,18 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Picatz una recèrca çai-sus e quichatz Entrada.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4681,7 +4626,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Forum :</translation>
+        <translation type="vanished">Forum :</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4725,7 +4670,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent es estat compilat amb las bibliotècas seguentas :</translation>
+        <translation type="vanished">qBittorrent es estat compilat amb las bibliotècas seguentas :</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4761,11 +4706,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Edition version:</source>
-        <translation>Version de l&apos;edicion :</translation>
+        <translation>Version de l'edicion :</translation>
     </message>
     <message>
         <source>Kettle Edition is a personal build of qBittorrent that adds user accounts with roles for the WebUI and the desktop app, an activity log, and an installable WebUI with a phone layout. A kettle is a group of hawks soaring together. This is an unofficial build, not affiliated with the qBittorrent project.</source>
-        <translation>Kettle Edition es una compilacion personala de qBittorrent que apond de comptes d&apos;utilizaire amb de ròtles per a la WebUI e l&apos;aplicacion de burèu, un jornal d&apos;activitat e una WebUI installabla amb una disposicion per telefòn. Un kettle es un grop d&apos;esparviers que planan amassa. Aquò es una compilacion pas oficiala, sens relacion amb lo projècte qBittorrent.</translation>
+        <translation>Kettle Edition es una compilacion personala de qBittorrent que apond de comptes d'utilizaire amb de ròtles per a la WebUI e l'aplicacion de burèu, un jornal d'activitat e una WebUI installabla amb una disposicion per telefòn. Un kettle es un grop d'esparviers que planan amassa. Aquò es una compilacion pas oficiala, sens relacion amb lo projècte qBittorrent.</translation>
     </message>
     <message>
         <source>Maintainer:</source>
@@ -4778,6 +4723,14 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>qBittorrent project:</source>
         <translation>Projècte qBittorrent :</translation>
+    </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4830,24 +4783,12 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>Una error s'es produita pendent la recèrca..</translation>
     </message>
     <message>
-        <source>Close tab</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Searching...</source>
         <translation>Recèrca...</translation>
     </message>
     <message>
         <source>Search aborted</source>
         <translation>Recèrca interrompuda</translation>
-    </message>
-    <message>
-        <source>Close all tabs</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Refresh tab</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Stop search</source>
@@ -4916,6 +4857,14 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Searching: %1</source>
         <translation>Recèrca : %1</translation>
+    </message>
+    <message>
+        <source>Filter search results...</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5058,6 +5007,18 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Details</source>
         <translation>Detalhs</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5530,7 +5491,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Filter activity</source>
-        <translation>Filtrar l&apos;activitat</translation>
+        <translation>Filtrar l'activitat</translation>
     </message>
     <message>
         <source>Result:</source>
@@ -5543,6 +5504,10 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>WebUI Activity</source>
         <translation>Activitat de la WebUI</translation>
+    </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5635,7 +5600,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Remove</source>
-        <translation type="unfinished" />
+        <translation>Levar</translation>
     </message>
     <message>
         <source>Expiration Date</source>
@@ -5652,10 +5617,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Path</source>
         <translation>Camin</translation>
-    </message>
-    <message>
-        <source>Remove</source>
-        <translation>Levar</translation>
     </message>
 </context>
 <context>
@@ -5682,10 +5643,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 </context>
 <context>
     <name>SearchWidget</name>
-    <message>
-        <source>Close tab</source>
-        <translation type="unfinished" />
-    </message>
 </context>
 <context>
     <name>Login</name>
@@ -5715,7 +5672,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Username</source>
-        <translation type="unfinished" />
+        <translation>Nom d'utilizaire</translation>
     </message>
     <message>
         <source>Invalid Username or Password.</source>
@@ -5723,15 +5680,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>A kettle is a group of hawks soaring together.</source>
-        <translation>Un kettle es un grop d&apos;esparviers que planan amassa.</translation>
+        <translation>Un kettle es un grop d'esparviers que planan amassa.</translation>
     </message>
     <message>
         <source>Sign in</source>
         <translation>Se connectar</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation>Nom d&apos;utilizaire</translation>
     </message>
 </context>
 <context>
@@ -5906,7 +5859,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Òc</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -5934,7 +5887,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>No</source>
-        <translation type="unfinished" />
+        <translation>Non</translation>
     </message>
     <message>
         <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
@@ -5943,10 +5896,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Telecargar</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Ligam magnet</translation>
@@ -6032,11 +5981,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>Aplicar</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>Mandadís :</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
@@ -6044,7 +5993,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>Telecargament :</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
@@ -6207,6 +6156,65 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
 </context>
 <context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>General</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Ret</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Emmagazinatge</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Pars e trackers</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Compòrtament del programa</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Afichatge e notificacions</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Connexion de ret</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Seguretat e vida privada</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Reglatge de la connexion</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Enregistrament e fichièrs torrent</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Disc e memòria</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Trackers</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Pars e partiment</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT e I2P</translation>
+    </message>
+</context>
+<context>
     <name>UserAccounts</name>
     <message>
         <source>(this browser)</source>
@@ -6233,12 +6241,12 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Apondre un utilizaire...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
+        <source>Are you sure you want to remove the role '%1'?</source>
         <translation>Volètz vertadièrament suprimir lo ròtle « %1 » ?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>Volètz vertadièrament suprimir l&apos;utilizaire « %1 » ?</translation>
+        <source>Are you sure you want to remove the user '%1'?</source>
+        <translation>Volètz vertadièrament suprimir l'utilizaire « %1 » ?</translation>
     </message>
     <message>
         <source>At least %1 characters</source>
@@ -6250,7 +6258,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Browsers and devices where someone is logged in with a user account.</source>
-        <translation>Navegadors e aparelhs ont qualqu&apos;un es connectat amb un compte d&apos;utilizaire.</translation>
+        <translation>Navegadors e aparelhs ont qualqu'un es connectat amb un compte d'utilizaire.</translation>
     </message>
     <message>
         <source>Change Password</source>
@@ -6290,7 +6298,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Edit User</source>
-        <translation>Modificar l&apos;utilizaire</translation>
+        <translation>Modificar l'utilizaire</translation>
     </message>
     <message>
         <source>Edit...</source>
@@ -6306,7 +6314,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Enter a username.</source>
-        <translation>Picatz un nom d&apos;utilizaire.</translation>
+        <translation>Picatz un nom d'utilizaire.</translation>
     </message>
     <message>
         <source>Expires</source>
@@ -6314,7 +6322,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Gives control over the PC or qBittorrent itself</source>
-        <translation>Balha lo contraròtle de l&apos;ordenador o de qBittorrent mateis</translation>
+        <translation>Balha lo contraròtle de l'ordenador o de qBittorrent mateis</translation>
     </message>
     <message>
         <source>Last active</source>
@@ -6350,11 +6358,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>No accounts yet, so everyone still uses the shared WebUI login. Add an Admin account first.</source>
-        <translation>Cap de compte pel moment, doncas tot lo monde utiliza encara la connexion partejada de la WebUI. Apondètz d&apos;en primièr un compte Admin.</translation>
+        <translation>Cap de compte pel moment, doncas tot lo monde utiliza encara la connexion partejada de la WebUI. Apondètz d'en primièr un compte Admin.</translation>
     </message>
     <message>
         <source>People who can log in to the WebUI with their own username and password.</source>
-        <translation>Personas que pòdon se connectar a la WebUI amb lor pròpri nom d&apos;utilizaire e senhal.</translation>
+        <translation>Personas que pòdon se connectar a la WebUI amb lor pròpri nom d'utilizaire e senhal.</translation>
     </message>
     <message>
         <source>Permissions</source>
@@ -6381,7 +6389,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Lo senhal deu far almens %1 caractèrs.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>Los senhals correspondon pas.</translation>
     </message>
     <message>
@@ -6390,7 +6398,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Username</source>
-        <translation>Nom d&apos;utilizaire</translation>
+        <translation>Nom d'utilizaire</translation>
     </message>
     <message>
         <source>Users</source>
@@ -6399,6 +6407,46 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>Vòstre senhal es estat cambiat. Los autres navegadors e aparelhs ont èraz connectat son estats desconnectats.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6422,6 +6470,14 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>User</source>
         <translation>Utilizaire</translation>
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

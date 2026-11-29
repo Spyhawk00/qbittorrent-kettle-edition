@@ -19,10 +19,6 @@
         <translation>टोरेन्ट सुरु गर्नुहोस्</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">ह्यास जाँच छोड्नुहोस्</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>टोरेन्ट व्यवस्थापन तरिका:</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>क्रमिक क्रममा डाउनलोड गर्नुहोस्</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">आकार:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>सङ्ग्रहस्थान</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>टोरेन्ट सेटिङहरू</translation>
+        <translation type="vanished">टोरेन्ट सेटिङहरू</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -137,10 +129,6 @@
     <message>
         <source>Filter files...</source>
         <translation>फाइलहरू फिल्टर गर्नुहोस्...</translation>
-    </message>
-    <message>
-        <source>Add Torrent</source>
-        <translation type="vanished">टोरेन्ट थप्नुहोस्</translation>
     </message>
     <message>
         <source>Use another path for incomplete torrent</source>
@@ -192,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>फाइलहरू</translation>
+        <translation type="vanished">फाइलहरू</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>डाउनलोड दर सीमित गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (डिस्कमा खाली ठाउँ: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -217,19 +201,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>सबफोल्डर सिर्जना नगर्नुहोस्</translation>
+        <translation type="vanished">डाउनलोड</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -247,64 +219,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>तपाईंको भूमिकाले टोरेन्टहरू पूर्वनिर्धारित फोल्डरमा सेभ गर्छ।</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>साधारण</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>नेटवर्क</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>भण्डारण</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>पियर र ट्र्याकर</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>प्रोग्रामको व्यवहार</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>प्रदर्शन र सूचनाहरू</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>नेटवर्क जडान</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>सुरक्षा र गोपनीयता</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>जडान समायोजन</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>बचत र टोरेन्ट फाइलहरू</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>डिस्क र मेमोरी</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>ट्र्याकरहरू</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>पियर र सिडिङ</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT र I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -504,7 +437,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>बचत व्यवस्थापन</translation>
+        <translation type="vanished">बचत व्यवस्थापन</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -568,7 +501,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>विकल्प सम्झिनुहोस्</translation>
+        <translation type="vanished">विकल्प सम्झिनुहोस्</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -714,6 +647,10 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Signed in as</source>
         <translation>लगइन गरेको प्रयोगकर्ता</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -788,10 +725,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>के तपाईं qBittorrent बन्द गर्न निश्चित हुनुहुन्छ?</translation>
-    </message>
-    <message>
-        <source>Alternative speed limits</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Search Engine</source>
@@ -979,11 +912,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remove torrent and content</source>
-        <translation>टोरेन्ट र सामग्री हटाउनुहोस्</translation>
+        <translation type="vanished">टोरेन्ट र सामग्री हटाउनुहोस्</translation>
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation>टोरेन्ट हटाउनुहोस्</translation>
+        <translation type="vanished">टोरेन्ट हटाउनुहोस्</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -991,11 +924,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>सत्र फेरि सुरु गर्नुहोस्</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
+        <translation>[रोकिएको]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
@@ -1003,22 +936,10 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
         <translation>सत्र रोक्नुहोस्</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>सत्र रोक्नुहोस्</translation>
     </message>
     <message>
@@ -1026,16 +947,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>सत्र फेरि सुरु गर्नुहोस्</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>सत्र फेरि सुरु गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>तपाईंको खाताले टोरेन्ट थप्न सक्दैन।</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[रोकिएको]</translation>
     </message>
 </context>
 <context>
@@ -1103,18 +1016,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">मा .torrent फाइलहरू प्रतिलिपि गर्नुहोस्:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">डाउनलोड सकिएपछि .torrent फाइलहरू यहाँ प्रतिलिपि गर्नुहोस्:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1407,10 +1308,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>क्रस-साइट अनुरोध जालसाजी (CSRF) सुरक्षा सक्षम गर्नुहोस्</translation>
     </message>
     <message>
-        <source>Delete .torrent files afterwards</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Download rate threshold:</source>
         <translation>डाउनलोड दर सीमा:</translation>
     </message>
@@ -1457,10 +1354,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Relocate torrent</source>
         <translation>टोरेन्ट स्थानान्तरण गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>When Default Save Path changed:</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1651,10 +1544,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Save resume data interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Always announce to all trackers in a tier:</source>
         <translation type="unfinished" />
     </message>
@@ -1755,10 +1644,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>RSS स्मार्ट एपिसोड फिल्टर</translation>
     </message>
     <message>
-        <source>Validate HTTPS tracker certificate:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Peer connection protocol:</source>
         <translation>पियर जडान प्रोटोकल:</translation>
     </message>
@@ -1832,10 +1717,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Maximum outstanding requests to a single peer:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Max active checking torrents:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2127,10 +2008,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation type="unfinished" />
     </message>
     <message>
-        <source>I2P (Experimental)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Disk IO type (requires restart):</source>
         <translation type="unfinished" />
     </message>
@@ -2177,10 +2054,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     <message>
         <source>Color scheme:</source>
         <translation>रङ योजना:</translation>
-    </message>
-    <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">स्थिति पट्टीमा बाह्य IP देखाउनुहोस्</translation>
     </message>
     <message>
         <source>Fetched trackers</source>
@@ -2255,10 +2128,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation>डबल-क्लिकमा कार्य</translation>
     </message>
     <message>
-        <source>Save statistics interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
         <translation>टोरेन्ट मेटाउँदा पुष्टिकरण संवाद देखाउँछ</translation>
     </message>
@@ -2296,10 +2165,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>Port reported to trackers (requires restart) [0: listening port]:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>User interface language:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2479,10 +2344,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation>WebUI प्रयोगकर्ता नाममा कोलोन हुनु हुँदैन।</translation>
     </message>
     <message>
-        <source>Localization</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>(best choice if supported)</source>
         <translation>(समर्थित भएमा उत्तम विकल्प)</translation>
     </message>
@@ -2492,10 +2353,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Status bar</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2515,10 +2372,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Sessions count limit:</source>
         <translation type="unfinished" />
     </message>
@@ -2528,7 +2381,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>स्थानान्तरण सूची</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2540,7 +2393,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>खोज ट्याब सेभ गर्नुहोस्</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2563,12 +2416,8 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">खोज्नुहोस्</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2592,7 +2441,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>खोज नतिजा पनि सेभ गर्नुहोस्</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2635,20 +2484,8 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation>पहुँच</translation>
     </message>
     <message>
-        <source>All the above</source>
-        <translation>माथिका सबै</translation>
-    </message>
-    <message>
-        <source>Allow this login when user accounts exist</source>
-        <translation>प्रयोगकर्ता खाताहरू हुँदा पनि यो लगइनलाई अनुमति दिनुहोस्</translation>
-    </message>
-    <message>
-        <source>Also save search results</source>
-        <translation>खोज नतिजा पनि सेभ गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Also when addition is cancelled</source>
-        <translation>जब थप्ने काम रद्द गरिन्छ</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <source>Any of the above</source>
@@ -2663,20 +2500,12 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation>प्रयोगकर्ता, भूमिका र लगइनमा परिवर्तन तुरुन्तै लागू हुन्छ।</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>सबफोल्डर सिर्जना नगर्नुहोस्</translation>
-    </message>
-    <message>
         <source>I2P (experimental)</source>
         <translation>I2P (प्रयोगात्मक)</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
         <translation>WebUI गतिविधि लग राख्नुहोस्:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>चयन नगरिएका फाइलहरूलाई &quot;.unwanted&quot; फोल्डरमा राख्नुहोस्</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2715,10 +2544,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation>प्रक्रिया मेमोरी प्राथमिकता:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>खोज ट्याब सेभ गर्नुहोस्</translation>
-    </message>
-    <message>
         <source>Search UI</source>
         <translation>खोज UI</translation>
     </message>
@@ -2739,10 +2564,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation>टोरेन्ट थप्दा विन्डो देखाउनुहोस्</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>फर्वार्ड गरिएको क्लाइन्ट ठेगाना (X-Forwarded-For हेडर) प्रयोग गर्न रिभर्स प्रोक्सी IP हरू (वा सबनेटहरू, जस्तै 0.0.0.0/24) निर्दिष्ट गर्नुहोस्। धेरै प्रविष्टिहरू विभाजित गर्न &apos;;&apos; प्रयोग गर्नुहोस्।</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>स्थिति पट्टी र लग</translation>
     </message>
@@ -2753,14 +2574,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     <message>
         <source>The settings below apply with OK or Apply.</source>
         <translation>तलका सेटिङ ठिक छ वा लागू गर्नुहोस् थिचेपछि लागू हुन्छन्।</translation>
-    </message>
-    <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>सुझाव: ह्वाइटस्पेसमा पाठ काट्नबाट बच्नको लागि उद्धरण चिन्हहरू सहित प्यारामिटरलाई समेट्नुहोस् (जस्तै, &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>स्थानान्तरण सूची</translation>
     </message>
     <message>
         <source>Until the first user account is created, this login always works.</source>
@@ -2787,24 +2600,80 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation>पूर्वनिर्धारित सञ्चय/अपूर्ण मार्ग परिवर्तन हुँदा:</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>HTTP होस्ट हेडर मानहरू फिल्टर गर्नको लागि श्वेतसूची।
-DNS रिबाइन्डिङ आक्रमणबाट बचाउनको लागि,
-तपाईंले WebUI सर्भरद्वारा प्रयोग गरिएको डोमेन नामहरू राख्नु पर्छ।
-
-धेरै प्रविष्टिहरू विभाजन गर्न &apos;;&apos; प्रयोग गर्नुहोस्। वाइल्डकार्ड &apos;*&apos; प्रयोग गर्न सकिन्छ।</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>तपाईंले WebUI को ठेगाना, पोर्ट वा HTTPS सेटिङ परिवर्तन गर्नुभयो। सेभ गर्दा WebUI सर्छ, त्यसैले विकल्पले ठिक छ जस्तै सेभ गरी, बन्द गरी पेज फेरि लोड गर्नेछ। पेज फर्किएन भने WebUI लाई नयाँ ठेगानामा खोल्नुहोस्।\n\nतैपनि सेभ गर्ने?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>लक गर्नुहोस्:</translation>
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation>माथिका सबै</translation>
+    </message>
+    <message>
+        <source>Allow this login when user accounts exist</source>
+        <translation>प्रयोगकर्ता खाताहरू हुँदा पनि यो लगइनलाई अनुमति दिनुहोस्</translation>
+    </message>
+    <message>
+        <source>Also when addition is cancelled</source>
+        <translation>जब थप्ने काम रद्द गरिन्छ</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">थप रद्द गरिएका .torrent फाइलहरू पनि मेटाउनुहोस्।</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>अपूर्ण टोरेन्टहरूको लागि अर्को मार्ग प्रयोग गर्नुहोस्:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -2946,14 +2815,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
 <context>
     <name>PropertiesWidget</name>
     <message>
-        <source>Downloaded:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Transfer</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Time Active:</source>
         <extracomment>Time (duration) the torrent is active (not paused)</extracomment>
         <translation type="unfinished" />
@@ -2964,7 +2825,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>Uploaded:</source>
-        <translation type="unfinished" />
+        <translation>अपलोड:</translation>
     </message>
     <message>
         <source>Seeds:</source>
@@ -3228,7 +3089,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>डाउनलोड</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3241,10 +3102,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     <message>
         <source>Transfer</source>
         <translation>स्थानान्तरण</translation>
-    </message>
-    <message>
-        <source>Uploaded:</source>
-        <translation>अपलोड:</translation>
     </message>
 </context>
 <context>
@@ -3284,18 +3141,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation type="unfinished" />
     </message>
     <message>
-        <source>User statistics</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Cache statistics</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Read cache hits:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Average time in queue:</source>
         <translation type="unfinished" />
     </message>
@@ -3304,27 +3149,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation type="unfinished" />
     </message>
     <message>
-        <source>All-time share ratio:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>All-time download:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Session waste:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>All-time upload:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Total buffer size:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Performance statistics</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -3332,19 +3157,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Write cache overload:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Read cache overload:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Total queued size:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Tracker statistics</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -3353,7 +3166,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>अनुरोध ढिलाइ:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3444,10 +3257,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation>अवधि</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>अनुरोध ढिलाइ:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>चलेको समय:</translation>
     </message>
@@ -3506,6 +3315,22 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>WebUI बाट थपिएका डाउनलोड, यो महिना</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4352,6 +4177,22 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <source>Action when the limit is reached</source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>about</name>
@@ -4519,10 +4360,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Filter</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Torrent names only</source>
         <translation type="unfinished" />
     </message>
@@ -4532,7 +4369,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>out of</source>
-        <translation>बाहिर</translation>
+        <translation type="vanished">बाहिर</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4540,11 +4377,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>Warning</source>
-        <translation>चेतावनी</translation>
-    </message>
-    <message>
-        <source>Increase window width to display additional filters</source>
-        <translation type="unfinished" />
+        <translation type="vanished">चेतावनी</translation>
     </message>
     <message>
         <source>to</source>
@@ -4552,15 +4385,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>Results</source>
-        <translation>नतिजा</translation>
-    </message>
-    <message>
-        <source>showing</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation type="unfinished" />
+        <translation type="vanished">नतिजा</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4572,10 +4397,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>Min size prefix</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start a search above.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -4610,6 +4431,22 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <source>Type a search above and press Enter.</source>
         <translation>माथि खोज लेखेर Enter थिच्नुहोस्।</translation>
     </message>
+    <message>
+        <source>Empty search pattern</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>PluginSelectDlg</name>
@@ -4635,7 +4472,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>Enabled</source>
-        <translation type="unfinished" />
+        <translation>सक्रिय</translation>
     </message>
     <message>
         <source>Warning: Be sure to comply with your country's copyright laws when downloading torrents from any of these search engines.</source>
@@ -4648,10 +4485,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     <message>
         <source>Search plugins</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Enabled</source>
-        <translation>सक्रिय</translation>
     </message>
 </context>
 <context>
@@ -4697,7 +4530,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>Enabled</source>
-        <translation type="unfinished" />
+        <translation>सक्रिय</translation>
     </message>
     <message>
         <source>Version</source>
@@ -4710,10 +4543,6 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     <message>
         <source>No</source>
         <translation>होइन</translation>
-    </message>
-    <message>
-        <source>Enabled</source>
-        <translation>सक्रिय</translation>
     </message>
 </context>
 <context>
@@ -4805,7 +4634,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>Forum:</source>
-        <translation>फोरम:</translation>
+        <translation type="vanished">फोरम:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4849,7 +4678,7 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent निम्नानुसारका लाइब्रेरीहरूको प्रयोगद्वारा बनाइएको हो:</translation>
+        <translation type="vanished">qBittorrent निम्नानुसारका लाइब्रेरीहरूको प्रयोगद्वारा बनाइएको हो:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4903,6 +4732,14 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <source>qBittorrent project:</source>
         <translation>qBittorrent परियोजना:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4954,23 +4791,11 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Close tab</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Searching...</source>
         <translation type="unfinished" />
     </message>
     <message>
         <source>Search aborted</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Close all tabs</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Refresh tab</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -5036,6 +4861,18 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     <message>
         <source>Searching: %1</source>
         <translation>खोजिँदै: %1</translation>
+    </message>
+    <message>
+        <source>Search returned no results</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Filter search results...</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5178,6 +5015,18 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     <message>
         <source>Details</source>
         <translation>विवरण</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5456,10 +5305,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <source>Import</source>
         <translation type="unfinished" />
     </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>सबफोल्डर सिर्जना नगर्नुहोस्</translation>
-    </message>
 </context>
 <context>
     <name>TrackerFiltersList</name>
@@ -5669,6 +5514,10 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <source>WebUI Activity</source>
         <translation>WebUI गतिविधि</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5733,10 +5582,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Category does not exist</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Torrent share limits</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -5807,10 +5652,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 </context>
 <context>
     <name>SearchWidget</name>
-    <message>
-        <source>Close tab</source>
-        <translation type="unfinished" />
-    </message>
 </context>
 <context>
     <name>Login</name>
@@ -5840,7 +5681,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Username</source>
-        <translation type="unfinished" />
+        <translation>प्रयोगकर्ता नाम</translation>
     </message>
     <message>
         <source>Invalid Username or Password.</source>
@@ -5853,10 +5694,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Sign in</source>
         <translation>साइन इन गर्नुहोस्</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation>प्रयोगकर्ता नाम</translation>
     </message>
 </context>
 <context>
@@ -6031,7 +5868,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>हो</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -6059,7 +5896,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>No</source>
-        <translation type="unfinished" />
+        <translation>होइन</translation>
     </message>
     <message>
         <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
@@ -6068,10 +5905,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">डाउनलोड</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>चुम्बक सूत्र</translation>
@@ -6157,11 +5990,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>लागू गर्ने</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>अपलोड:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
@@ -6169,7 +6002,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>डाउनलोड:</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
@@ -6204,10 +6037,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
         <translation>यो API कुञ्जी घुमाउने हो? हालको कुञ्जीले तुरुन्तै काम गर्न छोड्नेछ र नयाँ कुञ्जी उत्पन्न हुनेछ।</translation>
-    </message>
-    <message>
-        <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
-        <translation>API कुञ्जी उत्पन्न गर्ने हो? यो कुञ्जी qBittorrent को API सँग अन्तर्क्रिया गर्न प्रयोग गर्न सकिन्छ।</translation>
     </message>
 </context>
 <context>
@@ -6253,11 +6082,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>डिफल्ट</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
+        <translation>टोरेन्टको लागि सुपर सिडिङ सक्षम गर्नुहोस्</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
@@ -6313,7 +6142,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Stop torrent</source>
-        <translation type="unfinished" />
+        <translation>टोरेन्ट रोक्नुहोस्</translation>
     </message>
     <message>
         <source>Mode:</source>
@@ -6321,7 +6150,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation type="unfinished" />
+        <translation>टोरेन्ट हटाउनुहोस्</translation>
     </message>
 </context>
 <context>
@@ -6333,6 +6162,65 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>साधारण</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>नेटवर्क</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>भण्डारण</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>पियर र ट्र्याकर</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>प्रोग्रामको व्यवहार</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>प्रदर्शन र सूचनाहरू</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>नेटवर्क जडान</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>सुरक्षा र गोपनीयता</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>जडान समायोजन</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>बचत र टोरेन्ट फाइलहरू</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>डिस्क र मेमोरी</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>ट्र्याकरहरू</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>पियर र सिडिङ</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT र I2P</translation>
     </message>
 </context>
 <context>
@@ -6362,12 +6250,12 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>प्रयोगकर्ता थप्नुहोस्...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>के तपाईं भूमिका &apos;%1&apos; लाई हटाउन चाहनुहुन्छ?</translation>
+        <source>Are you sure you want to remove the role '%1'?</source>
+        <translation>के तपाईं भूमिका '%1' लाई हटाउन चाहनुहुन्छ?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>के तपाईं प्रयोगकर्ता &apos;%1&apos; लाई हटाउन चाहनुहुन्छ?</translation>
+        <source>Are you sure you want to remove the user '%1'?</source>
+        <translation>के तपाईं प्रयोगकर्ता '%1' लाई हटाउन चाहनुहुन्छ?</translation>
     </message>
     <message>
         <source>At least %1 characters</source>
@@ -6510,7 +6398,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>पासवर्ड कम्तीमा %1 वर्णको हुनुपर्छ।</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>पासवर्ड मिलेन।</translation>
     </message>
     <message>
@@ -6524,6 +6412,50 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>तपाईंको पासवर्ड परिवर्तन गरियो। तपाईं लगइन भएका अन्य ब्राउजर र उपकरणबाट लग आउट गरियो।</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6543,6 +6475,18 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Time</source>
         <translation>समय</translation>
+    </message>
+    <message>
+        <source>User</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

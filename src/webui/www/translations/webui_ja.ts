@@ -19,10 +19,6 @@
         <translation>Torrentを開始する</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">ハッシュチェックを省略</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Torrent管理モード:</translation>
     </message>
@@ -75,10 +71,6 @@
         <translation>ピースを先頭から順番にダウンロードする</translation>
     </message>
     <message>
-        <source>Size:</source>
-        <translation type="vanished">サイズ:</translation>
-    </message>
-    <message>
         <source>Save at</source>
         <translation>保存先</translation>
     </message>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Torrentの設定</translation>
+        <translation type="vanished">Torrentの設定</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -188,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>ファイル</translation>
+        <translation type="vanished">ファイル</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>ダウンロード速度制限</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (ディスクの空き容量: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -213,19 +201,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>サブフォルダーを作成しない</translation>
+        <translation type="vanished">ダウンロード</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -243,64 +219,25 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>あなたのロールは torrent を既定のフォルダーに保存します。</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>全般</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>ネットワーク</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>ストレージ</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>ピアとトラッカー</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>プログラムの動作</translation>
-    </message>
-    <message>
-        <source>Display and notifications</source>
-        <translation>表示と通知</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>ネットワーク接続</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>セキュリティとプライバシー</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>接続の調整</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>保存とトレントファイル</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>ディスクとメモリ</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>トラッカー</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>ピアとシード</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT と I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -500,7 +437,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>保存管理</translation>
+        <translation type="vanished">保存管理</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -564,7 +501,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>選択状態を保存</translation>
+        <translation type="vanished">選択状態を保存</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -710,6 +647,10 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Signed in as</source>
         <translation>ログイン中のユーザー</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -782,20 +723,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>いいえ</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">全体のアップロード速度上限</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">全体のダウンロード速度上限</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>qBittorrentを終了しますか?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>代替速度制限</translation>
+        <translation type="vanished">代替速度制限</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -982,12 +915,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>すべて選択</translation>
     </message>
     <message>
-        <source>Remove torrent and content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Remove torrent</source>
-        <translation>Torrentを削除</translation>
+        <translation type="vanished">Torrentを削除</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -995,38 +924,22 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>セッションを再開</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[一時停止中]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>グローバルの速度制限</translation>
     </message>
     <message>
-        <source>Pause Session</source>
+        <source>Pause session</source>
         <translation>セッションを一時停止</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>セッションを一時停止</translation>
     </message>
     <message>
@@ -1034,16 +947,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>セッションを再開</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>セッションを再開</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>このアカウントは torrent を追加できません。</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[一時停止中]</translation>
     </message>
 </context>
 <context>
@@ -1111,18 +1016,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>自分のダイナミックドメイン名を更新する</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>未完了のTorrentの保管先:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">".torrent"ファイルのコピー先:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">ダウンロードが完了した".torrent"ファイルのコピー先:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1396,7 +1289,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., "%N")</source>
-        <translation>ヒント: パラメーターに空白が含まれるときはダブルクオーテーションで括ってください (例: "%N")</translation>
+        <translation>ヒント: 空白文字でテキストが切れることを防ぐために、パラメーターはダブルクオーテーションで囲います(例: "%N")</translation>
     </message>
     <message>
         <source>minutes</source>
@@ -1416,7 +1309,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>その後".torrent"ファイルを削除</translation>
+        <translation type="vanished">その後".torrent"ファイルを削除</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1468,7 +1361,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>デフォルトの保存パスが変更されたとき:</translation>
+        <translation type="vanished">デフォルトの保存パスが変更されたとき:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1660,7 +1553,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>再開データ保存間隔</translation>
+        <translation type="vanished">再開データ保存間隔</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1764,7 +1657,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>HTTPSトラッカーの証明書を検証する</translation>
+        <translation type="vanished">HTTPSトラッカーの証明書を検証する</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1844,7 +1737,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Max active checking torrents:</source>
-        <translation>Torrentをチェックする最大アクティブ数:</translation>
+        <translation type="vanished">Torrentをチェックする最大アクティブ数:</translation>
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -1909,7 +1802,7 @@ you should put in domain names used by WebUI server.
 
 Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>HTTPのHostヘッダーをフィルタリングするためのホワイトリストです。
-DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用する
+DNSリバインディング攻撃を防ぐために、Web UIサーバーが使用する
 ドメイン名を入力する必要があります。
 
 複数のエントリに分けるには';'を使用します。ワイルドカード'*'を使用できます。</translation>
@@ -1920,7 +1813,7 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     </message>
     <message>
         <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use ';' to split multiple entries.</source>
-        <translation> 転送クライアントアドレス(X-Forwarded-Forヘッダー)を使用するためのリバースプロキシのIP(または0.0.0.0/24などのサブネット)を指定します。複数項目は';'で区切ります。</translation>
+        <translation> 転送クライアントアドレス(X-Forwarded-For ヘッダー)を使用するためのリバースプロキシのIP(または 0.0.0.0/24 などのサブネット)を指定します。複数項目は';'で区切ります。</translation>
     </message>
     <message>
         <source>HTTPS key should not be empty</source>
@@ -2135,10 +2028,6 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
         <translation type="unfinished" />
     </message>
     <message>
-        <source>I2P (Experimental)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Disk IO type (requires restart):</source>
         <translation type="unfinished" />
     </message>
@@ -2185,10 +2074,6 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     <message>
         <source>Color scheme:</source>
         <translation>配色:</translation>
-    </message>
-    <message>
-        <source>Show external IP in status bar</source>
-        <translation type="vanished">ステータスバーに外部IPを表示する</translation>
     </message>
     <message>
         <source>Fetched trackers</source>
@@ -2263,10 +2148,6 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
         <translation>ダブルクリック時の動作</translation>
     </message>
     <message>
-        <source>Save statistics interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
         <translation>Torrentの削除時に確認ダイアログを表示します</translation>
     </message>
@@ -2304,10 +2185,6 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     </message>
     <message>
         <source>Port reported to trackers (requires restart) [0: listening port]:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>User interface language:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2380,7 +2257,7 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     </message>
     <message>
         <source>%M: Comment</source>
-        <translation type="unfinished" />
+        <translation>%M: コメント</translation>
     </message>
     <message>
         <source>Generate API key</source>
@@ -2392,7 +2269,7 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     </message>
     <message>
         <source>User</source>
-        <translation type="unfinished" />
+        <translation>ユーザー</translation>
     </message>
     <message>
         <source>Reset filter selection</source>
@@ -2476,7 +2353,7 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     </message>
     <message>
         <source>Pread/pwrite</source>
-        <translation type="unfinished" />
+        <translation>Pread/pwrite</translation>
     </message>
     <message>
         <source>use STARTTLS encryption when sending emails</source>
@@ -2484,10 +2361,6 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     </message>
     <message>
         <source>The WebUI username must not contain a colon.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Localization</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2500,10 +2373,6 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Status bar</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2523,10 +2392,6 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Sessions count limit:</source>
         <translation type="unfinished" />
     </message>
@@ -2536,7 +2401,7 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>転送リスト</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2548,7 +2413,7 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>検索タブを保存する</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2560,7 +2425,7 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>Torrent の内容とオプションの一部を表示する</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
@@ -2571,12 +2436,8 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">検索</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2584,7 +2445,7 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>例:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2600,7 +2461,7 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>検索結果も保存する</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2647,8 +2508,16 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
         <translation>ユーザーアカウントがある場合もこのログインを許可する</translation>
     </message>
     <message>
-        <source>Also save search results</source>
-        <translation>検索結果も保存する</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <source>Also when addition is cancelled</source>
@@ -2663,24 +2532,12 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
         <translation>ユーザー、ロール、ログインの変更はすぐに反映されます。</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>サブフォルダーを作成しない</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>例:</translation>
-    </message>
-    <message>
         <source>I2P (experimental)</source>
         <translation>I2P (実験的)</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
         <translation>WebUI アクティビティログの保存期間:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>選択されていないファイルを&quot;.unwanted&quot;フォルダーに保存する</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2719,10 +2576,6 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
         <translation>プロセスのメモリ優先度:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>検索タブを保存する</translation>
-    </message>
-    <message>
         <source>Search UI</source>
         <translation>検索UI</translation>
     </message>
@@ -2743,10 +2596,6 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
         <translation>torrent の追加時にウィンドウを表示する</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation> 転送クライアントアドレス(X-Forwarded-For ヘッダー)を使用するためのリバースプロキシのIP(または 0.0.0.0/24 などのサブネット)を指定します。複数項目は&apos;;&apos;で区切ります。</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>ステータスバーとログ</translation>
     </message>
@@ -2759,20 +2608,8 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
         <translation>以下の設定は OK または適用で反映されます。</translation>
     </message>
     <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>ヒント: 空白文字でテキストが切れることを防ぐために、パラメーターはダブルクオーテーションで囲います(例: &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>転送リスト</translation>
-    </message>
-    <message>
         <source>Until the first user account is created, this login always works.</source>
         <translation>最初のユーザーアカウントを作成するまで、このログインは常に使えます。</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>ユーザー</translation>
     </message>
     <message>
         <source>User Accounts</source>
@@ -2795,24 +2632,68 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
         <translation>デフォルトの保存/未完了パスが変更されたとき:</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>HTTPのHostヘッダーをフィルタリングするためのホワイトリストです。
-DNSリバインディング攻撃を防ぐために、Web UIサーバーが使用する
-ドメイン名を入力する必要があります。
-
-複数のエントリに分けるには&apos;;&apos;を使用します。ワイルドカード&apos;*&apos;を使用できます。</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>WebUI のアドレス、ポート、または HTTPS の設定を変更しました。保存すると WebUI が移動するため、オプションは OK と同様に保存して閉じ、ページを再読み込みします。ページが戻らない場合は、新しいアドレスで WebUI を開いてください。\n\nそれでも保存しますか?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>ロック期間:</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">追加をキャンセルした場合でも".torrent"ファイルが削除されます</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>未完了のTorrentは別のパスを使用する:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3236,7 +3117,7 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>ダウンロード</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3281,15 +3162,15 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>User statistics</source>
-        <translation>利用者統計</translation>
+        <translation type="vanished">利用者統計</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>キャッシュ統計</translation>
+        <translation type="vanished">キャッシュ統計</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>読み込みキャッシュヒット:</translation>
+        <translation type="vanished">読み込みキャッシュヒット:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3301,19 +3182,19 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>総合共有比:</translation>
+        <translation type="vanished">総合共有比:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>総合ダウンロード量:</translation>
+        <translation type="vanished">総合ダウンロード量:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>セッション破棄:</translation>
+        <translation type="vanished">セッション破棄:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>総合アップロード量:</translation>
+        <translation type="vanished">総合アップロード量:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3321,7 +3202,7 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>性能統計</translation>
+        <translation type="vanished">性能統計</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3329,19 +3210,15 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>書き込みキャッシュオーバーロード:</translation>
+        <translation type="vanished">書き込みキャッシュオーバーロード:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>読み込みキャッシュオーバーロード:</translation>
+        <translation type="vanished">読み込みキャッシュオーバーロード:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
         <translation>総キューサイズ:</translation>
-    </message>
-    <message>
-        <source>Tracker statistics</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3349,7 +3226,7 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>リクエストの遅延:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3436,10 +3313,6 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
         <translation>期間</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>リクエストの遅延:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>稼働時間:</translation>
     </message>
@@ -3490,6 +3363,34 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>WebUI から追加されたダウンロード (今月)</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4336,6 +4237,22 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
         <source>Action when the limit is reached</source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>about</name>
@@ -4504,7 +4421,7 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>Filter</source>
-        <translation>フィルター</translation>
+        <translation type="vanished">フィルター</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4516,7 +4433,7 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>out of</source>
-        <translation>/</translation>
+        <translation type="vanished">/</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4524,11 +4441,11 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>Warning</source>
-        <translation>警告</translation>
+        <translation type="vanished">警告</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>追加のフィルターを表示するためにウィンドウの幅を広げます</translation>
+        <translation type="vanished">追加のフィルターを表示するためにウィンドウの幅を広げます</translation>
     </message>
     <message>
         <source>to</source>
@@ -4536,15 +4453,15 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>Results</source>
-        <translation>結果</translation>
+        <translation type="vanished">結果</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>表示中</translation>
+        <translation type="vanished">表示中</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>ウィンドウ右下の"プラグインを検索..."ボタンをクリックしてインストールしてください。</translation>
+        <translation type="vanished">ウィンドウ右下の"プラグインを検索..."ボタンをクリックしてインストールしてください。</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4556,10 +4473,6 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>Min size prefix</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start a search above.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -4598,6 +4511,18 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
         <source>Type a search above and press Enter.</source>
         <translation>上に検索語を入力して Enter を押してください。</translation>
     </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>PluginSelectDlg</name>
@@ -4627,7 +4552,7 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>Warning: Be sure to comply with your country's copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>警告: これら検索エンジンからTorrentをダウンロードする際は、あなたの国の法を遵守していることを必ず確認してください。</translation>
+        <translation>警告: これら検索エンジンからTorrentをダウンロードする際は、あなたの国の著作権法を必ず遵守してください。</translation>
     </message>
     <message>
         <source>Check for updates</source>
@@ -4636,10 +4561,6 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     <message>
         <source>Search plugins</source>
         <translation>検索プラグイン</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>警告: これら検索エンジンからTorrentをダウンロードする際は、あなたの国の著作権法を必ず遵守してください。</translation>
     </message>
 </context>
 <context>
@@ -4789,7 +4710,7 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>Forum:</source>
-        <translation>フォーラム:</translation>
+        <translation type="vanished">フォーラム:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4833,7 +4754,7 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrentを構成するライブラリ:</translation>
+        <translation type="vanished">qBittorrentを構成するライブラリ:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4887,6 +4808,14 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
         <source>qBittorrent project:</source>
         <translation>qBittorrent プロジェクト:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4939,7 +4868,7 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>Close tab</source>
-        <translation>タブを閉じる</translation>
+        <translation type="vanished">タブを閉じる</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4951,11 +4880,7 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>すべてのタブを閉じる</translation>
-    </message>
-    <message>
-        <source>Refresh tab</source>
-        <translation type="unfinished" />
+        <translation type="vanished">すべてのタブを閉じる</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5028,6 +4953,10 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     <message>
         <source>Searching: %1</source>
         <translation>検索中: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5170,6 +5099,18 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
     <message>
         <source>Details</source>
         <translation>詳細</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5438,7 +5379,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Clone rule...</source>
-        <translation type="unfinished" />
+        <translation>ルール名を複製...</translation>
     </message>
     <message>
         <source>Export</source>
@@ -5446,11 +5387,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>サブフォルダーを作成しない</translation>
+        <translation>インポート</translation>
     </message>
 </context>
 <context>
@@ -5661,6 +5598,10 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <source>WebUI Activity</source>
         <translation>WebUI アクティビティ</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5725,10 +5666,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Category does not exist</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Torrent share limits</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -5801,7 +5738,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>タブを閉じる</translation>
+        <translation type="vanished">タブを閉じる</translation>
     </message>
 </context>
 <context>
@@ -6019,7 +5956,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>はい</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -6027,11 +5964,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
+        <translation>次のサイズを超えるファイルのピース境界を揃える:</translation>
     </message>
     <message>
         <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
+        <translation>プライベートTorrent (DHTネットワークで配信しない)</translation>
     </message>
     <message>
         <source>Ignore Dotfiles</source>
@@ -6039,43 +5976,23 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation>次のサイズを超えるファイルのピース境界を揃える:</translation>
+        <translation>すぐにシードを開始する</translation>
     </message>
     <message>
         <source>Optimize alignment</source>
         <translation>アラインメントを最適化</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>プライベートTorrent (DHTネットワークで配信しない)</translation>
+        <source>No</source>
+        <translation>いいえ</translation>
     </message>
     <message>
-        <source>Start seeding immediately</source>
-        <translation>すぐにシードを開始する</translation>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">ダウンロード</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>マグネットリンク</translation>
@@ -6149,7 +6066,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Speed limits</source>
-        <translation type="unfinished" />
+        <translation>速度制限</translation>
     </message>
     <message>
         <source>Alternative download speed</source>
@@ -6161,27 +6078,23 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>適用</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>アップロード:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation type="unfinished" />
+        <translation>代替速度制限</translation>
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>ダウンロード:</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation>速度制限</translation>
     </message>
 </context>
 <context>
@@ -6253,19 +6166,19 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>分</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>デフォルト</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
+        <translation>Torrentをスーパーシードにする</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
-        <translation type="unfinished" />
+        <translation>非稼働シード時間:</translation>
     </message>
     <message>
         <source>Match all the limits</source>
@@ -6273,7 +6186,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Ratio:</source>
-        <translation type="unfinished" />
+        <translation>共有比:</translation>
     </message>
     <message>
         <source>Match any limit</source>
@@ -6281,7 +6194,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
+        <translation>Torrentとそのコンテンツを削除する</translation>
     </message>
     <message>
         <source>Share limit values cannot be empty or invalid.</source>
@@ -6289,7 +6202,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Action when the limit is reached:</source>
-        <translation type="unfinished" />
+        <translation>制限に達したときのアクション:</translation>
     </message>
     <message>
         <source>From category (%1)</source>
@@ -6297,7 +6210,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Set to</source>
-        <translation type="unfinished" />
+        <translation>選択</translation>
     </message>
     <message>
         <source>From category</source>
@@ -6309,15 +6222,15 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Seeding time:</source>
-        <translation type="unfinished" />
+        <translation>シード時間:</translation>
     </message>
     <message>
         <source>Unlimited</source>
-        <translation type="unfinished" />
+        <translation>無制限</translation>
     </message>
     <message>
         <source>Stop torrent</source>
-        <translation type="unfinished" />
+        <translation>Torrentを停止する</translation>
     </message>
     <message>
         <source>Mode:</source>
@@ -6325,31 +6238,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation>制限に達したときのアクション:</translation>
-    </message>
-    <message>
-        <source>Inactive seeding time:</source>
-        <translation>非稼働シード時間:</translation>
-    </message>
-    <message>
-        <source>Ratio:</source>
-        <translation>共有比:</translation>
-    </message>
-    <message>
-        <source>Seeding time:</source>
-        <translation>シード時間:</translation>
-    </message>
-    <message>
-        <source>Set to</source>
-        <translation>選択</translation>
-    </message>
-    <message>
-        <source>Unlimited</source>
-        <translation>無制限</translation>
+        <translation>Torrentを削除</translation>
     </message>
 </context>
 <context>
@@ -6361,6 +6250,65 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>全般</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>ネットワーク</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>ストレージ</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>ピアとトラッカー</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>プログラムの動作</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>表示と通知</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>ネットワーク接続</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>セキュリティとプライバシー</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>接続の調整</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>保存とトレントファイル</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>ディスクとメモリ</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>トラッカー</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>ピアとシード</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT と I2P</translation>
     </message>
 </context>
 <context>
@@ -6390,12 +6338,12 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>ユーザーを追加...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>ロール &apos;%1&apos; を削除してもよろしいですか?</translation>
+        <source>Are you sure you want to remove the role '%1'?</source>
+        <translation>ロール '%1' を削除してもよろしいですか?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>ユーザー &apos;%1&apos; を削除してもよろしいですか?</translation>
+        <source>Are you sure you want to remove the user '%1'?</source>
+        <translation>ユーザー '%1' を削除してもよろしいですか?</translation>
     </message>
     <message>
         <source>At least %1 characters</source>
@@ -6534,7 +6482,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>パスワードは %1 文字以上にしてください。</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>パスワードが一致しません。</translation>
     </message>
     <message>
@@ -6548,6 +6496,54 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>パスワードを変更しました。ログインしていた他のブラウザーとデバイスはログアウトされました。</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6571,6 +6567,14 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>User</source>
         <translation>ユーザー</translation>
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

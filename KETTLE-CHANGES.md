@@ -1,7 +1,7 @@
 # Kettle Edition 1.0.0
 
-What is different from official qBittorrent 5.3.0, in three lists: new, changed and removed.
-The qBittorrent version stays `v5.3.0`, and your settings, torrents and the WebUI API keep working,
+What is different from official qBittorrent 5.3.1, in three lists: new, changed and removed.
+The qBittorrent version stays `v5.3.1`, and your settings, torrents and the WebUI API keep working,
 so Sonarr, Radarr and other tools are not affected.
 
 ## New
@@ -89,9 +89,9 @@ Official qBittorrent has one WebUI login that everyone shares. Kettle Edition ha
 - **Options, desktop:** sidebar of fixed width, the mouse wheel scrolls the page and no longer changes fields, thin
   boxes around groups, "Status bar and log", "Files" and "Checking" are their own groups.
 - **Update check.** "Check for program updates" now means Kettle Edition releases. See Removed.
-- **Splash screen** is shown at start (official 5.3.0 hides it by default), with a Kettle Edition image.
+- **Splash screen** is shown at start (official 5.3.1 hides it by default), with a Kettle Edition image.
 - **Names.** The program file is `qbittorrent-ke.exe`, so it can't be mixed up with the official one. Window titles read
-  "qBittorrent v5.3.0 - Kettle Edition". The app and API version stays a plain `v5.3.0`.
+  "qBittorrent v5.3.1 - Kettle Edition". The app and API version stays a plain `v5.3.1`.
 - **Windows installer** for Kettle Edition, built from this repository.
 - **Application icon and tray icons** are new.
 
@@ -105,9 +105,9 @@ Official qBittorrent has one WebUI login that everyone shares. Kettle Edition ha
 - **Upstream's project files that don't apply here** (GitHub issue templates, CI workflows, funding file).
 - Nothing was removed from the WebUI API or from the qBittorrent settings and data files.
 
-## Same as official 5.3.0
+## Same as official 5.3.1
 
 Everything else: the BitTorrent engine (libtorrent), the Lua plugins engine, RSS, search plugins, the WebUI API for
-other programs, and the settings and torrent data on disk. A profile from official 5.3.0 opens as it is.
+other programs, and the settings and torrent data on disk. A profile from official 5.3.0 or 5.3.1 opens as it is.
 
 Kettle Edition is unofficial and not affiliated with the qBittorrent project. Licence: GPL, same as qBittorrent.

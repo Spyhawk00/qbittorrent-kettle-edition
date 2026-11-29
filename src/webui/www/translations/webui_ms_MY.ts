@@ -19,10 +19,6 @@
         <translation>Mula torrent</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Langkau semakan cincangan</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Mod Pengurusan Torrent:</translation>
     </message>
@@ -52,19 +48,19 @@
     </message>
     <message>
         <source>Metadata received</source>
-        <translation type="unfinished" />
+        <translation>Metadata diterima</translation>
     </message>
     <message>
         <source>Files checked</source>
-        <translation type="unfinished" />
+        <translation>Fail diperiksa</translation>
     </message>
     <message>
         <source>Stop condition:</source>
-        <translation type="unfinished" />
+        <translation>Keadaan henti:</translation>
     </message>
     <message>
         <source>None</source>
-        <translation type="unfinished" />
+        <translation>Tiada</translation>
     </message>
     <message>
         <source>Add to top of queue</source>
@@ -73,10 +69,6 @@
     <message>
         <source>Download in sequential order</source>
         <translation>Muat turun dalam tertib berjujukan</translation>
-    </message>
-    <message>
-        <source>Size:</source>
-        <translation type="vanished">Saiz:</translation>
     </message>
     <message>
         <source>Save at</source>
@@ -92,7 +84,7 @@
     </message>
     <message>
         <source>Info hash v1:</source>
-        <translation type="unfinished" />
+        <translation>Cincangan maklumat v1:</translation>
     </message>
     <message>
         <source>Rename torrent</source>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Tetapan Torrent</translation>
+        <translation type="vanished">Tetapan Torrent</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -140,7 +132,7 @@
     </message>
     <message>
         <source>Use another path for incomplete torrent</source>
-        <translation type="unfinished" />
+        <translation>Guna laluan lain untuk torrent tidak lengkap</translation>
     </message>
     <message>
         <source>Date:</source>
@@ -180,23 +172,19 @@
     </message>
     <message>
         <source>Info hash v2:</source>
-        <translation type="unfinished" />
+        <translation>Cincangan maklumat v2:</translation>
     </message>
     <message>
         <source>Tags:</source>
-        <translation type="unfinished" />
+        <translation>Tag:</translation>
     </message>
     <message>
         <source>Files</source>
-        <translation>Fail</translation>
+        <translation type="vanished">Fail</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>Had kadar muat turun</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (Ruang bebas dalam cakera: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -209,23 +197,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Seed mode</source>
-        <translation type="unfinished" />
+        <translation>Mod semai</translation>
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Jangan cipta subfolder</translation>
+        <translation type="vanished">Muat turun</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -239,64 +215,29 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>Peranan anda menyimpan torrent dalam folder lalai.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>Am</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Rangkaian</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Storan</translation>
+        <source>Torrent options</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Rakan dan penjejak</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Kelakuan program</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Display and notifications</source>
-        <translation>Paparan dan pemberitahuan</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Sambungan rangkaian</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Keselamatan dan kerahsiaan</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Penalaan sambungan</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Penyimpanan dan fail torrent</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Cakera dan memori</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Penjejak</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Rakan dan penyemaian</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT dan I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -496,7 +437,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>Pengurusan Penjimatan</translation>
+        <translation type="vanished">Pengurusan Penjimatan</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -560,7 +501,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Ingat pilihan</translation>
+        <translation type="vanished">Ingat pilihan</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -706,6 +647,10 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Signed in as</source>
         <translation>Log masuk sebagai</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -778,20 +723,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Tidak</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Had Kelajuan Muat Naik Sejagat</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Had Kelajuan Muat Turun Sejagat</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>Anda pasti mahu keluar dari qBittorrent?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>Had kelajuan alternatif</translation>
+        <translation type="vanished">Had kelajuan alternatif</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -895,7 +832,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remove</source>
-        <translation type="unfinished" />
+        <translation>Buang</translation>
     </message>
     <message>
         <source>Execution Log</source>
@@ -978,12 +915,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Pilih Semua</translation>
     </message>
     <message>
-        <source>Remove torrent and content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Remove torrent</source>
-        <translation>Buang torrent</translation>
+        <translation type="vanished">Buang torrent</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -991,11 +924,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Sambung semula sesi</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
+        <translation>[DIJEDA]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
@@ -1003,43 +936,19 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>Jeda sesi</translation>
     </message>
     <message>
         <source>Pause Session</source>
         <translation>Jeda sesi</translation>
     </message>
     <message>
-        <source>Pause session</source>
-        <translation>Jeda sesi</translation>
-    </message>
-    <message>
-        <source>Remove</source>
-        <translation>Buang</translation>
-    </message>
-    <message>
         <source>Resume Session</source>
         <translation>Sambung semula sesi</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Sambung semula sesi</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>Akaun anda tidak boleh menambah torrent.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[DIJEDA]</translation>
     </message>
 </context>
 <context>
@@ -1107,18 +1016,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>Kemaskini nama domain dinamik saya</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Kekalkan torrent tidak selesai dalam:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Salin fail .torrent ke:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">Salin fail .torrent bagi muat turun yang selesai ke:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1412,7 +1309,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>Padam fail .torrent selepas itu</translation>
+        <translation type="vanished">Padam fail .torrent selepas itu</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1464,7 +1361,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>Bila Laluan Simpan Lalai berubah:</translation>
+        <translation type="vanished">Bila Laluan Simpan Lalai berubah:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1656,7 +1553,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>Simpan sela data sambung semula:</translation>
+        <translation type="vanished">Simpan sela data sambung semula:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1759,10 +1656,6 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Penapis Episod Pintar RSS</translation>
     </message>
     <message>
-        <source>Validate HTTPS tracker certificate:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Peer connection protocol:</source>
         <translation type="unfinished" />
     </message>
@@ -1836,10 +1729,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Maximum outstanding requests to a single peer:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Max active checking torrents:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -1928,7 +1817,7 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
     </message>
     <message>
         <source>Files checked</source>
-        <translation type="unfinished" />
+        <translation>Fail diperiksa</translation>
     </message>
     <message>
         <source>Enable port forwarding for embedded tracker:</source>
@@ -1940,7 +1829,7 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
     </message>
     <message>
         <source>Metadata received</source>
-        <translation type="unfinished" />
+        <translation>Metadata diterima</translation>
     </message>
     <message>
         <source>Torrent stop condition:</source>
@@ -1948,7 +1837,7 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
     </message>
     <message>
         <source>None</source>
-        <translation type="unfinished" />
+        <translation>Tiada</translation>
     </message>
     <message>
         <source>Example: 172.17.32.0/24, fdff:ffff:c8::/40</source>
@@ -2131,10 +2020,6 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
         <translation type="unfinished" />
     </message>
     <message>
-        <source>I2P (Experimental)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Disk IO type (requires restart):</source>
         <translation type="unfinished" />
     </message>
@@ -2255,10 +2140,6 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
         <translation>Tindakan bila dwi-klik</translation>
     </message>
     <message>
-        <source>Save statistics interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
         <translation>Tunjuk satu dialog pengesahan ketika pemadaman torrent</translation>
     </message>
@@ -2296,10 +2177,6 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
     </message>
     <message>
         <source>Port reported to trackers (requires restart) [0: listening port]:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>User interface language:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2384,7 +2261,7 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
     </message>
     <message>
         <source>User</source>
-        <translation type="unfinished" />
+        <translation>Pengguna</translation>
     </message>
     <message>
         <source>Reset filter selection</source>
@@ -2479,10 +2356,6 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Localization</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>(best choice if supported)</source>
         <translation type="unfinished" />
     </message>
@@ -2492,10 +2365,6 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Status bar</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2515,10 +2384,6 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Sessions count limit:</source>
         <translation type="unfinished" />
     </message>
@@ -2528,7 +2393,7 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Senarai Pemindahan)</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2540,7 +2405,7 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Simpan tab carian</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2552,7 +2417,7 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>Papar kandungan torrent dan beberapa pilihan</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
@@ -2563,12 +2428,8 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Gelintar</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2576,7 +2437,7 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Contoh:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2592,7 +2453,7 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Simpan juga hasil carian</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2639,8 +2500,16 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
         <translation>Benarkan log masuk ini apabila akaun pengguna wujud</translation>
     </message>
     <message>
-        <source>Also save search results</source>
-        <translation>Simpan juga hasil carian</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <source>Also when addition is cancelled</source>
@@ -2653,14 +2522,6 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
     <message>
         <source>Changes to users, roles and logins apply at once.</source>
         <translation>Perubahan pada pengguna, peranan dan log masuk berkuat kuasa serta-merta.</translation>
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Jangan cipta subfolder</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Contoh:</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
@@ -2699,10 +2560,6 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
         <translation>Keutamaan memori proses:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Simpan tab carian</translation>
-    </message>
-    <message>
         <source>Search settings</source>
         <translation>Cari tetapan</translation>
     </message>
@@ -2731,20 +2588,8 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
         <translation>Tetapan di bawah berkuat kuasa dengan OK atau Guna.</translation>
     </message>
     <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Petua: Parameter dalam kurungan dengan tanda petikan untuk menghindari teks dipotong pada ruang putih (contohnya., &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Senarai Pemindahan)</translation>
-    </message>
-    <message>
         <source>Until the first user account is created, this login always works.</source>
         <translation>Sehingga akaun pengguna pertama dibuat, log masuk ini sentiasa berfungsi.</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>Pengguna</translation>
     </message>
     <message>
         <source>User Accounts</source>
@@ -2763,24 +2608,84 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
         <translation>Amaran! Kehilangan data mungkin berlaku!</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>Senarai putih untuk menapis nilai pengepala Hos HTTP.
-Untuk menampan serangan pengikatan semula DNS,
-anda patut letak nama domain yang digunakan oleh pelayan WebUI.
-
-Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*&apos;.</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>Anda menukar alamat, port atau tetapan HTTPS WebUI. Menyimpan memindahkan WebUI, jadi Pilihan akan menyimpan, menutup dan memuat semula halaman, sama seperti OK. Jika halaman tidak kembali, buka WebUI pada alamat barunya.\n\nSimpan juga?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>kunci selama:</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">Juga pada fail .torrent yang mana penambahannya telah dibatalkan</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Search UI</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Maximum active checking torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>I2P (experimental)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>When Default Save/Incomplete Path changed:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3204,7 +3109,7 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Muat turun</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3249,15 +3154,15 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Statistik pengguna</translation>
+        <translation type="vanished">Statistik pengguna</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Statistik cache</translation>
+        <translation type="vanished">Statistik cache</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Hit cache baca:</translation>
+        <translation type="vanished">Hit cache baca:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3269,19 +3174,19 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>Nisbah kongsi sepanjang-masa:</translation>
+        <translation type="vanished">Nisbah kongsi sepanjang-masa:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>Muat turun sepanjang-masa:</translation>
+        <translation type="vanished">Muat turun sepanjang-masa:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>Sisa sesi:</translation>
+        <translation type="vanished">Sisa sesi:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>Muat naik sepanjang-masa</translation>
+        <translation type="vanished">Muat naik sepanjang-masa</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3289,7 +3194,7 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Statistik prestasi</translation>
+        <translation type="vanished">Statistik prestasi</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3297,19 +3202,15 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Beban lampau cache tulis:</translation>
+        <translation type="vanished">Beban lampau cache tulis:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Beban lampau cache tulis:</translation>
+        <translation type="vanished">Beban lampau cache tulis:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
         <translation>Jumlah saiz dibaris gilir:</translation>
-    </message>
-    <message>
-        <source>Tracker statistics</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3317,7 +3218,7 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Kependaman permintaan:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3404,10 +3305,6 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
         <translation>Tempoh</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>Kependaman permintaan:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>Telah berjalan selama:</translation>
     </message>
@@ -3458,6 +3355,34 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>Muat turun yang ditambah melalui WebUI, bulan ini</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4199,7 +4124,7 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>Remove</source>
-        <translation type="unfinished" />
+        <translation>Buang</translation>
     </message>
     <message>
         <source>Rename Files...</source>
@@ -4244,10 +4169,6 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     <message>
         <source>Content Path</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Remove</source>
-        <translation>Buang</translation>
     </message>
     <message>
         <source>Remove all tags from selected torrents?</source>
@@ -4306,6 +4227,22 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>Action when the limit is reached</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
         <translation type="unfinished" />
     </message>
 </context>
@@ -4476,7 +4413,7 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>Filter</source>
-        <translation>Penapis</translation>
+        <translation type="vanished">Penapis</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4488,7 +4425,7 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>out of</source>
-        <translation>luar dari</translation>
+        <translation type="vanished">luar dari</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4496,27 +4433,11 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>Warning</source>
-        <translation>Amaran</translation>
-    </message>
-    <message>
-        <source>Increase window width to display additional filters</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Amaran</translation>
     </message>
     <message>
         <source>to</source>
         <translation>hingga</translation>
-    </message>
-    <message>
-        <source>Results</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>showing</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4528,10 +4449,6 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>Min size prefix</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Start a search above.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -4569,6 +4486,18 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Taip carian di atas dan tekan Enter.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4608,10 +4537,6 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     <message>
         <source>Search plugins</source>
         <translation>Pemalam gelintar</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Amaran: Pastikan menuruti undang-undang hakcipta negara anda ketika memuat turun torrent dari mana-mana enjin gelintar.</translation>
     </message>
 </context>
 <context>
@@ -4761,7 +4686,7 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Forum:</translation>
+        <translation type="vanished">Forum:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4805,7 +4730,7 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent telah dibina dengan pustaka berikut:</translation>
+        <translation type="vanished">qBittorrent telah dibina dengan pustaka berikut:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4821,7 +4746,7 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     </message>
     <message>
         <source>Authors</source>
-        <translation type="unfinished" />
+        <translation>Pengarang</translation>
     </message>
     <message>
         <source>France</source>
@@ -4858,6 +4783,14 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     <message>
         <source>qBittorrent project:</source>
         <translation>Projek qBittorrent:</translation>
+    </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4910,24 +4843,12 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
         <translation>Satu ralat berlaku ketika menggelintar...</translation>
     </message>
     <message>
-        <source>Close tab</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Searching...</source>
         <translation>Menggelintar...</translation>
     </message>
     <message>
         <source>Search aborted</source>
         <translation>Gelintar dihenti paksa</translation>
-    </message>
-    <message>
-        <source>Close all tabs</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Refresh tab</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Stop search</source>
@@ -5000,6 +4921,10 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     <message>
         <source>Searching: %1</source>
         <translation>Mencari: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5142,6 +5067,18 @@ Guna &apos;;&apos; untuk asingkan masukan berbilang. Boleh guna kad liar &apos;*
     <message>
         <source>Details</source>
         <translation>Butiran</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5417,11 +5354,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Jangan cipta subfolder</translation>
+        <translation>Import</translation>
     </message>
 </context>
 <context>
@@ -5632,6 +5565,10 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <source>WebUI Activity</source>
         <translation>Aktiviti WebUI</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5723,7 +5660,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Remove</source>
-        <translation type="unfinished" />
+        <translation>Buang</translation>
     </message>
     <message>
         <source>Expiration Date</source>
@@ -5740,10 +5677,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Path</source>
         <translation>Laluan</translation>
-    </message>
-    <message>
-        <source>Remove</source>
-        <translation>Buang</translation>
     </message>
 </context>
 <context>
@@ -5770,10 +5703,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 </context>
 <context>
     <name>SearchWidget</name>
-    <message>
-        <source>Close tab</source>
-        <translation type="unfinished" />
-    </message>
 </context>
 <context>
     <name>Login</name>
@@ -5990,7 +5919,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Ya</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -5998,11 +5927,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
+        <translation>Jajar ke sempadan cebisan untuk fail lebih besar dari:</translation>
     </message>
     <message>
         <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
+        <translation>Torrent persendirian (Tidak diganggu pada rangkaian DHT)</translation>
     </message>
     <message>
         <source>Ignore Dotfiles</source>
@@ -6010,43 +5939,23 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation>Jajar ke sempadan cebisan untuk fail lebih besar dari:</translation>
+        <translation>Mula menyemai serta-merta</translation>
     </message>
     <message>
         <source>Optimize alignment</source>
         <translation>Optimumkan jajaran</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Torrent persendirian (Tidak diganggu pada rangkaian DHT)</translation>
+        <source>No</source>
+        <translation>Tidak</translation>
     </message>
     <message>
-        <source>Start seeding immediately</source>
-        <translation>Mula menyemai serta-merta</translation>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Muat turun</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Pautan magnet</translation>
@@ -6132,19 +6041,19 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>Laksana</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>Muat naik:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation type="unfinished" />
+        <translation>Had kelajuan alternatif</translation>
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>Muat Turun:</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
@@ -6220,15 +6129,15 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>min</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Lalai</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
+        <translation>Benarkan super penyemaian untuk torrent</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
@@ -6292,7 +6201,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation type="unfinished" />
+        <translation>Buang torrent</translation>
     </message>
 </context>
 <context>
@@ -6304,6 +6213,65 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>Am</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Rangkaian</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Storan</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Rakan dan penjejak</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Kelakuan program</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Paparan dan pemberitahuan</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Sambungan rangkaian</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Keselamatan dan kerahsiaan</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Penalaan sambungan</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Penyimpanan dan fail torrent</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Cakera dan memori</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Penjejak</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Rakan dan penyemaian</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT dan I2P</translation>
     </message>
 </context>
 <context>
@@ -6333,12 +6301,12 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Tambah Pengguna...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>Adakah anda pasti mahu membuang peranan &apos;%1&apos;?</translation>
+        <source>Are you sure you want to remove the role '%1'?</source>
+        <translation>Adakah anda pasti mahu membuang peranan '%1'?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>Adakah anda pasti mahu membuang pengguna &apos;%1&apos;?</translation>
+        <source>Are you sure you want to remove the user '%1'?</source>
+        <translation>Adakah anda pasti mahu membuang pengguna '%1'?</translation>
     </message>
     <message>
         <source>At least %1 characters</source>
@@ -6481,7 +6449,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>Kata laluan mestilah sekurang-kurangnya %1 aksara.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>Kata laluan tidak sepadan.</translation>
     </message>
     <message>
@@ -6495,6 +6463,50 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>Kata laluan anda telah ditukar. Pelayar dan peranti lain tempat anda log masuk telah dilog keluar.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6518,6 +6530,14 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <source>User</source>
         <translation>Pengguna</translation>
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

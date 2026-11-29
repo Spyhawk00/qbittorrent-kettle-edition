@@ -8,5 +8,5 @@ vulnerability reporting (Security tab > Report a vulnerability).
 
 Please include the type of issue, steps to reproduce it, and what an attacker could do with it.
 
-Only the latest release is supported. For flaws that are also in official qBittorrent 5.3.0, report them to
+Only the latest release is supported. For flaws that are also in official qBittorrent 5.3.1, report them to
 the [qBittorrent project](https://github.com/qbittorrent/qBittorrent/security/policy) as well.

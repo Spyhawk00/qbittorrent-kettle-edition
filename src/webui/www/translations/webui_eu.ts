@@ -19,10 +19,6 @@
         <translation>Hasi torrenta</translation>
     </message>
     <message>
-        <source>Skip hash check</source>
-        <translation type="vanished">Jauzi hash egiaztapena</translation>
-    </message>
-    <message>
         <source>Torrent Management Mode:</source>
         <translation>Torrent Kudeaketa Modua:</translation>
     </message>
@@ -40,7 +36,7 @@
     </message>
     <message>
         <source>Don't create subfolder</source>
-        <translation>Ez sortu azpikarpeta</translation>
+        <translation>Ez sortu azpiagiritegia</translation>
     </message>
     <message>
         <source>Manual</source>
@@ -73,10 +69,6 @@
     <message>
         <source>Download in sequential order</source>
         <translation>Jeitsi hurrenkera sekuentzialean</translation>
-    </message>
-    <message>
-        <source>Size:</source>
-        <translation type="vanished">Neurria:</translation>
     </message>
     <message>
         <source>Save at</source>
@@ -116,7 +108,7 @@
     </message>
     <message>
         <source>Torrent settings</source>
-        <translation>Torrent ezarpenak</translation>
+        <translation type="vanished">Torrent ezarpenak</translation>
     </message>
     <message>
         <source>Normal</source>
@@ -188,15 +180,11 @@
     </message>
     <message>
         <source>Files</source>
-        <translation>Agiriak</translation>
+        <translation type="vanished">Agiriak</translation>
     </message>
     <message>
         <source>Limit download rate</source>
         <translation>Mugatu jeisketa neurria</translation>
-    </message>
-    <message>
-        <source>%1 (Free space on disk: %2)</source>
-        <translation type="vanished">%1 (Diskako toki askea: %2)</translation>
     </message>
     <message>
         <source>KiB/s</source>
@@ -213,19 +201,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>%1 needed · %2 free</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ez sortu azpiagiritegia</translation>
+        <translation type="vanished">Jeitsi</translation>
     </message>
     <message>
         <source>Never show again</source>
@@ -239,64 +215,29 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Your role saves torrents in the default folders.</source>
         <translation>Zure rolak torrentak lehenetsitako karpetetan gordetzen ditu.</translation>
     </message>
-</context>
-<context>
-    <name>AdvancedSettings</name>
     <message>
-        <source>General</source>
-        <translation>Orokorra</translation>
+        <source>Size:</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Network</source>
-        <translation>Sarea</translation>
+        <source>Free space on disk: %1</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Storage</source>
-        <translation>Biltegiratzea</translation>
+        <source>Torrent options</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Peers and trackers</source>
-        <translation>Hartzaileak eta aztarnariak</translation>
+        <source>Select All</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Program behavior</source>
-        <translation>Programaren portaera</translation>
+        <source>OK</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <source>Display and notifications</source>
-        <translation>Pantaila eta jakinarazpenak</translation>
-    </message>
-    <message>
-        <source>Network connection</source>
-        <translation>Sareko elkarketa</translation>
-    </message>
-    <message>
-        <source>Security and privacy</source>
-        <translation>Segurtasuna eta pribatutasuna</translation>
-    </message>
-    <message>
-        <source>Connection tuning</source>
-        <translation>Elkarketaren doikuntza</translation>
-    </message>
-    <message>
-        <source>Saving and torrent files</source>
-        <translation>Gordetzea eta torrent fitxategiak</translation>
-    </message>
-    <message>
-        <source>Disk and memory</source>
-        <translation>Diskoa eta memoria</translation>
-    </message>
-    <message>
-        <source>Trackers</source>
-        <translation>Aztarnariak</translation>
-    </message>
-    <message>
-        <source>Peers and seeding</source>
-        <translation>Hartzaileak eta emaritza</translation>
-    </message>
-    <message>
-        <source>DHT and I2P</source>
-        <translation>DHT eta I2P</translation>
+        <source>More options</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -496,7 +437,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Saving Management</source>
-        <translation>Gordetze Kudeaketa</translation>
+        <translation type="vanished">Gordetze Kudeaketa</translation>
     </message>
     <message>
         <source>Download rate threshold must be greater than 0.</source>
@@ -560,7 +501,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Remember choice</source>
-        <translation>Gogoratu aukera</translation>
+        <translation type="vanished">Gogoratu aukera</translation>
     </message>
     <message>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
@@ -706,6 +647,10 @@ The piece hash will be checked when it is requested for the first time by a peer
         <source>Signed in as</source>
         <translation>Saioa hasita honekin</translation>
     </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -778,20 +723,12 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Ez</translation>
     </message>
     <message>
-        <source>Global Upload Speed Limit</source>
-        <translation type="vanished">Igoera Abiadura Muga Orokorra</translation>
-    </message>
-    <message>
-        <source>Global Download Speed Limit</source>
-        <translation type="vanished">Jeisketa Abiadura Muga Orokorra</translation>
-    </message>
-    <message>
         <source>Are you sure you want to quit qBittorrent?</source>
         <translation>Zihur zaude qBittorrent uztea nahi duzula?</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation>Aukerazko abiadura mugak</translation>
+        <translation type="vanished">Aukerazko abiadura mugak</translation>
     </message>
     <message>
         <source>Search Engine</source>
@@ -978,12 +915,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Hautatu Denak</translation>
     </message>
     <message>
-        <source>Remove torrent and content</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Remove torrent</source>
-        <translation>Kendu torrenta</translation>
+        <translation type="vanished">Kendu torrenta</translation>
     </message>
     <message>
         <source>Info Hash v2</source>
@@ -991,38 +924,22 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Resume session</source>
-        <translation type="unfinished" />
+        <translation>Jarraitu saioarekin</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Global Speed Limits</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Pause Session</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Resume Session</source>
-        <translation type="unfinished" />
+        <translation>[PAUSATUTA]</translation>
     </message>
     <message>
         <source>Global Speed Limits</source>
         <translation>Abiadura Muga Orokorrak</translation>
     </message>
     <message>
-        <source>Pause Session</source>
+        <source>Pause session</source>
         <translation>Pausatu saioa</translation>
     </message>
     <message>
-        <source>Pause session</source>
+        <source>Pause Session</source>
         <translation>Pausatu saioa</translation>
     </message>
     <message>
@@ -1030,16 +947,8 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation>Jarraitu saioarekin</translation>
     </message>
     <message>
-        <source>Resume session</source>
-        <translation>Jarraitu saioarekin</translation>
-    </message>
-    <message>
-        <source>Your account can&apos;t add torrents.</source>
+        <source>Your account can't add torrents.</source>
         <translation>Zure kontuak ezin ditu torrentak gehitu.</translation>
-    </message>
-    <message>
-        <source>[PAUSED]</source>
-        <translation>[PAUSATUTA]</translation>
     </message>
 </context>
 <context>
@@ -1107,18 +1016,6 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>Update my dynamic domain name</source>
         <translation>Eguneratu nire domeinu dinamikoaren izena</translation>
-    </message>
-    <message>
-        <source>Keep incomplete torrents in:</source>
-        <translation>Gorde osatugabeko torrentak hemen:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files to:</source>
-        <translation type="vanished">Kopiatu .torrent agiriak hona:</translation>
-    </message>
-    <message>
-        <source>Copy .torrent files for finished downloads to:</source>
-        <translation type="vanished">Kopiatu amaitutako jeisketa .torrent agiriak hona:</translation>
     </message>
     <message>
         <source>Pre-allocate disk space for all files</source>
@@ -1412,7 +1309,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Delete .torrent files afterwards</source>
-        <translation>Ezabatu .torrent agiriak edonola</translation>
+        <translation type="vanished">Ezabatu .torrent agiriak edonola</translation>
     </message>
     <message>
         <source>Download rate threshold:</source>
@@ -1464,7 +1361,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>When Default Save Path changed:</source>
-        <translation>Berezko Gordetze Helburua aldatzean:</translation>
+        <translation type="vanished">Berezko Gordetze Helburua aldatzean:</translation>
     </message>
     <message>
         <source>Enable Host header validation</source>
@@ -1656,7 +1553,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Save resume data interval:</source>
-        <translation>Gorde berrekintze-datu tartea:</translation>
+        <translation type="vanished">Gorde berrekintze-datu tartea:</translation>
     </message>
     <message>
         <source>Always announce to all trackers in a tier:</source>
@@ -1760,7 +1657,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Validate HTTPS tracker certificate:</source>
-        <translation>Balioztatu HTTPS jarraitzaile ziurtagiriak:</translation>
+        <translation type="vanished">Balioztatu HTTPS jarraitzaile ziurtagiriak:</translation>
     </message>
     <message>
         <source>Peer connection protocol:</source>
@@ -1780,7 +1677,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Don't create subfolder</source>
-        <translation>Ez sortu azpikarpeta</translation>
+        <translation>Ez sortu azpiagiritegia</translation>
     </message>
     <message>
         <source>Outgoing connections per second:</source>
@@ -1840,7 +1737,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Max active checking torrents:</source>
-        <translation>Gehienezko egiaztapen-torrent aktibo:</translation>
+        <translation type="vanished">Gehienezko egiaztapen-torrent aktibo:</translation>
     </message>
     <message>
         <source>Memory mapped files</source>
@@ -2132,7 +2029,7 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
     </message>
     <message>
         <source>I2P (Experimental)</source>
-        <translation>I2P (esperimentala)</translation>
+        <translation type="vanished">I2P (esperimentala)</translation>
     </message>
     <message>
         <source>Disk IO type (requires restart):</source>
@@ -2255,10 +2152,6 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
         <translation>Klik-bikoitzaren ekintza</translation>
     </message>
     <message>
-        <source>Save statistics interval:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
         <translation>Erakutsi baieztapen elkarrizketa bat torrenta ezabatzean</translation>
     </message>
@@ -2296,10 +2189,6 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
     </message>
     <message>
         <source>Port reported to trackers (requires restart) [0: listening port]:</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>User interface language:</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2384,7 +2273,7 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
     </message>
     <message>
         <source>User</source>
-        <translation type="unfinished" />
+        <translation>Erabiltzailea</translation>
     </message>
     <message>
         <source>Reset filter selection</source>
@@ -2479,10 +2368,6 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Localization</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>(best choice if supported)</source>
         <translation type="unfinished" />
     </message>
@@ -2492,10 +2377,6 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Status bar</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -2515,10 +2396,6 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Attempted to send test email.&lt;br&gt;Check your inbox to confirm success.&lt;br&gt;Check the Execution Log for errors.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Sessions count limit:</source>
         <translation type="unfinished" />
     </message>
@@ -2528,7 +2405,7 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
     </message>
     <message>
         <source>Transfer List</source>
-        <translation type="unfinished" />
+        <translation>Eskualdaketa Zerrenda</translation>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
@@ -2540,7 +2417,7 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation type="unfinished" />
+        <translation>Gorde bilaketa-fitxak</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
@@ -2552,7 +2429,7 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
     </message>
     <message>
         <source>Display torrent content and some options</source>
-        <translation type="unfinished" />
+        <translation>Erakutsi torrent edukia eta aukera batzuk</translation>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
@@ -2563,12 +2440,8 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
         <translation type="unfinished" />
     </message>
     <message>
-        <source>Show external IP</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <source>Search</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Bilaketa</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
@@ -2576,7 +2449,7 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
     </message>
     <message>
         <source>Example:</source>
-        <translation type="unfinished" />
+        <translation>Adibidea:</translation>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
@@ -2592,7 +2465,7 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
     </message>
     <message>
         <source>Also save search results</source>
-        <translation type="unfinished" />
+        <translation>Gorde bilaketa-emaitzak ere</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
@@ -2639,8 +2512,16 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
         <translation>Baimendu saio-hasiera hau erabiltzaile-kontuak daudenean</translation>
     </message>
     <message>
-        <source>Also save search results</source>
-        <translation>Gorde bilaketa-emaitzak ere</translation>
+        <source>Confirm removal of tracker from all torrents:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Any of the above</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>All the above</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <source>Also when addition is cancelled</source>
@@ -2655,24 +2536,12 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
         <translation>Erabiltzaile, rol eta saio-hasieretako aldaketak berehala aplikatzen dira.</translation>
     </message>
     <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ez sortu azpiagiritegia</translation>
-    </message>
-    <message>
-        <source>Example:</source>
-        <translation>Adibidea:</translation>
-    </message>
-    <message>
         <source>I2P (experimental)</source>
         <translation>I2P (esperimentala)</translation>
     </message>
     <message>
         <source>Keep WebUI activity log for:</source>
         <translation>Mantendu WebUI jarduera-erregistroa:</translation>
-    </message>
-    <message>
-        <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>Gorde hautatu gabeko fitxategiak &quot;.unwanted&quot; karpetan</translation>
     </message>
     <message>
         <source>Keep users logged in for:</source>
@@ -2711,10 +2580,6 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
         <translation>Prozesuaren memoria-lehentasuna:</translation>
     </message>
     <message>
-        <source>Save search tabs</source>
-        <translation>Gorde bilaketa-fitxak</translation>
-    </message>
-    <message>
         <source>Search settings</source>
         <translation>Bilatu ezarpenetan</translation>
     </message>
@@ -2731,10 +2596,6 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
         <translation>Erakutsi leihoa torrent bat gehitzean</translation>
     </message>
     <message>
-        <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>Zehaztu alderantzizko proxy IPak (edo azpisareak, adib. 0.0.0.0/24) birbidalitako bezeroaren helbidea (X-Forwarded-For goiburua) erabiltzeko. Erabili &apos;;&apos; hainbat sarrera banatzeko.</translation>
-    </message>
-    <message>
         <source>Status bar and log</source>
         <translation>Egoera-barra eta erregistroa</translation>
     </message>
@@ -2747,20 +2608,8 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
         <translation>Beheko ezarpenak Ados edo Aplikatu botoiarekin aplikatzen dira.</translation>
     </message>
     <message>
-        <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Aholkua: Enkapsulatu parametroa adartxo artean idazkia zuriune batekin ebakia izatea saihesteko (adib., &quot;%N&quot;)</translation>
-    </message>
-    <message>
-        <source>Transfer List</source>
-        <translation>Eskualdaketa Zerrenda</translation>
-    </message>
-    <message>
         <source>Until the first user account is created, this login always works.</source>
         <translation>Lehen erabiltzaile-kontua sortu arte, saio-hasiera honek beti funtzionatzen du.</translation>
-    </message>
-    <message>
-        <source>User</source>
-        <translation>Erabiltzailea</translation>
     </message>
     <message>
         <source>User Accounts</source>
@@ -2783,24 +2632,72 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
         <translation>Gorde/Osagabe bide-izen lehenetsia aldatzen denean:</translation>
     </message>
     <message>
-        <source>Whitelist for filtering HTTP Host header values.
-In order to defend against DNS rebinding attack,
-you should put in domain names used by WebUI server.
-
-Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>Zerrenda-zuria HTTP Hostalari idazburu balioak iragazteko.
-DNS berrelkartze erasoen aurka babesteko,
-WebEI zerbitzariak erabiltzen dituen domeinu izenetan jarri behar duzu.
-
-Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabili daiteke.</translation>
-    </message>
-    <message>
-        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn&apos;t come back, open the WebUI at its new address.\n\nSave anyway?</source>
+        <source>You changed the address, port or HTTPS setting of the WebUI. Saving moves the WebUI, so Options will save, close and reload the page, the same as OK. If the page doesn't come back, open the WebUI at its new address.\n\nSave anyway?</source>
         <translation>WebUI-ren helbidea, ataka edo HTTPS ezarpena aldatu duzu. Gordetzeak WebUI mugitzen du, beraz Aukerek gorde, itxi eta orria birkargatuko dute, Ados bezala. Orria itzultzen ez bada, ireki WebUI bere helbide berrian.\n\nGorde hala ere?</translation>
     </message>
     <message>
         <source>lock for:</source>
         <translation>blokeatu:</translation>
+    </message>
+    <message>
+        <source>Also delete .torrent files whose addition was cancelled</source>
+        <translation type="vanished">Ezabatu gehitzea ezeztatu diren .torrent agiriak ere</translation>
+    </message>
+    <message>
+        <source>Use another path for incomplete torrents:</source>
+        <translation>Erabili beste bide-izena bukatu gabeko torrententzat:</translation>
+    </message>
+    <message>
+        <source>Confirm removal of all tags:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Search UI</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Files</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show external IP in status bar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Checking</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Normal</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save resume data interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.\n\nSave anyway?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Saving Management</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Save statistics interval [0: disabled]:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Delete .torrent file afterwards</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Validate HTTPS tracker certificates:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -3224,7 +3121,7 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>Download</source>
-        <translation type="unfinished" />
+        <translation>Jeitsi</translation>
     </message>
     <message>
         <source>Copy download URL</source>
@@ -3269,15 +3166,15 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>User statistics</source>
-        <translation>Erabiltzaile estatistikak</translation>
+        <translation type="vanished">Erabiltzaile estatistikak</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation>Katxe estatistikak</translation>
+        <translation type="vanished">Katxe estatistikak</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>Irakurri katxe arrakastasuak:</translation>
+        <translation type="vanished">Irakurri katxe arrakastasuak:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -3289,19 +3186,19 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation>Elkarbanatze maila orotara:</translation>
+        <translation type="vanished">Elkarbanatze maila orotara:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation>Jeitsiera orotara:</translation>
+        <translation type="vanished">Jeitsiera orotara:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>Saio hondakina:</translation>
+        <translation type="vanished">Saio hondakina:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation>Igoera orotara:</translation>
+        <translation type="vanished">Igoera orotara:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3309,7 +3206,7 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Egintza estatistikak</translation>
+        <translation type="vanished">Egintza estatistikak</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3317,19 +3214,15 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation>Idazketa katxe gainzama:</translation>
+        <translation type="vanished">Idazketa katxe gainzama:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation>Irakurketa katxe gainzama:</translation>
+        <translation type="vanished">Irakurketa katxe gainzama:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
         <translation>Lerrokatutako neurria guztira:</translation>
-    </message>
-    <message>
-        <source>Tracker statistics</source>
-        <translation type="unfinished" />
     </message>
     <message>
         <source>Queued tracker announces:</source>
@@ -3337,7 +3230,7 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Eskaeraren latentzia:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
@@ -3424,10 +3317,6 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
         <translation>Aldia</translation>
     </message>
     <message>
-        <source>Request latency:</source>
-        <translation>Eskaeraren latentzia:</translation>
-    </message>
-    <message>
         <source>Running for:</source>
         <translation>Martxan:</translation>
     </message>
@@ -3478,6 +3367,34 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     <message>
         <source>WebUI downloads added, this month</source>
         <translation>WebUI bidez gehitutako deskargak, hilabete honetan</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Transfer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Downloaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Uploaded:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Network</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4324,6 +4241,22 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
         <source>Action when the limit is reached</source>
         <translation type="unfinished" />
     </message>
+    <message>
+        <source>Mode</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Default (Match any limit)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match all the limits</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Match any limit</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>about</name>
@@ -4492,7 +4425,7 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>Filter</source>
-        <translation>Iragazkia</translation>
+        <translation type="vanished">Iragazkia</translation>
     </message>
     <message>
         <source>Torrent names only</source>
@@ -4504,7 +4437,7 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>out of</source>
-        <translation>kanpo -&gt;</translation>
+        <translation type="vanished">kanpo -&gt;</translation>
     </message>
     <message>
         <source>Everywhere</source>
@@ -4512,11 +4445,11 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>Warning</source>
-        <translation>Kontuz</translation>
+        <translation type="vanished">Kontuz</translation>
     </message>
     <message>
         <source>Increase window width to display additional filters</source>
-        <translation>Handitu leihoaren zabalera iragazki gehigarriak bistaratzeko</translation>
+        <translation type="vanished">Handitu leihoaren zabalera iragazki gehigarriak bistaratzeko</translation>
     </message>
     <message>
         <source>to</source>
@@ -4524,15 +4457,15 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>Results</source>
-        <translation>Emaitzak</translation>
+        <translation type="vanished">Emaitzak</translation>
     </message>
     <message>
         <source>showing</source>
-        <translation>erakusten</translation>
+        <translation type="vanished">erakusten</translation>
     </message>
     <message>
         <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
-        <translation>Egin klik leihoaren beheko eskuinaldean dagoen "Bilatu pluginak..." botoian batzuk instalatzeko.</translation>
+        <translation type="vanished">Egin klik leihoaren beheko eskuinaldean dagoen "Bilatu pluginak..." botoian batzuk instalatzeko.</translation>
     </message>
     <message>
         <source>There aren't any search plugins installed.</source>
@@ -4548,7 +4481,7 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>Start a search above.</source>
-        <translation>Hasi bilaketa bat goian.</translation>
+        <translation type="vanished">Hasi bilaketa bat goian.</translation>
     </message>
     <message>
         <source>Max size prefix</source>
@@ -4585,6 +4518,18 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     <message>
         <source>Type a search above and press Enter.</source>
         <translation>Idatzi bilaketa bat goian eta sakatu Sartu.</translation>
+    </message>
+    <message>
+        <source>Unable to start the search.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Click the "Search plugins..." button at the top right of the window to install some.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Unable to get the search results.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -4624,10 +4569,6 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     <message>
         <source>Search plugins</source>
         <translation>Bilatu pluginak</translation>
-    </message>
-    <message>
-        <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Kontuz: Zihurtatu zure herrialdeko kopia-eskubide legeak betetzen dituzula torrentak jeisterakoan bilaketa gailu hauen bidez.</translation>
     </message>
 </context>
 <context>
@@ -4777,7 +4718,7 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>Forum:</source>
-        <translation>Foroa:</translation>
+        <translation type="vanished">Foroa:</translation>
     </message>
     <message>
         <source>E-mail:</source>
@@ -4821,7 +4762,7 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>qBittorrent was built with the following libraries:</source>
-        <translation>qBittorrent hurrengo liburutegiekin eraiki da:</translation>
+        <translation type="vanished">qBittorrent hurrengo liburutegiekin eraiki da:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4875,6 +4816,14 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
         <source>qBittorrent project:</source>
         <translation>qBittorrent proiektua:</translation>
     </message>
+    <message>
+        <source>qBittorrent is using the following libraries:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>N/A</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>OptionDialog</name>
@@ -4927,7 +4876,7 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>Close tab</source>
-        <translation>Itxi erlaitza</translation>
+        <translation type="vanished">Itxi erlaitza</translation>
     </message>
     <message>
         <source>Searching...</source>
@@ -4939,11 +4888,7 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     </message>
     <message>
         <source>Close all tabs</source>
-        <translation>Itxi erlaitz guztiak</translation>
-    </message>
-    <message>
-        <source>Refresh tab</source>
-        <translation type="unfinished" />
+        <translation type="vanished">Itxi erlaitz guztiak</translation>
     </message>
     <message>
         <source>Stop search</source>
@@ -5016,6 +4961,10 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     <message>
         <source>Searching: %1</source>
         <translation>Bilatzen: %1</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5158,6 +5107,18 @@ Erabili &apos;;&apos; sarrera ugari banantzeko. &apos;*&apos; ordez-hizkia erabi
     <message>
         <source>Details</source>
         <translation>Xehetasunak</translation>
+    </message>
+    <message>
+        <source>Add %1 torrents</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open shared download window</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Open separate download windows</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -5398,7 +5359,7 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     </message>
     <message>
         <source>Don't create subfolder</source>
-        <translation>Ez sortu azpikarpeta</translation>
+        <translation>Ez sortu azpiagiritegia</translation>
     </message>
     <message>
         <source>Add Tags:</source>
@@ -5434,11 +5395,7 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Don&apos;t create subfolder</source>
-        <translation>Ez sortu azpiagiritegia</translation>
+        <translation>Inportatu</translation>
     </message>
 </context>
 <context>
@@ -5649,6 +5606,10 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
         <source>WebUI Activity</source>
         <translation>WebUI jarduera</translation>
     </message>
+    <message>
+        <source>Category:</source>
+        <translation type="unfinished" />
+    </message>
 </context>
 <context>
     <name>TrackersFilterWidget</name>
@@ -5713,10 +5674,6 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     </message>
     <message>
         <source>Category does not exist</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Torrent share limits</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -5789,7 +5746,7 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     <name>SearchWidget</name>
     <message>
         <source>Close tab</source>
-        <translation>Itxi erlaitza</translation>
+        <translation type="vanished">Itxi erlaitza</translation>
     </message>
 </context>
 <context>
@@ -6007,7 +5964,7 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     </message>
     <message>
         <source>Yes</source>
-        <translation type="unfinished" />
+        <translation>Bai</translation>
     </message>
     <message>
         <source>Ignore dotfiles</source>
@@ -6015,11 +5972,11 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
-        <translation type="unfinished" />
+        <translation>Lerrokatu atal mugan hau baino handiagoak diren agiriak:</translation>
     </message>
     <message>
         <source>Private torrent (Won't distribute on DHT network)</source>
-        <translation type="unfinished" />
+        <translation>Torrent pribatua (Ez da DHT sarean banatzen)</translation>
     </message>
     <message>
         <source>Ignore Dotfiles</source>
@@ -6027,43 +5984,23 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     </message>
     <message>
         <source>Start seeding immediately</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Optimize alignment</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Align to piece boundary for files larger than:</source>
-        <translation>Lerrokatu atal mugan hau baino handiagoak diren agiriak:</translation>
+        <translation>Hasi emaritza berehala</translation>
     </message>
     <message>
         <source>Optimize alignment</source>
         <translation>Hoberendu lerrokapena</translation>
     </message>
     <message>
-        <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Torrent pribatua (Ez da DHT sarean banatzen)</translation>
+        <source>No</source>
+        <translation>Ez</translation>
     </message>
     <message>
-        <source>Start seeding immediately</source>
-        <translation>Hasi emaritza berehala</translation>
+        <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
     <name>DownloadFromURLDialog</name>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Jeitsi</translation>
-    </message>
     <message>
         <source>Magnet link</source>
         <translation>Magnet esteka</translation>
@@ -6137,7 +6074,7 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     </message>
     <message>
         <source>Speed limits</source>
-        <translation type="unfinished" />
+        <translation>Abiadura mugak</translation>
     </message>
     <message>
         <source>Alternative download speed</source>
@@ -6149,27 +6086,23 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished" />
+        <translation>Ezarri</translation>
     </message>
     <message>
         <source>Upload:</source>
-        <translation type="unfinished" />
+        <translation>Igoera:</translation>
     </message>
     <message>
         <source>Alternative speed limits</source>
-        <translation type="unfinished" />
+        <translation>Aukerazko abiadura mugak</translation>
     </message>
     <message>
         <source>Download:</source>
-        <translation type="unfinished" />
+        <translation>Jeitsiera:</translation>
     </message>
     <message>
         <source>Failed to set speed limits</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Speed limits</source>
-        <translation>Abiadura mugak</translation>
     </message>
 </context>
 <context>
@@ -6241,19 +6174,19 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     <name>TorrentShareLimitsWidget</name>
     <message>
         <source>min</source>
-        <translation type="unfinished" />
+        <translation>min</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished" />
+        <translation>Berezkoa</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
-        <translation type="unfinished" />
+        <translation>Gaitu gain emaritza torrentarentzat</translation>
     </message>
     <message>
         <source>Inactive seeding time:</source>
-        <translation type="unfinished" />
+        <translation>Denbora inaktiboa emaritzen:</translation>
     </message>
     <message>
         <source>Match all the limits</source>
@@ -6261,7 +6194,7 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     </message>
     <message>
         <source>Ratio:</source>
-        <translation type="unfinished" />
+        <translation>Proportzioa:</translation>
     </message>
     <message>
         <source>Match any limit</source>
@@ -6269,7 +6202,7 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     </message>
     <message>
         <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
+        <translation>Kendu torrenta eta bere edukia</translation>
     </message>
     <message>
         <source>Share limit values cannot be empty or invalid.</source>
@@ -6277,7 +6210,7 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     </message>
     <message>
         <source>Action when the limit is reached:</source>
-        <translation type="unfinished" />
+        <translation>Ekintza mugara iristen denean:</translation>
     </message>
     <message>
         <source>From category (%1)</source>
@@ -6285,7 +6218,7 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     </message>
     <message>
         <source>Set to</source>
-        <translation type="unfinished" />
+        <translation>Ezarri honetara</translation>
     </message>
     <message>
         <source>From category</source>
@@ -6297,15 +6230,15 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     </message>
     <message>
         <source>Seeding time:</source>
-        <translation type="unfinished" />
+        <translation>Emaritza denbora:</translation>
     </message>
     <message>
         <source>Unlimited</source>
-        <translation type="unfinished" />
+        <translation>Mugagabea</translation>
     </message>
     <message>
         <source>Stop torrent</source>
-        <translation type="unfinished" />
+        <translation>Gelditu torrenta</translation>
     </message>
     <message>
         <source>Mode:</source>
@@ -6313,31 +6246,7 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <source>Action when the limit is reached:</source>
-        <translation>Ekintza mugara iristen denean:</translation>
-    </message>
-    <message>
-        <source>Inactive seeding time:</source>
-        <translation>Denbora inaktiboa emaritzen:</translation>
-    </message>
-    <message>
-        <source>Ratio:</source>
-        <translation>Proportzioa:</translation>
-    </message>
-    <message>
-        <source>Seeding time:</source>
-        <translation>Emaritza denbora:</translation>
-    </message>
-    <message>
-        <source>Set to</source>
-        <translation>Ezarri honetara</translation>
-    </message>
-    <message>
-        <source>Unlimited</source>
-        <translation>Mugagabea</translation>
+        <translation>Kendu torrenta</translation>
     </message>
 </context>
 <context>
@@ -6349,6 +6258,65 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     <message>
         <source>Not available for folders</source>
         <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>AdvancedSettings</name>
+    <message>
+        <source>General</source>
+        <translation>Orokorra</translation>
+    </message>
+    <message>
+        <source>Network</source>
+        <translation>Sarea</translation>
+    </message>
+    <message>
+        <source>Storage</source>
+        <translation>Biltegiratzea</translation>
+    </message>
+    <message>
+        <source>Peers and trackers</source>
+        <translation>Hartzaileak eta aztarnariak</translation>
+    </message>
+    <message>
+        <source>Program behavior</source>
+        <translation>Programaren portaera</translation>
+    </message>
+    <message>
+        <source>Display and notifications</source>
+        <translation>Pantaila eta jakinarazpenak</translation>
+    </message>
+    <message>
+        <source>Network connection</source>
+        <translation>Sareko elkarketa</translation>
+    </message>
+    <message>
+        <source>Security and privacy</source>
+        <translation>Segurtasuna eta pribatutasuna</translation>
+    </message>
+    <message>
+        <source>Connection tuning</source>
+        <translation>Elkarketaren doikuntza</translation>
+    </message>
+    <message>
+        <source>Saving and torrent files</source>
+        <translation>Gordetzea eta torrent fitxategiak</translation>
+    </message>
+    <message>
+        <source>Disk and memory</source>
+        <translation>Diskoa eta memoria</translation>
+    </message>
+    <message>
+        <source>Trackers</source>
+        <translation>Aztarnariak</translation>
+    </message>
+    <message>
+        <source>Peers and seeding</source>
+        <translation>Hartzaileak eta emaritza</translation>
+    </message>
+    <message>
+        <source>DHT and I2P</source>
+        <translation>DHT eta I2P</translation>
     </message>
 </context>
 <context>
@@ -6378,12 +6346,12 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
         <translation>Gehitu erabiltzailea...</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the role &apos;%1&apos;?</source>
-        <translation>Ziur zaude &apos;%1&apos; rola kendu nahi duzula?</translation>
+        <source>Are you sure you want to remove the role '%1'?</source>
+        <translation>Ziur zaude '%1' rola kendu nahi duzula?</translation>
     </message>
     <message>
-        <source>Are you sure you want to remove the user &apos;%1&apos;?</source>
-        <translation>Ziur zaude &apos;%1&apos; erabiltzailea kendu nahi duzula?</translation>
+        <source>Are you sure you want to remove the user '%1'?</source>
+        <translation>Ziur zaude '%1' erabiltzailea kendu nahi duzula?</translation>
     </message>
     <message>
         <source>At least %1 characters</source>
@@ -6522,7 +6490,7 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
         <translation>Pasahitzak gutxienez %1 karaktere izan behar ditu.</translation>
     </message>
     <message>
-        <source>The passwords don&apos;t match.</source>
+        <source>The passwords don't match.</source>
         <translation>Pasahitzak ez datoz bat.</translation>
     </message>
     <message>
@@ -6536,6 +6504,54 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     <message>
         <source>Your password was changed. Other browsers and devices where you were logged in have been logged out.</source>
         <translation>Zure pasahitza aldatu da. Saioan egon zaren beste nabigatzaile eta gailuetan saioa itxi da.</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Never</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Username:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Enabled</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Name:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Password:</source>
+        <translation type="unfinished" />
     </message>
 </context>
 <context>
@@ -6559,6 +6575,14 @@ Sostengatutako heuskarriak: S01E01, 1x1, 2017.12.31 eta 31.12.2017 (Data heuskar
     <message>
         <source>User</source>
         <translation>Erabiltzailea</translation>
+    </message>
+    <message>
+        <source>Category</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>IP</source>
+        <translation type="unfinished" />
     </message>
 </context>
 </TS>

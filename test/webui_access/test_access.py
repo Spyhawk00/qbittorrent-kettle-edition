@@ -1344,15 +1344,15 @@ class LocalhostTests(AccessTestCase):
     def test_version_stays_plain_for_sonarr_and_radarr(self):
         # Sonarr and Radarr call this from localhost with no login and check the number
         status, _, body = Client(self.qbt).request("GET", "/api/v2/app/version")
-        self.assertEqual((status, body), (200, b"v5.3.0"))
+        self.assertEqual((status, body), (200, b"v5.3.1"))
 
     def test_build_info_names_the_edition_version(self):
-        # the edition number is separate from the qBittorrent one, which has to stay v5.3.0
+        # the edition number is separate from the qBittorrent one, which has to stay v5.3.1
         status, _, body = Client(self.qbt).request("GET", "/api/v2/app/buildInfo")
         self.assertEqual(status, 200)
         edition = json.loads(body)["edition_version"]
         self.assertRegex(edition, r"^\d+\.\d+\.\d+$")
-        self.assertNotEqual(edition, "5.3.0")
+        self.assertNotEqual(edition, "5.3.1")
 
     def test_a_request_a_proxy_passed_on_is_not_this_pc(self):
         # a proxy on this PC connects from 127.0.0.1; whoever is behind it must sign in, even when it names a loopback address
