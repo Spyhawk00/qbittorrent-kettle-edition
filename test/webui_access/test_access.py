@@ -1549,6 +1549,15 @@ class HardeningTests(AccessTestCase):
             self.assertIsNone(re.search(r"(minLength|MIN_LENGTH)\s*=\s*\d", page), name)
         self.assertIn("MIN_PASSWORD_LENGTH", (SOURCE / "gui/useraccountdialog.cpp").read_text(encoding="utf-8"))
 
+    def test_change_password_works_without_options(self):
+        # "UserAccounts" only exists once Options has been opened, which many roles can't do
+        page = (SOURCE / "webui/www/private/userpassword.html").read_text(encoding="utf-8")
+        self.assertNotIn("qBittorrent.UserAccounts", page)
+        self.assertIn("api/v2/access/catalog", page)
+        status, catalog = self.client("victor").access("catalog")
+        self.assertEqual(status, 200)
+        self.assertEqual(catalog["password_min_length"], 12)
+
     def test_the_first_account_defaults_to_a_role_that_can_manage_users(self):
         page = (SOURCE / "webui/www/private/useraccount.html").read_text(encoding="utf-8")
         self.assertIn('role.permissions.includes("manage_users")', page)
