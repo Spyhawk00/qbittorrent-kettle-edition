@@ -123,6 +123,7 @@ namespace
     const int INSTALL_RETRY_MINUTES = 30;  // while a torrent is being checked or moved
     const int HEALTHY_SECONDS = 120;  // the new version has to run this long before it counts as working
     const int HEALTHY_TIMEOUT_SECONDS = 300;  // the helper waits this long for that
+    const int SHUTDOWN_TIMEOUT_SECONDS = 300;  // closing the session took 15 minutes once, with qBittorrent off all that time
 
     QString currentEdition()
     {
@@ -528,7 +529,7 @@ void UpdateInstaller::attemptInstall()
         return;
     }
 
-    const auto *session = BitTorrent::Session::instance();
+    auto *session = BitTorrent::Session::instance();
     const bool isBusy = m_busy || (session && std::ranges::any_of(session->torrents(), [](const BitTorrent::Torrent *torrent)
     {
         return torrent->isChecking() || torrent->isMoving();
@@ -541,7 +542,11 @@ void UpdateInstaller::attemptInstall()
 
     const std::optional<ReadyUpdate> update = findReadyUpdate();
     if (update && handOver(*update, currentWindowState()))
+    {
+        if (session)
+            session->limitShutdownTimeout(SHUTDOWN_TIMEOUT_SECONDS);
         QCoreApplication::exit();
+    }
 }
 
 void UpdateInstaller::download(const QByteArray &manifest)

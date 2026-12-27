@@ -2469,575 +2469,575 @@ Admet els formats S01E01, 1x1, 2017.12.31 i 31.12.2017 (Els formats de data tamb
 <context>
     <name>BitTorrent::SessionImpl</name>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="863"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
         <source>Distributed Hash Table (DHT) support: %1</source>
         <translation>Compatibilitat amb la taula de resum distribuïda (DHT): %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="863"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="878"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1874"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1876"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3966"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4977"/>
         <source>ON</source>
         <translation>SÍ</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="863"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="878"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1874"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1876"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3966"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4977"/>
         <source>OFF</source>
         <translation>NO</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="878"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
         <source>Local Peer Discovery support: %1</source>
         <translation>Compatibilitat local per al descobriment de clients: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="889"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="892"/>
         <source>Restart is required to toggle Peer Exchange (PeX) support</source>
         <translation>Cal reiniciar per canviar el suport de l&apos;intercanvi de clients (PeX).</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1581"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1584"/>
         <source>Failed to resume torrent. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>No s&apos;ha pogut reprendre el torrent. Torrent: &quot;%1&quot;. Raó: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1632"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1639"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1635"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1642"/>
         <source>Failed to resume torrent: inconsistent torrent ID is detected. Torrent: &quot;%1&quot;</source>
         <translation>No s&apos;ha pogut reprendre el torrent: s&apos;ha detectat un ID de torrent inconsistent. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1673"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1676"/>
         <source>Detected inconsistent data: category is missing from the configuration file. Category will be recovered but its settings will be reset to default. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>Dades incoherents detectades: falta una categoria al fitxer de configuració. Es recuperarà la categoria, però la configuració es restablirà al valor predeterminat. Torrent: &quot;%1&quot;. Categoria: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1680"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1683"/>
         <source>Detected inconsistent data: invalid category. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>Dades incoherents detectades: categoria no vàlida. Torrent: &quot;%1&quot;. Categoria: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1695"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1698"/>
         <source>Detected mismatch between the save paths of the recovered category and the current save path of the torrent. Torrent is now switched to Manual mode. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>S&apos;ha detectat un manca de coincidència entre els camins de desament de la categoria recuperada i el camí on desar-ho actual del torrent. Ara el torrent ha canviat al mode manual. Torrent: &quot;%1&quot;. Categoria: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1709"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1712"/>
         <source>Detected inconsistent data: tag is missing from the configuration file. Tag will be recovered. Torrent: &quot;%1&quot;. Tag: &quot;%2&quot;</source>
         <translation>S&apos;han detectat dades incoherents: falta l&apos;etiqueta al fitxer de configuració. Es recuperarà l&apos;etiqueta. Torrent: &quot;%1&quot;. Etiqueta: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1715"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1718"/>
         <source>Detected inconsistent data: invalid tag. Torrent: &quot;%1&quot;. Tag: &quot;%2&quot;</source>
         <translation>Dades incoherents detectades: etiqueta no vàlida. Torrent: &quot;%1&quot;. Etiqueta: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1793"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1796"/>
         <source>System wake-up event detected. Re-announcing to all the trackers...</source>
         <translation>S&apos;ha detectat un esdeveniment d&apos;activació del sistema. Es torna a anunciar a tots els rastrejadors...</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
         <source>Peer ID: &quot;%1&quot;</source>
         <translation>ID del client: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
         <source>HTTP User-Agent: &quot;%1&quot;</source>
         <translation>Agent d&apos;usuari d&apos;HTTP: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1874"/>
         <source>Peer Exchange (PeX) support: %1</source>
         <translation>Suport per a l&apos;intercanvi de clients (PeX): %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4977"/>
         <source>Anonymous mode: %1</source>
         <translation>Mode anònim: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3957"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1876"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3965"/>
         <source>Encryption support: %1</source>
         <translation>Suport d&apos;encriptació: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1876"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3966"/>
         <source>FORCED</source>
         <translation>FORÇAT</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2351"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2354"/>
         <source>Could not find GUID of network interface. Interface: &quot;%1&quot;</source>
         <translation>No s&apos;ha pogut trobar el GUID de la interfície de xarxa. Interfície: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2368"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2371"/>
         <source>Trying to listen on the following list of IP addresses: &quot;%1&quot;</source>
         <translation>S&apos;intenta escoltar la llista següent d&apos;adreces IP: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2529"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2532"/>
         <source>Torrent reached the share ratio limit.</source>
         <translation>El torrent ha arribat al límit de la compartició.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2547"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2550"/>
         <source>Torrent reached the share limit(s).</source>
         <translation>El torrent ha arribat al/s límit/s de compartició.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2568"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2571"/>
         <source>Torrent: &quot;%1&quot;.</source>
         <translation>Torrent: &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2588"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2591"/>
         <source>Super seeding enabled.</source>
         <translation>Supersembra habilitada.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2721"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2724"/>
         <source>Could not remove .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: %3</source>
         <translation>No s&apos;ha pogut eliminar la còpia de seguretat del fitxer .torrent. Torrent: &quot;%1&quot;. Fitxer: &quot;%2&quot;. Raó: %3</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3258"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3261"/>
         <source>Failed to add port mapping. Port: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5531"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5554"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5539"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5562"/>
         <source>Failed to backup .torrent file. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation>No s&apos;ha pogut fer una còpia de seguretat del fitxer .torrent. Torrent: &quot;%1&quot;. Destinació: &quot;%2&quot;. Raó: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5560"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5568"/>
         <source>Could not parse backup Magnet URI. Torrent: &quot;%1&quot;. URI: &quot;%2&quot;.</source>
         <translation>No s&apos;ha pogut analitzar l&apos;URI Magnet de còpia de seguretat. Torrent: &quot;%1&quot;. URI: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5703"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5711"/>
         <source>Could not move .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;.</source>
         <translation>No s&apos;ha pogut moure la còpia de seguretat del fitxer .torrent. Torrent: &quot;%1&quot;. Fitxer: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6436"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6444"/>
         <source>Port forwarding failed. Protocol: %1. Local address: &quot;%2&quot;. Message: &quot;%3&quot;</source>
         <translation>Ha fallat el reenviament de ports. Protocol: %1. Adreça local: &quot;%2&quot;. Missatge: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6440"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6448"/>
         <source>Port forwarding failed. Protocol: %1. Message: &quot;%2&quot;</source>
         <translation>Ha fallat el reenviament de ports. Protocol: %1. Missatge: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6449"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6457"/>
         <source>Port forwarding succeeded. Protocol: %1. Local address: &quot;%2&quot;. External port: %3. Message: &quot;%4&quot;</source>
         <translation>El reenviament de ports s&apos;ha fet correctament. Protocol: %1. Adreça local: &quot;%2&quot;. Port extern: %3. Missatge: &quot;%4&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6453"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6461"/>
         <source>Port forwarding succeeded. Protocol: %1. External port: %2. Message: &quot;%3&quot;</source>
         <translation>El reenviament de ports s&apos;ha fet correctament. Protocol: %1. Port extern: %2. Missatge: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6890"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6898"/>
         <source>IP banned by libtorrent. IP: %1.</source>
         <translation>IP blocada per libtorrent. IP: %1.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7166"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7174"/>
         <source>Failed to load additional trackers from file. Reason: %1</source>
         <translation>No s&apos;han pogut carregar els rastrejadors addicionals des del fitxer. Raó: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2535"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2538"/>
         <source>Torrent reached the seeding time limit.</source>
         <translation>El torrent ha arribat al límit de temps de sembra.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2541"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2544"/>
         <source>Torrent reached the inactive seeding time limit.</source>
         <translation>El torrent ha arribat al límit de temps de sembra inactiu.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1732"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1735"/>
         <source>Failed to load torrent. Reason: &quot;%1&quot;</source>
         <translation>No s&apos;ha pogut carregar el torrent. Raó: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6789"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6797"/>
         <source>I2P error. Message: &quot;%1&quot;.</source>
         <translation>Error d&apos;I2P. Missatge: %1.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3218"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3221"/>
         <source>UPnP/NAT-PMP support: ON</source>
         <translation>Suport d&apos;UPnP/NAT-PMP: ACTIU</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="804"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="807"/>
         <source>Saving resume data completed.</source>
         <translation>S&apos;ha completat desar les dades de represa.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="815"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="818"/>
         <source>BitTorrent session successfully finished.</source>
         <translation>La sessió del BitTorrent ha acabat correctament.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="817"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="820"/>
         <source>Session shutdown timed out.</source>
         <translation>S&apos;ha esgotat el temps d&apos;aturada de la sessió.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2572"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2575"/>
         <source>Removing torrent.</source>
         <translation>Supressió del torrent</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2577"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2580"/>
         <source>Removing torrent and deleting its content.</source>
         <translation>Supressió del torrent i del contingut.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2583"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2586"/>
         <source>Torrent stopped.</source>
         <translation>Torrent interromput</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2597"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2600"/>
         <source>Torrent content removed. Torrent: &quot;%1&quot;</source>
         <translation>Contingut del torrent suprimit. Torrent: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2601"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2604"/>
         <source>Failed to remove torrent content. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>No s&apos;ha pogut suprimir el contingut del torrent. Torrent: %1. Error: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2729"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2732"/>
         <source>Torrent removed. Torrent: &quot;%1&quot;</source>
         <translation>Torrent suprimit. Torrent: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2921"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2924"/>
         <source>Merging of trackers is disabled</source>
         <translation>La fusió de rastrejadors està desactivada.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2931"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2934"/>
         <source>Trackers cannot be merged because it is a private torrent</source>
         <translation>Els rastrejadors no es poden fusionar perquè és un torrent privat.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2942"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2945"/>
         <source>Trackers are merged from new source</source>
         <translation>Els rastrejadors es fusionen des de la font nova.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3164"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3167"/>
         <source>Failed to add torrent. Reason: &quot;%1&quot;</source>
         <translation>No s&apos;ha pogut afegir el torrent. Raó: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3237"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3240"/>
         <source>UPnP/NAT-PMP support: OFF</source>
         <translation>Suport d&apos;UPnP/NAT-PMP: DESACTIVAT</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3355"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3358"/>
         <source>Failed to download torrent metadata. Reason: &quot;%1&quot;</source>
         <translation>No s&apos;han pogut baixar les metadades del torrent. Raó: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3419"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3422"/>
         <source>Aborted saving resume data. Number of outstanding torrents: %1</source>
         <translation>S&apos;ha avortat l&apos;emmagatzematge de les dades de represa. Nombre de torrents pendents: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3555"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3558"/>
         <source>The configured network address is invalid. Address: &quot;%1&quot;</source>
         <translation>L&apos;adreça de xarxa configurada no és vàlida. Adreça: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3596"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3630"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3599"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3633"/>
         <source>Failed to find the configured network address to listen on. Address: &quot;%1&quot;</source>
         <translation>No s&apos;ha pogut trobar l&apos;adreça de xarxa configurada per escoltar. Adreça: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3609"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3612"/>
         <source>The configured network interface is invalid. Interface: &quot;%1&quot;</source>
         <translation>La interfície de xarxa configurada no és vàlida. Interfície: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4268"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4276"/>
         <source>Tracker list updated</source>
         <translation>S&apos;ha actualitzat la llista de rastrejadors.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4272"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4280"/>
         <source>Failed to update tracker list. Reason: &quot;%1&quot;</source>
         <translation>No s&apos;ha pogut actualitzar la llista de rastrejadors. Raó: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5603"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5611"/>
         <source>Added tracker to torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
         <translation>S&apos;ha afegit un rastrejador al torrent. Torrent: &quot;%1&quot;. Rastrejador: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5610"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5618"/>
         <source>Removed tracker from torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
         <translation>S&apos;ha suprimit el rastrejador del torrent. Torrent: &quot;%1&quot;. Rastrejador: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5622"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5630"/>
         <source>Added URL seed to torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
         <translation>S&apos;ha afegit una llavor d&apos;URL al torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5628"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5636"/>
         <source>Removed URL seed from torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
         <translation>S&apos;ha suprimit la llavor d&apos;URL del torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6918"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6926"/>
         <source>Generate resume data failed. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>Ha fallat generar les dades de represa. Torrent: &quot;%1&quot;. Raó: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6934"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6942"/>
         <source>Failed to restore torrent. Files were probably moved or storage isn&apos;t accessible. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>No s&apos;ha pogut restaurar el torrent. Probablement els fitxers s&apos;han mogut o l&apos;emmagatzematge no és accessible. Torrent: &quot;%1&quot;. Raó: &quot;% 2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6961"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6969"/>
         <source>File rename failed. Torrent: &quot;%1&quot;, file: &quot;%2&quot;, reason: &quot;%3&quot;</source>
         <translation>No s&apos;ha pogut canviar el nom del fitxer. «%1», fitxer: «%2», raó: «%3»</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6978"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6986"/>
         <source>Performance alert: %1. More info: %2</source>
         <translation>Alerta de rendiment: %1. Més informació: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7135"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7143"/>
         <source>Failed to remove partfile. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;.</source>
         <translation>No s&apos;ha pogut suprimir la part del fitxer. Torrent: %1. Raó: %2.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5661"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5669"/>
         <source>Torrent resumed. Torrent: &quot;%1&quot;</source>
         <translation>Torrent reprès. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5877"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5885"/>
         <source>Torrent download finished. Torrent: &quot;%1&quot;</source>
         <translation>S&apos;ha acabat la baixada del torrent. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5780"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5788"/>
         <source>Torrent move canceled. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
         <translation>S&apos;ha cancel·lat el moviment del torrent. Torrent: &quot;%1&quot;. Font: &quot;%2&quot;. Destinació: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2922"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2932"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2943"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3158"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2925"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2935"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2946"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3161"/>
         <source>Detected an attempt to add a duplicate torrent. Existing torrent: &quot;%1&quot;. Torrent infohash: %2. Result: %3</source>
         <translation>S&apos;ha detectat un intent d&apos;afegir un torrent duplicat. Torrent existent: %1. Resum informatiu del torrent: %2. Resultat: %3</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5655"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5663"/>
         <source>Torrent stopped. Torrent: &quot;%1&quot;</source>
         <translation>Torrent interromput. Torrent: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5791"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5799"/>
         <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: torrent is currently moving to the destination</source>
         <translation>No s&apos;ha pogut posar a la cua el moviment del torrent. Torrent: &quot;%1&quot;. Font: &quot;%2&quot;. Destinació: &quot;%3&quot;. Raó: el torrent es mou actualment a la destinació</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5800"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5808"/>
         <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot; Destination: &quot;%3&quot;. Reason: both paths point to the same location</source>
         <translation>No s&apos;ha pogut posar a la cua el moviment del torrent. Torrent: &quot;%1&quot;. Font: &quot;%2&quot; Destinació: &quot;%3&quot;. Raó: tots dos camins apunten al mateix lloc.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5808"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5816"/>
         <source>Enqueued torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
         <translation>Moviment de torrent a la cua. Torrent: &quot;%1&quot;. Font: &quot;%2&quot;. Destinació: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5835"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5843"/>
         <source>Start moving torrent. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
         <translation>Es comença a moure el torrent. Torrent: &quot;%1&quot;. Destinació: &quot;% 2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5908"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5916"/>
         <source>Failed to save Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>No s&apos;ha pogut desar la configuració de categories. Fitxer: &quot;%1&quot;. Error: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5955"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5963"/>
         <source>Failed to parse Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>No s&apos;ha pogut analitzar la configuració de categories. Fitxer: &quot;%1&quot;. Error: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6065"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6073"/>
         <source>Successfully parsed the IP filter file. Number of rules applied: %1</source>
         <translation>S&apos;ha analitzat correctament el fitxer de filtre d&apos;IP. Nombre de regles aplicades: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6075"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6083"/>
         <source>Failed to parse the IP filter file</source>
         <translation>No s&apos;ha pogut analitzar el fitxer del filtre d&apos;IP.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1739"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1742"/>
         <source>Restored torrent. Torrent: &quot;%1&quot;</source>
         <translation>Torrent restaurat. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3178"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3181"/>
         <source>Added new torrent. Torrent: &quot;%1&quot;</source>
         <translation>S&apos;ha afegit un torrent nou. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4403"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4411"/>
         <source>Rejected invalid IP address range while applying the list of banned IP addresses. IP range: &quot;%1&quot;</source>
         <translation>S&apos;ha rebutjat un interval d&apos;adreces IP no vàlid en aplicar la llista d&apos;adreces IP prohibides. Interval d&apos;IP: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6305"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6313"/>
         <source>Torrent errored. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>S&apos;ha produït un error al torrent. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6361"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6369"/>
         <source>Torrent is missing SSL parameters. Torrent: &quot;%1&quot;. Message: &quot;%2&quot;</source>
         <translation>Al torrent falten paràmetres d&apos;SSL. Torrent: %1. Missatge: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6424"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6432"/>
         <source>File error alert. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation>Alerta d&apos;error del fitxer. Torrent: &quot;%1&quot;. Fitxer: &quot;%2&quot;. Raó: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6474"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6482"/>
         <source>IP filter</source>
         <comment>this peer was blocked. Reason: IP filter.</comment>
         <translation>Filtre IP</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6477"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6485"/>
         <source>filtered port (%1)</source>
         <comment>this peer was blocked. Reason: filtered port (8899).</comment>
         <translation>port filtrat (%1)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6483"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6491"/>
         <source>privileged port (%1)</source>
         <comment>this peer was blocked. Reason: privileged port (80).</comment>
         <translation>port privilegiat (%1)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6522"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6530"/>
         <source>URL seed connection failed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Error: &quot;%3&quot;</source>
         <translation>S&apos;ha produït un error en la connexió de l&apos;URL. Torrent: %1. URL: %2. Error: %3</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6577"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6585"/>
         <source>BitTorrent session encountered a serious error. Reason: &quot;%1&quot;</source>
         <translation>La sessió de BitTorrent ha trobat un error greu. Raó: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6775"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6783"/>
         <source>SOCKS5 proxy error. Address: %1. Message: &quot;%2&quot;.</source>
         <translation>Error d&apos;intermediari SOCKS5. Adreça: %1. Missatge: %2.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6480"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6488"/>
         <source>%1 mixed mode restrictions</source>
         <comment>this peer was blocked. Reason: I2P mixed mode restrictions.</comment>
         <translation>%1 restriccions de mode mixt</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5947"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5955"/>
         <source>Failed to load Categories. %1</source>
         <translation>No s&apos;han pogut carregar les categories. %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5962"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5970"/>
         <source>Failed to load Categories configuration. File: &quot;%1&quot;. Error: &quot;Invalid data format&quot;</source>
         <translation>No s&apos;ha pogut carregar la configuració de les categories. Fitxer: %1. Error: format de dades no vàlid.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6486"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6494"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: uTP is disabled.</comment>
         <translation>%1 està inhabilitat</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6489"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6497"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: TCP is disabled.</comment>
         <translation>%1 està inhabilitat</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6528"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6536"/>
         <source>Received error message from URL seed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Message: &quot;%3&quot;</source>
         <translation>S&apos;ha rebut un missatge d&apos;error de la llavor d&apos;URL. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Missatge: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6537"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6545"/>
         <source>Successfully listening on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;</source>
         <translation>S&apos;escolta correctament la IP. IP: &quot;%1&quot;. Port: &quot;%2 / %3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6544"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6552"/>
         <source>Failed to listen on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;. Reason: &quot;%4&quot;</source>
         <translation>No s&apos;ha pogut escoltar la IP. IP: &quot;%1&quot;. Port: &quot;%2 / %3&quot;. Raó: &quot;%4&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6556"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6564"/>
         <source>Detected external IP. IP: &quot;%1&quot;</source>
         <translation>S&apos;ha detectat una IP externa. IP: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6702"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6710"/>
         <source>Error: Internal alert queue is full and alerts are dropped, you might see degraded performance. Dropped alert type: &quot;%1&quot;. Message: &quot;%2&quot;</source>
         <translation>Error: la cua d&apos;alertes interna està plena i les alertes s&apos;han suprimit. És possible que vegeu un rendiment degradat. S&apos;ha suprimit el tipus d&apos;alerta: &quot;%1&quot;. Missatge: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6718"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6726"/>
         <source>Moved torrent successfully. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
         <translation>El torrent s&apos;ha mogut correctament. Torrent: &quot;%1&quot;. Destinació: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6735"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6743"/>
         <source>Failed to move torrent. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: &quot;%4&quot;</source>
         <translation>No s&apos;ha pogut moure el torrent. Torrent: &quot;%1&quot;. Font: &quot;%2&quot;. Destinació: &quot;%3&quot;. Raó: &quot;%4&quot;</translation>
     </message>
@@ -7106,14 +7106,14 @@ Especifiqueu una adreça IPv4 o IPv6. Podeu especificar &quot;0.0.0.0&quot; per 
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3891"/>
-        <location filename="../gui/optionsdialog.cpp" line="1847"/>
-        <location filename="../gui/optionsdialog.cpp" line="1900"/>
+        <location filename="../gui/optionsdialog.cpp" line="1855"/>
+        <location filename="../gui/optionsdialog.cpp" line="1908"/>
         <source>Generate API key</source>
         <translation>Genera una clau d&apos;API</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3902"/>
-        <location filename="../gui/optionsdialog.cpp" line="1869"/>
+        <location filename="../gui/optionsdialog.cpp" line="1877"/>
         <source>Delete API key</source>
         <translation>Suprimeix la clau d&apos;API</translation>
     </message>
@@ -7290,7 +7290,7 @@ Useu &quot;;&quot; per separar les entrades. Podeu usar el comodí &quot;*&quot;
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="598"/>
-        <location filename="../gui/optionsdialog.cpp" line="565"/>
+        <location filename="../gui/optionsdialog.cpp" line="573"/>
         <source>Normal</source>
         <translation>Normal</translation>
     </message>
@@ -7610,21 +7610,21 @@ Manual: s&apos;han d&apos;assignar manualment diverses propietats del torrent (p
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1140"/>
-        <location filename="../gui/optionsdialog.cpp" line="830"/>
-        <location filename="../gui/optionsdialog.cpp" line="944"/>
-        <location filename="../gui/optionsdialog.cpp" line="956"/>
+        <location filename="../gui/optionsdialog.cpp" line="838"/>
+        <location filename="../gui/optionsdialog.cpp" line="952"/>
+        <location filename="../gui/optionsdialog.cpp" line="964"/>
         <source>None</source>
         <translation>Cap</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1145"/>
-        <location filename="../gui/optionsdialog.cpp" line="831"/>
+        <location filename="../gui/optionsdialog.cpp" line="839"/>
         <source>Metadata received</source>
         <translation>Metadades rebudes</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1150"/>
-        <location filename="../gui/optionsdialog.cpp" line="833"/>
+        <location filename="../gui/optionsdialog.cpp" line="841"/>
         <source>Files checked</source>
         <translation>Fitxers comprovats</translation>
     </message>
@@ -7797,17 +7797,17 @@ readme[0-9].txt: filtra &quot;readme1.txt&quot;, &quot;readme2.txt&quot; però n
         <translation>Tipus:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1218"/>
+        <location filename="../gui/optionsdialog.cpp" line="1226"/>
         <source>SOCKS4</source>
         <translation>SOCKS4</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1219"/>
+        <location filename="../gui/optionsdialog.cpp" line="1227"/>
         <source>SOCKS5</source>
         <translation>SOCKS5</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1220"/>
+        <location filename="../gui/optionsdialog.cpp" line="1228"/>
         <source>HTTP</source>
         <translation>HTTP</translation>
     </message>
@@ -8165,294 +8165,294 @@ readme[0-9].txt: filtra &quot;readme1.txt&quot;, &quot;readme2.txt&quot; però n
         <translation>Nom de domini:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="872"/>
+        <location filename="../gui/optionsdialog.cpp" line="880"/>
         <source>By enabling these options, you can &lt;strong&gt;irrevocably lose&lt;/strong&gt; your .torrent files!</source>
         <translation>Si s&apos;habiliten aquestes opcions, podeu &lt;strong&gt;perdre irrevocablement&lt;/strong&gt; els vostres fitxers .torrent!</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="879"/>
+        <location filename="../gui/optionsdialog.cpp" line="887"/>
         <source>If you enable the second option (&amp;ldquo;Also when addition is cancelled&amp;rdquo;) the .torrent file &lt;strong&gt;will be deleted&lt;/strong&gt; even if you press &amp;ldquo;&lt;strong&gt;Cancel&lt;/strong&gt;&amp;rdquo; in the &amp;ldquo;Add torrent&amp;rdquo; dialog</source>
         <translation>Si habiliteu la segona opció (&amp;ldquo;També quan l&apos;addició es cancel·la&amp;rdquo;) el fitxer .torrent &lt;strong&gt;se suprimirà&lt;/strong&gt; fins i tot si premeu &amp;ldquo;&lt;strong&gt;Cancel·la&lt;/strong&gt;&amp;rdquo; dins el diàleg &amp;ldquo;Afegeix un torrent&amp;rdquo;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="515"/>
+        <location filename="../gui/optionsdialog.cpp" line="523"/>
         <source>Select qBittorrent UI Theme file</source>
         <translation>Seleccioneu el fitxer de tema de qBittorrent IU</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1675"/>
+        <location filename="../gui/optionsdialog.cpp" line="1683"/>
         <source>Choose Alternative UI files location</source>
         <translation>Trieu una ubicació alternativa per als fitxers d&apos;interfície d&apos;usuari</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="975"/>
+        <location filename="../gui/optionsdialog.cpp" line="983"/>
         <source>Supported parameters (case sensitive):</source>
         <translation>Paràmetres admesos (sensible a majúscules):</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="566"/>
+        <location filename="../gui/optionsdialog.cpp" line="574"/>
         <source>Minimized</source>
         <translation>minimitzada</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="568"/>
+        <location filename="../gui/optionsdialog.cpp" line="576"/>
         <source>Hidden</source>
         <translation>amagada</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="583"/>
+        <location filename="../gui/optionsdialog.cpp" line="591"/>
         <source>Disabled due to failed to detect system tray presence</source>
         <translation>S&apos;ha desactivat perquè no s&apos;ha pogut detectar la presència de la safata del sistema.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="830"/>
+        <location filename="../gui/optionsdialog.cpp" line="838"/>
         <source>No stop condition is set.</source>
         <translation>No s&apos;ha establert cap condició d&apos;aturada.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="831"/>
+        <location filename="../gui/optionsdialog.cpp" line="839"/>
         <source>Torrent will stop after metadata is received.</source>
         <translation>El torrent s&apos;aturarà després de rebre les metadades.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="833"/>
+        <location filename="../gui/optionsdialog.cpp" line="841"/>
         <source>Torrent will stop after files are initially checked.</source>
         <translation>El torrent s&apos;aturarà després de la comprovació inicial dels fitxers.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="834"/>
+        <location filename="../gui/optionsdialog.cpp" line="842"/>
         <source>This will also download metadata if it wasn&apos;t there initially.</source>
         <translation>Això també baixarà metadades si no n&apos;hi havia inicialment.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="852"/>
-        <location filename="../gui/optionsdialog.cpp" line="858"/>
+        <location filename="../gui/optionsdialog.cpp" line="860"/>
+        <location filename="../gui/optionsdialog.cpp" line="866"/>
         <source>Choose backup directory</source>
         <translation>Trieu el directori de còpia de seguretat</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="918"/>
+        <location filename="../gui/optionsdialog.cpp" line="926"/>
         <source>Provide the sending email address.</source>
         <translation>Proporcioneu l&apos;adreça de correu electrònic d&apos;enviament.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="920"/>
+        <location filename="../gui/optionsdialog.cpp" line="928"/>
         <source>Provide the recipient email address or addresses.</source>
         <translation>Proporcioneu l&apos;adreça o les adreces de correu electrònic del destinatari.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="922"/>
+        <location filename="../gui/optionsdialog.cpp" line="930"/>
         <source>Separate multiple emails with a semicolon.</source>
         <translation>Separeu les diverses adreces de correu electrònic amb un punt i coma.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="924"/>
+        <location filename="../gui/optionsdialog.cpp" line="932"/>
         <source>Separate multiple email addresses within each email with a comma.</source>
         <translation>Separeu amb una coma les diverses adreces de correu electrònic dins de cada correu.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="926"/>
-        <location filename="../gui/optionsdialog.cpp" line="938"/>
+        <location filename="../gui/optionsdialog.cpp" line="934"/>
+        <location filename="../gui/optionsdialog.cpp" line="946"/>
         <source>Example:</source>
         <translation>Exemple:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="928"/>
+        <location filename="../gui/optionsdialog.cpp" line="936"/>
         <source>a@x.com;b@y.com,c@z.com - send two emails: the first to just a@x.com, the second to both b@y.com and c@z.com</source>
         <translation>a@x.com;b@y.com,c@z.com - envia dos missatges de correu electrònics: el primer només a a@x.com, el segon tant a b@y.com com a c@z.com</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="930"/>
+        <location filename="../gui/optionsdialog.cpp" line="938"/>
         <source>Note: b@y.com &amp; c@z.com will both see each other&apos;s email addresses, whereas a@x.com will not see them nor be seen.</source>
         <translation>Nota: b@y.com i c@z.com veuran les adreces de correu electrònic l&apos;un de l&apos;altre, mentre que a@x.com no les veurà ni serà vist.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="932"/>
+        <location filename="../gui/optionsdialog.cpp" line="940"/>
         <source>Provide the SMTP server address for sending email notifications.</source>
         <translation>Faciliteu l&apos;adreça del servidor SMTP per enviar notificacions per correu electrònic.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="934"/>
+        <location filename="../gui/optionsdialog.cpp" line="942"/>
         <source>The server address can be entered either as a DNS name or an IP address (DNS name recommended).</source>
         <translation>L&apos;adreça del servidor es pot introduir com a nom DNS o com a adreça IP (es recomana el nom DNS).</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="936"/>
+        <location filename="../gui/optionsdialog.cpp" line="944"/>
         <source>To manually specify the server port, add a colon and then the port number to the end.</source>
         <translation>Per especificar manualment el port del servidor, afegiu dos punts i, a continuació, el número de port al final.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="940"/>
+        <location filename="../gui/optionsdialog.cpp" line="948"/>
         <source>smtp.example.com:465 - connect to server smtp.example.com on port 465</source>
         <translation>smtp.exemple.com:465 - connecta al servidor smtp.exemple.com al port 465</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="942"/>
+        <location filename="../gui/optionsdialog.cpp" line="950"/>
         <source>Select the encryption type used when sending SMTP emails</source>
         <translation>Seleccioneu el tipus d&apos;encriptació que s&apos;usarà en enviar correus electrònics SMTP</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="944"/>
+        <location filename="../gui/optionsdialog.cpp" line="952"/>
         <source>no encryption used when sending emails</source>
         <translation>no s&apos;usa encriptació en enviar correus electrònics</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="945"/>
+        <location filename="../gui/optionsdialog.cpp" line="953"/>
         <source>(last choice if no other option)</source>
         <translation>(última opció si no n&apos;hi ha cap altra)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="945"/>
-        <location filename="../gui/optionsdialog.cpp" line="949"/>
         <location filename="../gui/optionsdialog.cpp" line="953"/>
+        <location filename="../gui/optionsdialog.cpp" line="957"/>
+        <location filename="../gui/optionsdialog.cpp" line="961"/>
         <source>Default port</source>
         <translation>Port per defecte</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="948"/>
-        <location filename="../gui/optionsdialog.cpp" line="957"/>
+        <location filename="../gui/optionsdialog.cpp" line="956"/>
+        <location filename="../gui/optionsdialog.cpp" line="965"/>
         <source>STARTTLS</source>
         <translation>STARTTLS</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="948"/>
+        <location filename="../gui/optionsdialog.cpp" line="956"/>
         <source>use STARTTLS encryption when sending emails</source>
         <translation>usa l&apos;encriptació STARTTLS en enviar correus electrònics</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="949"/>
+        <location filename="../gui/optionsdialog.cpp" line="957"/>
         <source>(alternative choice if supported)</source>
         <translation>(opció alternativa si és compatible)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="952"/>
-        <location filename="../gui/optionsdialog.cpp" line="958"/>
+        <location filename="../gui/optionsdialog.cpp" line="960"/>
+        <location filename="../gui/optionsdialog.cpp" line="966"/>
         <source>SMTPS</source>
         <translation>SMTPS</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="952"/>
+        <location filename="../gui/optionsdialog.cpp" line="960"/>
         <source>use SMTPS encryption when sending emails</source>
         <translation>usa encriptació SMTPS quan s&apos;enviïn correus electrònics</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="953"/>
+        <location filename="../gui/optionsdialog.cpp" line="961"/>
         <source>(best choice if supported)</source>
         <translation>(millor opció si és compatible)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="976"/>
+        <location filename="../gui/optionsdialog.cpp" line="984"/>
         <source>%N: Torrent name</source>
         <translation>%N: nom del torrent</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="977"/>
+        <location filename="../gui/optionsdialog.cpp" line="985"/>
         <source>%L: Category</source>
         <translation>%L: categoria</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="979"/>
+        <location filename="../gui/optionsdialog.cpp" line="987"/>
         <source>%F: Content path (same as root path for multifile torrent)</source>
         <translation>%F: Camí del contingut (igual que el camí d&apos;arrel per a torrents de fitxers múltiples)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="980"/>
+        <location filename="../gui/optionsdialog.cpp" line="988"/>
         <source>%R: Root path (first torrent subdirectory path)</source>
         <translation>%R: camí d&apos;arrel (camí del subdirectori del primer torrent)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="981"/>
+        <location filename="../gui/optionsdialog.cpp" line="989"/>
         <source>%D: Save path</source>
         <translation>%D: camí on desar-ho</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="982"/>
+        <location filename="../gui/optionsdialog.cpp" line="990"/>
         <source>%C: Number of files</source>
         <translation>%C: nombre de fitxers</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="983"/>
+        <location filename="../gui/optionsdialog.cpp" line="991"/>
         <source>%Z: Torrent size (bytes)</source>
         <translation>%Z mida del torrent (bytes)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="984"/>
+        <location filename="../gui/optionsdialog.cpp" line="992"/>
         <source>%T: Current tracker</source>
         <translation>%T: rastrejador actual</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="988"/>
+        <location filename="../gui/optionsdialog.cpp" line="996"/>
         <source>%M: Comment</source>
         <translation>%M: comentari</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="989"/>
+        <location filename="../gui/optionsdialog.cpp" line="997"/>
         <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
         <translation>Tip: emmarqueu el paràmetre amb cometes per evitar que el text es talli a l&apos;espai en blanc (p.e., &quot;%N&quot;)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1057"/>
+        <location filename="../gui/optionsdialog.cpp" line="1065"/>
         <source>Test email</source>
         <translation>Correu electrònic de prova</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1217"/>
+        <location filename="../gui/optionsdialog.cpp" line="1225"/>
         <source>(None)</source>
         <translation>(Cap)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1440"/>
+        <location filename="../gui/optionsdialog.cpp" line="1448"/>
         <source>A torrent will be considered slow if its download and upload rates stay below these values for &quot;Torrent inactivity timer&quot; seconds</source>
         <translation>Es considerarà que un torrent és lent si les taxes de baixada i pujada es mantenen per sota d&apos;aquests valors durant els segons del «Temporitzador d&apos;inactivitat del torrent».</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1669"/>
+        <location filename="../gui/optionsdialog.cpp" line="1677"/>
         <source>Certificate</source>
         <translation>Certificat:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1670"/>
+        <location filename="../gui/optionsdialog.cpp" line="1678"/>
         <source>Select certificate</source>
         <translation>Seleccioneu el certificat</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1672"/>
+        <location filename="../gui/optionsdialog.cpp" line="1680"/>
         <source>Private key</source>
         <translation>Clau privada</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1673"/>
+        <location filename="../gui/optionsdialog.cpp" line="1681"/>
         <source>Select private key</source>
         <translation>Seleccioneu la clau privada</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1678"/>
+        <location filename="../gui/optionsdialog.cpp" line="1686"/>
         <source>WebUI configuration failed. Reason: %1</source>
         <translation>La configuració de la interfície web ha fallat. Raó: %1</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1848"/>
-        <location filename="../gui/optionsdialog.cpp" line="1892"/>
+        <location filename="../gui/optionsdialog.cpp" line="1856"/>
+        <location filename="../gui/optionsdialog.cpp" line="1900"/>
         <source>Rotate API key</source>
         <translation>Gira la clau d&apos;API</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1850"/>
+        <location filename="../gui/optionsdialog.cpp" line="1858"/>
         <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
         <translation>Voleu generar una clau d&apos;API? Aquesta clau es pot usar per interactuar amb l&apos;API de qBittorrent.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1851"/>
+        <location filename="../gui/optionsdialog.cpp" line="1859"/>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
         <translation>Voleu girar aquesta clau d&apos;API? La clau actual deixarà de funcionar immediatament i se&apos;n generarà una de nova.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1870"/>
+        <location filename="../gui/optionsdialog.cpp" line="1878"/>
         <source>Delete this API key? The current key will immediately stop working.</source>
         <translation>Voleu suprimir aquesta clau d&apos;API? La clau actual deixarà de funcionar immediatament.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2429"/>
+        <location filename="../gui/optionsdialog.cpp" line="2437"/>
         <source>Default port: %1</source>
         <translation>Port per defecte: %1</translation>
     </message>
@@ -8462,128 +8462,128 @@ readme[0-9].txt: filtra &quot;readme1.txt&quot;, &quot;readme2.txt&quot; però n
         <translation type="vanished">Es recomana %1 per la millor compatibilitat amb el mode fosc de Windows.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2447"/>
+        <location filename="../gui/optionsdialog.cpp" line="2455"/>
         <source>System</source>
         <comment>System default Qt style</comment>
         <translation>Sistema</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2448"/>
+        <location filename="../gui/optionsdialog.cpp" line="2456"/>
         <source>Let Qt decide the style for this system</source>
         <translation>Permet que Qt decideixi l&apos;estil d&apos;aquest sistema.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2456"/>
+        <location filename="../gui/optionsdialog.cpp" line="2464"/>
         <source>Windows 11</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2458"/>
+        <location filename="../gui/optionsdialog.cpp" line="2466"/>
         <source>Windows Vista</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2460"/>
+        <location filename="../gui/optionsdialog.cpp" line="2468"/>
         <source>Windows Classic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2475"/>
+        <location filename="../gui/optionsdialog.cpp" line="2483"/>
         <source>Dark</source>
         <comment>Dark color scheme</comment>
         <translation>fosc</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2476"/>
+        <location filename="../gui/optionsdialog.cpp" line="2484"/>
         <source>Light</source>
         <comment>Light color scheme</comment>
         <translation>clar</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2477"/>
+        <location filename="../gui/optionsdialog.cpp" line="2485"/>
         <source>System</source>
         <comment>System color scheme</comment>
         <translation>Sistema</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2588"/>
+        <location filename="../gui/optionsdialog.cpp" line="2596"/>
         <source>Select folder to monitor</source>
         <translation>Seleccioneu una carpeta per monitorar.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2610"/>
+        <location filename="../gui/optionsdialog.cpp" line="2618"/>
         <source>Adding entry failed</source>
         <translation>No s&apos;ha pogut afegir l&apos;entrada</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2710"/>
+        <location filename="../gui/optionsdialog.cpp" line="2718"/>
         <source>The WebUI username must be at least 3 characters long.</source>
         <translation>El nom d&apos;usuari de la interfície web ha de tenir almenys 3 caràcters.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2715"/>
+        <location filename="../gui/optionsdialog.cpp" line="2723"/>
         <source>Character Error</source>
         <translation>Error de caràcter</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2715"/>
+        <location filename="../gui/optionsdialog.cpp" line="2723"/>
         <source>The WebUI username must not contain a colon.</source>
         <translation>El nom d&apos;usuari de la interfície web no pot contenir dos punts.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2722"/>
+        <location filename="../gui/optionsdialog.cpp" line="2730"/>
         <source>The WebUI password must be at least 6 characters long.</source>
         <translation>La contrasenya de la interfície web ha de tenir almenys 6 caràcters.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2732"/>
+        <location filename="../gui/optionsdialog.cpp" line="2740"/>
         <source>Location Error</source>
         <translation>Error d&apos;ubicació</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="874"/>
+        <location filename="../gui/optionsdialog.cpp" line="882"/>
         <source>When these options are enabled, qBittorrent will &lt;strong&gt;delete&lt;/strong&gt; .torrent files after they were successfully (the first option) or not (the second option) added to its download queue. This will be applied &lt;strong&gt;not only&lt;/strong&gt; to the files opened via &amp;ldquo;Add torrent&amp;rdquo; menu action but to those opened via &lt;strong&gt;file type association&lt;/strong&gt; as well</source>
         <translation>Quan aquestes opcions estan habilitades, el qBittorrent &lt;strong&gt;suprimirà&lt;/strong&gt; fitxers .torrent després que s&apos;hagin afegit correctament (la primera opció) o no (la segona) a la seva cua de baixada. Això s&apos;aplicarà &lt;strong&gt;no només&lt;/strong&gt; als fitxers oberts oberts a través de l&apos;acció de menú &amp;ldquo;Afegeix un torrent&amp;rdquo; sinó també als oberts a través de l&apos;&lt;strong&gt;associació de tipus de fitxer&lt;/strong&gt;.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="516"/>
+        <location filename="../gui/optionsdialog.cpp" line="524"/>
         <source>qBittorrent UI Theme file (*.qbtheme config.json)</source>
         <translation>Fitxer de tema de la IU de qBittorrent (*.qbtheme config.json)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="978"/>
+        <location filename="../gui/optionsdialog.cpp" line="986"/>
         <source>%G: Tags (separated by comma)</source>
         <translation>%G: Etiquetes (separades per comes)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="985"/>
+        <location filename="../gui/optionsdialog.cpp" line="993"/>
         <source>%I: Info hash v1 (or &apos;-&apos; if unavailable)</source>
         <translation>%I: informació de resum v1 (o &apos;-&apos; si no està disponible)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="986"/>
+        <location filename="../gui/optionsdialog.cpp" line="994"/>
         <source>%J: Info hash v2 (or &apos;-&apos; if unavailable)</source>
         <translation>% J: hash d&apos;informació v2 (o &apos;-&apos; si no està disponible)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="987"/>
+        <location filename="../gui/optionsdialog.cpp" line="995"/>
         <source>%K: Torrent ID (either sha-1 info hash for v1 torrent or truncated sha-256 info hash for v2/hybrid torrent)</source>
         <translation>%K: Identificador del torrent (resum d&apos;informació sha-1 per al torrent v1 o resum d&apos;informació sha-256 truncat per al torrent v2 / híbrid)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="616"/>
-        <location filename="../gui/optionsdialog.cpp" line="896"/>
-        <location filename="../gui/optionsdialog.cpp" line="901"/>
+        <location filename="../gui/optionsdialog.cpp" line="624"/>
+        <location filename="../gui/optionsdialog.cpp" line="904"/>
+        <location filename="../gui/optionsdialog.cpp" line="909"/>
         <source>Choose a save directory</source>
         <translation>Trieu un directori per desar</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="832"/>
+        <location filename="../gui/optionsdialog.cpp" line="840"/>
         <source>Torrents that have metadata initially will be added as stopped.</source>
         <translation>Els torrents que tinguin metadades inicialment s&apos;afegiran com a aturats.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1057"/>
+        <location filename="../gui/optionsdialog.cpp" line="1065"/>
         <source>Attempted to send test email.
 Check your inbox to confirm success.
 Check the Execution Log for errors.</source>
@@ -8592,43 +8592,43 @@ Reviseu la safata d&apos;entrada per confirmar-ne l&apos;èxit.
 Comproveu si hi ha errors al registre d&apos;execució.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1237"/>
+        <location filename="../gui/optionsdialog.cpp" line="1245"/>
         <source>Choose an IP filter file</source>
         <translation>Trieu un fitxer de filtre IP</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1239"/>
+        <location filename="../gui/optionsdialog.cpp" line="1247"/>
         <source>All supported filters</source>
         <translation>Tots els filtres suportats</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2440"/>
+        <location filename="../gui/optionsdialog.cpp" line="2448"/>
         <source>%1 works best with Windows dark mode</source>
         <comment>Fusion works best with Windows dark mode</comment>
         <translation type="unfinished">%1 funciona millor amb el mode fosc de Windows</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2732"/>
+        <location filename="../gui/optionsdialog.cpp" line="2740"/>
         <source>The alternative WebUI files location cannot be blank.</source>
         <translation>La ubicació alternativa dels fitxers de la interfície web no pot estar en blanc.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2795"/>
+        <location filename="../gui/optionsdialog.cpp" line="2803"/>
         <source>Parsing error</source>
         <translation>Error d&apos;anàlisi</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2795"/>
+        <location filename="../gui/optionsdialog.cpp" line="2803"/>
         <source>Failed to parse the provided IP filter</source>
         <translation>No s&apos;ha pogut analitzar el filtratge IP</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2797"/>
+        <location filename="../gui/optionsdialog.cpp" line="2805"/>
         <source>Successfully refreshed</source>
         <translation>Actualitzat amb èxit</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2797"/>
+        <location filename="../gui/optionsdialog.cpp" line="2805"/>
         <source>Successfully parsed the provided IP filter: %1 rules were applied.</source>
         <comment>%1 is a number</comment>
         <translation>S&apos;ha analitzat satisfactòriament el filtre IP proporcionat: s&apos;han aplicat %1 regles.</translation>
@@ -8639,18 +8639,18 @@ Comproveu si hi ha errors al registre d&apos;execució.</translation>
         <translation>Preferències</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2806"/>
+        <location filename="../gui/optionsdialog.cpp" line="2814"/>
         <source>Time Error</source>
         <translation>Error de temps</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2806"/>
+        <location filename="../gui/optionsdialog.cpp" line="2814"/>
         <source>The start time and the end time can&apos;t be the same.</source>
         <translation>Els temps d&apos;inici i d&apos;acabament no poden ser els mateixos.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2710"/>
-        <location filename="../gui/optionsdialog.cpp" line="2722"/>
+        <location filename="../gui/optionsdialog.cpp" line="2718"/>
+        <location filename="../gui/optionsdialog.cpp" line="2730"/>
         <source>Length Error</source>
         <translation>Error de longitud</translation>
     </message>
@@ -8755,12 +8755,12 @@ Comproveu si hi ha errors al registre d&apos;execució.</translation>
         <translation type="vanished">%1 funciona millor amb el mode fosc de Windows</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2747"/>
+        <location filename="../gui/optionsdialog.cpp" line="2755"/>
         <source>WebUI address</source>
         <translation>Adreça de la WebUI</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2748"/>
+        <location filename="../gui/optionsdialog.cpp" line="2756"/>
         <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.
 
 Save anyway?</source>
@@ -9682,7 +9682,7 @@ Aquests connectors s&apos;han inhabilitat.</translation>
 <context>
     <name>PropertiesWidget</name>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="262"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="255"/>
         <source>Downloaded:</source>
         <translation>Baixat:</translation>
     </message>
@@ -9697,236 +9697,236 @@ Aquests connectors s&apos;han inhabilitat.</translation>
         <translation>Progrés:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="157"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="150"/>
         <source>Transfer</source>
         <translation>Transferència</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="175"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="168"/>
         <source>Time Active:</source>
         <extracomment>Time (duration) the torrent is active (not stopped)</extracomment>
         <translation>Temps actiu:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="204"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="197"/>
         <source>ETA:</source>
         <translation>Temps estimat:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="291"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="284"/>
         <source>Uploaded:</source>
         <translation>Pujada:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="320"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="313"/>
         <source>Seeds:</source>
         <translation>Llavors:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="349"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="342"/>
         <source>Download Speed:</source>
         <translation>Velocitat de baixada:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="378"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="371"/>
         <source>Upload Speed:</source>
         <translation>Velocitat de pujada:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="407"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="400"/>
         <source>Peers:</source>
         <translation>Clients:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="436"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="429"/>
         <source>Download Limit:</source>
         <translation>Límit de baixada:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="465"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="458"/>
         <source>Upload Limit:</source>
         <translation>Límit de pujada:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="494"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="487"/>
         <source>Wasted:</source>
         <translation>Perdut:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="233"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="226"/>
         <source>Connections:</source>
         <translation>Connexions:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="642"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="635"/>
         <source>Information</source>
         <translation>Informació</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="866"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="859"/>
         <source>Info Hash v1:</source>
         <translation>Informació de la funció resum v1:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="898"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="891"/>
         <source>Info Hash v2:</source>
         <translation>Informació de la funció resum v2:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="965"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="958"/>
         <source>Comment:</source>
         <translation>Comentari:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="1125"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="1118"/>
         <source>Select All</source>
         <translation>Selecciona-ho tot</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="1132"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="1125"/>
         <source>Select None</source>
         <translation>Treure Seleccions</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="523"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="516"/>
         <source>Share Ratio:</source>
         <translation>Ràtio de compartició:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="552"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="545"/>
         <source>Reannounce In:</source>
         <translation>Es tornarà a anunciar en:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="581"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="574"/>
         <source>Last Seen Complete:</source>
         <translation>Vist per última vegada complet:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="610"/>
-        <location filename="../gui/properties/propertieswidget.ui" line="629"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="603"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="622"/>
         <source>Ratio / Time Active (in months), indicates how popular the torrent is</source>
         <translation>La ràtio / el temps d&apos;activitat (en mesos), indica la popularitat del torrent.</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="613"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="606"/>
         <source>Popularity:</source>
         <translation>Popularitat:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="660"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="653"/>
         <source>Total Size:</source>
         <translation>Mida total:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="689"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="682"/>
         <source>Pieces:</source>
         <translation>Trossos:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="718"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="711"/>
         <source>Created By:</source>
         <translation>Creat per:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="747"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="740"/>
         <source>Added On:</source>
         <translation>Afegit el:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="776"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="769"/>
         <source>Completed On:</source>
         <translation>Completat el:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="805"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="798"/>
         <source>Created On:</source>
         <translation>Creat el:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="834"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="827"/>
         <source>Private:</source>
         <translation>Privat:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="930"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="923"/>
         <source>Save Path:</source>
         <translation>Camí on desar-ho:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="462"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="458"/>
         <source>Never</source>
         <translation>Mai</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="470"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="466"/>
         <source>%1 x %2 (have %3)</source>
         <comment>(torrent pieces) eg 152 x 4MB (have 25)</comment>
         <translation>%1 x %2 (té %3)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="405"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="408"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="401"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="404"/>
         <source>%1 (%2 this session)</source>
         <translation>%1 (%2 en aquesta sessió)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="320"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="321"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="340"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="316"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="317"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
         <source>N/A</source>
         <translation>N / D</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="332"/>
         <source>Yes</source>
         <translation>Sí</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="332"/>
         <source>No</source>
         <translation>No</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="418"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="414"/>
         <source>%1 (seeded for %2)</source>
         <comment>e.g. 4m39s (seeded for 3m10s)</comment>
         <translation>%1 (sembrat durant %2)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="428"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="424"/>
         <source>%1 (%2 max)</source>
         <comment>%1 and %2 are numbers, e.g. 3 (10 max)</comment>
         <translation>%1 (%2 màxim)</translation>
     </message>
     <message>
+        <location filename="../gui/properties/propertieswidget.cpp" line="440"/>
         <location filename="../gui/properties/propertieswidget.cpp" line="444"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="448"/>
         <source>%1 (%2 total)</source>
         <comment>%1 and %2 are numbers, e.g. 3 (10 total)</comment>
         <translation>%1 (%2 total)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="454"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="459"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="450"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="455"/>
         <source>%1 (%2 avg.)</source>
         <comment>%1 and %2 are speed rates, e.g. 200KiB/s (100KiB/s avg.)</comment>
         <translation>%1 (%2 de mitjana)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="612"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="608"/>
         <source>Add web seed</source>
         <comment>Add HTTP source</comment>
         <translation>Afegeix una llavor web</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="613"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="609"/>
         <source>Add web seed:</source>
         <translation>Afegeix una llavor web:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="619"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="672"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="615"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="668"/>
         <source>This web seed is already in the list.</source>
         <translation>Aquesta llavor web ja és a la llista.</translation>
     </message>
@@ -9936,42 +9936,42 @@ Aquests connectors s&apos;han inhabilitat.</translation>
         <translation>Filtra els fitxers...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="549"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="545"/>
         <source>Add web seed...</source>
         <translation>Afegeix una llavor web...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="553"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="549"/>
         <source>Remove web seed</source>
         <translation>Suprimeix la llavor web</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="556"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="552"/>
         <source>Copy web seed URL</source>
         <translation>Copia l&apos;URL de llavor web</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="558"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="554"/>
         <source>Edit web seed URL...</source>
         <translation>Edita l&apos;URL de la llavor web...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="598"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="594"/>
         <source>Speed graphs are disabled</source>
         <translation>Els gràfics de velocitat estan desactivats.</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="598"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="594"/>
         <source>You can enable it in Advanced Options</source>
         <translation>Podeu activar-lo a Opcions avançades.</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="664"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="660"/>
         <source>Web seed editing</source>
         <translation>Edició de la llavor web</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="665"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="661"/>
         <source>Web seed URL:</source>
         <translation>URL de la llavor web:</translation>
     </message>
@@ -10494,44 +10494,48 @@ Aquests connectors s&apos;han inhabilitat.</translation>
 <context>
     <name>SearchHandler</name>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="71"/>
+        <location filename="../base/search/searchhandler.cpp" line="74"/>
         <source>Process failed to start</source>
         <translation>El procés no s&apos;ha pogut iniciar.</translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="73"/>
+        <location filename="../base/search/searchhandler.cpp" line="76"/>
         <source>Process crashed</source>
         <translation>El procés s&apos;ha estavellat.</translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="75"/>
+        <location filename="../base/search/searchhandler.cpp" line="78"/>
         <source>Process timed out</source>
         <translation>El procés ha esgotat el temps d&apos;espera.</translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="77"/>
+        <location filename="../base/search/searchhandler.cpp" line="80"/>
         <source>Process write error</source>
         <translation>Error d&apos;escriptura del procés</translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="79"/>
+        <location filename="../base/search/searchhandler.cpp" line="82"/>
         <source>Process read error</source>
         <translation>Error de lectura del procés</translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="81"/>
+        <location filename="../base/search/searchhandler.cpp" line="84"/>
         <source>Process unknown error</source>
         <translation>Error desconegut del procés</translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="118"/>
+        <location filename="../base/search/searchhandler.cpp" line="170"/>
         <source>Search process failed. Search query: &quot;%1&quot;. Category: &quot;%2&quot;. Engines: &quot;%3&quot;. Error: &quot;%4&quot;.</source>
         <translation>El procés de cerca ha fallat. Consulta de cerca: %1. Categoria: %2. Motors: %3. Error: %4.</translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="167"/>
+        <location filename="../base/search/searchhandler.cpp" line="219"/>
+        <source>Error occurred in search engine. Search query: &quot;%1&quot;. Category: &quot;%2&quot;. Error: &quot;%3&quot;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>Error occurred in search engine. Search query: &quot;%1&quot;. Category: &quot;%2&quot;. Engines: &quot;%3&quot;. Error: &quot;%4&quot;.</source>
-        <translation>S&apos;ha produït un error al motor de cerca. Consulta de cerca: %1. Categoria: %2. Motors: %3. Error: %4.</translation>
+        <translation type="vanished">S&apos;ha produït un error al motor de cerca. Consulta de cerca: %1. Categoria: %2. Motors: %3. Error: %4.</translation>
     </message>
 </context>
 <context>
@@ -14755,133 +14759,133 @@ Trieu-ne un altre i torneu-ho a provar.</translation>
 <context>
     <name>UpdateInstaller</name>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="267"/>
+        <location filename="../gui/updateinstaller.cpp" line="268"/>
         <source>%1 is missing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="272"/>
+        <location filename="../gui/updateinstaller.cpp" line="273"/>
         <source>no permission to change the files in %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="281"/>
+        <location filename="../gui/updateinstaller.cpp" line="282"/>
         <source>%1 could not be copied</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="321"/>
+        <location filename="../gui/updateinstaller.cpp" line="322"/>
         <source>the state file could not be written</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="324"/>
+        <location filename="../gui/updateinstaller.cpp" line="325"/>
         <source>%1 could not be started</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="332"/>
+        <location filename="../gui/updateinstaller.cpp" line="333"/>
         <source>Installing Kettle Edition %1. qBittorrent restarts now.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="336"/>
+        <location filename="../gui/updateinstaller.cpp" line="337"/>
         <source>Failed to install Kettle Edition %1. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="389"/>
+        <location filename="../gui/updateinstaller.cpp" line="390"/>
         <source>Kettle Edition %1 was not installed: %2. It is downloaded again later.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="393"/>
+        <location filename="../gui/updateinstaller.cpp" line="394"/>
         <source>Update to Kettle Edition %1 failed and was undone: %2.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="396"/>
+        <location filename="../gui/updateinstaller.cpp" line="397"/>
         <source>Kettle Edition %1 did not work, so qBittorrent went back to your previous version. Your settings are unchanged.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="399"/>
+        <location filename="../gui/updateinstaller.cpp" line="400"/>
         <source>Kettle Edition update</source>
         <translation>Actualització de Kettle Edition</translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="462"/>
+        <location filename="../gui/updateinstaller.cpp" line="463"/>
         <source>Kettle Edition %1 was installed but reports itself as %2. It will not be offered again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="468"/>
+        <location filename="../gui/updateinstaller.cpp" line="469"/>
         <source>Updated Kettle Edition %1 → %2%3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="475"/>
+        <location filename="../gui/updateinstaller.cpp" line="476"/>
         <source>Kettle Edition was updated to %1.</source>
         <translation>Kettle Edition s&apos;ha actualitzat a %1.</translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="478"/>
+        <location filename="../gui/updateinstaller.cpp" line="479"/>
         <source>Kettle Edition updated</source>
         <translation>Kettle Edition actualitzada</translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="557"/>
-        <location filename="../gui/updateinstaller.cpp" line="571"/>
-        <location filename="../gui/updateinstaller.cpp" line="579"/>
+        <location filename="../gui/updateinstaller.cpp" line="562"/>
+        <location filename="../gui/updateinstaller.cpp" line="576"/>
+        <location filename="../gui/updateinstaller.cpp" line="584"/>
         <source>Failed to download the Kettle Edition update. Error: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="557"/>
-        <location filename="../gui/updateinstaller.cpp" line="571"/>
-        <location filename="../gui/updateinstaller.cpp" line="579"/>
+        <location filename="../gui/updateinstaller.cpp" line="562"/>
+        <location filename="../gui/updateinstaller.cpp" line="576"/>
+        <location filename="../gui/updateinstaller.cpp" line="584"/>
         <source>The release info is not valid</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="585"/>
+        <location filename="../gui/updateinstaller.cpp" line="590"/>
         <source>Kettle Edition %1 is not downloaded: installing it failed earlier.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="618"/>
+        <location filename="../gui/updateinstaller.cpp" line="623"/>
         <source>Downloading Kettle Edition %1 (%2 changed files).</source>
         <translation>Baixant Kettle Edition %1 (%2 fitxers canviats).</translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="651"/>
+        <location filename="../gui/updateinstaller.cpp" line="656"/>
         <source>Failed to download &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="658"/>
+        <location filename="../gui/updateinstaller.cpp" line="663"/>
         <source>&quot;%1&quot; does not have the expected size.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="663"/>
-        <location filename="../gui/updateinstaller.cpp" line="703"/>
+        <location filename="../gui/updateinstaller.cpp" line="668"/>
+        <location filename="../gui/updateinstaller.cpp" line="708"/>
         <source>&quot;%1&quot; does not match its checksum.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="672"/>
-        <location filename="../gui/updateinstaller.cpp" line="716"/>
+        <location filename="../gui/updateinstaller.cpp" line="677"/>
+        <location filename="../gui/updateinstaller.cpp" line="721"/>
         <source>Failed to save &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="682"/>
+        <location filename="../gui/updateinstaller.cpp" line="687"/>
         <source>Failed to download Kettle Edition %1. %2 The update is discarded and checked again later.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="721"/>
+        <location filename="../gui/updateinstaller.cpp" line="726"/>
         <source>Kettle Edition %1 is downloaded and ready to install.</source>
         <translation>Kettle Edition %1 s&apos;ha baixat i està llesta per instal·lar.</translation>
     </message>

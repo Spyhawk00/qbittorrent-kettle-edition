@@ -2469,575 +2469,575 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
 <context>
     <name>BitTorrent::SessionImpl</name>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="863"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
         <source>Distributed Hash Table (DHT) support: %1</source>
         <translation>Susținere Distributed Hash Table (DHT): %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="863"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="878"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1874"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1876"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3966"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4977"/>
         <source>ON</source>
         <translation>PORNIT</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="863"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="878"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1874"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1876"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3966"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4977"/>
         <source>OFF</source>
         <translation>OPRIT</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="878"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
         <source>Local Peer Discovery support: %1</source>
         <translation>Susținere Local Peer Discovery: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="889"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="892"/>
         <source>Restart is required to toggle Peer Exchange (PeX) support</source>
         <translation>Repornirea este necesară pentru comutarea susținerii Peer Exchange (PeX)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1581"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1584"/>
         <source>Failed to resume torrent. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>Reluarea torentului a eșuat Torent: „%1”: Motiv: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1632"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1639"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1635"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1642"/>
         <source>Failed to resume torrent: inconsistent torrent ID is detected. Torrent: &quot;%1&quot;</source>
         <translation>Reluarea torentului a eșuat: s-a depistat identificator de torent inconsistent. Torent: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1673"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1676"/>
         <source>Detected inconsistent data: category is missing from the configuration file. Category will be recovered but its settings will be reset to default. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>S-au depistat date neconsistente: categoria lipsește din fișierul de configurare. Categoria va fi recuperată dar configurările acesteia vor fi inițializate cu valori implicite. Torent: „%1”. Categorie: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1680"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1683"/>
         <source>Detected inconsistent data: invalid category. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>S-au depistat date neconsistente: categoria nu e validă. Torent: „%1”. Categorie: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1695"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1698"/>
         <source>Detected mismatch between the save paths of the recovered category and the current save path of the torrent. Torrent is now switched to Manual mode. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>S-au depistat divergențe între căile de salvare ale categoriei recuperate și calea actuală de salvare a torentului. Torentul e trecut acum la regim manual. Torent: „%1”. Categorie: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1709"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1712"/>
         <source>Detected inconsistent data: tag is missing from the configuration file. Tag will be recovered. Torrent: &quot;%1&quot;. Tag: &quot;%2&quot;</source>
         <translation>S-au depistat date neconsistente: marcajul lipsește din fișierul de configurare. Marcajul va fi recuperat. Torent: „%1”. Marcaj: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1715"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1718"/>
         <source>Detected inconsistent data: invalid tag. Torrent: &quot;%1&quot;. Tag: &quot;%2&quot;</source>
         <translation>S-au depistat date neconsistente: marcaj nevalid. Torent: „%1”. Marcaj: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1793"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1796"/>
         <source>System wake-up event detected. Re-announcing to all the trackers...</source>
         <translation>A fost detectat evenimentul de trezire a sistemului. Se reanunță toate urmăritoarele...</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
         <source>Peer ID: &quot;%1&quot;</source>
         <translation>Id. partener: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
         <source>HTTP User-Agent: &quot;%1&quot;</source>
         <translation>Agent utilizator HTTP: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1874"/>
         <source>Peer Exchange (PeX) support: %1</source>
         <translation>Susținere Peer Exchange (PeX): %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4977"/>
         <source>Anonymous mode: %1</source>
         <translation>Regim anonim: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3957"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1876"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3965"/>
         <source>Encryption support: %1</source>
         <translation>Susținerea criptării: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1876"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3966"/>
         <source>FORCED</source>
         <translation>FORȚAT</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2351"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2354"/>
         <source>Could not find GUID of network interface. Interface: &quot;%1&quot;</source>
         <translation>Nu se poate găsi GUID al interfeței de rețea. Interfața: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2368"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2371"/>
         <source>Trying to listen on the following list of IP addresses: &quot;%1&quot;</source>
         <translation>Se încearcă urmărirea următoarei liste de adrese IP: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2529"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2532"/>
         <source>Torrent reached the share ratio limit.</source>
         <translation>Torentul a atins limita raportului de partajare.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2547"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2550"/>
         <source>Torrent reached the share limit(s).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2568"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2571"/>
         <source>Torrent: &quot;%1&quot;.</source>
         <translation>Torentul: &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2588"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2591"/>
         <source>Super seeding enabled.</source>
         <translation>Super-contribuirea a fost activată.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2721"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2724"/>
         <source>Could not remove .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: %3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3258"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3261"/>
         <source>Failed to add port mapping. Port: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5531"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5554"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5539"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5562"/>
         <source>Failed to backup .torrent file. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5560"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5568"/>
         <source>Could not parse backup Magnet URI. Torrent: &quot;%1&quot;. URI: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5703"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5711"/>
         <source>Could not move .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6436"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6444"/>
         <source>Port forwarding failed. Protocol: %1. Local address: &quot;%2&quot;. Message: &quot;%3&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6440"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6448"/>
         <source>Port forwarding failed. Protocol: %1. Message: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6449"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6457"/>
         <source>Port forwarding succeeded. Protocol: %1. Local address: &quot;%2&quot;. External port: %3. Message: &quot;%4&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6453"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6461"/>
         <source>Port forwarding succeeded. Protocol: %1. External port: %2. Message: &quot;%3&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6890"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6898"/>
         <source>IP banned by libtorrent. IP: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7166"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7174"/>
         <source>Failed to load additional trackers from file. Reason: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2535"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2538"/>
         <source>Torrent reached the seeding time limit.</source>
         <translation>Torentul a atins limita timpului de partajare.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2541"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2544"/>
         <source>Torrent reached the inactive seeding time limit.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1732"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1735"/>
         <source>Failed to load torrent. Reason: &quot;%1&quot;</source>
         <translation>Nu s-a putut încărca torentul. Motivul: %1.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6789"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6797"/>
         <source>I2P error. Message: &quot;%1&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3218"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3221"/>
         <source>UPnP/NAT-PMP support: ON</source>
         <translation>Susținere UPnP/NAT-PMP: ACTIVĂ</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="804"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="807"/>
         <source>Saving resume data completed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="815"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="818"/>
         <source>BitTorrent session successfully finished.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="817"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="820"/>
         <source>Session shutdown timed out.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2572"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2575"/>
         <source>Removing torrent.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2577"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2580"/>
         <source>Removing torrent and deleting its content.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2583"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2586"/>
         <source>Torrent stopped.</source>
         <translation>Torrent oprit.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2597"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2600"/>
         <source>Torrent content removed. Torrent: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2601"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2604"/>
         <source>Failed to remove torrent content. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2729"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2732"/>
         <source>Torrent removed. Torrent: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2921"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2924"/>
         <source>Merging of trackers is disabled</source>
         <translation>Combinarea urmăritoarelor este dezactivată</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2931"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2934"/>
         <source>Trackers cannot be merged because it is a private torrent</source>
         <translation>Urmăritoarele nu a putut fi combinate deoarece este un torent privat</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2942"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2945"/>
         <source>Trackers are merged from new source</source>
         <translation>Urmăritoarele sunt combinate cu cele din sursa nouă</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3164"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3167"/>
         <source>Failed to add torrent. Reason: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3237"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3240"/>
         <source>UPnP/NAT-PMP support: OFF</source>
         <translation>Susținere UPnP/NAT-PMP: INACTIVĂ</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3355"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3358"/>
         <source>Failed to download torrent metadata. Reason: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3419"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3422"/>
         <source>Aborted saving resume data. Number of outstanding torrents: %1</source>
         <translation>S-a abandonat salvarea datelor de reluare. Număr de torente în așteptare: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3555"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3558"/>
         <source>The configured network address is invalid. Address: &quot;%1&quot;</source>
         <translation>Adresa configurată a interfeței de rețea nu e validă. Adresă: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3596"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3630"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3599"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3633"/>
         <source>Failed to find the configured network address to listen on. Address: &quot;%1&quot;</source>
         <translation>Nu s-a putut găsi adresa de rețea configurată pentru ascultat. Adresă: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3609"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3612"/>
         <source>The configured network interface is invalid. Interface: &quot;%1&quot;</source>
         <translation>Interfața de rețea configurată nu e validă. Interfață: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4268"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4276"/>
         <source>Tracker list updated</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4272"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4280"/>
         <source>Failed to update tracker list. Reason: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5603"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5611"/>
         <source>Added tracker to torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
         <translation>S-a adăugat urmăritor la torent. Torent: „%1”. Urmăritor: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5610"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5618"/>
         <source>Removed tracker from torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
         <translation>S-a eliminat urmăritor de la torent. Torent: „%1”. Urmăritor: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5622"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5630"/>
         <source>Added URL seed to torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
         <translation>S-a adăugat sămânță URL la torent. Torent: „%1”. URL: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5628"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5636"/>
         <source>Removed URL seed from torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
         <translation>S-a eliminat sămânță URL de la torent. Torent: „%1”. URL: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6918"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6926"/>
         <source>Generate resume data failed. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>Generarea datelor de reluare a eșuat. Torent: „%1”. Motiv: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6934"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6942"/>
         <source>Failed to restore torrent. Files were probably moved or storage isn&apos;t accessible. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>Restabilirea torentului a eșuat. Fișierele au fost probabil mutate sau stocarea nu e accesibilă. Torent: „%1”. Motiv: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6961"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6969"/>
         <source>File rename failed. Torrent: &quot;%1&quot;, file: &quot;%2&quot;, reason: &quot;%3&quot;</source>
         <translation>Redenumirea fișierului a eșuat. Torent: „%1”, fișier: „%2”, motiv: „%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6978"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6986"/>
         <source>Performance alert: %1. More info: %2</source>
         <translation>Alertă performanță: %1. Mai multe informații: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7135"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7143"/>
         <source>Failed to remove partfile. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5661"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5669"/>
         <source>Torrent resumed. Torrent: &quot;%1&quot;</source>
         <translation>Torent reluat. Torentul: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5877"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5885"/>
         <source>Torrent download finished. Torrent: &quot;%1&quot;</source>
         <translation>Descărcare torent încheiată. Torentul: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5780"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5788"/>
         <source>Torrent move canceled. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
         <translation>Mutare torent anulată. Torent: „%1”. Sursă: „%2”. Destinație: „%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2922"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2932"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2943"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3158"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2925"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2935"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2946"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3161"/>
         <source>Detected an attempt to add a duplicate torrent. Existing torrent: &quot;%1&quot;. Torrent infohash: %2. Result: %3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5655"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5663"/>
         <source>Torrent stopped. Torrent: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5791"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5799"/>
         <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: torrent is currently moving to the destination</source>
         <translation>Nu s-a putut pune în coadă mutarea torentului. Torent: „%1”. Sursă: „%2”. Destinație: „%3”. Motiv: torentul e în curs de mutare spre destinație</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5800"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5808"/>
         <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot; Destination: &quot;%3&quot;. Reason: both paths point to the same location</source>
         <translation>Nu s-a putut pune în coadă mutarea torentului. Torent: „%1”. Sursă: „%2”. Destinație: „%3”. Motiv: ambele căi indică spre același loc</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5808"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5816"/>
         <source>Enqueued torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
         <translation>S-a pus în coadă mutarea torentului. Torent: „%1”. Sursă: „%2”. Destinație: „%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5835"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5843"/>
         <source>Start moving torrent. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
         <translation>Începe mutarea torentului. Torent: „%1”. Destinație: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5908"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5916"/>
         <source>Failed to save Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Nu s-a putut salva configurația categoriilor. Fișier: „%1”. Eroare: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5955"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5963"/>
         <source>Failed to parse Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Nu s-a putut parcurge configurația categoriilor. Fișier: „%1”. Eroare: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6065"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6073"/>
         <source>Successfully parsed the IP filter file. Number of rules applied: %1</source>
         <translation>Fișierul cu filtre IP a fost parcurs cu succes. Numărul de reguli aplicate: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6075"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6083"/>
         <source>Failed to parse the IP filter file</source>
         <translation>Eșec la parcurgerea fișierului cu filtre IP</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1739"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1742"/>
         <source>Restored torrent. Torrent: &quot;%1&quot;</source>
         <translation>Torent restaurat. Torent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3178"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3181"/>
         <source>Added new torrent. Torrent: &quot;%1&quot;</source>
         <translation>S-a adăugat un nou torent. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4403"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4411"/>
         <source>Rejected invalid IP address range while applying the list of banned IP addresses. IP range: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6305"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6313"/>
         <source>Torrent errored. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Torent eronat. Torent: „%1”. Eroare: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6361"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6369"/>
         <source>Torrent is missing SSL parameters. Torrent: &quot;%1&quot;. Message: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6424"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6432"/>
         <source>File error alert. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation>Alertă de eroare în fișier. Torent: „%1”. Fișier: „%2”. Motiv: „%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6474"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6482"/>
         <source>IP filter</source>
         <comment>this peer was blocked. Reason: IP filter.</comment>
         <translation>Filtru IP</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6477"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6485"/>
         <source>filtered port (%1)</source>
         <comment>this peer was blocked. Reason: filtered port (8899).</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6483"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6491"/>
         <source>privileged port (%1)</source>
         <comment>this peer was blocked. Reason: privileged port (80).</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6522"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6530"/>
         <source>URL seed connection failed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Error: &quot;%3&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6577"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6585"/>
         <source>BitTorrent session encountered a serious error. Reason: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6775"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6783"/>
         <source>SOCKS5 proxy error. Address: %1. Message: &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6480"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6488"/>
         <source>%1 mixed mode restrictions</source>
         <comment>this peer was blocked. Reason: I2P mixed mode restrictions.</comment>
         <translation>%1 restricții de regim mixt</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5947"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5955"/>
         <source>Failed to load Categories. %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5962"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5970"/>
         <source>Failed to load Categories configuration. File: &quot;%1&quot;. Error: &quot;Invalid data format&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6486"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6494"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: uTP is disabled.</comment>
         <translation>%1 este dezactivat.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6489"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6497"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: TCP is disabled.</comment>
         <translation>%1 este dezactivat.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6528"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6536"/>
         <source>Received error message from URL seed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Message: &quot;%3&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6537"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6545"/>
         <source>Successfully listening on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;</source>
         <translation>Se ascultă cu succes pe IP. IP: „%1”. Port: „%2/%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6544"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6552"/>
         <source>Failed to listen on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;. Reason: &quot;%4&quot;</source>
         <translation>Ascultarea pe IP a eșuat. IP: „%1”. Port: „%2/%3”. Motiv: „%4”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6556"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6564"/>
         <source>Detected external IP. IP: &quot;%1&quot;</source>
         <translation>IP extern depistat. IP: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6702"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6710"/>
         <source>Error: Internal alert queue is full and alerts are dropped, you might see degraded performance. Dropped alert type: &quot;%1&quot;. Message: &quot;%2&quot;</source>
         <translation>Eroare: Coada internă de alerte e plină și alertele sunt aruncate, e posibil să observați performanță redusă. Tip alertă aruncată: „%1”. Mesaj: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6718"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6726"/>
         <source>Moved torrent successfully. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
         <translation>Torent mutat cu succes. Torent: „%1”. Destinație: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6735"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6743"/>
         <source>Failed to move torrent. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: &quot;%4&quot;</source>
         <translation>Mutarea torent eșuată. Torent: „%1”. Sursă: „%2”. Destinație: „%3”. Motiv: „%4”</translation>
     </message>
@@ -7077,14 +7077,14 @@ Specificați o adresă IPv4 sau IPv6. Puteți folosii „0.0.0.0” pentru orice
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3891"/>
-        <location filename="../gui/optionsdialog.cpp" line="1847"/>
-        <location filename="../gui/optionsdialog.cpp" line="1900"/>
+        <location filename="../gui/optionsdialog.cpp" line="1855"/>
+        <location filename="../gui/optionsdialog.cpp" line="1908"/>
         <source>Generate API key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3902"/>
-        <location filename="../gui/optionsdialog.cpp" line="1869"/>
+        <location filename="../gui/optionsdialog.cpp" line="1877"/>
         <source>Delete API key</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7257,7 +7257,7 @@ Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</so
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="598"/>
-        <location filename="../gui/optionsdialog.cpp" line="565"/>
+        <location filename="../gui/optionsdialog.cpp" line="573"/>
         <source>Normal</source>
         <translation>Normală</translation>
     </message>
@@ -7576,21 +7576,21 @@ Manual: Various torrent properties (e.g. save path) must be assigned manually</s
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1140"/>
-        <location filename="../gui/optionsdialog.cpp" line="830"/>
-        <location filename="../gui/optionsdialog.cpp" line="944"/>
-        <location filename="../gui/optionsdialog.cpp" line="956"/>
+        <location filename="../gui/optionsdialog.cpp" line="838"/>
+        <location filename="../gui/optionsdialog.cpp" line="952"/>
+        <location filename="../gui/optionsdialog.cpp" line="964"/>
         <source>None</source>
         <translation>Niciuna</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1145"/>
-        <location filename="../gui/optionsdialog.cpp" line="831"/>
+        <location filename="../gui/optionsdialog.cpp" line="839"/>
         <source>Metadata received</source>
         <translation>Metadate primite</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1150"/>
-        <location filename="../gui/optionsdialog.cpp" line="833"/>
+        <location filename="../gui/optionsdialog.cpp" line="841"/>
         <source>Files checked</source>
         <translation>Fișiere verificate</translation>
     </message>
@@ -7751,17 +7751,17 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
         <translation>Tip:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1218"/>
+        <location filename="../gui/optionsdialog.cpp" line="1226"/>
         <source>SOCKS4</source>
         <translation>SOCKS4</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1219"/>
+        <location filename="../gui/optionsdialog.cpp" line="1227"/>
         <source>SOCKS5</source>
         <translation>SOCKS5</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1220"/>
+        <location filename="../gui/optionsdialog.cpp" line="1228"/>
         <source>HTTP</source>
         <translation>HTTP</translation>
     </message>
@@ -8118,464 +8118,464 @@ readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not
         <translation>Nume de domeniu:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="872"/>
+        <location filename="../gui/optionsdialog.cpp" line="880"/>
         <source>By enabling these options, you can &lt;strong&gt;irrevocably lose&lt;/strong&gt; your .torrent files!</source>
         <translation>Prin activarea acestor opțiuni, puteți &lt;strong&gt;pierde în mod definitiv&lt;strong&gt; fișierele dumneavoastră .torrent!</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="879"/>
+        <location filename="../gui/optionsdialog.cpp" line="887"/>
         <source>If you enable the second option (&amp;ldquo;Also when addition is cancelled&amp;rdquo;) the .torrent file &lt;strong&gt;will be deleted&lt;/strong&gt; even if you press &amp;ldquo;&lt;strong&gt;Cancel&lt;/strong&gt;&amp;rdquo; in the &amp;ldquo;Add torrent&amp;rdquo; dialog</source>
         <translation>Dacă activați cea de-a doua opțiune (&amp;ldquo;Și când adăugarea a fost abandonată&amp;rdquo;) fișierul .torent &lt;strong&gt;va fi șters&lt;strong&gt;chiar dacă apăsați &amp;ldquo;
 &lt;strong&gt;Abandonează&lt;strong&gt;&amp;rdquo; în fereastra de dialog &amp;ldquo;Adăugare torent&amp;rdquo;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="515"/>
+        <location filename="../gui/optionsdialog.cpp" line="523"/>
         <source>Select qBittorrent UI Theme file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1675"/>
+        <location filename="../gui/optionsdialog.cpp" line="1683"/>
         <source>Choose Alternative UI files location</source>
         <translation>Alege o locație alternativă pentru fișierele UI</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="975"/>
+        <location filename="../gui/optionsdialog.cpp" line="983"/>
         <source>Supported parameters (case sensitive):</source>
         <translation>Parametri sprijiniți (sensibil la majuscule):</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="566"/>
+        <location filename="../gui/optionsdialog.cpp" line="574"/>
         <source>Minimized</source>
         <translation>Minimizat</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="568"/>
+        <location filename="../gui/optionsdialog.cpp" line="576"/>
         <source>Hidden</source>
         <translation>Ascuns</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="583"/>
+        <location filename="../gui/optionsdialog.cpp" line="591"/>
         <source>Disabled due to failed to detect system tray presence</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="830"/>
+        <location filename="../gui/optionsdialog.cpp" line="838"/>
         <source>No stop condition is set.</source>
         <translation>Nicio condiție de oprire stabilită.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="831"/>
+        <location filename="../gui/optionsdialog.cpp" line="839"/>
         <source>Torrent will stop after metadata is received.</source>
         <translation>Torentul se va opri dupa ce se primesc metadatele.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="833"/>
+        <location filename="../gui/optionsdialog.cpp" line="841"/>
         <source>Torrent will stop after files are initially checked.</source>
         <translation>Torentul se va opri după ce fișierele sunt verificate inițial.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="834"/>
+        <location filename="../gui/optionsdialog.cpp" line="842"/>
         <source>This will also download metadata if it wasn&apos;t there initially.</source>
         <translation>Aceasta va descarca de asemenea și metadatele dacă nu au fost acolo inițial.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="852"/>
-        <location filename="../gui/optionsdialog.cpp" line="858"/>
+        <location filename="../gui/optionsdialog.cpp" line="860"/>
+        <location filename="../gui/optionsdialog.cpp" line="866"/>
         <source>Choose backup directory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="918"/>
+        <location filename="../gui/optionsdialog.cpp" line="926"/>
         <source>Provide the sending email address.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="920"/>
+        <location filename="../gui/optionsdialog.cpp" line="928"/>
         <source>Provide the recipient email address or addresses.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="922"/>
+        <location filename="../gui/optionsdialog.cpp" line="930"/>
         <source>Separate multiple emails with a semicolon.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="924"/>
+        <location filename="../gui/optionsdialog.cpp" line="932"/>
         <source>Separate multiple email addresses within each email with a comma.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="926"/>
-        <location filename="../gui/optionsdialog.cpp" line="938"/>
+        <location filename="../gui/optionsdialog.cpp" line="934"/>
+        <location filename="../gui/optionsdialog.cpp" line="946"/>
         <source>Example:</source>
         <translation>Exemplu:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="928"/>
+        <location filename="../gui/optionsdialog.cpp" line="936"/>
         <source>a@x.com;b@y.com,c@z.com - send two emails: the first to just a@x.com, the second to both b@y.com and c@z.com</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="930"/>
+        <location filename="../gui/optionsdialog.cpp" line="938"/>
         <source>Note: b@y.com &amp; c@z.com will both see each other&apos;s email addresses, whereas a@x.com will not see them nor be seen.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="932"/>
+        <location filename="../gui/optionsdialog.cpp" line="940"/>
         <source>Provide the SMTP server address for sending email notifications.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="934"/>
+        <location filename="../gui/optionsdialog.cpp" line="942"/>
         <source>The server address can be entered either as a DNS name or an IP address (DNS name recommended).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="936"/>
+        <location filename="../gui/optionsdialog.cpp" line="944"/>
         <source>To manually specify the server port, add a colon and then the port number to the end.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="940"/>
+        <location filename="../gui/optionsdialog.cpp" line="948"/>
         <source>smtp.example.com:465 - connect to server smtp.example.com on port 465</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="942"/>
+        <location filename="../gui/optionsdialog.cpp" line="950"/>
         <source>Select the encryption type used when sending SMTP emails</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="944"/>
+        <location filename="../gui/optionsdialog.cpp" line="952"/>
         <source>no encryption used when sending emails</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="945"/>
+        <location filename="../gui/optionsdialog.cpp" line="953"/>
         <source>(last choice if no other option)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="945"/>
-        <location filename="../gui/optionsdialog.cpp" line="949"/>
         <location filename="../gui/optionsdialog.cpp" line="953"/>
+        <location filename="../gui/optionsdialog.cpp" line="957"/>
+        <location filename="../gui/optionsdialog.cpp" line="961"/>
         <source>Default port</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="948"/>
-        <location filename="../gui/optionsdialog.cpp" line="957"/>
+        <location filename="../gui/optionsdialog.cpp" line="956"/>
+        <location filename="../gui/optionsdialog.cpp" line="965"/>
         <source>STARTTLS</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="948"/>
+        <location filename="../gui/optionsdialog.cpp" line="956"/>
         <source>use STARTTLS encryption when sending emails</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="949"/>
+        <location filename="../gui/optionsdialog.cpp" line="957"/>
         <source>(alternative choice if supported)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="952"/>
-        <location filename="../gui/optionsdialog.cpp" line="958"/>
+        <location filename="../gui/optionsdialog.cpp" line="960"/>
+        <location filename="../gui/optionsdialog.cpp" line="966"/>
         <source>SMTPS</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="952"/>
+        <location filename="../gui/optionsdialog.cpp" line="960"/>
         <source>use SMTPS encryption when sending emails</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="953"/>
+        <location filename="../gui/optionsdialog.cpp" line="961"/>
         <source>(best choice if supported)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="976"/>
+        <location filename="../gui/optionsdialog.cpp" line="984"/>
         <source>%N: Torrent name</source>
         <translation>%N: Nume torent</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="977"/>
+        <location filename="../gui/optionsdialog.cpp" line="985"/>
         <source>%L: Category</source>
         <translation>%L: Categorie</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="979"/>
+        <location filename="../gui/optionsdialog.cpp" line="987"/>
         <source>%F: Content path (same as root path for multifile torrent)</source>
         <translation>%F: Cale conținut (aceeași cu calea rădăcină pentru torrent cu mai multe fișiere)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="980"/>
+        <location filename="../gui/optionsdialog.cpp" line="988"/>
         <source>%R: Root path (first torrent subdirectory path)</source>
         <translation>%R: Cale rădăcină (cale subdirector a primului torrent)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="981"/>
+        <location filename="../gui/optionsdialog.cpp" line="989"/>
         <source>%D: Save path</source>
         <translation>%D: Cale de salvare</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="982"/>
+        <location filename="../gui/optionsdialog.cpp" line="990"/>
         <source>%C: Number of files</source>
         <translation>%C: Număr de fișiere</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="983"/>
+        <location filename="../gui/optionsdialog.cpp" line="991"/>
         <source>%Z: Torrent size (bytes)</source>
         <translation>%Z: Dimensiune torrent (octeți)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="984"/>
+        <location filename="../gui/optionsdialog.cpp" line="992"/>
         <source>%T: Current tracker</source>
         <translation>%T: Urmăritor actual</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="988"/>
+        <location filename="../gui/optionsdialog.cpp" line="996"/>
         <source>%M: Comment</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="989"/>
+        <location filename="../gui/optionsdialog.cpp" line="997"/>
         <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
         <translation>Sfat: Încapsulați parametrul între ghilimele (englezești) pentru a evita ca textul să fie tăiat la spațiu (de ex., &quot;%N&quot;)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1057"/>
+        <location filename="../gui/optionsdialog.cpp" line="1065"/>
         <source>Test email</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1217"/>
+        <location filename="../gui/optionsdialog.cpp" line="1225"/>
         <source>(None)</source>
         <translation>(Niciunul)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1440"/>
+        <location filename="../gui/optionsdialog.cpp" line="1448"/>
         <source>A torrent will be considered slow if its download and upload rates stay below these values for &quot;Torrent inactivity timer&quot; seconds</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1669"/>
+        <location filename="../gui/optionsdialog.cpp" line="1677"/>
         <source>Certificate</source>
         <translation>Certificat</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1670"/>
+        <location filename="../gui/optionsdialog.cpp" line="1678"/>
         <source>Select certificate</source>
         <translation>Selectare certificat</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1672"/>
+        <location filename="../gui/optionsdialog.cpp" line="1680"/>
         <source>Private key</source>
         <translation>Cheie privată</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1673"/>
+        <location filename="../gui/optionsdialog.cpp" line="1681"/>
         <source>Select private key</source>
         <translation>Selectare cheie privată</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1678"/>
+        <location filename="../gui/optionsdialog.cpp" line="1686"/>
         <source>WebUI configuration failed. Reason: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1848"/>
-        <location filename="../gui/optionsdialog.cpp" line="1892"/>
+        <location filename="../gui/optionsdialog.cpp" line="1856"/>
+        <location filename="../gui/optionsdialog.cpp" line="1900"/>
         <source>Rotate API key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1850"/>
+        <location filename="../gui/optionsdialog.cpp" line="1858"/>
         <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1851"/>
+        <location filename="../gui/optionsdialog.cpp" line="1859"/>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1870"/>
+        <location filename="../gui/optionsdialog.cpp" line="1878"/>
         <source>Delete this API key? The current key will immediately stop working.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2429"/>
+        <location filename="../gui/optionsdialog.cpp" line="2437"/>
         <source>Default port: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2447"/>
+        <location filename="../gui/optionsdialog.cpp" line="2455"/>
         <source>System</source>
         <comment>System default Qt style</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2448"/>
+        <location filename="../gui/optionsdialog.cpp" line="2456"/>
         <source>Let Qt decide the style for this system</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2456"/>
+        <location filename="../gui/optionsdialog.cpp" line="2464"/>
         <source>Windows 11</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2458"/>
+        <location filename="../gui/optionsdialog.cpp" line="2466"/>
         <source>Windows Vista</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2460"/>
+        <location filename="../gui/optionsdialog.cpp" line="2468"/>
         <source>Windows Classic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2475"/>
+        <location filename="../gui/optionsdialog.cpp" line="2483"/>
         <source>Dark</source>
         <comment>Dark color scheme</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2476"/>
+        <location filename="../gui/optionsdialog.cpp" line="2484"/>
         <source>Light</source>
         <comment>Light color scheme</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2477"/>
+        <location filename="../gui/optionsdialog.cpp" line="2485"/>
         <source>System</source>
         <comment>System color scheme</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2588"/>
+        <location filename="../gui/optionsdialog.cpp" line="2596"/>
         <source>Select folder to monitor</source>
         <translation>Selectați dosarul ce va fi supravegheat</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2610"/>
+        <location filename="../gui/optionsdialog.cpp" line="2618"/>
         <source>Adding entry failed</source>
         <translation>Adăugarea intrării a eșuat</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2710"/>
+        <location filename="../gui/optionsdialog.cpp" line="2718"/>
         <source>The WebUI username must be at least 3 characters long.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2715"/>
+        <location filename="../gui/optionsdialog.cpp" line="2723"/>
         <source>Character Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2715"/>
+        <location filename="../gui/optionsdialog.cpp" line="2723"/>
         <source>The WebUI username must not contain a colon.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2722"/>
+        <location filename="../gui/optionsdialog.cpp" line="2730"/>
         <source>The WebUI password must be at least 6 characters long.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2732"/>
+        <location filename="../gui/optionsdialog.cpp" line="2740"/>
         <source>Location Error</source>
         <translation>Eroare locație</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="874"/>
+        <location filename="../gui/optionsdialog.cpp" line="882"/>
         <source>When these options are enabled, qBittorrent will &lt;strong&gt;delete&lt;/strong&gt; .torrent files after they were successfully (the first option) or not (the second option) added to its download queue. This will be applied &lt;strong&gt;not only&lt;/strong&gt; to the files opened via &amp;ldquo;Add torrent&amp;rdquo; menu action but to those opened via &lt;strong&gt;file type association&lt;/strong&gt; as well</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="516"/>
+        <location filename="../gui/optionsdialog.cpp" line="524"/>
         <source>qBittorrent UI Theme file (*.qbtheme config.json)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="978"/>
+        <location filename="../gui/optionsdialog.cpp" line="986"/>
         <source>%G: Tags (separated by comma)</source>
         <translation>%G: Etichete (separate prin virgulă)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="985"/>
+        <location filename="../gui/optionsdialog.cpp" line="993"/>
         <source>%I: Info hash v1 (or &apos;-&apos; if unavailable)</source>
         <translation>%I: Informații index v1 (or „-” dacă nu sunt disponibile)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="986"/>
+        <location filename="../gui/optionsdialog.cpp" line="994"/>
         <source>%J: Info hash v2 (or &apos;-&apos; if unavailable)</source>
         <translation>%J: Informații index v2 (sau „-” dacă nu sunt disponibile)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="987"/>
+        <location filename="../gui/optionsdialog.cpp" line="995"/>
         <source>%K: Torrent ID (either sha-1 info hash for v1 torrent or truncated sha-256 info hash for v2/hybrid torrent)</source>
         <translation>%K: ID torent (ori informații index de tip sha-1 pentru un torent de versiuna 1 ori informații de tip sha-256 reduse pentru un torent de versiunea 2/torent hibrid)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="616"/>
-        <location filename="../gui/optionsdialog.cpp" line="896"/>
-        <location filename="../gui/optionsdialog.cpp" line="901"/>
+        <location filename="../gui/optionsdialog.cpp" line="624"/>
+        <location filename="../gui/optionsdialog.cpp" line="904"/>
+        <location filename="../gui/optionsdialog.cpp" line="909"/>
         <source>Choose a save directory</source>
         <translation>Alegeți un dosar pentru salvare</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="832"/>
+        <location filename="../gui/optionsdialog.cpp" line="840"/>
         <source>Torrents that have metadata initially will be added as stopped.</source>
         <translation>Torentele care au metadate inițial o să fie adăugate ca oprite.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1057"/>
+        <location filename="../gui/optionsdialog.cpp" line="1065"/>
         <source>Attempted to send test email.
 Check your inbox to confirm success.
 Check the Execution Log for errors.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1237"/>
+        <location filename="../gui/optionsdialog.cpp" line="1245"/>
         <source>Choose an IP filter file</source>
         <translation>Alegeți un fișier filtru IP</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1239"/>
+        <location filename="../gui/optionsdialog.cpp" line="1247"/>
         <source>All supported filters</source>
         <translation>Toate filtrele sprijinite</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2440"/>
+        <location filename="../gui/optionsdialog.cpp" line="2448"/>
         <source>%1 works best with Windows dark mode</source>
         <comment>Fusion works best with Windows dark mode</comment>
         <translation type="unfinished">%1 funcționează cel mai bine cu modul întunecat din Windows</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2732"/>
+        <location filename="../gui/optionsdialog.cpp" line="2740"/>
         <source>The alternative WebUI files location cannot be blank.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2795"/>
+        <location filename="../gui/optionsdialog.cpp" line="2803"/>
         <source>Parsing error</source>
         <translation>Eroare de analiză</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2795"/>
+        <location filename="../gui/optionsdialog.cpp" line="2803"/>
         <source>Failed to parse the provided IP filter</source>
         <translation>A eșuat analiza filtrului IP furnizat</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2797"/>
+        <location filename="../gui/optionsdialog.cpp" line="2805"/>
         <source>Successfully refreshed</source>
         <translation>Reîmprospătat cu succes</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2797"/>
+        <location filename="../gui/optionsdialog.cpp" line="2805"/>
         <source>Successfully parsed the provided IP filter: %1 rules were applied.</source>
         <comment>%1 is a number</comment>
         <translation>S-a analizat cu succes filtrul IP furnizat: %1 reguli au fost aplicate.</translation>
@@ -8586,18 +8586,18 @@ Check the Execution Log for errors.</source>
         <translation>Preferințe</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2806"/>
+        <location filename="../gui/optionsdialog.cpp" line="2814"/>
         <source>Time Error</source>
         <translation>Eroare timp</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2806"/>
+        <location filename="../gui/optionsdialog.cpp" line="2814"/>
         <source>The start time and the end time can&apos;t be the same.</source>
         <translation>Timpul de pornire și timpul de încheiere nu pot fi aceiași.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2710"/>
-        <location filename="../gui/optionsdialog.cpp" line="2722"/>
+        <location filename="../gui/optionsdialog.cpp" line="2718"/>
+        <location filename="../gui/optionsdialog.cpp" line="2730"/>
         <source>Length Error</source>
         <translation>Eroare lungime</translation>
     </message>
@@ -8702,12 +8702,12 @@ Check the Execution Log for errors.</source>
         <translation type="vanished">%1 funcționează cel mai bine cu modul întunecat din Windows</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2747"/>
+        <location filename="../gui/optionsdialog.cpp" line="2755"/>
         <source>WebUI address</source>
         <translation>Adresa WebUI</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2748"/>
+        <location filename="../gui/optionsdialog.cpp" line="2756"/>
         <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.
 
 Save anyway?</source>
@@ -9621,7 +9621,7 @@ Totuși, acele module au fost dezactivate.</translation>
 <context>
     <name>PropertiesWidget</name>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="262"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="255"/>
         <source>Downloaded:</source>
         <translation>Descărcat:</translation>
     </message>
@@ -9636,236 +9636,236 @@ Totuși, acele module au fost dezactivate.</translation>
         <translation>Progres:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="157"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="150"/>
         <source>Transfer</source>
         <translation>Transfer</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="175"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="168"/>
         <source>Time Active:</source>
         <extracomment>Time (duration) the torrent is active (not stopped)</extracomment>
         <translation>Timp activ:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="204"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="197"/>
         <source>ETA:</source>
         <translation>Timp rămas:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="291"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="284"/>
         <source>Uploaded:</source>
         <translation>Încărcat:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="320"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="313"/>
         <source>Seeds:</source>
         <translation>Surse:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="349"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="342"/>
         <source>Download Speed:</source>
         <translation>Viteză de descărcare:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="378"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="371"/>
         <source>Upload Speed:</source>
         <translation>Viteză de încărcare:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="407"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="400"/>
         <source>Peers:</source>
         <translation>Parteneri:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="436"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="429"/>
         <source>Download Limit:</source>
         <translation>Limită de descărcare:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="465"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="458"/>
         <source>Upload Limit:</source>
         <translation>Limită de încărcare:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="494"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="487"/>
         <source>Wasted:</source>
         <translation>Pierdut:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="233"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="226"/>
         <source>Connections:</source>
         <translation>Conexiuni:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="642"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="635"/>
         <source>Information</source>
         <translation>Informații</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="866"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="859"/>
         <source>Info Hash v1:</source>
         <translation>Informații index v1:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="898"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="891"/>
         <source>Info Hash v2:</source>
         <translation>Informații index v2:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="965"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="958"/>
         <source>Comment:</source>
         <translation>Comentariu:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="1125"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="1118"/>
         <source>Select All</source>
         <translation>Selectează toate</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="1132"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="1125"/>
         <source>Select None</source>
         <translation>Nu selecta nimic</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="523"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="516"/>
         <source>Share Ratio:</source>
         <translation>Raport de partajare:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="552"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="545"/>
         <source>Reannounce In:</source>
         <translation>Reanunțare în:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="581"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="574"/>
         <source>Last Seen Complete:</source>
         <translation>Văzut complet ultima dată:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="610"/>
-        <location filename="../gui/properties/propertieswidget.ui" line="629"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="603"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="622"/>
         <source>Ratio / Time Active (in months), indicates how popular the torrent is</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="613"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="606"/>
         <source>Popularity:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="660"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="653"/>
         <source>Total Size:</source>
         <translation>Dimensiune totală:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="689"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="682"/>
         <source>Pieces:</source>
         <translation>Bucăți:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="718"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="711"/>
         <source>Created By:</source>
         <translation>Creat de:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="747"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="740"/>
         <source>Added On:</source>
         <translation>Adăugat la:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="776"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="769"/>
         <source>Completed On:</source>
         <translation>Terminat la:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="805"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="798"/>
         <source>Created On:</source>
         <translation>Creat la:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="834"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="827"/>
         <source>Private:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="930"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="923"/>
         <source>Save Path:</source>
         <translation>Cale de salvare:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="462"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="458"/>
         <source>Never</source>
         <translation>Niciodată</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="470"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="466"/>
         <source>%1 x %2 (have %3)</source>
         <comment>(torrent pieces) eg 152 x 4MB (have 25)</comment>
         <translation>%1 x %2 (avem %3)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="405"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="408"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="401"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="404"/>
         <source>%1 (%2 this session)</source>
         <translation>%1 (%2 în această sesiune)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="320"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="321"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="340"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="316"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="317"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
         <source>N/A</source>
         <translation>Indisponibil</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="332"/>
         <source>Yes</source>
         <translation>Da</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="332"/>
         <source>No</source>
         <translation>Nu</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="418"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="414"/>
         <source>%1 (seeded for %2)</source>
         <comment>e.g. 4m39s (seeded for 3m10s)</comment>
         <translation>%1 (contribuit pentru %2)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="428"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="424"/>
         <source>%1 (%2 max)</source>
         <comment>%1 and %2 are numbers, e.g. 3 (10 max)</comment>
         <translation>%1 (%2 maxim)</translation>
     </message>
     <message>
+        <location filename="../gui/properties/propertieswidget.cpp" line="440"/>
         <location filename="../gui/properties/propertieswidget.cpp" line="444"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="448"/>
         <source>%1 (%2 total)</source>
         <comment>%1 and %2 are numbers, e.g. 3 (10 total)</comment>
         <translation>%1 (%2 în total)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="454"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="459"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="450"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="455"/>
         <source>%1 (%2 avg.)</source>
         <comment>%1 and %2 are speed rates, e.g. 200KiB/s (100KiB/s avg.)</comment>
         <translation>%1 (%2 în medie)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="612"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="608"/>
         <source>Add web seed</source>
         <comment>Add HTTP source</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="613"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="609"/>
         <source>Add web seed:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="619"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="672"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="615"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="668"/>
         <source>This web seed is already in the list.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9875,42 +9875,42 @@ Totuși, acele module au fost dezactivate.</translation>
         <translation>Filtrare nume dosare și fișiere...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="549"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="545"/>
         <source>Add web seed...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="553"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="549"/>
         <source>Remove web seed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="556"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="552"/>
         <source>Copy web seed URL</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="558"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="554"/>
         <source>Edit web seed URL...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="598"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="594"/>
         <source>Speed graphs are disabled</source>
         <translation>Graficele de viteză sunt dezactivate</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="598"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="594"/>
         <source>You can enable it in Advanced Options</source>
         <translation>Puteți să le activați în: Preferințe -&gt; Avansat</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="664"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="660"/>
         <source>Web seed editing</source>
         <translation>Editare sursă Web</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="665"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="661"/>
         <source>Web seed URL:</source>
         <translation>URL sursă Web:</translation>
     </message>
@@ -10427,43 +10427,43 @@ Totuși, acele module au fost dezactivate.</translation>
 <context>
     <name>SearchHandler</name>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="71"/>
+        <location filename="../base/search/searchhandler.cpp" line="74"/>
         <source>Process failed to start</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="73"/>
+        <location filename="../base/search/searchhandler.cpp" line="76"/>
         <source>Process crashed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="75"/>
+        <location filename="../base/search/searchhandler.cpp" line="78"/>
         <source>Process timed out</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="77"/>
+        <location filename="../base/search/searchhandler.cpp" line="80"/>
         <source>Process write error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="79"/>
+        <location filename="../base/search/searchhandler.cpp" line="82"/>
         <source>Process read error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="81"/>
+        <location filename="../base/search/searchhandler.cpp" line="84"/>
         <source>Process unknown error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="118"/>
+        <location filename="../base/search/searchhandler.cpp" line="170"/>
         <source>Search process failed. Search query: &quot;%1&quot;. Category: &quot;%2&quot;. Engines: &quot;%3&quot;. Error: &quot;%4&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="167"/>
-        <source>Error occurred in search engine. Search query: &quot;%1&quot;. Category: &quot;%2&quot;. Engines: &quot;%3&quot;. Error: &quot;%4&quot;.</source>
+        <location filename="../base/search/searchhandler.cpp" line="219"/>
+        <source>Error occurred in search engine. Search query: &quot;%1&quot;. Category: &quot;%2&quot;. Error: &quot;%3&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -14676,133 +14676,133 @@ Alegeți o denumire diferită și încercați iar.</translation>
 <context>
     <name>UpdateInstaller</name>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="267"/>
+        <location filename="../gui/updateinstaller.cpp" line="268"/>
         <source>%1 is missing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="272"/>
+        <location filename="../gui/updateinstaller.cpp" line="273"/>
         <source>no permission to change the files in %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="281"/>
+        <location filename="../gui/updateinstaller.cpp" line="282"/>
         <source>%1 could not be copied</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="321"/>
+        <location filename="../gui/updateinstaller.cpp" line="322"/>
         <source>the state file could not be written</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="324"/>
+        <location filename="../gui/updateinstaller.cpp" line="325"/>
         <source>%1 could not be started</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="332"/>
+        <location filename="../gui/updateinstaller.cpp" line="333"/>
         <source>Installing Kettle Edition %1. qBittorrent restarts now.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="336"/>
+        <location filename="../gui/updateinstaller.cpp" line="337"/>
         <source>Failed to install Kettle Edition %1. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="389"/>
+        <location filename="../gui/updateinstaller.cpp" line="390"/>
         <source>Kettle Edition %1 was not installed: %2. It is downloaded again later.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="393"/>
+        <location filename="../gui/updateinstaller.cpp" line="394"/>
         <source>Update to Kettle Edition %1 failed and was undone: %2.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="396"/>
+        <location filename="../gui/updateinstaller.cpp" line="397"/>
         <source>Kettle Edition %1 did not work, so qBittorrent went back to your previous version. Your settings are unchanged.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="399"/>
+        <location filename="../gui/updateinstaller.cpp" line="400"/>
         <source>Kettle Edition update</source>
         <translation>Actualizare Kettle Edition</translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="462"/>
+        <location filename="../gui/updateinstaller.cpp" line="463"/>
         <source>Kettle Edition %1 was installed but reports itself as %2. It will not be offered again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="468"/>
+        <location filename="../gui/updateinstaller.cpp" line="469"/>
         <source>Updated Kettle Edition %1 → %2%3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="475"/>
+        <location filename="../gui/updateinstaller.cpp" line="476"/>
         <source>Kettle Edition was updated to %1.</source>
         <translation>Kettle Edition a fost actualizată la %1.</translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="478"/>
+        <location filename="../gui/updateinstaller.cpp" line="479"/>
         <source>Kettle Edition updated</source>
         <translation>Kettle Edition actualizată</translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="557"/>
-        <location filename="../gui/updateinstaller.cpp" line="571"/>
-        <location filename="../gui/updateinstaller.cpp" line="579"/>
+        <location filename="../gui/updateinstaller.cpp" line="562"/>
+        <location filename="../gui/updateinstaller.cpp" line="576"/>
+        <location filename="../gui/updateinstaller.cpp" line="584"/>
         <source>Failed to download the Kettle Edition update. Error: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="557"/>
-        <location filename="../gui/updateinstaller.cpp" line="571"/>
-        <location filename="../gui/updateinstaller.cpp" line="579"/>
+        <location filename="../gui/updateinstaller.cpp" line="562"/>
+        <location filename="../gui/updateinstaller.cpp" line="576"/>
+        <location filename="../gui/updateinstaller.cpp" line="584"/>
         <source>The release info is not valid</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="585"/>
+        <location filename="../gui/updateinstaller.cpp" line="590"/>
         <source>Kettle Edition %1 is not downloaded: installing it failed earlier.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="618"/>
+        <location filename="../gui/updateinstaller.cpp" line="623"/>
         <source>Downloading Kettle Edition %1 (%2 changed files).</source>
         <translation>Se descarcă Kettle Edition %1 (%2 fișiere modificate).</translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="651"/>
+        <location filename="../gui/updateinstaller.cpp" line="656"/>
         <source>Failed to download &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="658"/>
+        <location filename="../gui/updateinstaller.cpp" line="663"/>
         <source>&quot;%1&quot; does not have the expected size.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="663"/>
-        <location filename="../gui/updateinstaller.cpp" line="703"/>
+        <location filename="../gui/updateinstaller.cpp" line="668"/>
+        <location filename="../gui/updateinstaller.cpp" line="708"/>
         <source>&quot;%1&quot; does not match its checksum.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="672"/>
-        <location filename="../gui/updateinstaller.cpp" line="716"/>
+        <location filename="../gui/updateinstaller.cpp" line="677"/>
+        <location filename="../gui/updateinstaller.cpp" line="721"/>
         <source>Failed to save &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="682"/>
+        <location filename="../gui/updateinstaller.cpp" line="687"/>
         <source>Failed to download Kettle Edition %1. %2 The update is discarded and checked again later.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="721"/>
+        <location filename="../gui/updateinstaller.cpp" line="726"/>
         <source>Kettle Edition %1 is downloaded and ready to install.</source>
         <translation>Kettle Edition %1 a fost descărcată și este gata de instalare.</translation>
     </message>

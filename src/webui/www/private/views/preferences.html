@@ -393,6 +393,11 @@
         outline-offset: 1px;
     }
 
+    /* a label and its box that go to the next line together */
+    .labelWithBox {
+        white-space: nowrap;
+    }
+
     /* narrow windows and phones: the pages run along the top and each row stacks */
     @container (max-width: 600px) {
         #preferencesBody {
@@ -973,8 +978,10 @@ QBT_TR((best choice if supported))QBT_TR[CONTEXT=OptionsDialog] QBT_TR(Default p
             </select>
             <label for="peer_proxy_host_text">QBT_TR(Host:)QBT_TR[CONTEXT=OptionsDialog]</label>
             <input type="text" id="peer_proxy_host_text">
-            <label for="peer_proxy_port_value">QBT_TR(Port:)QBT_TR[CONTEXT=OptionsDialog]</label>
-            <input type="text" id="peer_proxy_port_value" style="width: 8em;">
+            <span class="labelWithBox">
+                <label for="peer_proxy_port_value">QBT_TR(Port:)QBT_TR[CONTEXT=OptionsDialog]</label>
+                <input type="text" id="peer_proxy_port_value" style="width: 8em;">
+            </span>
         </div>
         <div class="formRow">
             <input type="checkbox" id="proxyHostnameLookupCheckbox" title="QBT_TR(If checked, hostname lookups are done via the proxy.)QBT_TR[CONTEXT=OptionsDialog]">
@@ -1457,6 +1464,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.)QBT_TR[CONTEXT=OptionsD
         #UserAccountsTab .userAccountsTable {
             border: 1px solid var(--color-border-outline);
             height: 320px;
+            overflow: hidden;
         }
 
         .userAccountsTable .dynamicTableDiv {

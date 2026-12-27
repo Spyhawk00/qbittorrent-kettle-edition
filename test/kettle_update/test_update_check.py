@@ -518,6 +518,8 @@ class InstallTests(UpdateCheckTestCase):
         self.assertFalse((self.qbt.root / "qBittorrent" / "data-update-backup").exists())
         self.assertFalse((self.update_root / "99.1.0").exists())
         self.assertEqual((self.data / "marker.txt").read_text(encoding="utf-8"), "original")
+        # the shutdown is limited for this restart only, the user's setting is not touched
+        self.assertNotIn("ShutdownTimeout", (self.qbt.root / "qBittorrent" / "config" / "qBittorrent.ini").read_text(encoding="utf-8"))
 
         # the program that is running now is the new one; Sonarr and Radarr see the same plain version, without a login
         self.assertEqual(self.wait_for_api(), "v5.3.2")
@@ -714,6 +716,17 @@ class HelperStateTests(unittest.TestCase):
         self.assertEqual(self.run_helper(), 1)
         self.assertEqual((self.work / "program" / "app.exe").read_bytes(), b"app")
         self.assertTrue((self.work / "cache" / "result.txt").exists())
+
+    def test_a_program_that_closes_late_is_still_updated(self):
+        # the helper once gave up here and left qBittorrent switched off
+        late = subprocess.Popen([sys.executable, "-c", "import time; time.sleep(6)"])
+        self.addCleanup(late.wait)
+        self.addCleanup(late.kill)
+        self.assertEqual(self.run_helper(pid=str(late.pid), exit_timeout="1"), 1)
+        self.assertIsNotNone(late.poll(), "the update went on while the program was still running")
+        log = (self.work / "data" / "update.log").read_text(encoding="utf-8")
+        self.assertIn("still closing after 1 seconds", log)
+        self.assertIn("Program files replaced. Starting the new version.", log)
 
     def test_state_files_that_name_the_wrong_places_are_refused(self):
         w = self.work

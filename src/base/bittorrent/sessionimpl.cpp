@@ -767,7 +767,10 @@ SessionImpl::~SessionImpl()
 {
     m_nativeSession->pause();
 
-    const auto timeout = (m_shutdownTimeout >= 0) ? (static_cast<qint64>(m_shutdownTimeout) * 1000) : -1;
+    int shutdownTimeout = m_shutdownTimeout;
+    if ((m_shutdownTimeoutLimit >= 0) && ((shutdownTimeout < 0) || (shutdownTimeout > m_shutdownTimeoutLimit)))
+        shutdownTimeout = m_shutdownTimeoutLimit;
+    const auto timeout = (shutdownTimeout >= 0) ? (static_cast<qint64>(shutdownTimeout) * 1000) : -1;
     const QDeadlineTimer shutdownDeadlineTimer {timeout};
 
     if (m_torrentsQueueChanged)
@@ -3861,6 +3864,11 @@ int SessionImpl::shutdownTimeout() const
 void SessionImpl::setShutdownTimeout(const int value)
 {
     m_shutdownTimeout = value;
+}
+
+void SessionImpl::limitShutdownTimeout(const int value)
+{
+    m_shutdownTimeoutLimit = value;
 }
 
 int SessionImpl::port() const

@@ -252,6 +252,7 @@ namespace BitTorrent
         void setSaveStatisticsInterval(std::chrono::minutes value) override;
         int shutdownTimeout() const override;
         void setShutdownTimeout(int value) override;
+        void limitShutdownTimeout(int value) override;
         int port() const override;
         void setPort(int port) override;
         bool isSSLEnabled() const override;
@@ -775,6 +776,7 @@ namespace BitTorrent
         CachedSettingValue<int> m_saveResumeDataInterval;
         CachedSettingValue<int> m_saveStatisticsInterval;
         CachedSettingValue<int> m_shutdownTimeout;
+        int m_shutdownTimeoutLimit = -1;
         CachedSettingValue<int> m_port;
         CachedSettingValue<bool> m_sslEnabled;
         CachedSettingValue<int> m_sslPort;

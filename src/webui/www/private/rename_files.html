@@ -390,8 +390,77 @@
 </head>
 
 <body style="min-width: 400px; min-height: 300px;">
-    <div style="padding: 0px 10px 0px 0px;">
-        <div style="float: left; height: 100%; width: 228px;">
+    <style>
+        /* here and not in the head: only the body is put in the window */
+        #multiRenameLayout {
+            padding-right: 10px;
+        }
+
+        #multiRenameForm {
+            float: left;
+            height: 100%;
+            width: 228px;
+        }
+
+        #operation_btns {
+            bottom: 0;
+            left: 0;
+            margin: 0 12px 50px;
+            position: absolute;
+            width: 228px;
+        }
+
+        #multiRenameLayout #torrentFiles {
+            bottom: 0;
+            height: initial;
+            left: 228px;
+            margin: 35px 10px 45px 20px;
+            position: absolute;
+            right: 0;
+            top: 0;
+        }
+
+        /* the phone layout: the form, the list and the buttons under each other, below the title bar */
+        @media (max-width: 639px) {
+            #multiRenameLayout {
+                bottom: 0;
+                box-sizing: border-box;
+                display: flex;
+                flex-direction: column;
+                left: 0;
+                overflow: auto;
+                padding: 8px 12px;
+                position: absolute;
+                right: 0;
+                top: 40px;
+            }
+
+            #multiRenameForm,
+            #operation_btns,
+            #multiRenameLayout #torrentFiles {
+                box-sizing: border-box;
+                flex-shrink: 0;
+                float: none;
+                height: auto;
+                margin: 0;
+                position: static;
+                width: 100%;
+            }
+
+            #multiRenameLayout #torrentFiles {
+                border: 1px solid var(--color-border-outline);
+                flex: 1 0 200px;
+                margin-top: 8px;
+                order: 1;
+            }
+
+            #operation_btns {
+                order: 2;
+            }
+        }
+    </style>
+    <div id="multiRenameLayout">
+        <div id="multiRenameForm">
             <div class="formRow">
                 <input type="checkbox" id="multirename_rememberprefs_checkbox" onchange="localPreferences.set('multirename_rememberPreferences', this.checked);">
                 <label for="multirename_rememberprefs_checkbox">QBT_TR(Remember Multi-Rename settings)QBT_TR[CONTEXT=OptionsDialog]</label>
@@ -430,7 +499,7 @@
                 <label for="file_counter">QBT_TR(Enumerate Files)QBT_TR[CONTEXT=PropertiesWidget]</label>
             </div>
         </div>
-        <div id="operation_btns" style="position: absolute; left: 0; bottom: 0; margin: 0 12px 50px 12px; width: 228px;">
+        <div id="operation_btns">
             <div style="overflow: auto;">
                 <span id="rename_error" style="float: unset; font-size: unset;"></span>
             </div>
@@ -444,7 +513,7 @@
             </div>
             <input id="closeButton" type="button" value="Close" style="float: right; width: 30%;">
         </div>
-        <div id="torrentFiles" class="panel" style="position: absolute; top: 0; right: 0; bottom: 0; left: 228px; margin: 35px 10px 45px 20px; border-bottom: 0; height: initial;">
+        <div id="torrentFiles" class="panel">
             <div id="bulkRenameFilesTableDiv" class="dynamicTableDiv">
                 <div id="bulkRenameFilesTableFixedHeaderDiv" class="dynamicTableFixedHeaderDiv">
                     <table class="dynamicTable">

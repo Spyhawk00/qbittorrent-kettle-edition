@@ -2469,575 +2469,575 @@ Stöder formaten: S01E01, 1x1, 2017.12.31 och 31.12.2017 (datumformaten stöder 
 <context>
     <name>BitTorrent::SessionImpl</name>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="863"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
         <source>Distributed Hash Table (DHT) support: %1</source>
         <translation>Stöd för distribuerad hashtabell (DHT): %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="863"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="878"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1874"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1876"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3966"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4977"/>
         <source>ON</source>
         <translation>PÅ</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="863"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="878"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1874"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1876"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3966"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4977"/>
         <source>OFF</source>
         <translation>AV</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="878"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
         <source>Local Peer Discovery support: %1</source>
         <translation>Stöd för upptäckt av lokala motparter: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="889"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="892"/>
         <source>Restart is required to toggle Peer Exchange (PeX) support</source>
         <translation>En omstart krävs för att aktivera eller inaktivera stödet för utbyte av motparter (PeX)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1581"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1584"/>
         <source>Failed to resume torrent. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>Det gick inte att återuppta torrent. Torrent: &quot;%1&quot;. Orsak: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1632"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1639"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1635"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1642"/>
         <source>Failed to resume torrent: inconsistent torrent ID is detected. Torrent: &quot;%1&quot;</source>
         <translation>Det gick inte att återuppta torrenten eftersom dess ID inte stämmer överens. Torrent: ”%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1673"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1676"/>
         <source>Detected inconsistent data: category is missing from the configuration file. Category will be recovered but its settings will be reset to default. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>Data stämmer inte överens. En kategori saknas i konfigurationsfilen. Kategorin återskapas med standardinställningarna. Torrent: ”%1”. Kategori: ”%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1680"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1683"/>
         <source>Detected inconsistent data: invalid category. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>Data stämmer inte överens. Kategorin är ogiltig. Torrent: ”%1”. Kategori: ”%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1695"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1698"/>
         <source>Detected mismatch between the save paths of the recovered category and the current save path of the torrent. Torrent is now switched to Manual mode. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
         <translation>Sökvägen för den återställda kategorin stämmer inte med torrentens aktuella sparsökväg. Torrenten har växlats till manuellt läge. Torrent: ”%1”. Kategori: ”%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1709"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1712"/>
         <source>Detected inconsistent data: tag is missing from the configuration file. Tag will be recovered. Torrent: &quot;%1&quot;. Tag: &quot;%2&quot;</source>
         <translation>Data stämmer inte överens. En tagg saknas i konfigurationsfilen. Taggen återskapas. Torrent: ”%1”. Tagg: ”%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1715"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1718"/>
         <source>Detected inconsistent data: invalid tag. Torrent: &quot;%1&quot;. Tag: &quot;%2&quot;</source>
         <translation>Data stämmer inte överens. Taggen är ogiltig. Torrent: ”%1”. Tagg: ”%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1793"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1796"/>
         <source>System wake-up event detected. Re-announcing to all the trackers...</source>
         <translation>Systemet har väckts. Annonserar på nytt till alla spårare...</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
         <source>Peer ID: &quot;%1&quot;</source>
         <translation>Motparts-ID: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
         <source>HTTP User-Agent: &quot;%1&quot;</source>
         <translation>HTTP-användaragent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1874"/>
         <source>Peer Exchange (PeX) support: %1</source>
         <translation>Stöd för utbyte av motparter (PeX): %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1875"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4977"/>
         <source>Anonymous mode: %1</source>
         <translation>Anonymt läge: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3957"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1876"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3965"/>
         <source>Encryption support: %1</source>
         <translation>Krypteringsstöd: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1876"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3966"/>
         <source>FORCED</source>
         <translation>TVINGAT</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2351"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2354"/>
         <source>Could not find GUID of network interface. Interface: &quot;%1&quot;</source>
         <translation>Det gick inte att hitta GUID för nätverksgränssnitt. Gränssnitt: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2368"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2371"/>
         <source>Trying to listen on the following list of IP addresses: &quot;%1&quot;</source>
         <translation>Försöker lyssna på följande lista med IP-adresser: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2529"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2532"/>
         <source>Torrent reached the share ratio limit.</source>
         <translation>Torrenten har nått gränsen för delningskvoten.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2547"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2550"/>
         <source>Torrent reached the share limit(s).</source>
         <translation>Torrenten har nått en eller flera delningsgränser.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2568"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2571"/>
         <source>Torrent: &quot;%1&quot;.</source>
         <translation>Torrent: &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2588"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2591"/>
         <source>Super seeding enabled.</source>
         <translation>Superdistribution aktiverad.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2721"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2724"/>
         <source>Could not remove .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: %3</source>
         <translation>Det gick inte att ta bort säkerhetskopian av .torrent-filen. Torrent: &quot;%1&quot;. Fil: &quot;%2&quot;. Orsak: %3</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3258"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3261"/>
         <source>Failed to add port mapping. Port: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5531"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5554"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5539"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5562"/>
         <source>Failed to backup .torrent file. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation>Det gick inte att säkerhetskopiera .torrent-filen. Torrent: &quot;%1&quot;. Mål: &quot;%2&quot;. Orsak: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5560"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5568"/>
         <source>Could not parse backup Magnet URI. Torrent: &quot;%1&quot;. URI: &quot;%2&quot;.</source>
         <translation>Det gick inte att tolka Magnet-URI:n för säkerhetskopian. Torrent: &quot;%1&quot;. URI: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5703"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5711"/>
         <source>Could not move .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;.</source>
         <translation>Det gick inte att flytta säkerhetskopian av .torrent-filen. Torrent: &quot;%1&quot;. Fil: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6436"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6444"/>
         <source>Port forwarding failed. Protocol: %1. Local address: &quot;%2&quot;. Message: &quot;%3&quot;</source>
         <translation>Portvidarebefordran misslyckades. Protokoll: %1. Lokal adress: &quot;%2&quot;. Meddelande: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6440"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6448"/>
         <source>Port forwarding failed. Protocol: %1. Message: &quot;%2&quot;</source>
         <translation>Portvidarebefordran misslyckades. Protokoll: %1. Meddelande: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6449"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6457"/>
         <source>Port forwarding succeeded. Protocol: %1. Local address: &quot;%2&quot;. External port: %3. Message: &quot;%4&quot;</source>
         <translation>Portvidarebefordran lyckades. Protokoll: %1. Lokal adress: &quot;%2&quot;. Extern port: %3. Meddelande: &quot;%4&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6453"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6461"/>
         <source>Port forwarding succeeded. Protocol: %1. External port: %2. Message: &quot;%3&quot;</source>
         <translation>Portvidarebefordran lyckades. Protokoll: %1. Extern port: %2. Meddelande: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6890"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6898"/>
         <source>IP banned by libtorrent. IP: %1.</source>
         <translation>libtorrent har spärrat IP-adressen. IP: %1.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7166"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7174"/>
         <source>Failed to load additional trackers from file. Reason: %1</source>
         <translation>Det gick inte att ladda ytterligare spårare från filen. Orsak: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2535"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2538"/>
         <source>Torrent reached the seeding time limit.</source>
         <translation>Torrenten har nått tidsgränsen för distribution.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2541"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2544"/>
         <source>Torrent reached the inactive seeding time limit.</source>
         <translation>Torrenten har nått tidsgränsen för inaktiv distribution.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1732"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1735"/>
         <source>Failed to load torrent. Reason: &quot;%1&quot;</source>
         <translation>Det gick inte att läsa in torrent. Orsak: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6789"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6797"/>
         <source>I2P error. Message: &quot;%1&quot;.</source>
         <translation>I2P-fel. Meddelande: &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3218"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3221"/>
         <source>UPnP/NAT-PMP support: ON</source>
         <translation>UPnP/NAT-PMP-stöd: PÅ</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="804"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="807"/>
         <source>Saving resume data completed.</source>
         <translation>Återupptagningsdata har sparats.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="815"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="818"/>
         <source>BitTorrent session successfully finished.</source>
         <translation>BitTorrent-sessionen avslutades.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="817"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="820"/>
         <source>Session shutdown timed out.</source>
         <translation>Tidsgränsen för att avsluta sessionen överskreds.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2572"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2575"/>
         <source>Removing torrent.</source>
         <translation>Tar bort torrent.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2577"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2580"/>
         <source>Removing torrent and deleting its content.</source>
         <translation>Tar bort torrent och dess innehåll.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2583"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2586"/>
         <source>Torrent stopped.</source>
         <translation>Torrent stoppad.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2597"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2600"/>
         <source>Torrent content removed. Torrent: &quot;%1&quot;</source>
         <translation>Torrentens innehåll togs bort. Torrent: ”%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2601"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2604"/>
         <source>Failed to remove torrent content. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Det gick inte att ta bort torrentens innehåll. Torrent: ”%1”. Fel: ”%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2729"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2732"/>
         <source>Torrent removed. Torrent: &quot;%1&quot;</source>
         <translation>Torrent borttagen. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2921"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2924"/>
         <source>Merging of trackers is disabled</source>
         <translation>Sammanslagning av spårare är inaktiverad</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2931"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2934"/>
         <source>Trackers cannot be merged because it is a private torrent</source>
         <translation>Spårare kan inte slås samman eftersom det är en privat torrent</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2942"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2945"/>
         <source>Trackers are merged from new source</source>
         <translation>Spårarna från den nya källan slås samman med de befintliga</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3164"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3167"/>
         <source>Failed to add torrent. Reason: &quot;%1&quot;</source>
         <translation>Det gick inte att lägga till torrent. Orsak: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3237"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3240"/>
         <source>UPnP/NAT-PMP support: OFF</source>
         <translation>UPnP/NAT-PMP-stöd: AV</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3355"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3358"/>
         <source>Failed to download torrent metadata. Reason: &quot;%1&quot;</source>
         <translation>Det gick inte att ladda ner torrentmetadata. Orsak: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3419"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3422"/>
         <source>Aborted saving resume data. Number of outstanding torrents: %1</source>
         <translation>Sparandet av återupptagningsdata avbröts. Antal återstående torrenter: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3555"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3558"/>
         <source>The configured network address is invalid. Address: &quot;%1&quot;</source>
         <translation>Den konfigurerade nätverksadressen är ogiltig. Adress: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3596"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3630"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3599"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3633"/>
         <source>Failed to find the configured network address to listen on. Address: &quot;%1&quot;</source>
         <translation>Det gick inte att hitta den konfigurerade nätverksadressen att lyssna på. Adress: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3609"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3612"/>
         <source>The configured network interface is invalid. Interface: &quot;%1&quot;</source>
         <translation>Det konfigurerade nätverksgränssnittet är ogiltigt. Gränssnitt: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4268"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4276"/>
         <source>Tracker list updated</source>
         <translation>Spårarlistan uppdaterad</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4272"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4280"/>
         <source>Failed to update tracker list. Reason: &quot;%1&quot;</source>
         <translation>Det gick inte att uppdatera spårarlistan. Orsak: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5603"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5611"/>
         <source>Added tracker to torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
         <translation>En spårare lades till i torrenten. Torrent: ”%1”. Spårare: ”%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5610"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5618"/>
         <source>Removed tracker from torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
         <translation>En spårare togs bort från torrenten. Torrent: ”%1”. Spårare: ”%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5622"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5630"/>
         <source>Added URL seed to torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
         <translation>En URL för webbdistribution lades till i torrenten. Torrent: ”%1”. URL: ”%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5628"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5636"/>
         <source>Removed URL seed from torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
         <translation>En URL för webbdistribution togs bort från torrenten. Torrent: ”%1”. URL: ”%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6918"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6926"/>
         <source>Generate resume data failed. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>Det gick inte att generera återupptagningsdata. Torrent: &quot;%1&quot;. Orsak: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6934"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6942"/>
         <source>Failed to restore torrent. Files were probably moved or storage isn&apos;t accessible. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>Det gick inte att återställa torrent. Filer har förmodligen flyttats eller så är lagringen inte tillgänglig. Torrent: &quot;%1&quot;. Orsak: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6961"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6969"/>
         <source>File rename failed. Torrent: &quot;%1&quot;, file: &quot;%2&quot;, reason: &quot;%3&quot;</source>
         <translation>Det gick inte att byta namn på fil. Torrent: &quot;%1&quot;, fil: &quot;%2&quot;, orsak: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6978"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6986"/>
         <source>Performance alert: %1. More info: %2</source>
         <translation>Prestandavarning: %1. Mer info: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7135"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7143"/>
         <source>Failed to remove partfile. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;.</source>
         <translation>Det gick inte att ta bort delfilen. Torrent: &quot;%1&quot;. Orsak: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5661"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5669"/>
         <source>Torrent resumed. Torrent: &quot;%1&quot;</source>
         <translation>Torrent återupptogs. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5877"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5885"/>
         <source>Torrent download finished. Torrent: &quot;%1&quot;</source>
         <translation>Torrenthämtningen är klar. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5780"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5788"/>
         <source>Torrent move canceled. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
         <translation>Flytten av torrenten avbröts. Torrent: ”%1”. Källa: ”%2”. Mål: ”%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2922"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2932"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2943"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3158"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2925"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2935"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2946"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3161"/>
         <source>Detected an attempt to add a duplicate torrent. Existing torrent: &quot;%1&quot;. Torrent infohash: %2. Result: %3</source>
         <translation>Ett försök att lägga till en torrent som redan finns upptäcktes. Befintlig torrent: ”%1”. Torrentens info-hash: %2. Resultat: %3</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5655"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5663"/>
         <source>Torrent stopped. Torrent: &quot;%1&quot;</source>
         <translation>Torrent stoppad. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5791"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5799"/>
         <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: torrent is currently moving to the destination</source>
         <translation>Det gick inte att köa flytten av torrenten. Torrent: ”%1”. Källa: ”%2”. Mål: ”%3”. Orsak: torrenten håller redan på att flyttas dit</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5800"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5808"/>
         <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot; Destination: &quot;%3&quot;. Reason: both paths point to the same location</source>
         <translation>Det gick inte att köa flytten av torrenten. Torrent: ”%1”. Källa: ”%2”. Mål: ”%3”. Orsak: båda sökvägarna pekar på samma plats</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5808"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5816"/>
         <source>Enqueued torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
         <translation>Flytten av torrenten har lagts i kö. Torrent: ”%1”. Källa: ”%2”. Mål: ”%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5835"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5843"/>
         <source>Start moving torrent. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
         <translation>Flyttar torrenten. Torrent: ”%1”. Mål: ”%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5908"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5916"/>
         <source>Failed to save Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Det gick inte att spara kategorikonfigurationen. Fil: &quot;%1&quot;. Fel: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5955"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5963"/>
         <source>Failed to parse Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Det gick inte att analysera kategorikonfigurationen. Fil: &quot;%1&quot;. Fel: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6065"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6073"/>
         <source>Successfully parsed the IP filter file. Number of rules applied: %1</source>
         <translation>IP-filterfilen har analyserats. Antal tillämpade regler: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6075"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6083"/>
         <source>Failed to parse the IP filter file</source>
         <translation>Det gick inte att analysera IP-filterfilen</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="1739"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="1742"/>
         <source>Restored torrent. Torrent: &quot;%1&quot;</source>
         <translation>Återställd torrent. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3178"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3181"/>
         <source>Added new torrent. Torrent: &quot;%1&quot;</source>
         <translation>Lade till ny torrent. Torrent: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4403"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4411"/>
         <source>Rejected invalid IP address range while applying the list of banned IP addresses. IP range: &quot;%1&quot;</source>
         <translation>Ett ogiltigt IP-adressintervall avvisades när listan över spärrade IP-adresser tillämpades. IP-intervall: ”%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6305"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6313"/>
         <source>Torrent errored. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Ett fel uppstod för torrenten. Torrent: ”%1”. Fel: ”%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6361"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6369"/>
         <source>Torrent is missing SSL parameters. Torrent: &quot;%1&quot;. Message: &quot;%2&quot;</source>
         <translation>Torrent saknar SSL-parametrar. Torrent: &quot;%1&quot;. Meddelande: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6424"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6432"/>
         <source>File error alert. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation>Filfelvarning. Torrent: &quot;%1&quot;. Fil: &quot;%2&quot;. Orsak: &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6474"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6482"/>
         <source>IP filter</source>
         <comment>this peer was blocked. Reason: IP filter.</comment>
         <translation>IP-filter</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6477"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6485"/>
         <source>filtered port (%1)</source>
         <comment>this peer was blocked. Reason: filtered port (8899).</comment>
         <translation>filtrerad port (%1)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6483"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6491"/>
         <source>privileged port (%1)</source>
         <comment>this peer was blocked. Reason: privileged port (80).</comment>
         <translation>privilegierad port (%1)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6522"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6530"/>
         <source>URL seed connection failed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Error: &quot;%3&quot;</source>
         <translation>Det gick inte att ansluta till URL:en för webbdistribution. Torrent: ”%1”. URL: ”%2”. Fel: ”%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6577"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6585"/>
         <source>BitTorrent session encountered a serious error. Reason: &quot;%1&quot;</source>
         <translation>BitTorrent-sessionen stötte på ett allvarligt fel. Orsak: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6775"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6783"/>
         <source>SOCKS5 proxy error. Address: %1. Message: &quot;%2&quot;.</source>
         <translation>SOCKS5-proxyfel. Adress: %1. Meddelande: &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6480"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6488"/>
         <source>%1 mixed mode restrictions</source>
         <comment>this peer was blocked. Reason: I2P mixed mode restrictions.</comment>
         <translation>begränsningar för blandat läge med %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5947"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5955"/>
         <source>Failed to load Categories. %1</source>
         <translation>Det gick inte att läsa in kategorier. %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5962"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5970"/>
         <source>Failed to load Categories configuration. File: &quot;%1&quot;. Error: &quot;Invalid data format&quot;</source>
         <translation>Det gick inte att läsa in kategorikonfigurationen. Fil: &quot;%1&quot;. Fel: &quot;Ogiltigt dataformat&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6486"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6494"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: uTP is disabled.</comment>
         <translation>%1 är inaktiverat</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6489"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6497"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: TCP is disabled.</comment>
         <translation>%1 är inaktiverat</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6528"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6536"/>
         <source>Received error message from URL seed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Message: &quot;%3&quot;</source>
         <translation>Ett felmeddelande togs emot från URL:en för webbdistribution. Torrent: ”%1”. URL: ”%2”. Meddelande: ”%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6537"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6545"/>
         <source>Successfully listening on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;</source>
         <translation>Lyssnar på IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6544"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6552"/>
         <source>Failed to listen on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;. Reason: &quot;%4&quot;</source>
         <translation>Det gick inte att lyssna på IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;. Orsak: &quot;%4&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6556"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6564"/>
         <source>Detected external IP. IP: &quot;%1&quot;</source>
         <translation>En extern IP-adress upptäcktes. IP: ”%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6702"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6710"/>
         <source>Error: Internal alert queue is full and alerts are dropped, you might see degraded performance. Dropped alert type: &quot;%1&quot;. Message: &quot;%2&quot;</source>
         <translation>Fel: Den interna varningskön är full och varningar går förlorade. Prestandan kan försämras. Typ av varning som gick förlorad: ”%1”. Meddelande: ”%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6718"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6726"/>
         <source>Moved torrent successfully. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
         <translation>Flyttade torrent. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6735"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6743"/>
         <source>Failed to move torrent. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: &quot;%4&quot;</source>
         <translation>Det gick inte att flytta torrent. Torrent: &quot;%1&quot;. Källa: &quot;%2&quot;. Destination: &quot;%3&quot;. Orsak: &quot;%4&quot;</translation>
     </message>
@@ -7106,14 +7106,14 @@ Ange en IPv4- eller IPv6-adress. Ange &quot;0.0.0.0&quot; för alla IPv4-adresse
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3891"/>
-        <location filename="../gui/optionsdialog.cpp" line="1847"/>
-        <location filename="../gui/optionsdialog.cpp" line="1900"/>
+        <location filename="../gui/optionsdialog.cpp" line="1855"/>
+        <location filename="../gui/optionsdialog.cpp" line="1908"/>
         <source>Generate API key</source>
         <translation>Generera API-nyckel</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3902"/>
-        <location filename="../gui/optionsdialog.cpp" line="1869"/>
+        <location filename="../gui/optionsdialog.cpp" line="1877"/>
         <source>Delete API key</source>
         <translation>Ta bort API-nyckel</translation>
     </message>
@@ -7290,7 +7290,7 @@ Avgränsa flera poster med semikolon (”;”). Jokertecknet ”*” kan använd
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="598"/>
-        <location filename="../gui/optionsdialog.cpp" line="565"/>
+        <location filename="../gui/optionsdialog.cpp" line="573"/>
         <source>Normal</source>
         <translation>Normal</translation>
     </message>
@@ -7610,21 +7610,21 @@ I manuellt läge måste du själv ange dessa egenskaper.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1140"/>
-        <location filename="../gui/optionsdialog.cpp" line="830"/>
-        <location filename="../gui/optionsdialog.cpp" line="944"/>
-        <location filename="../gui/optionsdialog.cpp" line="956"/>
+        <location filename="../gui/optionsdialog.cpp" line="838"/>
+        <location filename="../gui/optionsdialog.cpp" line="952"/>
+        <location filename="../gui/optionsdialog.cpp" line="964"/>
         <source>None</source>
         <translation>Inget</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1145"/>
-        <location filename="../gui/optionsdialog.cpp" line="831"/>
+        <location filename="../gui/optionsdialog.cpp" line="839"/>
         <source>Metadata received</source>
         <translation>Metadata har tagits emot</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1150"/>
-        <location filename="../gui/optionsdialog.cpp" line="833"/>
+        <location filename="../gui/optionsdialog.cpp" line="841"/>
         <source>Files checked</source>
         <translation>Filerna har kontrollerats</translation>
     </message>
@@ -7797,17 +7797,17 @@ readme[0-9].txt: matchar &apos;readme1.txt&apos; och &apos;readme2.txt&apos;, me
         <translation>Typ:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1218"/>
+        <location filename="../gui/optionsdialog.cpp" line="1226"/>
         <source>SOCKS4</source>
         <translation>SOCKS4</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1219"/>
+        <location filename="../gui/optionsdialog.cpp" line="1227"/>
         <source>SOCKS5</source>
         <translation>SOCKS5</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1220"/>
+        <location filename="../gui/optionsdialog.cpp" line="1228"/>
         <source>HTTP</source>
         <translation>HTTP</translation>
     </message>
@@ -8164,294 +8164,294 @@ readme[0-9].txt: matchar &apos;readme1.txt&apos; och &apos;readme2.txt&apos;, me
         <translation>Domännamn:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="872"/>
+        <location filename="../gui/optionsdialog.cpp" line="880"/>
         <source>By enabling these options, you can &lt;strong&gt;irrevocably lose&lt;/strong&gt; your .torrent files!</source>
         <translation>Om du aktiverar de här alternativen kan dina .torrent-filer &lt;strong&gt;gå förlorade för alltid&lt;/strong&gt;!</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="879"/>
+        <location filename="../gui/optionsdialog.cpp" line="887"/>
         <source>If you enable the second option (&amp;ldquo;Also when addition is cancelled&amp;rdquo;) the .torrent file &lt;strong&gt;will be deleted&lt;/strong&gt; even if you press &amp;ldquo;&lt;strong&gt;Cancel&lt;/strong&gt;&amp;rdquo; in the &amp;ldquo;Add torrent&amp;rdquo; dialog</source>
         <translation>Om du aktiverar det andra alternativet (&amp;ldquo;Även om du avbryter innan torrenten läggs till&amp;rdquo;) &lt;strong&gt;tas .torrent-filen bort&lt;/strong&gt; även om du klickar på &amp;ldquo;&lt;strong&gt;Avbryt&lt;/strong&gt;&amp;rdquo; i dialogrutan &amp;ldquo;Lägg till torrent&amp;rdquo;.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="515"/>
+        <location filename="../gui/optionsdialog.cpp" line="523"/>
         <source>Select qBittorrent UI Theme file</source>
         <translation>Välj en temafil för qBittorrents gränssnitt</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1675"/>
+        <location filename="../gui/optionsdialog.cpp" line="1683"/>
         <source>Choose Alternative UI files location</source>
         <translation>Välj mappen med filerna för det alternativa webbgränssnittet</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="975"/>
+        <location filename="../gui/optionsdialog.cpp" line="983"/>
         <source>Supported parameters (case sensitive):</source>
         <translation>Parametrar som stöds (skiftlägeskänsliga):</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="566"/>
+        <location filename="../gui/optionsdialog.cpp" line="574"/>
         <source>Minimized</source>
         <translation>Minimerad</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="568"/>
+        <location filename="../gui/optionsdialog.cpp" line="576"/>
         <source>Hidden</source>
         <translation>Dold</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="583"/>
+        <location filename="../gui/optionsdialog.cpp" line="591"/>
         <source>Disabled due to failed to detect system tray presence</source>
         <translation>Inaktiverat eftersom inget aviseringsområde kunde hittas</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="830"/>
+        <location filename="../gui/optionsdialog.cpp" line="838"/>
         <source>No stop condition is set.</source>
         <translation>Inget stoppvillkor har angetts.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="831"/>
+        <location filename="../gui/optionsdialog.cpp" line="839"/>
         <source>Torrent will stop after metadata is received.</source>
         <translation>Torrenten stoppas när metadata har tagits emot.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="833"/>
+        <location filename="../gui/optionsdialog.cpp" line="841"/>
         <source>Torrent will stop after files are initially checked.</source>
         <translation>Torrenten stoppas efter den första filkontrollen.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="834"/>
+        <location filename="../gui/optionsdialog.cpp" line="842"/>
         <source>This will also download metadata if it wasn&apos;t there initially.</source>
         <translation>Detta hämtar även metadata om de inte redan finns.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="852"/>
-        <location filename="../gui/optionsdialog.cpp" line="858"/>
+        <location filename="../gui/optionsdialog.cpp" line="860"/>
+        <location filename="../gui/optionsdialog.cpp" line="866"/>
         <source>Choose backup directory</source>
         <translation>Välj säkerhetskopieringsmapp</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="918"/>
+        <location filename="../gui/optionsdialog.cpp" line="926"/>
         <source>Provide the sending email address.</source>
         <translation>Ange avsändarens e-postadress.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="920"/>
+        <location filename="../gui/optionsdialog.cpp" line="928"/>
         <source>Provide the recipient email address or addresses.</source>
         <translation>Ange mottagarens eller mottagarnas e-postadresser.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="922"/>
+        <location filename="../gui/optionsdialog.cpp" line="930"/>
         <source>Separate multiple emails with a semicolon.</source>
         <translation>Avgränsa separata utskick med semikolon.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="924"/>
+        <location filename="../gui/optionsdialog.cpp" line="932"/>
         <source>Separate multiple email addresses within each email with a comma.</source>
         <translation>Avgränsa flera mottagare i samma meddelande med kommatecken.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="926"/>
-        <location filename="../gui/optionsdialog.cpp" line="938"/>
+        <location filename="../gui/optionsdialog.cpp" line="934"/>
+        <location filename="../gui/optionsdialog.cpp" line="946"/>
         <source>Example:</source>
         <translation>Exempel:</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="928"/>
+        <location filename="../gui/optionsdialog.cpp" line="936"/>
         <source>a@x.com;b@y.com,c@z.com - send two emails: the first to just a@x.com, the second to both b@y.com and c@z.com</source>
         <translation>a@x.com;b@y.com,c@z.com - skicka två e-postmeddelanden: det första endast till a@x.com, det andra till både b@y.com och c@z.com</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="930"/>
+        <location filename="../gui/optionsdialog.cpp" line="938"/>
         <source>Note: b@y.com &amp; c@z.com will both see each other&apos;s email addresses, whereas a@x.com will not see them nor be seen.</source>
         <translation>Obs! b@y.com och c@z.com ser varandras e-postadresser, medan a@x.com varken ser dem eller syns för dem.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="932"/>
+        <location filename="../gui/optionsdialog.cpp" line="940"/>
         <source>Provide the SMTP server address for sending email notifications.</source>
         <translation>Ange SMTP-serverns adress för att skicka e-postaviseringar.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="934"/>
+        <location filename="../gui/optionsdialog.cpp" line="942"/>
         <source>The server address can be entered either as a DNS name or an IP address (DNS name recommended).</source>
         <translation>Serveradressen kan anges som antingen ett DNS-namn eller en IP-adress (DNS-namn rekommenderas).</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="936"/>
+        <location filename="../gui/optionsdialog.cpp" line="944"/>
         <source>To manually specify the server port, add a colon and then the port number to the end.</source>
         <translation>För att ange serverporten manuellt lägger du till ett kolon följt av portnumret i slutet.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="940"/>
+        <location filename="../gui/optionsdialog.cpp" line="948"/>
         <source>smtp.example.com:465 - connect to server smtp.example.com on port 465</source>
         <translation>smtp.example.com:465 - anslut till servern smtp.example.com på port 465</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="942"/>
+        <location filename="../gui/optionsdialog.cpp" line="950"/>
         <source>Select the encryption type used when sending SMTP emails</source>
         <translation>Välj kryptering för e-post som skickas via SMTP</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="944"/>
+        <location filename="../gui/optionsdialog.cpp" line="952"/>
         <source>no encryption used when sending emails</source>
         <translation>ingen kryptering används vid sändning av e-postmeddelanden</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="945"/>
+        <location filename="../gui/optionsdialog.cpp" line="953"/>
         <source>(last choice if no other option)</source>
         <translation>(sista valet om inget annat alternativ finns)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="945"/>
-        <location filename="../gui/optionsdialog.cpp" line="949"/>
         <location filename="../gui/optionsdialog.cpp" line="953"/>
+        <location filename="../gui/optionsdialog.cpp" line="957"/>
+        <location filename="../gui/optionsdialog.cpp" line="961"/>
         <source>Default port</source>
         <translation>Standardport</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="948"/>
-        <location filename="../gui/optionsdialog.cpp" line="957"/>
+        <location filename="../gui/optionsdialog.cpp" line="956"/>
+        <location filename="../gui/optionsdialog.cpp" line="965"/>
         <source>STARTTLS</source>
         <translation>STARTTLS</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="948"/>
+        <location filename="../gui/optionsdialog.cpp" line="956"/>
         <source>use STARTTLS encryption when sending emails</source>
         <translation>använd STARTTLS-kryptering vid sändning av e-post</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="949"/>
+        <location filename="../gui/optionsdialog.cpp" line="957"/>
         <source>(alternative choice if supported)</source>
         <translation>(alternativt val om det stöds)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="952"/>
-        <location filename="../gui/optionsdialog.cpp" line="958"/>
+        <location filename="../gui/optionsdialog.cpp" line="960"/>
+        <location filename="../gui/optionsdialog.cpp" line="966"/>
         <source>SMTPS</source>
         <translation>SMTPS</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="952"/>
+        <location filename="../gui/optionsdialog.cpp" line="960"/>
         <source>use SMTPS encryption when sending emails</source>
         <translation>använd SMTPS-kryptering vid sändning av e-post</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="953"/>
+        <location filename="../gui/optionsdialog.cpp" line="961"/>
         <source>(best choice if supported)</source>
         <translation>(bästa valet om det stöds)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="976"/>
+        <location filename="../gui/optionsdialog.cpp" line="984"/>
         <source>%N: Torrent name</source>
         <translation>%N: Torrentnamn</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="977"/>
+        <location filename="../gui/optionsdialog.cpp" line="985"/>
         <source>%L: Category</source>
         <translation>%L: Kategori</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="979"/>
+        <location filename="../gui/optionsdialog.cpp" line="987"/>
         <source>%F: Content path (same as root path for multifile torrent)</source>
         <translation>%F: Innehållssökväg (samma som rotsökvägen för en torrent med flera filer)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="980"/>
+        <location filename="../gui/optionsdialog.cpp" line="988"/>
         <source>%R: Root path (first torrent subdirectory path)</source>
         <translation>%R: Rotsökväg (sökvägen till torrentens första undermapp)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="981"/>
+        <location filename="../gui/optionsdialog.cpp" line="989"/>
         <source>%D: Save path</source>
         <translation>%D: Sparsökväg</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="982"/>
+        <location filename="../gui/optionsdialog.cpp" line="990"/>
         <source>%C: Number of files</source>
         <translation>%C: Antal filer</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="983"/>
+        <location filename="../gui/optionsdialog.cpp" line="991"/>
         <source>%Z: Torrent size (bytes)</source>
         <translation>%Z: Torrentstorlek (byte)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="984"/>
+        <location filename="../gui/optionsdialog.cpp" line="992"/>
         <source>%T: Current tracker</source>
         <translation>%T: Aktuell spårare</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="988"/>
+        <location filename="../gui/optionsdialog.cpp" line="996"/>
         <source>%M: Comment</source>
         <translation>%M: Kommentar</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="989"/>
+        <location filename="../gui/optionsdialog.cpp" line="997"/>
         <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
         <translation>Tips: Omge parametern med citattecken så att texten inte bryts vid blanksteg (t.ex. &quot;%N&quot;)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1057"/>
+        <location filename="../gui/optionsdialog.cpp" line="1065"/>
         <source>Test email</source>
         <translation>Testmeddelande via e-post</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1217"/>
+        <location filename="../gui/optionsdialog.cpp" line="1225"/>
         <source>(None)</source>
         <translation>(Ingen)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1440"/>
+        <location filename="../gui/optionsdialog.cpp" line="1448"/>
         <source>A torrent will be considered slow if its download and upload rates stay below these values for &quot;Torrent inactivity timer&quot; seconds</source>
         <translation>En torrent räknas som långsam om både hämtnings- och sändningshastigheten ligger under sina respektive gränser under den tid som anges i ”Tidsgräns för torrentinaktivitet”</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1669"/>
+        <location filename="../gui/optionsdialog.cpp" line="1677"/>
         <source>Certificate</source>
         <translation>Certifikat</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1670"/>
+        <location filename="../gui/optionsdialog.cpp" line="1678"/>
         <source>Select certificate</source>
         <translation>Välj certifikat</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1672"/>
+        <location filename="../gui/optionsdialog.cpp" line="1680"/>
         <source>Private key</source>
         <translation>Privat nyckel</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1673"/>
+        <location filename="../gui/optionsdialog.cpp" line="1681"/>
         <source>Select private key</source>
         <translation>Välj privat nyckel</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1678"/>
+        <location filename="../gui/optionsdialog.cpp" line="1686"/>
         <source>WebUI configuration failed. Reason: %1</source>
         <translation>Det gick inte att konfigurera webbgränssnittet. Orsak: %1</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1848"/>
-        <location filename="../gui/optionsdialog.cpp" line="1892"/>
+        <location filename="../gui/optionsdialog.cpp" line="1856"/>
+        <location filename="../gui/optionsdialog.cpp" line="1900"/>
         <source>Rotate API key</source>
         <translation>Rotera API-nyckel</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1850"/>
+        <location filename="../gui/optionsdialog.cpp" line="1858"/>
         <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
         <translation>Vill du generera en API-nyckel? Med nyckeln kan du använda qBittorrents API.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1851"/>
+        <location filename="../gui/optionsdialog.cpp" line="1859"/>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
         <translation>Vill du rotera den här API-nyckeln? Den nuvarande nyckeln slutar omedelbart att fungera och en ny nyckel genereras.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1870"/>
+        <location filename="../gui/optionsdialog.cpp" line="1878"/>
         <source>Delete this API key? The current key will immediately stop working.</source>
         <translation>Ta bort denna API-nyckel? Den aktuella nyckeln slutar omedelbart att fungera.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2429"/>
+        <location filename="../gui/optionsdialog.cpp" line="2437"/>
         <source>Default port: %1</source>
         <translation>Standardport: %1</translation>
     </message>
@@ -8461,128 +8461,128 @@ readme[0-9].txt: matchar &apos;readme1.txt&apos; och &apos;readme2.txt&apos;, me
         <translation type="vanished">%1 rekommenderas för bästa kompatibilitet med mörkt läge i Windows</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2447"/>
+        <location filename="../gui/optionsdialog.cpp" line="2455"/>
         <source>System</source>
         <comment>System default Qt style</comment>
         <translation>System</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2448"/>
+        <location filename="../gui/optionsdialog.cpp" line="2456"/>
         <source>Let Qt decide the style for this system</source>
         <translation>Låt Qt bestämma stilen för detta system</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2456"/>
+        <location filename="../gui/optionsdialog.cpp" line="2464"/>
         <source>Windows 11</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2458"/>
+        <location filename="../gui/optionsdialog.cpp" line="2466"/>
         <source>Windows Vista</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2460"/>
+        <location filename="../gui/optionsdialog.cpp" line="2468"/>
         <source>Windows Classic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2475"/>
+        <location filename="../gui/optionsdialog.cpp" line="2483"/>
         <source>Dark</source>
         <comment>Dark color scheme</comment>
         <translation>Mörk</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2476"/>
+        <location filename="../gui/optionsdialog.cpp" line="2484"/>
         <source>Light</source>
         <comment>Light color scheme</comment>
         <translation>Ljus</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2477"/>
+        <location filename="../gui/optionsdialog.cpp" line="2485"/>
         <source>System</source>
         <comment>System color scheme</comment>
         <translation>System</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2588"/>
+        <location filename="../gui/optionsdialog.cpp" line="2596"/>
         <source>Select folder to monitor</source>
         <translation>Välj mapp för övervakning</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2610"/>
+        <location filename="../gui/optionsdialog.cpp" line="2618"/>
         <source>Adding entry failed</source>
         <translation>Det gick inte att lägga till posten</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2710"/>
+        <location filename="../gui/optionsdialog.cpp" line="2718"/>
         <source>The WebUI username must be at least 3 characters long.</source>
         <translation>Användarnamnet för webbgränssnittet måste vara minst 3 tecken långt.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2715"/>
+        <location filename="../gui/optionsdialog.cpp" line="2723"/>
         <source>Character Error</source>
         <translation>Teckenfel</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2715"/>
+        <location filename="../gui/optionsdialog.cpp" line="2723"/>
         <source>The WebUI username must not contain a colon.</source>
         <translation>Användarnamnet för webbgränssnittet får inte innehålla kolon.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2722"/>
+        <location filename="../gui/optionsdialog.cpp" line="2730"/>
         <source>The WebUI password must be at least 6 characters long.</source>
         <translation>Lösenordet för webbgränssnittet måste vara minst 6 tecken långt.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2732"/>
+        <location filename="../gui/optionsdialog.cpp" line="2740"/>
         <source>Location Error</source>
         <translation>Platsfel</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="874"/>
+        <location filename="../gui/optionsdialog.cpp" line="882"/>
         <source>When these options are enabled, qBittorrent will &lt;strong&gt;delete&lt;/strong&gt; .torrent files after they were successfully (the first option) or not (the second option) added to its download queue. This will be applied &lt;strong&gt;not only&lt;/strong&gt; to the files opened via &amp;ldquo;Add torrent&amp;rdquo; menu action but to those opened via &lt;strong&gt;file type association&lt;/strong&gt; as well</source>
         <translation>Med det första alternativet kommer qBittorrent att &lt;strong&gt;ta bort&lt;/strong&gt; .torrent-filer när torrenten har lagts till i hämtningskön. Med det andra alternativet tas filerna bort om försöket misslyckas. Detta gäller &lt;strong&gt;både&lt;/strong&gt; filer som öppnas via menyalternativet &amp;ldquo;Lägg till torrent&amp;rdquo; och filer som öppnas via en &lt;strong&gt;filtypskoppling&lt;/strong&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="516"/>
+        <location filename="../gui/optionsdialog.cpp" line="524"/>
         <source>qBittorrent UI Theme file (*.qbtheme config.json)</source>
         <translation>Temafil för qBittorrents gränssnitt (*.qbtheme config.json)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="978"/>
+        <location filename="../gui/optionsdialog.cpp" line="986"/>
         <source>%G: Tags (separated by comma)</source>
         <translation>%G: Taggar (separerade med kommatecken)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="985"/>
+        <location filename="../gui/optionsdialog.cpp" line="993"/>
         <source>%I: Info hash v1 (or &apos;-&apos; if unavailable)</source>
         <translation>%I: Info-hash v1 (eller ”-” om den saknas)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="986"/>
+        <location filename="../gui/optionsdialog.cpp" line="994"/>
         <source>%J: Info hash v2 (or &apos;-&apos; if unavailable)</source>
         <translation>%J: Info-hash v2 (eller ”-” om den saknas)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="987"/>
+        <location filename="../gui/optionsdialog.cpp" line="995"/>
         <source>%K: Torrent ID (either sha-1 info hash for v1 torrent or truncated sha-256 info hash for v2/hybrid torrent)</source>
         <translation>%K: Torrent-ID (SHA-1-info-hash för v1-torrenter eller förkortad SHA-256-info-hash för v2- och hybridtorrenter)</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="616"/>
-        <location filename="../gui/optionsdialog.cpp" line="896"/>
-        <location filename="../gui/optionsdialog.cpp" line="901"/>
+        <location filename="../gui/optionsdialog.cpp" line="624"/>
+        <location filename="../gui/optionsdialog.cpp" line="904"/>
+        <location filename="../gui/optionsdialog.cpp" line="909"/>
         <source>Choose a save directory</source>
         <translation>Välj en sparmapp</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="832"/>
+        <location filename="../gui/optionsdialog.cpp" line="840"/>
         <source>Torrents that have metadata initially will be added as stopped.</source>
         <translation>Torrenter vars metadata redan är tillgängliga läggs till i stoppat läge.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1057"/>
+        <location filename="../gui/optionsdialog.cpp" line="1065"/>
         <source>Attempted to send test email.
 Check your inbox to confirm success.
 Check the Execution Log for errors.</source>
@@ -8591,43 +8591,43 @@ Kontrollera om meddelandet kom fram till din inkorg.
 Eventuella fel visas i körningsloggen.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1237"/>
+        <location filename="../gui/optionsdialog.cpp" line="1245"/>
         <source>Choose an IP filter file</source>
         <translation>Välj en IP-filterfil</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="1239"/>
+        <location filename="../gui/optionsdialog.cpp" line="1247"/>
         <source>All supported filters</source>
         <translation>Alla stödda filter</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2440"/>
+        <location filename="../gui/optionsdialog.cpp" line="2448"/>
         <source>%1 works best with Windows dark mode</source>
         <comment>Fusion works best with Windows dark mode</comment>
         <translation type="unfinished">%1 fungerar bäst med Windows mörka läge</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2732"/>
+        <location filename="../gui/optionsdialog.cpp" line="2740"/>
         <source>The alternative WebUI files location cannot be blank.</source>
         <translation>Sökvägen till filerna för det alternativa webbgränssnittet får inte vara tom.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2795"/>
+        <location filename="../gui/optionsdialog.cpp" line="2803"/>
         <source>Parsing error</source>
         <translation>Tolkningsfel</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2795"/>
+        <location filename="../gui/optionsdialog.cpp" line="2803"/>
         <source>Failed to parse the provided IP filter</source>
         <translation>Det gick inte att tolka det angivna IP-filtret</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2797"/>
+        <location filename="../gui/optionsdialog.cpp" line="2805"/>
         <source>Successfully refreshed</source>
         <translation>Uppdateringen lyckades</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2797"/>
+        <location filename="../gui/optionsdialog.cpp" line="2805"/>
         <source>Successfully parsed the provided IP filter: %1 rules were applied.</source>
         <comment>%1 is a number</comment>
         <translation>Det angivna IP-filtret tolkades. Antal tillämpade regler: %1.</translation>
@@ -8638,18 +8638,18 @@ Eventuella fel visas i körningsloggen.</translation>
         <translation>Inställningar</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2806"/>
+        <location filename="../gui/optionsdialog.cpp" line="2814"/>
         <source>Time Error</source>
         <translation>Tidsfel</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2806"/>
+        <location filename="../gui/optionsdialog.cpp" line="2814"/>
         <source>The start time and the end time can&apos;t be the same.</source>
         <translation>Starttiden och sluttiden får inte sammanfalla.</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2710"/>
-        <location filename="../gui/optionsdialog.cpp" line="2722"/>
+        <location filename="../gui/optionsdialog.cpp" line="2718"/>
+        <location filename="../gui/optionsdialog.cpp" line="2730"/>
         <source>Length Error</source>
         <translation>Längdfel</translation>
     </message>
@@ -8754,12 +8754,12 @@ Eventuella fel visas i körningsloggen.</translation>
         <translation type="vanished">%1 fungerar bäst med Windows mörka läge</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2747"/>
+        <location filename="../gui/optionsdialog.cpp" line="2755"/>
         <source>WebUI address</source>
         <translation>WebUI-adress</translation>
     </message>
     <message>
-        <location filename="../gui/optionsdialog.cpp" line="2748"/>
+        <location filename="../gui/optionsdialog.cpp" line="2756"/>
         <source>With the WebUI address set to %1, only this PC can reach the WebUI. Remote access, including through a reverse proxy on another machine, will stop working.
 
 Save anyway?</source>
@@ -9680,7 +9680,7 @@ De här insticksmodulerna inaktiverades.</translation>
 <context>
     <name>PropertiesWidget</name>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="262"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="255"/>
         <source>Downloaded:</source>
         <translation>Hämtat:</translation>
     </message>
@@ -9695,236 +9695,236 @@ De här insticksmodulerna inaktiverades.</translation>
         <translation>Framsteg:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="157"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="150"/>
         <source>Transfer</source>
         <translation>Överföring</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="175"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="168"/>
         <source>Time Active:</source>
         <extracomment>Time (duration) the torrent is active (not stopped)</extracomment>
         <translation>Aktiv tid:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="204"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="197"/>
         <source>ETA:</source>
         <translation>Slutförs om:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="291"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="284"/>
         <source>Uploaded:</source>
         <translation>Skickat:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="320"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="313"/>
         <source>Seeds:</source>
         <translation>Distributörer:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="349"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="342"/>
         <source>Download Speed:</source>
         <translation>Hämtningshastighet:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="378"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="371"/>
         <source>Upload Speed:</source>
         <translation>Sändningshastighet:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="407"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="400"/>
         <source>Peers:</source>
         <translation>Motparter:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="436"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="429"/>
         <source>Download Limit:</source>
         <translation>Hämtningsgräns:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="465"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="458"/>
         <source>Upload Limit:</source>
         <translation>Sändningsgräns:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="494"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="487"/>
         <source>Wasted:</source>
         <translation>Spill:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="233"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="226"/>
         <source>Connections:</source>
         <translation>Anslutningar:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="642"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="635"/>
         <source>Information</source>
         <translation>Information</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="866"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="859"/>
         <source>Info Hash v1:</source>
         <translation>Info-hash v1:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="898"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="891"/>
         <source>Info Hash v2:</source>
         <translation>Info-hash v2:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="965"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="958"/>
         <source>Comment:</source>
         <translation>Kommentar:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="1125"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="1118"/>
         <source>Select All</source>
         <translation>Markera alla</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="1132"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="1125"/>
         <source>Select None</source>
         <translation>Avmarkera alla</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="523"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="516"/>
         <source>Share Ratio:</source>
         <translation>Delningskvot:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="552"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="545"/>
         <source>Reannounce In:</source>
         <translation>Annonseras igen om:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="581"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="574"/>
         <source>Last Seen Complete:</source>
         <translation>Senast sedd fullständig:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="610"/>
-        <location filename="../gui/properties/propertieswidget.ui" line="629"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="603"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="622"/>
         <source>Ratio / Time Active (in months), indicates how popular the torrent is</source>
         <translation>Delningskvot / aktiv tid (i månader) visar hur populär torrenten är</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="613"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="606"/>
         <source>Popularity:</source>
         <translation>Popularitet:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="660"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="653"/>
         <source>Total Size:</source>
         <translation>Total storlek:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="689"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="682"/>
         <source>Pieces:</source>
         <translation>Delar:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="718"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="711"/>
         <source>Created By:</source>
         <translation>Skapad av:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="747"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="740"/>
         <source>Added On:</source>
         <translation>Tillagd:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="776"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="769"/>
         <source>Completed On:</source>
         <translation>Slutförd:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="805"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="798"/>
         <source>Created On:</source>
         <translation>Skapad:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="834"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="827"/>
         <source>Private:</source>
         <translation>Privat:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.ui" line="930"/>
+        <location filename="../gui/properties/propertieswidget.ui" line="923"/>
         <source>Save Path:</source>
         <translation>Sparsökväg:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="462"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="458"/>
         <source>Never</source>
         <translation>Aldrig</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="470"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="466"/>
         <source>%1 x %2 (have %3)</source>
         <comment>(torrent pieces) eg 152 x 4MB (have 25)</comment>
         <translation>%1 × %2 (har %3)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="405"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="408"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="401"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="404"/>
         <source>%1 (%2 this session)</source>
         <translation>%1 (%2 denna session)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="320"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="321"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="340"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="316"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="317"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
         <source>N/A</source>
         <translation>Inte tillgängligt</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="332"/>
         <source>Yes</source>
         <translation>Ja</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="332"/>
         <source>No</source>
         <translation>Nej</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="418"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="414"/>
         <source>%1 (seeded for %2)</source>
         <comment>e.g. 4m39s (seeded for 3m10s)</comment>
         <translation>%1 (varav %2 i distribution)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="428"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="424"/>
         <source>%1 (%2 max)</source>
         <comment>%1 and %2 are numbers, e.g. 3 (10 max)</comment>
         <translation>%1 (högst %2)</translation>
     </message>
     <message>
+        <location filename="../gui/properties/propertieswidget.cpp" line="440"/>
         <location filename="../gui/properties/propertieswidget.cpp" line="444"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="448"/>
         <source>%1 (%2 total)</source>
         <comment>%1 and %2 are numbers, e.g. 3 (10 total)</comment>
         <translation>%1 (%2 totalt)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="454"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="459"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="450"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="455"/>
         <source>%1 (%2 avg.)</source>
         <comment>%1 and %2 are speed rates, e.g. 200KiB/s (100KiB/s avg.)</comment>
         <translation>%1 (%2 i genomsnitt)</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="612"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="608"/>
         <source>Add web seed</source>
         <comment>Add HTTP source</comment>
         <translation>Lägg till webbdistributör</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="613"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="609"/>
         <source>Add web seed:</source>
         <translation>Lägg till webbdistributör:</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="619"/>
-        <location filename="../gui/properties/propertieswidget.cpp" line="672"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="615"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="668"/>
         <source>This web seed is already in the list.</source>
         <translation>URL:en för webbdistribution finns redan i listan.</translation>
     </message>
@@ -9934,42 +9934,42 @@ De här insticksmodulerna inaktiverades.</translation>
         <translation>Filtrera filer...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="549"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="545"/>
         <source>Add web seed...</source>
         <translation>Lägg till webbdistributör...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="553"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="549"/>
         <source>Remove web seed</source>
         <translation>Ta bort webbdistributör</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="556"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="552"/>
         <source>Copy web seed URL</source>
         <translation>Kopiera webbdistributörens URL</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="558"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="554"/>
         <source>Edit web seed URL...</source>
         <translation>Redigera webbdistributörens URL...</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="598"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="594"/>
         <source>Speed graphs are disabled</source>
         <translation>Hastighetsdiagrammen är inaktiverade</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="598"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="594"/>
         <source>You can enable it in Advanced Options</source>
         <translation>Du kan aktivera dem i de avancerade inställningarna</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="664"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="660"/>
         <source>Web seed editing</source>
         <translation>Redigering av webbdistributör</translation>
     </message>
     <message>
-        <location filename="../gui/properties/propertieswidget.cpp" line="665"/>
+        <location filename="../gui/properties/propertieswidget.cpp" line="661"/>
         <source>Web seed URL:</source>
         <translation>Webbdistributörens URL:</translation>
     </message>
@@ -10493,44 +10493,48 @@ De här insticksmodulerna inaktiverades.</translation>
 <context>
     <name>SearchHandler</name>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="71"/>
+        <location filename="../base/search/searchhandler.cpp" line="74"/>
         <source>Process failed to start</source>
         <translation>Processen kunde inte startas</translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="73"/>
+        <location filename="../base/search/searchhandler.cpp" line="76"/>
         <source>Process crashed</source>
         <translation>Processen kraschade</translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="75"/>
+        <location filename="../base/search/searchhandler.cpp" line="78"/>
         <source>Process timed out</source>
         <translation>Processens tidsgräns överskreds</translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="77"/>
+        <location filename="../base/search/searchhandler.cpp" line="80"/>
         <source>Process write error</source>
         <translation>Fel vid skrivning till processen</translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="79"/>
+        <location filename="../base/search/searchhandler.cpp" line="82"/>
         <source>Process read error</source>
         <translation>Fel vid läsning från processen</translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="81"/>
+        <location filename="../base/search/searchhandler.cpp" line="84"/>
         <source>Process unknown error</source>
         <translation>Okänt processfel</translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="118"/>
+        <location filename="../base/search/searchhandler.cpp" line="170"/>
         <source>Search process failed. Search query: &quot;%1&quot;. Category: &quot;%2&quot;. Engines: &quot;%3&quot;. Error: &quot;%4&quot;.</source>
         <translation>Sökprocessen misslyckades. Sökförfråga: &quot;%1&quot;. Kategori: &quot;%2&quot;. Sökmotorer: &quot;%3&quot;. Fel: &quot;%4&quot;.</translation>
     </message>
     <message>
-        <location filename="../base/search/searchhandler.cpp" line="167"/>
+        <location filename="../base/search/searchhandler.cpp" line="219"/>
+        <source>Error occurred in search engine. Search query: &quot;%1&quot;. Category: &quot;%2&quot;. Error: &quot;%3&quot;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>Error occurred in search engine. Search query: &quot;%1&quot;. Category: &quot;%2&quot;. Engines: &quot;%3&quot;. Error: &quot;%4&quot;.</source>
-        <translation>Fel uppstod i sökmotorn. Sökförfråga: &quot;%1&quot;. Kategori: &quot;%2&quot;. Sökmotorer: &quot;%3&quot;. Fel: &quot;%4&quot;.</translation>
+        <translation type="vanished">Fel uppstod i sökmotorn. Sökförfråga: &quot;%1&quot;. Kategori: &quot;%2&quot;. Sökmotorer: &quot;%3&quot;. Fel: &quot;%4&quot;.</translation>
     </message>
 </context>
 <context>
@@ -14753,133 +14757,133 @@ Välj ett annat namn och försök igen.</translation>
 <context>
     <name>UpdateInstaller</name>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="267"/>
+        <location filename="../gui/updateinstaller.cpp" line="268"/>
         <source>%1 is missing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="272"/>
+        <location filename="../gui/updateinstaller.cpp" line="273"/>
         <source>no permission to change the files in %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="281"/>
+        <location filename="../gui/updateinstaller.cpp" line="282"/>
         <source>%1 could not be copied</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="321"/>
+        <location filename="../gui/updateinstaller.cpp" line="322"/>
         <source>the state file could not be written</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="324"/>
+        <location filename="../gui/updateinstaller.cpp" line="325"/>
         <source>%1 could not be started</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="332"/>
+        <location filename="../gui/updateinstaller.cpp" line="333"/>
         <source>Installing Kettle Edition %1. qBittorrent restarts now.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="336"/>
+        <location filename="../gui/updateinstaller.cpp" line="337"/>
         <source>Failed to install Kettle Edition %1. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="389"/>
+        <location filename="../gui/updateinstaller.cpp" line="390"/>
         <source>Kettle Edition %1 was not installed: %2. It is downloaded again later.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="393"/>
+        <location filename="../gui/updateinstaller.cpp" line="394"/>
         <source>Update to Kettle Edition %1 failed and was undone: %2.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="396"/>
+        <location filename="../gui/updateinstaller.cpp" line="397"/>
         <source>Kettle Edition %1 did not work, so qBittorrent went back to your previous version. Your settings are unchanged.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="399"/>
+        <location filename="../gui/updateinstaller.cpp" line="400"/>
         <source>Kettle Edition update</source>
         <translation>Kettle Edition-uppdatering</translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="462"/>
+        <location filename="../gui/updateinstaller.cpp" line="463"/>
         <source>Kettle Edition %1 was installed but reports itself as %2. It will not be offered again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="468"/>
+        <location filename="../gui/updateinstaller.cpp" line="469"/>
         <source>Updated Kettle Edition %1 → %2%3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="475"/>
+        <location filename="../gui/updateinstaller.cpp" line="476"/>
         <source>Kettle Edition was updated to %1.</source>
         <translation>Kettle Edition uppdaterades till %1.</translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="478"/>
+        <location filename="../gui/updateinstaller.cpp" line="479"/>
         <source>Kettle Edition updated</source>
         <translation>Kettle Edition uppdaterad</translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="557"/>
-        <location filename="../gui/updateinstaller.cpp" line="571"/>
-        <location filename="../gui/updateinstaller.cpp" line="579"/>
+        <location filename="../gui/updateinstaller.cpp" line="562"/>
+        <location filename="../gui/updateinstaller.cpp" line="576"/>
+        <location filename="../gui/updateinstaller.cpp" line="584"/>
         <source>Failed to download the Kettle Edition update. Error: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="557"/>
-        <location filename="../gui/updateinstaller.cpp" line="571"/>
-        <location filename="../gui/updateinstaller.cpp" line="579"/>
+        <location filename="../gui/updateinstaller.cpp" line="562"/>
+        <location filename="../gui/updateinstaller.cpp" line="576"/>
+        <location filename="../gui/updateinstaller.cpp" line="584"/>
         <source>The release info is not valid</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="585"/>
+        <location filename="../gui/updateinstaller.cpp" line="590"/>
         <source>Kettle Edition %1 is not downloaded: installing it failed earlier.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="618"/>
+        <location filename="../gui/updateinstaller.cpp" line="623"/>
         <source>Downloading Kettle Edition %1 (%2 changed files).</source>
         <translation>Hämtar Kettle Edition %1 (%2 ändrade filer).</translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="651"/>
+        <location filename="../gui/updateinstaller.cpp" line="656"/>
         <source>Failed to download &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="658"/>
+        <location filename="../gui/updateinstaller.cpp" line="663"/>
         <source>&quot;%1&quot; does not have the expected size.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="663"/>
-        <location filename="../gui/updateinstaller.cpp" line="703"/>
+        <location filename="../gui/updateinstaller.cpp" line="668"/>
+        <location filename="../gui/updateinstaller.cpp" line="708"/>
         <source>&quot;%1&quot; does not match its checksum.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="672"/>
-        <location filename="../gui/updateinstaller.cpp" line="716"/>
+        <location filename="../gui/updateinstaller.cpp" line="677"/>
+        <location filename="../gui/updateinstaller.cpp" line="721"/>
         <source>Failed to save &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="682"/>
+        <location filename="../gui/updateinstaller.cpp" line="687"/>
         <source>Failed to download Kettle Edition %1. %2 The update is discarded and checked again later.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/updateinstaller.cpp" line="721"/>
+        <location filename="../gui/updateinstaller.cpp" line="726"/>
         <source>Kettle Edition %1 is downloaded and ready to install.</source>
         <translation>Kettle Edition %1 är hämtad och redo att installeras.</translation>
     </message>

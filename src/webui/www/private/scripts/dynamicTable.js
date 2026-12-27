@@ -3674,6 +3674,9 @@ window.qBittorrent.DynamicTable ??= (() => {
     const PHONE_LOG_ROW_HEIGHT = 56;
     const phoneLogColumnWidth = () => Math.max(100, window.innerWidth - 16);
 
+    // the room the other columns of the log (300 px) and a scroll bar leave
+    const logMessageColumnWidth = () => Math.max(350, window.innerWidth - 330);
+
     const updatePhoneLogTd = (td, details, text) => {
         const detailsDiv = document.createElement("div");
         detailsDiv.className = "logCardDetails";
@@ -3688,10 +3691,11 @@ window.qBittorrent.DynamicTable ??= (() => {
     class LogMessageTable extends DynamicTable {
         phoneColumns = { message: phoneLogColumnWidth() };
         filterText = "";
+        filteredLength = 0;
 
         initColumns() {
             this.newColumn("rowId", "", "QBT_TR(ID)QBT_TR[CONTEXT=ExecutionLogWidget]", 50, true);
-            this.newColumn("message", "", "QBT_TR(Message)QBT_TR[CONTEXT=ExecutionLogWidget]", 350, true);
+            this.newColumn("message", "", "QBT_TR(Message)QBT_TR[CONTEXT=ExecutionLogWidget]", logMessageColumnWidth(), true);
             this.newColumn("timestamp", "", "QBT_TR(Timestamp)QBT_TR[CONTEXT=ExecutionLogWidget]", 150, true);
             this.newColumn("type", "", "QBT_TR(Log Type)QBT_TR[CONTEXT=ExecutionLogWidget]", 100, true);
             this.initColumnsFunctions();

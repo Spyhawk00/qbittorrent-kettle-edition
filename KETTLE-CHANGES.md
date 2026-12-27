@@ -42,7 +42,8 @@ Official qBittorrent has one WebUI login that everyone shares. Kettle Edition ha
   hash and the release's digital signature before it keeps anything. Without the matching signature nothing is installed.
 - It installs at 4:00 AM or at the next start (only while "Automatically install Kettle Edition updates" is on), and
   puts the old version back by itself if the new one doesn't start or its WebUI doesn't answer.
-  A small helper program (`kettle-update-helper.exe`) does the swap.
+  A small helper program (`kettle-update-helper.exe`) does the swap. When qBittorrent is slow to close, the helper waits
+  for it, and closing for an update takes 5 minutes at most.
 - **Check for updates** in the Help menu tells you the edition version you have, or that it couldn't check.
 
 ### Statistics window, rebuilt
@@ -71,6 +72,7 @@ Official qBittorrent has one WebUI login that everyone shares. Kettle Edition ha
 - **Hide unused statuses** in the Transfers sidebar is on by default (turn it off in Options).
 - **WebUI Options page** has the Windows-only "show console window for external program" and "process memory
   priority" settings, which the official WebUI lacked.
+- **Search errors in the log** are one line that names each site that failed and why, not the whole Python output.
 - **Windows themes:** Options lists Windows 11, Windows Vista and Windows Classic by name, with a hint that Windows 11
   works best with dark mode.
 - **Warning when the WebUI address is set to this PC only**, because remote access would stop.

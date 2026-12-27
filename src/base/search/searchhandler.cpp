@@ -29,12 +29,15 @@
 
 #include "searchhandler.h"
 
+#include <algorithm>
 #include <chrono>
+#include <utility>
 
 #include <QtLogging>
 #include <QList>
 #include <QMetaObject>
 #include <QProcess>
+#include <QRegularExpression>
 #include <QTimer>
 #include <QUrl>
 
@@ -82,6 +85,55 @@ namespace
         }
         return {};
     };
+
+    // One line for the log: what went wrong at each site whose plugin crashed ("site: reason"), then the connection errors,
+    // which don't say what site they belong to. The output can hold several of both, in any order.
+    QString summarizeErrorOutput(const QString &output)
+    {
+        static const QRegularExpression pluginPattern {u"[\\\\/]engines[\\\\/](\\w+)\\.py"_s};
+
+        QList<std::pair<QString, QString>> crashes;
+        QStringList otherErrors;
+        bool isInTraceback = false;
+        QString site;
+        for (const QString &line : asConst(output.split(u'\n')))
+        {
+            if (line.startsWith(u"Traceback "))
+            {
+                isInTraceback = true;
+                site.clear();
+            }
+            else if (line.trimmed().isEmpty())
+            {
+                continue;
+            }
+            else if (isInTraceback && line.front().isSpace())
+            {
+                if (const QRegularExpressionMatch match = pluginPattern.match(line); match.hasMatch())
+                    site = match.captured(1);
+            }
+            else if (isInTraceback)
+            {
+                isInTraceback = false;
+                // an error raised while handling another one is printed last
+                const auto iter = std::ranges::find(crashes, site, &std::pair<QString, QString>::first);
+                if (iter != crashes.end())
+                    iter->second = line.trimmed();
+                else
+                    crashes.emplaceBack(site, line.trimmed());
+            }
+            else if (line.startsWith(u"Connection error:") || (crashes.isEmpty() && otherErrors.isEmpty()))
+            {
+                if (const QString error = line.trimmed(); !otherErrors.contains(error))
+                    otherErrors.append(error);
+            }
+        }
+
+        QStringList errors;
+        for (const auto &[name, reason] : asConst(crashes))
+            errors.append(name.isEmpty() ? reason : (name + u": " + reason));
+        return (errors + otherErrors).join(u"; ");
+    }
 }
 
 SearchHandler::SearchHandler(const QString &pattern, const QString &category, const QStringList &usedPlugins, SearchPluginManager *manager)
@@ -164,8 +216,8 @@ void SearchHandler::processFinished(const int exitcode)
     if (!errMsg.isEmpty())
     {
         qWarning("%s", qUtf8Printable(errMsg));
-        LogMsg(tr("Error occurred in search engine. Search query: \"%1\". Category: \"%2\". Engines: \"%3\". Error: \"%4\".")
-            .arg(m_pattern, m_category, m_usedPlugins.join(u", "), errMsg), Log::WARNING);
+        LogMsg(tr("Error occurred in search engine. Search query: \"%1\". Category: \"%2\". Error: \"%3\".")
+            .arg(m_pattern, m_category, summarizeErrorOutput(errMsg)), Log::WARNING);
     }
 
     if (m_searchCancelled)

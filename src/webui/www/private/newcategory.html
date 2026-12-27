@@ -34,6 +34,25 @@
             grid-column: 2 / -1;
         }
 
+        /* the phone layout: each label on a line of its own */
+        @media (max-width: 639px) {
+            #shareLimitsGrid {
+                grid-template-columns: max-content minmax(0, 1fr) max-content;
+            }
+
+            #shareLimitsGrid input[type="number"] {
+                min-width: 0;
+            }
+
+            #shareLimitsGrid > label,
+            #shareLimitsGrid .shareLimitsWideSelect {
+                grid-column: 1 / -1;
+            }
+
+            #shareLimitsGrid > .shareLimitsActionRow {
+                flex-wrap: wrap;
+            }
+        }
     </style>
     <script defer src="scripts/localpreferences.js?v=${CACHEID}"></script>
     <script defer src="scripts/color-scheme.js?v=${CACHEID}"></script>

@@ -1,11 +1,27 @@
 <style>
-    #manageCookiesContainer {
-        margin: 10px;
+    /* the list in a box that fills the window, the buttons under it */
+    #cookiesPage_contentWrapper {
+        overflow: hidden !important;
+    }
 
-        .buttonContainer {
-            margin-top: 1em;
-            padding: 0;
-        }
+    #cookiesPage_content {
+        height: 100%;
+    }
+
+    #manageCookiesContainer {
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+
+    #manageCookiesList {
+        background-color: var(--color-background-primary);
+        border: 1px solid var(--color-border-outline);
+        flex-grow: 1;
+        margin: 10px 12px 0;
+        min-height: 0;
+        overflow: auto;
     }
 
     #manageCookiesTable {
@@ -44,40 +60,42 @@
 </style>
 
 <div id="manageCookiesContainer">
-    <table id="manageCookiesTable">
-        <thead>
-            <tr>
-                <td class="domain">QBT_TR(Domain)QBT_TR[CONTEXT=CookiesDialog]</td>
-                <td class="path">QBT_TR(Path)QBT_TR[CONTEXT=CookiesDialog]</td>
-                <td class="name">QBT_TR(Name)QBT_TR[CONTEXT=CookiesDialog]</td>
-                <td class="value">QBT_TR(Value)QBT_TR[CONTEXT=CookiesDialog]</td>
-                <td class="expDate">QBT_TR(Expiration Date)QBT_TR[CONTEXT=CookiesDialog]</td>
-                <td class="actionColumn"></td>
-            </tr>
-        </thead>
-        <tbody>
-            <tr class="invisible newRow">
-                <td class="domain"><input type="text" aria-label="QBT_TR(Domain)QBT_TR[CONTEXT=CookiesDialog]" autocomplete="off" autocorrect="off" autocapitalize="none"></td>
-                <td class="path"><input type="text" aria-label="QBT_TR(Path)QBT_TR[CONTEXT=CookiesDialog]" autocomplete="off" autocorrect="off" autocapitalize="none"></td>
-                <td class="name"><input type="text" aria-label="QBT_TR(Name)QBT_TR[CONTEXT=CookiesDialog]" autocomplete="off" autocorrect="off" autocapitalize="none"></td>
-                <td class="value"><input type="text" aria-label="QBT_TR(Value)QBT_TR[CONTEXT=CookiesDialog]" autocomplete="off" autocorrect="off" autocapitalize="none"></td>
-                <td class="expDate"><input type="datetime-local" aria-label="QBT_TR(Expiration Date)QBT_TR[CONTEXT=CookiesDialog]"></td>
-                <td><img class="removeCookie" src="images/list-remove.svg" alt="QBT_TR(Remove)QBT_TR[CONTEXT=CookiesDialog]"></td>
-            </tr>
-        </tbody>
-        <tfoot>
-            <tr>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td><img class="addCookie" src="images/list-add.svg" alt="QBT_TR(Add Cookie)QBT_TR[CONTEXT=CookiesDialog]"></td>
-            </tr>
-        </tfoot>
-    </table>
+    <div id="manageCookiesList">
+        <table id="manageCookiesTable">
+            <thead>
+                <tr>
+                    <td class="domain">QBT_TR(Domain)QBT_TR[CONTEXT=CookiesDialog]</td>
+                    <td class="path">QBT_TR(Path)QBT_TR[CONTEXT=CookiesDialog]</td>
+                    <td class="name">QBT_TR(Name)QBT_TR[CONTEXT=CookiesDialog]</td>
+                    <td class="value">QBT_TR(Value)QBT_TR[CONTEXT=CookiesDialog]</td>
+                    <td class="expDate">QBT_TR(Expiration Date)QBT_TR[CONTEXT=CookiesDialog]</td>
+                    <td class="actionColumn"></td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="invisible newRow">
+                    <td class="domain"><input type="text" aria-label="QBT_TR(Domain)QBT_TR[CONTEXT=CookiesDialog]" autocomplete="off" autocorrect="off" autocapitalize="none"></td>
+                    <td class="path"><input type="text" aria-label="QBT_TR(Path)QBT_TR[CONTEXT=CookiesDialog]" autocomplete="off" autocorrect="off" autocapitalize="none"></td>
+                    <td class="name"><input type="text" aria-label="QBT_TR(Name)QBT_TR[CONTEXT=CookiesDialog]" autocomplete="off" autocorrect="off" autocapitalize="none"></td>
+                    <td class="value"><input type="text" aria-label="QBT_TR(Value)QBT_TR[CONTEXT=CookiesDialog]" autocomplete="off" autocorrect="off" autocapitalize="none"></td>
+                    <td class="expDate"><input type="datetime-local" aria-label="QBT_TR(Expiration Date)QBT_TR[CONTEXT=CookiesDialog]"></td>
+                    <td><img class="removeCookie" src="images/list-remove.svg" alt="QBT_TR(Remove)QBT_TR[CONTEXT=CookiesDialog]"></td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td><img class="addCookie" src="images/list-add.svg" alt="QBT_TR(Add Cookie)QBT_TR[CONTEXT=CookiesDialog]"></td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
 
-    <div class="buttonContainer dialogButtons">
+    <div class="dialogButtons">
         <button type="button" id="saveButton">QBT_TR(Save)QBT_TR[CONTEXT=HttpServer]</button>
         <button type="button" onclick="window.qBittorrent.Client.closeWindow(document.getElementById('cookiesPage'));">QBT_TR(Cancel)QBT_TR[CONTEXT=MainWindow]</button>
     </div>

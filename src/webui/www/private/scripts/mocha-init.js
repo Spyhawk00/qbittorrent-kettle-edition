@@ -309,6 +309,7 @@ const initializeWindows = () => {
         const id = "cookiesPage";
         new MochaUI.Window({
             id: id,
+            icon: "images/browser-cookies.svg",
             title: "QBT_TR(Manage Cookies)QBT_TR[CONTEXT=CookiesDialog]",
             loadMethod: "xhr",
             contentURL: "views/cookies.html?v=${CACHEID}",
@@ -436,7 +437,7 @@ const initializeWindows = () => {
             paddingVertical: 0,
             paddingHorizontal: 0,
             width: window.qBittorrent.Dialog.limitWidthToViewport(500),
-            height: 275
+            height: 310
         });
     };
 

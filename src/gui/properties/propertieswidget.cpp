@@ -158,8 +158,6 @@ void PropertiesWidget::showPiecesAvailability(bool show)
     m_ui->labelPiecesAvailability->setVisible(show);
     m_piecesAvailability->setVisible(show);
     m_ui->labelAverageAvailabilityVal->setVisible(show);
-    if (show || !m_downloadedPieces->isVisible())
-        m_ui->lineBelowBars->setVisible(show);
 }
 
 void PropertiesWidget::showPiecesDownloaded(bool show)
@@ -167,8 +165,6 @@ void PropertiesWidget::showPiecesDownloaded(bool show)
     m_ui->labelDownloadedPieces->setVisible(show);
     m_downloadedPieces->setVisible(show);
     m_ui->labelProgressVal->setVisible(show);
-    if (show || !m_piecesAvailability->isVisible())
-        m_ui->lineBelowBars->setVisible(show);
 }
 
 void PropertiesWidget::setVisibility(const bool visible)

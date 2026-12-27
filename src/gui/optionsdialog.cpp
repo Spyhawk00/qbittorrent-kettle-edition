@@ -349,6 +349,30 @@ namespace
         return captions;
     }
 
+    // Puts everything on the page in its place, which Qt does not do before the page is first shown
+    void layOutHiddenPage(QWidget *page)
+    {
+        QList<QWidget *> widgets {page};
+        widgets.append(page->findChildren<QWidget *>());
+
+        // forget the sizes measured before: every row, then the boxes around them, the innermost first
+        for (QLayout *layout : asConst(page->findChildren<QLayout *>()))
+            layout->invalidate();
+        for (auto it = widgets.crbegin(); it != widgets.crend(); ++it)
+            (*it)->updateGeometry();
+
+        for (QWidget *widget : asConst(widgets))
+        {
+            if (const auto *scrollArea = qobject_cast<QScrollArea *>(widget))
+                scrollArea->widget()->resize(scrollArea->widget()->minimumSizeHint());
+            if (QLayout *layout = widget->layout())
+            {
+                layout->invalidate();
+                layout->activate();
+            }
+        }
+    }
+
     // Shortcuts for frequently used signals that have more than one overload. They would require
     // type casts and that is why we declare required member pointer here instead.
     void (QComboBox::*qComboBoxCurrentIndexChanged)(int) = &QComboBox::currentIndexChanged;
@@ -391,8 +415,6 @@ OptionsDialog::OptionsDialog(IGUIApplication *app, QWidget *parent)
     setWindowTitle(tr("Preferences"));
 #endif
 
-    // the settings never get narrower than a line of "label: control" needs
-    m_ui->pageWidget->setMinimumWidth(100 * fontMetrics().averageCharWidth());
     m_ui->hsplitter->setCollapsible(0, false);
     m_ui->hsplitter->setCollapsible(1, false);
 
@@ -465,6 +487,18 @@ OptionsDialog::OptionsDialog(IGUIApplication *app, QWidget *parent)
                 GroupBoxHeadingStyle::alignRows(m_ui->tabOption->widget(i));
         }
         m_advancedSettings->alignRows();
+        m_ui->textProxyIP->setMinimumWidth(m_ui->textProxyIP->sizeHint().width());
+        alignFieldColumn();
+
+        // the settings never get narrower than a line of "label: control" needs, and no page is cut off at the right
+        int pageWidth = 100 * fontMetrics().averageCharWidth();
+        for (const QScrollArea *page : asConst(m_ui->tabOption->findChildren<QScrollArea *>()))
+        {
+            layOutHiddenPage(page->widget());
+            pageWidth = std::max(pageWidth, (page->widget()->minimumSizeHint().width() + (2 * page->frameWidth())
+                    + page->verticalScrollBar()->sizeHint().width()));
+        }
+        m_ui->pageWidget->setMinimumWidth(pageWidth);
     };
     alignPages();
     connect(UIThemeManager::instance(), &UIThemeManager::styleChanged, this, alignPages);
@@ -1920,36 +1954,34 @@ void OptionsDialog::changePage(QListWidgetItem *current, QListWidgetItem *previo
         current = previous;
     m_ui->tabOption->setCurrentIndex(m_ui->tabSelection->row(current));
     m_ui->labelPageTitle->setText(current ? current->text() : QString());
-    alignFieldColumn();
     showFirstSearchMatch(false);
 }
 
 // The boxes to fill in start at the same distance from the left on every page, like the WebUI's Options
 void OptionsDialog::alignFieldColumn()
 {
-    QWidget *page = m_ui->tabOption->currentWidget();
-    const int index = m_ui->tabOption->currentIndex();
-    if (!page || !page->isVisible() || page->property("fieldsAligned").toBool()
-            || (index == TAB_ADVANCED) || (index == TAB_USERACCOUNTS))
-        return;
-    page->setProperty("fieldsAligned", true);
-
     // as far as the widest caption of any page needs, with room for the indent some rows have
     int widest = 0;
+    QList<QWidget *> pages;
     for (int i = 0; i < m_ui->tabOption->count(); ++i)
     {
         if ((i == TAB_ADVANCED) || (i == TAB_USERACCOUNTS))
             continue;
-        for (const auto &row : asConst(captionsBesideBoxes(m_ui->tabOption->widget(i))))
+        pages.append(m_ui->tabOption->widget(i));
+        for (const auto &row : asConst(captionsBesideBoxes(pages.last())))
             widest = std::max(widest, row.first->sizeHint().width());
     }
-    const int boxX = page->layout()->contentsMargins().left() + widest + (6 * fontMetrics().averageCharWidth());
 
-    for (const auto &row : asConst(captionsBesideBoxes(page)))
+    for (QWidget *page : asConst(pages))
     {
-        const int shift = boxX - row.second->mapTo(page, QPoint()).x();
-        if (shift > 0)
-            row.first->setMinimumWidth(row.first->width() + shift);
+        const int boxX = page->layout()->contentsMargins().left() + widest + (6 * fontMetrics().averageCharWidth());
+        layOutHiddenPage(page);
+        for (const auto &row : asConst(captionsBesideBoxes(page)))
+        {
+            const int shift = boxX - row.second->mapTo(page, QPoint()).x();
+            if ((shift > 0) && row.second->isVisibleTo(page))
+                row.first->setMinimumWidth(row.first->width() + shift);
+        }
     }
 }
 
@@ -2152,7 +2184,6 @@ void OptionsDialog::showEvent(QShowEvent *e)
     QDialog::showEvent(e);
 
     loadSplitterState();
-    alignFieldColumn();
 }
 
 void OptionsDialog::saveOptions() const

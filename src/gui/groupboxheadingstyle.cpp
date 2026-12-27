@@ -45,6 +45,7 @@
 #include <QPushButton>
 #include <QRadioButton>
 #include <QStyleOption>
+#include <QTextEdit>
 
 #include "appstyleproxy.h"
 
@@ -93,7 +94,7 @@ namespace
             return true;
         const QWidget *widget = item->widget();
         return qobject_cast<const QAbstractSpinBox *>(widget) || qobject_cast<const QComboBox *>(widget)
-            || qobject_cast<const QLineEdit *>(widget) || (widget && widget->inherits("FileSystemPathEdit"));
+            || qobject_cast<const QLineEdit *>(widget) || qobject_cast<const QTextEdit *>(widget) || (widget && widget->inherits("FileSystemPathEdit"));
     }
 
     QList<QWidget *> rowLabels(QLayout *layout)

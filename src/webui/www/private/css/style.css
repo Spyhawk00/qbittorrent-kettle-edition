@@ -205,6 +205,7 @@ input[type="radio"] {
     accent-color: var(--color-accent-blue);
     height: 16px;
     margin: 3px 3px 3px 4px;
+    vertical-align: -3px; /* level with the text beside it */
     width: 16px;
 }
 
@@ -273,6 +274,7 @@ button:disabled {
     input[type="checkbox"],
     input[type="radio"] {
         height: 22px;
+        vertical-align: -6px;
         width: 22px;
     }
 

@@ -561,6 +561,60 @@ class PermissionTests(AccessTestCase):
         self.assertEqual(status, 401)
 
 
+class SearchErrorTests(AccessTestCase):
+    """The log says in one line which site failed and why, not the whole Python output."""
+
+    ENGINES = {
+        "brokensite": ("def helper():\n    raise ValueError('page has no table')\n",
+                       "        print('Connection error: Not Found', file=sys.stderr)\n        helper()\n"),
+        # an error raised while another one is handled: Python prints both, the last one counts
+        "chainedsite": ("", "        try:\n            {}['missing']\n        except KeyError:\n            raise RuntimeError('second problem')\n"),
+        "offlinesite": ("", "        print('Connection error: timed out', file=sys.stderr)\n        print('Connection error: timed out', file=sys.stderr)\n"),
+    }
+
+    @classmethod
+    def setUpClass(cls):
+        super().setUpClass()
+        cls.qbt.stop()
+        engines = cls.qbt.root / "qBittorrent" / "data" / "nova3" / "engines"
+        engines.mkdir(parents=True, exist_ok=True)
+        for name, (helper, search) in cls.ENGINES.items():
+            (engines / f"{name}.py").write_text(
+                f"# VERSION: 1.0\nimport sys\n\n{helper}\nclass {name}:\n    url = 'http://{name}.invalid'\n    name = '{name}'\n"
+                f"    supported_categories = {{'all': ''}}\n\n    def search(self, what, cat='all'):\n{search}", encoding="utf-8")
+        cls.qbt.start()
+
+    def search_error(self, plugins):
+        admin = self.client("morgan")
+        status, _, body = admin.request("POST", "/api/v2/search/start", form={"pattern": "ubuntu", "category": "all", "plugins": plugins})
+        if status == 409:
+            self.skipTest("Python is not available to qBittorrent")
+        self.assertEqual(status, 200, body)
+        search_id = json.loads(body)["id"]
+        deadline = time.time() + 60
+        while time.time() < deadline:
+            body = admin.request("GET", f"/api/v2/search/status?id={search_id}")[2]
+            if json.loads(body)[0]["status"] == "Stopped":
+                break
+            time.sleep(0.3)
+        lines = [entry["message"] for entry in json.loads(admin.request("GET", "/api/v2/log/main")[2])]
+        return [line for line in lines if line.startswith("Error occurred in search engine.")][-1]
+
+    def test_each_failed_site_is_named_with_its_own_reason(self):
+        line = self.search_error("brokensite|chainedsite|offlinesite")
+        self.assertNotIn("\n", line)
+        self.assertNotIn("Traceback", line)
+        self.assertIn("brokensite: ValueError: page has no table", line)
+        self.assertIn("chainedsite: RuntimeError: second problem", line)
+        self.assertNotIn("KeyError", line)
+        # these don't say what site they belong to; each is listed once
+        self.assertEqual(line.count("Connection error: Not Found"), 1)
+        self.assertEqual(line.count("Connection error: timed out"), 1)
+
+    def test_a_connection_error_alone_is_logged(self):
+        self.assertTrue(self.search_error("offlinesite").endswith('Error: "Connection error: timed out".'))
+
+
 class StatisticsTests(AccessTestCase):
     @classmethod
     def setUpClass(cls):

@@ -65,6 +65,7 @@ namespace
         Text program, exe, update, root;
         Text window;
         DWORD healthyTimeout = 300;
+        DWORD exitTimeout = 15 * 60;  // only a test sets another value
         Text previous, backup, log;
         std::vector<Text> profiles, excludes, args;
         std::vector<FileEntry> files;
@@ -491,6 +492,7 @@ namespace
             else if (key == "root") state.root = value;
             else if (key == "window") state.window = value;
             else if (key == "healthy_timeout") state.healthyTimeout = static_cast<DWORD>(std::stoul(narrow(value)));
+            else if (key == "exit_timeout") state.exitTimeout = static_cast<DWORD>(std::stoul(narrow(value)));
             else if (key == "previous") state.previous = value;
             else if (key == "backup") state.backup = value;
             else if (key == "log") state.log = value;
@@ -550,13 +552,20 @@ namespace
         return process;
     }
 
-    // true if the process with this id is gone (or never existed)
-    bool waitForExit(const DWORD pid, const DWORD milliseconds)
+    // Waits as long as it takes: a helper that gives up leaves qBittorrent switched off.
+    // true if the process with this id is gone (or never existed), false if it can't be watched
+    bool waitForExit(const DWORD pid)
     {
         const HANDLE process = ::OpenProcess(SYNCHRONIZE, FALSE, pid);
         if (!process)
             return ::GetLastError() == ERROR_INVALID_PARAMETER;  // no such process
-        const bool exited = (::WaitForSingleObject(process, milliseconds) == WAIT_OBJECT_0);
+        DWORD result = ::WaitForSingleObject(process, state.exitTimeout * 1000);
+        if (result == WAIT_TIMEOUT)
+        {
+            log(L"qBittorrent is still closing after " + std::to_wstring(state.exitTimeout) + L" seconds. Waiting for it.");
+            result = ::WaitForSingleObject(process, INFINITE);
+        }
+        const bool exited = (result == WAIT_OBJECT_0);
         ::CloseHandle(process);
         return exited;
     }
@@ -705,9 +714,9 @@ namespace
     {
         log(L"Update " + state.oldEdition + L" -> " + state.newEdition + L" (" + state.level + L") started.");
 
-        if (!waitForExit(state.pid, 15 * 60 * 1000))
+        if (!waitForExit(state.pid))
         {
-            log(L"qBittorrent did not exit within 15 minutes. Nothing was changed.");
+            log(L"The running qBittorrent could not be watched. Nothing was changed.");
             removeFile(state.statePath);
             return 1;
         }
