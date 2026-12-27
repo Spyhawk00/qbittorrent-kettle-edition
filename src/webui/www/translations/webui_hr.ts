@@ -4798,10 +4798,6 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti zamjenski znak '*'.<
         <translation>Prevoditelji</translation>
     </message>
     <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">qBittorrent je napravljen pomoću sljedećh biblioteka:</translation>
-    </message>
-    <message>
         <source>Nationality:</source>
         <translation>Nacionalnost:</translation>
     </message>

@@ -197,7 +197,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Seed mode</source>
-        <translation type="unfinished" />
+        <translation>Skleidimo režimas</translation>
     </message>
     <message>
         <source>Download</source>
@@ -2047,7 +2047,7 @@ pakaitos simbolį "*".</translation>
     </message>
     <message>
         <source>The WebUI password must be at least 6 characters long.</source>
-        <translation type="unfinished" />
+        <translation>WebUI slaptažodis turi būti bent 6 simbolių ilgio</translation>
     </message>
     <message>
         <source>Coalesce reads &amp;amp; writes:</source>
@@ -2059,7 +2059,7 @@ pakaitos simbolį "*".</translation>
     </message>
     <message>
         <source>The WebUI username must be at least 3 characters long.</source>
-        <translation type="unfinished" />
+        <translation>WebUI naudojojo vardas turi būti bent 3 simbolių ilgio</translation>
     </message>
     <message>
         <source>Same host request delay:</source>
@@ -2359,7 +2359,7 @@ pakaitos simbolį "*".</translation>
     </message>
     <message>
         <source>The WebUI username must not contain a colon.</source>
-        <translation type="unfinished" />
+        <translation>WebUI naudotojo varde neturi būti dvitaškio.</translation>
     </message>
     <message>
         <source>(best choice if supported)</source>
@@ -4743,10 +4743,6 @@ pakaitos simbolį "*".</translation>
         <translation>Vertėjai</translation>
     </message>
     <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">qBittorrent buvo sukurta su šiomis bibliotekomis:</translation>
-    </message>
-    <message>
         <source>Nationality:</source>
         <translation>Tautybė:</translation>
     </message>
@@ -6212,7 +6208,7 @@ Palaiko formatus: S01E01, 1x1, 2017.12.31 ir 31.12.2017 (Datos formatai taip pat
     </message>
     <message>
         <source>Seeding time:</source>
-        <translation type="unfinished" />
+        <translation>Skleidimo laikas:</translation>
     </message>
     <message>
         <source>Unlimited</source>

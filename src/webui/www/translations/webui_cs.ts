@@ -4798,10 +4798,6 @@ Použijte ';' pro oddělení více položek. Můžete použít masku '*'.</trans
         <translation>Překladatelé</translation>
     </message>
     <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">qBittorrent byl vytvořen s následujícími knihovnami:</translation>
-    </message>
-    <message>
         <source>Nationality:</source>
         <translation>Národnost:</translation>
     </message>
@@ -4855,7 +4851,7 @@ Použijte ';' pro oddělení více položek. Můžete použít masku '*'.</trans
     </message>
     <message>
         <source>qBittorrent is using the following libraries:</source>
-        <translation type="unfinished" />
+        <translation>qBittorrent používá následující knihovny:</translation>
     </message>
     <message>
         <source>N/A</source>

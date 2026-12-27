@@ -93,11 +93,7 @@
     <message>
         <location filename="../gui/aboutdialog.ui" line="430"/>
         <source>qBittorrent is using the following libraries:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">qBittorrent 是使用下列函式庫建構：</translation>
+        <translation>qBittorrent 使用以下函式庫：</translation>
     </message>
     <message>
         <location filename="../gui/aboutdialog.ui" line="450"/>
@@ -1632,121 +1628,121 @@
 <context>
     <name>Application</name>
     <message>
-        <location filename="../app/application.cpp" line="396"/>
+        <location filename="../app/application.cpp" line="397"/>
         <source>Running in portable mode. Auto detected profile folder at: %1</source>
         <translation>正以可攜模式執行。自動偵測到的設定檔資料夾位於：%1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="398"/>
+        <location filename="../app/application.cpp" line="399"/>
         <source>Redundant command line flag detected: &quot;%1&quot;. Portable mode implies relative fastresume.</source>
         <translation>偵測到冗餘的命令列旗標：「%1」。可攜模式代表了相對快速的恢復。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="402"/>
+        <location filename="../app/application.cpp" line="403"/>
         <source>Using config directory: %1</source>
         <translation>正在使用設定目錄：%1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="776"/>
+        <location filename="../app/application.cpp" line="777"/>
         <source>Torrent name: %1</source>
         <translation>Torrent 名稱：%1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="777"/>
+        <location filename="../app/application.cpp" line="778"/>
         <source>Torrent size: %1</source>
         <translation>Torrent 大小：%1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="778"/>
+        <location filename="../app/application.cpp" line="779"/>
         <source>Save path: %1</source>
         <translation>儲存路徑：%1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="779"/>
+        <location filename="../app/application.cpp" line="780"/>
         <source>The torrent was downloaded in %1.</source>
         <comment>The torrent was downloaded in 1 hour and 20 seconds</comment>
         <translation>Torrent 已於 %1 下載完成。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="781"/>
-        <location filename="../app/application.cpp" line="796"/>
+        <location filename="../app/application.cpp" line="782"/>
+        <location filename="../app/application.cpp" line="797"/>
         <source>Thank you for using qBittorrent.</source>
         <translation>感謝您使用 qBittorrent。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="824"/>
+        <location filename="../app/application.cpp" line="825"/>
         <source>Torrent: %1, sending mail notification</source>
         <translation>Torrent：%1，正在傳送郵件通知</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1040"/>
+        <location filename="../app/application.cpp" line="1049"/>
         <source>Add torrent failed</source>
         <translation>新增 torrent 失敗</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1041"/>
+        <location filename="../app/application.cpp" line="1050"/>
         <source>Couldn&apos;t add torrent &apos;%1&apos;, reason: %2.</source>
         <translation>無法新增 torrent「%1」，理由：%2。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1090"/>
+        <location filename="../app/application.cpp" line="1099"/>
         <source>The WebUI administrator username is: %1</source>
         <translation>WebUI 管理員使用者名稱為：%1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1091"/>
+        <location filename="../app/application.cpp" line="1100"/>
         <source>The WebUI administrator password was not set. A temporary password is provided for this session: %1</source>
         <translation>未設定 WebUI 管理員密碼。為此工作階段提供了臨時密碼：%1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1092"/>
+        <location filename="../app/application.cpp" line="1101"/>
         <source>You should set your own password in program preferences.</source>
         <translation>您應該在程式的偏好設定中設定您自己的密碼。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1098"/>
+        <location filename="../app/application.cpp" line="1107"/>
         <source>The WebUI is disabled! To enable the WebUI, edit the config file manually.</source>
         <translation>WebUI 已停用！要啟用 WebUI，請手動編輯設定檔。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="683"/>
+        <location filename="../app/application.cpp" line="684"/>
         <source>Running external program. Torrent: &quot;%1&quot;. Command: `%2`</source>
         <translation>正在執行外部程式。Torrent：「%1」。指令：「%2」</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="684"/>
+        <location filename="../app/application.cpp" line="685"/>
         <source>Failed to run external program. Torrent: &quot;%1&quot;. Command: `%2`</source>
         <translation>無法執行外部程式。Torrent：「%1」。命令：`%2`</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="786"/>
+        <location filename="../app/application.cpp" line="787"/>
         <source>Torrent &quot;%1&quot; has finished downloading</source>
         <translation>Torrent「%1」已完成下載</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="931"/>
+        <location filename="../app/application.cpp" line="940"/>
         <source>WebUI will be started shortly after internal preparations. Please wait...</source>
         <translation>WebUI 將在內部準備後不久啟動。請稍等...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="967"/>
-        <location filename="../app/application.cpp" line="1129"/>
+        <location filename="../app/application.cpp" line="976"/>
+        <location filename="../app/application.cpp" line="1138"/>
         <source>Loading torrents...</source>
         <translation>正在載入 torrent...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="970"/>
+        <location filename="../app/application.cpp" line="979"/>
         <source>E&amp;xit</source>
         <translation>離開 (&amp;X)</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1022"/>
+        <location filename="../app/application.cpp" line="1031"/>
         <source>I/O Error</source>
         <comment>i.e: Input/Output Error</comment>
         <translation>I/O 錯誤</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1023"/>
+        <location filename="../app/application.cpp" line="1032"/>
         <source>An I/O error occurred for torrent &apos;%1&apos;.
  Reason: %2</source>
         <comment>e.g: An error occurred for torrent &apos;xxx.avi&apos;.
@@ -1755,130 +1751,130 @@
 原因：「%2」</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1035"/>
+        <location filename="../app/application.cpp" line="1044"/>
         <source>Torrent added</source>
         <translation>已新增 Torrent</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1035"/>
+        <location filename="../app/application.cpp" line="1044"/>
         <source>&apos;%1&apos; was added.</source>
         <comment>e.g: xxx.avi was added.</comment>
         <translation>「%1」已新增。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1029"/>
+        <location filename="../app/application.cpp" line="1038"/>
         <source>Download completed</source>
         <translation>下載完成</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="392"/>
+        <location filename="../app/application.cpp" line="393"/>
         <source>qBittorrent %1 started. Process ID: %2</source>
         <comment>qBittorrent v3.2.0alpha started</comment>
         <translation>qBittorrent %1 已啟動。處理程序 ID：%2</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="795"/>
+        <location filename="../app/application.cpp" line="796"/>
         <source>This is a test email.</source>
         <translation>這是測試電子郵件。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="800"/>
+        <location filename="../app/application.cpp" line="801"/>
         <source>Test email</source>
         <translation>測試電子郵件</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1029"/>
+        <location filename="../app/application.cpp" line="1038"/>
         <source>&apos;%1&apos; has finished downloading.</source>
         <comment>e.g: xxx.avi has finished downloading.</comment>
         <translation>「%1」已下載完畢。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1072"/>
+        <location filename="../app/application.cpp" line="1081"/>
         <source>Information</source>
         <translation>資訊</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1077"/>
+        <location filename="../app/application.cpp" line="1086"/>
         <source>To fix the error, you may need to edit the config file manually.</source>
         <translation>要修復錯誤，您可能需要手動編輯設定檔。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1086"/>
+        <location filename="../app/application.cpp" line="1095"/>
         <source>To control qBittorrent, access the WebUI at: %1</source>
         <translation>要控制 qBittorrent，請從 %1 造訪 WebUI</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1129"/>
+        <location filename="../app/application.cpp" line="1138"/>
         <source>Exit</source>
         <translation>離開</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1175"/>
+        <location filename="../app/application.cpp" line="1184"/>
         <source>Recursive download confirmation</source>
         <translation>遞迴下載確認</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1176"/>
+        <location filename="../app/application.cpp" line="1185"/>
         <source>The torrent &apos;%1&apos; contains .torrent files, do you want to proceed with their downloads?</source>
         <translation>Torrent「%1」包含 .torrent 檔案，您想要執行下載作業嗎？</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1182"/>
+        <location filename="../app/application.cpp" line="1191"/>
         <source>Never</source>
         <translation>永不</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1211"/>
+        <location filename="../app/application.cpp" line="1220"/>
         <source>Recursive download .torrent file within torrent. Source torrent: &quot;%1&quot;. File: &quot;%2&quot;</source>
         <translation>在 torrent 中遞迴下載 .torrent 檔案。來源 torrent：「%1」。檔案：「%2」</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1302"/>
+        <location filename="../app/application.cpp" line="1311"/>
         <source>Failed to set physical memory (RAM) usage limit. Error code: %1. Error message: &quot;%2&quot;</source>
         <translation>無法設定實體記憶體使用率限制。錯誤代碼：%1。錯誤訊息：「%2」</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1337"/>
+        <location filename="../app/application.cpp" line="1346"/>
         <source>Failed to set physical memory (RAM) usage hard limit. Requested size: %1. System hard limit: %2. Error code: %3. Error message: &quot;%4&quot;</source>
         <translation>設定實體記憶體 (RAM) 硬性使用量限制失敗。請求大小：%1。系統硬性限制：%2。錯誤代碼：%3。錯誤訊息：「%4」</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1440"/>
+        <location filename="../app/application.cpp" line="1449"/>
         <source>Load Qt translation successful. Locale: %1.</source>
         <translation>載入 Qt 翻譯成功。語言環境：%1。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1444"/>
+        <location filename="../app/application.cpp" line="1455"/>
         <source>Load Qt translation failed. Temporarily falling back to English. Locale not found: %1.</source>
         <translation>Qt 翻譯載入失敗。臨時退回英文。找不到語言環境：%1。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1452"/>
+        <location filename="../app/application.cpp" line="1464"/>
         <source>Load qBittorrent translation successful. Locale: %1.</source>
         <translation>載入 qBittorrent 翻譯成功。語言環境：%1。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1456"/>
+        <location filename="../app/application.cpp" line="1468"/>
         <source>Load qBittorrent translation failed. Temporarily falling back to English. Locale not found: %1.</source>
         <translation>qBittorrent 翻譯載入失敗。臨時退回英文。找不到語言環境：%1。</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1474"/>
+        <location filename="../app/application.cpp" line="1486"/>
         <source>qBittorrent termination initiated</source>
         <translation>qBittorrent 中止操作</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1480"/>
+        <location filename="../app/application.cpp" line="1492"/>
         <source>qBittorrent is shutting down...</source>
         <translation>qBittorrent 正在關閉……</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1508"/>
+        <location filename="../app/application.cpp" line="1520"/>
         <source>Saving torrent progress...</source>
         <translation>正在儲存 torrent 進度…</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1550"/>
+        <location filename="../app/application.cpp" line="1562"/>
         <source>qBittorrent is now ready to exit</source>
         <translation>qBittorrent 已準備好關閉</translation>
     </message>
@@ -2354,14 +2350,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>save_path 無效</translation>
     </message>
     <message>
-        <source>Couldn&apos;t save torrent metadata to &apos;%1&apos;. Error: %2.</source>
-        <translation type="vanished">無法儲存 torrent 詮釋資料至「%1」。錯誤：%2。</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t save torrent resume data to &apos;%1&apos;. Error: %2.</source>
-        <translation type="vanished">無法儲存 torrent 復原資料至「%1」。錯誤：%2。</translation>
-    </message>
-    <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="254"/>
         <source>Couldn&apos;t load torrents queue: %1</source>
         <translation>無法載入 torrent 佇列：%1</translation>
@@ -2376,10 +2364,6 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="432"/>
         <source>Resume data is invalid: neither metadata nor info-hash was found</source>
         <translation>還原資料無效：找不到詮釋資料與資訊雜湊值</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t save data to &apos;%1&apos;. Error: %2</source>
-        <translation type="vanished">無法儲存資料至「%1」。錯誤：%2</translation>
     </message>
 </context>
 <context>
@@ -2469,17 +2453,17 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="566"/>
         <source>Couldn&apos;t save torrent metadata to &apos;%1&apos;. Error: %2.</source>
-        <translation type="unfinished">無法儲存 torrent 詮釋資料至「%1」。錯誤：%2。</translation>
+        <translation>無法儲存 torrent 詮釋資料至「%1」。錯誤：%2。</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="604"/>
         <source>Couldn&apos;t save torrent resume data to &apos;%1&apos;. Error: %2.</source>
-        <translation type="unfinished">無法儲存 torrent 復原資料至「%1」。錯誤：%2。</translation>
+        <translation>無法儲存 torrent 復原資料至「%1」。錯誤：%2。</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="639"/>
         <source>Couldn&apos;t save data to &apos;%1&apos;. Error: %2</source>
-        <translation type="unfinished">無法儲存資料至「%1」。錯誤：%2</translation>
+        <translation>無法儲存資料至「%1」。錯誤：%2</translation>
     </message>
 </context>
 <context>
@@ -2498,8 +2482,8 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
         <source>ON</source>
         <translation>開啟</translation>
     </message>
@@ -2511,8 +2495,8 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
         <source>OFF</source>
         <translation>關閉</translation>
     </message>
@@ -2585,19 +2569,19 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
         <source>Anonymous mode: %1</source>
         <translation>匿名模式：%1</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3940"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3957"/>
         <source>Encryption support: %1</source>
         <translation>加密支援：%1</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
         <source>FORCED</source>
         <translation>強制</translation>
     </message>
@@ -2612,83 +2596,88 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>正在嘗試監聽以下 IP 位置清單：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2523"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2529"/>
         <source>Torrent reached the share ratio limit.</source>
         <translation>Torrent 達到了分享比例限制。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2541"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2547"/>
         <source>Torrent reached the share limit(s).</source>
         <translation>Torrent 已達分享限制。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2562"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2568"/>
         <source>Torrent: &quot;%1&quot;.</source>
         <translation>Torrent：「%1」。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2582"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2588"/>
         <source>Super seeding enabled.</source>
         <translation>超級種子已啟用。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2715"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2721"/>
         <source>Could not remove .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: %3</source>
         <translation>無法移除 .torrent 檔案備份。Torrent：「%1」。檔案：「%2」。理由：%3</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5514"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5537"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3258"/>
+        <source>Failed to add port mapping. Port: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5531"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5554"/>
         <source>Failed to backup .torrent file. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation>.torrent 檔案備份失敗。Torrent：「%1」。目的地：「%2」。理由：「%3」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5543"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5560"/>
         <source>Could not parse backup Magnet URI. Torrent: &quot;%1&quot;. URI: &quot;%2&quot;.</source>
         <translation>無法解析備份的 Magnet URI。Torrent：「%1」。URI：「%2」。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5686"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5703"/>
         <source>Could not move .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;.</source>
         <translation>無法移動 .torrent 檔案備份。Torrent：「%1」。檔案：「%2」。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6419"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6436"/>
         <source>Port forwarding failed. Protocol: %1. Local address: &quot;%2&quot;. Message: &quot;%3&quot;</source>
         <translation>連接埠轉發失敗。協定：%1。本機地址：「%2」。訊息：「%3」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6423"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6440"/>
         <source>Port forwarding failed. Protocol: %1. Message: &quot;%2&quot;</source>
         <translation>連接埠轉發失敗。協定：%1。訊息：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6432"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6449"/>
         <source>Port forwarding succeeded. Protocol: %1. Local address: &quot;%2&quot;. External port: %3. Message: &quot;%4&quot;</source>
         <translation>連接埠轉發成功。協定：%1。本機地址：「%2」。外部連接埠：%3。訊息：「%4」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6436"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6453"/>
         <source>Port forwarding succeeded. Protocol: %1. External port: %2. Message: &quot;%3&quot;</source>
         <translation>連接埠轉發成功。協定：%1。外部連接埠：%2。訊息：「%3」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6873"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6890"/>
         <source>IP banned by libtorrent. IP: %1.</source>
         <translation>被 libtorrent 封鎖的 IP。IP：%1。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7149"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7166"/>
         <source>Failed to load additional trackers from file. Reason: %1</source>
         <translation>從檔案載入額外的 tracker 失敗。理由：%1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2529"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2535"/>
         <source>Torrent reached the seeding time limit.</source>
         <translation>Torrent 達到了種子時間限制。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2535"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2541"/>
         <source>Torrent reached the inactive seeding time limit.</source>
         <translation>Torrent 已達到不活躍種子時間限制。</translation>
     </message>
@@ -2698,12 +2687,12 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>無法載入 torrent。原因：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6772"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6789"/>
         <source>I2P error. Message: &quot;%1&quot;.</source>
         <translation>I2P 錯誤。訊息：「%1」。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3212"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3218"/>
         <source>UPnP/NAT-PMP support: ON</source>
         <translation>UPnP/NAT-PMP 支援：開啟</translation>
     </message>
@@ -2723,206 +2712,206 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>工作階段關閉逾時。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2566"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2572"/>
         <source>Removing torrent.</source>
         <translation>移除 torrent。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2571"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2577"/>
         <source>Removing torrent and deleting its content.</source>
         <translation>移除 torrent 並刪除其內容。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2577"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2583"/>
         <source>Torrent stopped.</source>
         <translation>Torrent 已停止。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2591"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2597"/>
         <source>Torrent content removed. Torrent: &quot;%1&quot;</source>
         <translation>Torrent 內容已移除。Torrent：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2595"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2601"/>
         <source>Failed to remove torrent content. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>移除 torrent 內容失敗。Torrent：「%1」。錯誤：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2723"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2729"/>
         <source>Torrent removed. Torrent: &quot;%1&quot;</source>
         <translation>Torrent 已移除。Torrent：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2915"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2921"/>
         <source>Merging of trackers is disabled</source>
         <translation>合併 tracker 已停用</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2925"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2931"/>
         <source>Trackers cannot be merged because it is a private torrent</source>
         <translation>因為這是私有的 torrent，所以無法合併 tracker</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2936"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2942"/>
         <source>Trackers are merged from new source</source>
         <translation>已經合併來自新來源的 tracker</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3158"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3164"/>
         <source>Failed to add torrent. Reason: &quot;%1&quot;</source>
         <translation>新增 torrent 失敗。理由：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3231"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3237"/>
         <source>UPnP/NAT-PMP support: OFF</source>
         <translation>UPnP/NAT-PMP 支援：關閉</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3338"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3355"/>
         <source>Failed to download torrent metadata. Reason: &quot;%1&quot;</source>
         <translation>下載 torrent 中介資料失敗。理由：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3402"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3419"/>
         <source>Aborted saving resume data. Number of outstanding torrents: %1</source>
         <translation>中止儲存還原資料。未完成的 torrent 數量：%1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3538"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3555"/>
         <source>The configured network address is invalid. Address: &quot;%1&quot;</source>
         <translation>已設定的網路地址無效。地址：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3579"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3613"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3596"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3630"/>
         <source>Failed to find the configured network address to listen on. Address: &quot;%1&quot;</source>
         <translation>找不到指定監聽的網路位址。位址：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3592"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3609"/>
         <source>The configured network interface is invalid. Interface: &quot;%1&quot;</source>
         <translation>已設定的網路介面無效。介面：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4251"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4268"/>
         <source>Tracker list updated</source>
         <translation>Tracker 清單已更新</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4255"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4272"/>
         <source>Failed to update tracker list. Reason: &quot;%1&quot;</source>
         <translation>更新 tracker 清單失敗。理由：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5586"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5603"/>
         <source>Added tracker to torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
         <translation>已新增追蹤器至 torrent。Torrent：「%1」。追蹤器：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5593"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5610"/>
         <source>Removed tracker from torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
         <translation>已從 torrent 移除追蹤器。Torrent：「%1」。追蹤器：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5605"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5622"/>
         <source>Added URL seed to torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
         <translation>已新增 URL 種子到 torrent。Torrent：「%1」。URL：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5611"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5628"/>
         <source>Removed URL seed from torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
         <translation>已從 torrent 移除 URL 種子。Torrent：「%1」。URL：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6901"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6918"/>
         <source>Generate resume data failed. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>無法產生復原資料。Torrent：「%1」。原因：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6917"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6934"/>
         <source>Failed to restore torrent. Files were probably moved or storage isn&apos;t accessible. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
         <translation>無法還原 torrent。檔案可能已被移動或儲存空間無法存取。Torrent：「%1」。原因：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6944"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6961"/>
         <source>File rename failed. Torrent: &quot;%1&quot;, file: &quot;%2&quot;, reason: &quot;%3&quot;</source>
         <translation>無法重新命名檔案。Torrent：「%1」，檔案：「%2」，原因：「%3」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6961"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6978"/>
         <source>Performance alert: %1. More info: %2</source>
         <translation>效能警告：%1。更多資訊：%2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7118"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7135"/>
         <source>Failed to remove partfile. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;.</source>
         <translation>移除 partfile 失敗。Torrent：「%1」。理由：「%2」。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5644"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5661"/>
         <source>Torrent resumed. Torrent: &quot;%1&quot;</source>
         <translation>Torrent 已復原。Torrent：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5860"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5877"/>
         <source>Torrent download finished. Torrent: &quot;%1&quot;</source>
         <translation>Torrent 下載完成。Torrent：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5763"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5780"/>
         <source>Torrent move canceled. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
         <translation>已取消移動 torrent。Torrent：「%1」。來源：「%2」。目標：「%3」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2916"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2926"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2937"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3152"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2922"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2932"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2943"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3158"/>
         <source>Detected an attempt to add a duplicate torrent. Existing torrent: &quot;%1&quot;. Torrent infohash: %2. Result: %3</source>
         <translation>偵測到新增重複 torrent 的嘗試。既有的 torrent：「%1」。Torrent 的資訊雜湊值：%2。結果：%3</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5638"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5655"/>
         <source>Torrent stopped. Torrent: &quot;%1&quot;</source>
         <translation>Torrent 已停止。Torrent：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5774"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5791"/>
         <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: torrent is currently moving to the destination</source>
         <translation>無法將 torrent 加入移動佇列。Torrent：「%1」。來源：「%2」。目標：「%3」。原因：torrent 目前正在移動至目標資料夾</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5783"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5800"/>
         <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot; Destination: &quot;%3&quot;. Reason: both paths point to the same location</source>
         <translation>無法將 torrent 移動加入佇列。Torrent：「%1」。來源：「%2」。目標：「%3」。原因：兩個路徑均指向相同的位置</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5791"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5808"/>
         <source>Enqueued torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
         <translation>已將 torrent 移動加入佇列。Torrent：「%1」。來源：「%2」。目標：「%3」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5818"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5835"/>
         <source>Start moving torrent. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
         <translation>開始移動 torrent。Torrent：「%1」。目標：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5891"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5908"/>
         <source>Failed to save Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>無法儲存分類設定。檔案：「%1」。錯誤：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5938"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5955"/>
         <source>Failed to parse Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>無法解析分類設定。檔案：「%1」。錯誤：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6048"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6065"/>
         <source>Successfully parsed the IP filter file. Number of rules applied: %1</source>
         <translation>成功解析 IP 過濾條件檔案。套用的規則數量：%1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6058"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6075"/>
         <source>Failed to parse the IP filter file</source>
         <translation>無法解析 IP 過濾條件檔案</translation>
     </message>
@@ -2932,123 +2921,123 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation>已還原 torrent。Torrent：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3172"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3178"/>
         <source>Added new torrent. Torrent: &quot;%1&quot;</source>
         <translation>已新增新的 torrent。Torrent：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4386"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4403"/>
         <source>Rejected invalid IP address range while applying the list of banned IP addresses. IP range: &quot;%1&quot;</source>
         <translation>套用封鎖 IP 位址清單時拒絕了無效的 IP 位址範圍。IP 範圍：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6288"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6305"/>
         <source>Torrent errored. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
         <translation>Torrent 錯誤。Torrent：「%1」。錯誤：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6344"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6361"/>
         <source>Torrent is missing SSL parameters. Torrent: &quot;%1&quot;. Message: &quot;%2&quot;</source>
         <translation>Torrent 缺少 SSL 參數。Torrent：「%1」。訊息：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6407"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6424"/>
         <source>File error alert. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
         <translation>檔案錯誤警告。Torrent：「%1」。檔案：「%2」。原因：「%3」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6457"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6474"/>
         <source>IP filter</source>
         <comment>this peer was blocked. Reason: IP filter.</comment>
         <translation>IP 過濾</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6460"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6477"/>
         <source>filtered port (%1)</source>
         <comment>this peer was blocked. Reason: filtered port (8899).</comment>
         <translation>已過濾的連接埠 (%1)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6466"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6483"/>
         <source>privileged port (%1)</source>
         <comment>this peer was blocked. Reason: privileged port (80).</comment>
         <translation>特權連接埠 (%1)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6505"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6522"/>
         <source>URL seed connection failed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Error: &quot;%3&quot;</source>
         <translation>URL 種子連線失敗。Torrent：「%1」。URL：「%2」。錯誤：「%3」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6560"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6577"/>
         <source>BitTorrent session encountered a serious error. Reason: &quot;%1&quot;</source>
         <translation>BitTorrent 工作階段遇到嚴重錯誤。理由：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6758"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6775"/>
         <source>SOCKS5 proxy error. Address: %1. Message: &quot;%2&quot;.</source>
         <translation>SOCKS5 代理伺服器錯誤。地址：%1。訊息：「%2」。</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6463"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6480"/>
         <source>%1 mixed mode restrictions</source>
         <comment>this peer was blocked. Reason: I2P mixed mode restrictions.</comment>
         <translation>%1 混合模式限制</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5930"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5947"/>
         <source>Failed to load Categories. %1</source>
         <translation>載入分類失敗。%1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5945"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5962"/>
         <source>Failed to load Categories configuration. File: &quot;%1&quot;. Error: &quot;Invalid data format&quot;</source>
         <translation>載入分類設定失敗。檔案：「%1」。錯誤：「無效的資料格式」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6469"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6486"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: uTP is disabled.</comment>
         <translation>%1 已停用</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6472"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6489"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: TCP is disabled.</comment>
         <translation>%1 已停用</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6511"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6528"/>
         <source>Received error message from URL seed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Message: &quot;%3&quot;</source>
         <translation>從 URL 種子收到錯誤訊息。Torrent：「%1」。URL：「%2」。訊息：「%3」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6520"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6537"/>
         <source>Successfully listening on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;</source>
         <translation>成功監聽 IP。IP：「%1」。連接埠：「%2/%3」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6527"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6544"/>
         <source>Failed to listen on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;. Reason: &quot;%4&quot;</source>
         <translation>無法監聽該 IP 位址。IP：「%1」。連接埠：「%2/%3」。原因：「%4」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6539"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6556"/>
         <source>Detected external IP. IP: &quot;%1&quot;</source>
         <translation>偵測到外部 IP。IP：「%1」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6685"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6702"/>
         <source>Error: Internal alert queue is full and alerts are dropped, you might see degraded performance. Dropped alert type: &quot;%1&quot;. Message: &quot;%2&quot;</source>
         <translation>錯誤：內部警告佇列已滿，警告已被丟棄，您可能會發現效能變差。被丟棄的警告類型：「%1」。訊息：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6701"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6718"/>
         <source>Moved torrent successfully. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
         <translation>已成功移動 torrent。Torrent：「%1」。目標：「%2」</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6718"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6735"/>
         <source>Failed to move torrent. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: &quot;%4&quot;</source>
         <translation>無法移動 torrent。Torrent：「%1」。來源：「%2」。目標：「%3」。原因：「%4」</translation>
     </message>
@@ -3573,7 +3562,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation type="vanished">記住選擇</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.ui" line="77"/>
+        <location filename="../gui/deletionconfirmationdialog.ui" line="71"/>
         <source>Also remove the content files</source>
         <translation>也移除內容檔案</translation>
     </message>
@@ -3598,7 +3587,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
         <translation type="vanished">移除 torrent</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.ui" line="87"/>
+        <location filename="../gui/deletionconfirmationdialog.ui" line="81"/>
         <source>This choice is remembered for the next removal.</source>
         <translation>此選擇將在下次移除時被記住。</translation>
     </message>
@@ -3837,22 +3826,22 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
 <context>
     <name>GUIAddTorrentManager</name>
     <message>
-        <location filename="../gui/guiaddtorrentmanager.cpp" line="116"/>
+        <location filename="../gui/guiaddtorrentmanager.cpp" line="117"/>
         <source>Downloading torrent... Source: &quot;%1&quot;</source>
         <translation>正在下載 torrent……來源：「%1」</translation>
     </message>
     <message>
-        <location filename="../gui/guiaddtorrentmanager.cpp" line="222"/>
+        <location filename="../gui/guiaddtorrentmanager.cpp" line="223"/>
         <source>Torrent is already present</source>
         <translation>Torrent 已經存在</translation>
     </message>
     <message>
-        <location filename="../gui/guiaddtorrentmanager.cpp" line="228"/>
+        <location filename="../gui/guiaddtorrentmanager.cpp" line="229"/>
         <source>Trackers cannot be merged because it is a private torrent.</source>
         <translation>因為這是私有的 torrent，所以無法合併 tracker。</translation>
     </message>
     <message>
-        <location filename="../gui/guiaddtorrentmanager.cpp" line="234"/>
+        <location filename="../gui/guiaddtorrentmanager.cpp" line="235"/>
         <source>Torrent &apos;%1&apos; is already in the transfer list. Do you want to merge trackers from new source?</source>
         <translation>Torrent「%1」已經在傳輸清單中。您想合併來自新來源的追蹤者嗎？</translation>
     </message>
@@ -9124,22 +9113,22 @@ Save anyway?</source>
 <context>
     <name>Plugin</name>
     <message>
-        <location filename="../base/plugins/plugin.cpp" line="60"/>
+        <location filename="../base/plugins/plugin.cpp" line="59"/>
         <source>Timed out.</source>
         <translation>逾時。</translation>
     </message>
     <message>
-        <location filename="../base/plugins/plugin.cpp" line="74"/>
+        <location filename="../base/plugins/plugin.cpp" line="73"/>
         <source>Failed to allocate Lua state.</source>
         <translation>無法分配 Lua 狀態。</translation>
     </message>
     <message>
-        <location filename="../base/plugins/plugin.cpp" line="132"/>
+        <location filename="../base/plugins/plugin.cpp" line="131"/>
         <source>Plugin name is missing or invalid.</source>
         <translation>缺少或無效的外掛程式名稱。</translation>
     </message>
     <message>
-        <location filename="../base/plugins/plugin.cpp" line="140"/>
+        <location filename="../base/plugins/plugin.cpp" line="139"/>
         <source>Plugin version is missing or invalid.</source>
         <translation>缺少或無效的外掛程式版本。</translation>
     </message>
@@ -9546,7 +9535,11 @@ Those plugins were disabled.</source>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="479"/>
-        <location filename="../base/plugins/pluginsengine.cpp" line="517"/>
+        <source>Failed to call the plugin. Plugin: %1. Function: %2. Reason: %3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/plugins/pluginsengine.cpp" line="518"/>
         <source>Failed to call the plugin. Plugin: %1. Reason: %2</source>
         <translation>呼叫外掛程式失敗。外掛程式：%1。理由：%2</translation>
     </message>
@@ -10571,10 +10564,6 @@ Those plugins were disabled.</source>
 <context>
     <name>SearchJobWidget</name>
     <message>
-        <source>Results(xxx)</source>
-        <translation type="vanished">結果 (xxx)</translation>
-    </message>
-    <message>
         <location filename="../gui/search/searchjobwidget.ui" line="40"/>
         <source>Search in:</source>
         <translation>搜尋：</translation>
@@ -10859,6 +10848,10 @@ Those plugins were disabled.</source>
         <location filename="../gui/search/searchjobwidget.cpp" line="808"/>
         <source>Unknown</source>
         <translation>未知</translation>
+    </message>
+    <message>
+        <source>Results(xxx)</source>
+        <translation type="vanished">結果 (xxx)</translation>
     </message>
 </context>
 <context>
@@ -11408,82 +11401,82 @@ Click the &quot;Search plugins...&quot; button at the top right of the window to
         <translation>不要再顯示</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="118"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="112"/>
         <source>qBittorrent will now exit.</source>
         <translation>qBittorrent 現在關閉。</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="119"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="113"/>
         <source>E&amp;xit Now</source>
         <translation>現在離開 (&amp;X)</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="120"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="114"/>
         <source>Exit confirmation</source>
         <translation>確認離開</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="123"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="117"/>
         <source>The computer is going to shutdown.</source>
         <translation>電腦將關機。</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="124"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="118"/>
         <source>&amp;Shutdown Now</source>
         <translation>現在關機 (&amp;S)</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="125"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="119"/>
         <source>Shutdown confirmation</source>
         <translation>確認關機</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="128"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="122"/>
         <source>The computer is going to enter suspend mode.</source>
         <translation>電腦將暫停。</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="129"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="123"/>
         <source>&amp;Suspend Now</source>
         <translation>現在暫停 (&amp;S)</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="130"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="124"/>
         <source>Suspend confirmation</source>
         <translation>確認暫停</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="133"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="127"/>
         <source>The computer is going to enter hibernation mode.</source>
         <translation>電腦將休眠。</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="134"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="128"/>
         <source>&amp;Hibernate Now</source>
         <translation>現在休眠 (&amp;H)</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="135"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="129"/>
         <source>Hibernate confirmation</source>
         <translation>確認休眠</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="138"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="132"/>
         <source>The computer is going to reboot.</source>
         <translation>電腦即將重新啟動。</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="139"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="133"/>
         <source>&amp;Reboot Now</source>
         <translation>立即重啟(&amp;R)</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="140"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="134"/>
         <source>Reboot confirmation</source>
         <translation>重啟確認</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="150"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="144"/>
         <source>You can cancel the action within %1 seconds.</source>
         <translation>可在 %1 秒內取消。</translation>
     </message>
@@ -11785,10 +11778,6 @@ Click the &quot;Search plugins...&quot; button at the top right of the window to
         <translation>總佇列大小：</translation>
     </message>
     <message>
-        <source>%1 ms</source>
-        <translation type="vanished">%1 毫秒</translation>
-    </message>
-    <message>
         <location filename="../gui/statsdialog.cpp" line="174"/>
         <source>Copy</source>
         <translation>複製</translation>
@@ -11995,7 +11984,7 @@ Click the &quot;Search plugins...&quot; button at the top right of the window to
     <message>
         <location filename="../gui/statsdialog.cpp" line="536"/>
         <source>%1 μs</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 微秒</translation>
     </message>
 </context>
 <context>
@@ -12540,7 +12529,7 @@ Please choose a different name and try again.</source>
         <translation>名稱無效：「%1」</translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/torrentcontentmodel.cpp" line="791"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="804"/>
         <source>Failed to rename folder &apos;%1&apos; to &apos;%2&apos;. There are %n file(s) left in the old folder.</source>
         <translation>
             <numerusform>無法將資料夾「%1」重新命名為「%2」。舊資料夾中還剩 %n 個檔案。</numerusform>
@@ -14896,21 +14885,21 @@ Please choose a different name and try again.</source>
 <context>
     <name>Upgrade</name>
     <message>
-        <location filename="../app/upgrade.cpp" line="64"/>
+        <location filename="../app/upgrade.cpp" line="65"/>
         <source>Migrate preferences failed: WebUI https, file: &quot;%1&quot;, error: &quot;%2&quot;</source>
         <translation>遷移偏好設定失敗：WebUI https，檔案：「%1」，錯誤：「%2」</translation>
     </message>
     <message>
-        <location filename="../app/upgrade.cpp" line="79"/>
+        <location filename="../app/upgrade.cpp" line="80"/>
         <source>Migrated preferences: WebUI https, exported data to file: &quot;%1&quot;</source>
         <translation>已遷移偏好設定：WebUI https，已匯出資料到檔案：「%1」</translation>
     </message>
     <message>
-        <location filename="../app/upgrade.cpp" line="176"/>
-        <location filename="../app/upgrade.cpp" line="209"/>
-        <location filename="../app/upgrade.cpp" line="242"/>
-        <location filename="../app/upgrade.cpp" line="413"/>
-        <location filename="../app/upgrade.cpp" line="514"/>
+        <location filename="../app/upgrade.cpp" line="177"/>
+        <location filename="../app/upgrade.cpp" line="210"/>
+        <location filename="../app/upgrade.cpp" line="243"/>
+        <location filename="../app/upgrade.cpp" line="414"/>
+        <location filename="../app/upgrade.cpp" line="515"/>
         <source>Invalid value found in configuration file, reverting it to default. Key: &quot;%1&quot;. Invalid value: &quot;%2&quot;.</source>
         <translation>設定檔中有無效的值，將其還原為預設值。鍵：「%1」。無效的值：「%2」。</translation>
     </message>

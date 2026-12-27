@@ -4798,10 +4798,6 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
         <translation>Traductors</translation>
     </message>
     <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">El qBittorrent s'ha construït amb les biblioteques següents:</translation>
-    </message>
-    <message>
         <source>Nationality:</source>
         <translation>Nacionalitat:</translation>
     </message>
@@ -4855,7 +4851,7 @@ Useu ";" per separar les entrades. Podeu usar el comodí "*".</translation>
     </message>
     <message>
         <source>qBittorrent is using the following libraries:</source>
-        <translation type="unfinished" />
+        <translation>El qBittorrent usa les biblioteques següents:</translation>
     </message>
     <message>
         <source>N/A</source>

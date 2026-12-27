@@ -46,6 +46,7 @@ SectionEnd
 Section "un.$(remove_registry)" ;"un.Remove registry keys"
   SectionIn RO
   ; Remove registry keys
+  DeleteRegValue HKCU "Software\Microsoft\Windows\CurrentVersion\Run" "qBittorrent"
   DeleteRegKey HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\qBittorrent"
   DeleteRegKey HKLM "Software\qBittorrent"
   DeleteRegKey HKLM "Software\qBittorrent-ke"

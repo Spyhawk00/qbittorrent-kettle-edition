@@ -4798,10 +4798,6 @@ Per dividere voci multiple usa ';' . Si può usare il carattere jolly '*'.</tran
         <translation>Traduttori</translation>
     </message>
     <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">qBittorrent è stato costruito con le seguenti librerie:</translation>
-    </message>
-    <message>
         <source>Nationality:</source>
         <translation>Nazionalità:</translation>
     </message>
@@ -4855,7 +4851,7 @@ Per dividere voci multiple usa ';' . Si può usare il carattere jolly '*'.</tran
     </message>
     <message>
         <source>qBittorrent is using the following libraries:</source>
-        <translation type="unfinished" />
+        <translation>qBittorrent usa le seguenti librerie:</translation>
     </message>
     <message>
         <source>N/A</source>

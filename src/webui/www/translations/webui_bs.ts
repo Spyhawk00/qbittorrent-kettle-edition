@@ -4798,10 +4798,6 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
         <translation>Prevodioci</translation>
     </message>
     <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">qBittorent je izgrađen sa sljedećim programskim jezicima:</translation>
-    </message>
-    <message>
         <source>Nationality:</source>
         <translation>Nacionalnost:</translation>
     </message>
@@ -4855,7 +4851,7 @@ Koristite ';' za razdvajanje više unosa. Možete koristiti džoker '*'.</transl
     </message>
     <message>
         <source>qBittorrent is using the following libraries:</source>
-        <translation type="unfinished" />
+        <translation>qBittorrent koristi sljedeće biblioteke:</translation>
     </message>
     <message>
         <source>N/A</source>

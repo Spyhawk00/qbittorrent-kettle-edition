@@ -4800,10 +4800,6 @@ Platzhalter „*“ kann verwendet werden.</translation>
         <translation>Übersetzer</translation>
     </message>
     <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">qBittorrent wurde unter Verwendung folgender Bibliotheken erstellt:</translation>
-    </message>
-    <message>
         <source>Nationality:</source>
         <translation>Nationalität:</translation>
     </message>
@@ -4857,7 +4853,7 @@ Platzhalter „*“ kann verwendet werden.</translation>
     </message>
     <message>
         <source>qBittorrent is using the following libraries:</source>
-        <translation type="unfinished" />
+        <translation>qBittorrent verwendet folgende Bibliotheken:</translation>
     </message>
     <message>
         <source>N/A</source>

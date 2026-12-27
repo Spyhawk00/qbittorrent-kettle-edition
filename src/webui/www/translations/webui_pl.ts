@@ -4798,10 +4798,6 @@ Użyj ';' do rozdzielania wielu wpisów. Można użyć wieloznacznika '*'.</tran
         <translation>Tłumacze</translation>
     </message>
     <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">qBittorrent został stworzony z wykorzystaniem następujących bibliotek:</translation>
-    </message>
-    <message>
         <source>Nationality:</source>
         <translation>Narodowość:</translation>
     </message>
@@ -4855,7 +4851,7 @@ Użyj ';' do rozdzielania wielu wpisów. Można użyć wieloznacznika '*'.</tran
     </message>
     <message>
         <source>qBittorrent is using the following libraries:</source>
-        <translation type="unfinished" />
+        <translation>qBittorrent korzysta z następujących bibliotek:</translation>
     </message>
     <message>
         <source>N/A</source>

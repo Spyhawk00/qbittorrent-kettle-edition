@@ -6,12 +6,12 @@
     <message>
         <location filename="../webui/api/apicontroller.cpp" line="60"/>
         <source>Endpoint does not exist</source>
-        <translation>Galamērķis nepastāv</translation>
+        <translation>Galapunkts nepastāv</translation>
     </message>
     <message>
         <location filename="../webui/api/apicontroller.cpp" line="87"/>
         <source>Missing required parameters: %1</source>
-        <translation>Trūkst nepieciešamo vērtību: %1</translation>
+        <translation>Trūkst obligāto parametru: %1</translation>
     </message>
 </context>
 <context>
@@ -63,7 +63,7 @@
     <message>
         <location filename="../gui/aboutdialog.ui" line="257"/>
         <source>Original author</source>
-        <translation>Programmas radītājs</translation>
+        <translation>Sākotnējais autors</translation>
     </message>
     <message>
         <location filename="../gui/aboutdialog.ui" line="284"/>
@@ -88,26 +88,22 @@
     <message>
         <location filename="../gui/aboutdialog.ui" line="422"/>
         <source>Software Used</source>
-        <translation>Programmatūra</translation>
+        <translation>Izmantotā programmatūra</translation>
     </message>
     <message>
         <location filename="../gui/aboutdialog.ui" line="430"/>
         <source>qBittorrent is using the following libraries:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">Šī qBittorrent versija tika uzbūvēta, izmantojot šīs bibliotēkas:</translation>
+        <translation>qBittorrent izmanto šīs bibliotēkas:</translation>
     </message>
     <message>
         <location filename="../gui/aboutdialog.ui" line="450"/>
         <source>Copy to clipboard</source>
-        <translation>Kopēt uz starpliktuvi</translation>
+        <translation>Kopēt starpliktuvē</translation>
     </message>
     <message>
         <location filename="../gui/aboutdialog.cpp" line="79"/>
         <source>An advanced BitTorrent client programmed in C++, based on Qt toolkit and libtorrent-rasterbar.</source>
-        <translation>Moderns BitTorrent klients programmēts C++ valodā, veidots uz Qt toolkit un libtorrent-rasterbar bāzes.</translation>
+        <translation>Moderns BitTorrent klients, kas rakstīts C++ valodā un balstīts uz Qt rīkkopu un libtorrent-rasterbar.</translation>
     </message>
     <message>
         <location filename="../gui/aboutdialog.cpp" line="81"/>
@@ -126,24 +122,24 @@
     <message>
         <location filename="../gui/aboutdialog.cpp" line="84"/>
         <source>Bug Tracker:</source>
-        <translation>Par kļūmēm:</translation>
+        <translation>Kļūdu izsekotājs:</translation>
     </message>
     <message>
         <location filename="../gui/aboutdialog.cpp" line="132"/>
         <location filename="../gui/aboutdialog.cpp" line="188"/>
         <source>Lua:</source>
-        <translation type="unfinished"></translation>
+        <translation>Lua:</translation>
     </message>
     <message>
         <location filename="../gui/aboutdialog.cpp" line="144"/>
         <location filename="../gui/aboutdialog.cpp" line="189"/>
         <source>LuaBridge:</source>
-        <translation type="unfinished"></translation>
+        <translation>LuaBridge:</translation>
     </message>
     <message>
         <location filename="../gui/aboutdialog.cpp" line="158"/>
         <source>The free IP to Country Lite database by DB-IP is used for resolving the countries of peers. The database is licensed under the Creative Commons Attribution 4.0 International License</source>
-        <translation>Bezmaksas &quot;Valsts pēc IP&quot; kompaktā datubāze (IP to Country Lite) no DB-IP tiek izmantota, lai pēc IP adresēm noteiktu un parādītu jums koplietotāju valstis. Datubāze ir licencēta zem Attiecinājums 4.0 Starptautisks (CC BY 4.0)</translation>
+        <translation>Dalībnieku valstu noteikšanai tiek izmantota bezmaksas DB-IP datubāze „IP to Country Lite”. Datubāze ir licencēta saskaņā ar Creative Commons Attiecinājums 4.0 Starptautisko licenci</translation>
     </message>
     <message>
         <location filename="../gui/aboutdialog.ui" line="109"/>
@@ -250,7 +246,7 @@
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="200"/>
         <source>Set as default category</source>
-        <translation>Uzstādīt kā noklusēto kategoriju</translation>
+        <translation>Iestatīt kā noklusējuma kategoriju</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="175"/>
@@ -260,37 +256,37 @@
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="249"/>
         <source>Start torrent</source>
-        <translation>Sākt lejupielādi</translation>
+        <translation>Sākt torentu</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="381"/>
         <source>Torrent information</source>
-        <translation>Torrenta informācija</translation>
+        <translation>Torenta informācija</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="122"/>
         <source>Use another path for incomplete torrent</source>
-        <translation>Izmantot citu vietu nepabeigtiem torrentiem</translation>
+        <translation>Izmantot citu vietu nepabeigtam torentam</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="167"/>
         <source>Torrent options</source>
-        <translation>Torrenta iestatījumi</translation>
+        <translation>Torenta opcijas</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="209"/>
         <source>Tags:</source>
-        <translation>Atzīmes:</translation>
+        <translation>Birkas:</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="225"/>
         <source>Click [...] button to add/remove tags.</source>
-        <translation>Spied [...] pogu, lai pievienotu/noņemtu atzīmes.</translation>
+        <translation>Noklikšķiniet uz pogas [...], lai pievienotu/noņemtu birkas.</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="235"/>
         <source>Add/remove tags</source>
-        <translation>Pievienot/Noņemt atzīmi</translation>
+        <translation>Pievienot/noņemt birkas</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="238"/>
@@ -300,50 +296,50 @@
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="258"/>
         <source>Stop condition:</source>
-        <translation>Aptstādināšanas nosacījumi:</translation>
+        <translation>Apturēšanas nosacījums:</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="228"/>
         <location filename="../gui/addnewtorrentdialog.cpp" line="233"/>
         <source>None</source>
-        <translation>Nevienu</translation>
+        <translation>Nav</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="229"/>
         <location filename="../gui/addnewtorrentdialog.cpp" line="425"/>
         <source>Metadata received</source>
-        <translation>Metadati ielādēti</translation>
+        <translation>Saņemti metadati</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="230"/>
         <source>Torrents that have metadata initially will be added as stopped.</source>
-        <translation>Torrenti, kuriem ir metadati tiks pievienoti apstādināti.</translation>
+        <translation>Torenti, kuriem metadati ir jau sākumā, tiks pievienoti apturēti.</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="231"/>
         <location filename="../gui/addnewtorrentdialog.cpp" line="234"/>
         <source>Files checked</source>
-        <translation>Faili pārbaudīti</translation>
+        <translation>Datnes pārbaudītas</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="283"/>
         <source>Add to top of queue</source>
-        <translation>Novietot saraksta augšā</translation>
+        <translation>Pievienot rindas sākumā</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="290"/>
         <source>Seed mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Došanas režīms</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="293"/>
         <source>&lt;p&gt;If set, qBittorrent will assume that all files are present for this torrent and that they all match the hashes in the torrent file. The use case for this mode is if a torrent is created and seeded, or if the user already knows that all the files are complete, this is a way to perform only basic file checks and skip initial hash checks.&lt;/p&gt;&lt;p&gt;The piece hash will be checked when it is requested for the first time by a peer. If a hash check fails, all files in this torrent will be rechecked.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Ja iestatīts, qBittorrent pieņems, ka visas šī torenta datnes ir pieejamas un atbilst torenta datnē esošajām jaucējvērtībām. Šis režīms noder, ja torents ir izveidots un tiek dots vai ja lietotājs jau zina, ka visas datnes ir pilnīgas: tā var veikt tikai pamata datņu pārbaudi un izlaist sākotnējo jaucējvērtību pārbaudi.&lt;/p&gt;&lt;p&gt;Gabala jaucējvērtība tiks pārbaudīta, kad kāds dalībnieks to pieprasīs pirmoreiz. Ja jaucējvērtības pārbaude neizdodas, visas šī torenta datnes tiks pārbaudītas no jauna.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="314"/>
         <source>When checked, the .torrent file will not be deleted regardless of the settings at the &quot;Download&quot; page of the Options dialog</source>
-        <translation>Ja atzīmēts, .torrent fails netiks dzēsts, neņemot vērā &quot;Lejupielādes&quot; lappuses iestatījumus</translation>
+        <translation>Ja atzīmēts, .torrent datne netiks dzēsta neatkarīgi no iestatījumiem opciju dialoglodziņa lappusē „Lejupielādes”</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="328"/>
@@ -353,7 +349,7 @@
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="339"/>
         <source>Original</source>
-        <translation>Oriģinālais</translation>
+        <translation>Sākotnējais</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="344"/>
@@ -368,7 +364,7 @@
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="407"/>
         <source>Info hash v1:</source>
-        <translation>Jaucējkods v1:</translation>
+        <translation>Informācijas jaucējvērtība v1:</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="387"/>
@@ -388,32 +384,32 @@
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="74"/>
         <source>Torrent Management Mode:</source>
-        <translation>Torrenta pārvaldības režīms:</translation>
+        <translation>Torenta pārvaldības režīms:</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="81"/>
         <source>Automatic mode means that various torrent properties(eg save path) will be decided by the associated category</source>
-        <translation>Automātiskais režīms nozīmē, ka torrenta īpašības (piem. saglabāšanas vieta), tiks piešķirta atbilstoši izvēlētajai kategorijai. </translation>
+        <translation>Automātiskais režīms nozīmē, ka dažādas torenta īpašības (piem., saglabāšanas vietu) noteiks piesaistītā kategorija</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="85"/>
         <source>Manual</source>
-        <translation>Manuāli</translation>
+        <translation>Manuāls</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="90"/>
         <source>Automatic</source>
-        <translation>Automātiski</translation>
+        <translation>Automātisks</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="155"/>
         <source>Remember last used save path</source>
-        <translation>Atcerēties pēdējo norādīto saglabāšanas vietu</translation>
+        <translation>Atcerēties pēdējo saglabāšanas vietu</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="317"/>
         <source>Do not delete .torrent file</source>
-        <translation>Neizdzēst .torrent failu</translation>
+        <translation>Nedzēst .torrent datni</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="300"/>
@@ -423,32 +419,32 @@
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="307"/>
         <source>Download first and last pieces first</source>
-        <translation>Vispirms ielādēt pirmās un pēdējās daļiņas</translation>
+        <translation>Vispirms lejupielādēt pirmo un pēdējo gabalu</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="421"/>
         <source>Info hash v2:</source>
-        <translation>Jaucējkods v2:</translation>
+        <translation>Informācijas jaucējvērtība v2:</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="510"/>
         <source>Select All</source>
-        <translation>Izvēlēties visus</translation>
+        <translation>Atlasīt visu</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="517"/>
         <source>Select None</source>
-        <translation>Neizvēlēties nevienu</translation>
+        <translation>Noņemt atlasi</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.ui" line="620"/>
         <source>Save as .torrent file...</source>
-        <translation>Saglabāt kā .torrent failu...</translation>
+        <translation>Saglabāt kā .torrent datni...</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="631"/>
         <source>I/O Error</source>
-        <translation>Ievades/izvades kļūda</translation>
+        <translation>I/O kļūda</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="453"/>
@@ -481,27 +477,27 @@
         <location filename="../gui/addnewtorrentdialog.cpp" line="220"/>
         <location filename="../gui/addnewtorrentdialog.cpp" line="224"/>
         <source>Choose save path</source>
-        <translation>Izvēlieties vietu, kur saglabāt</translation>
+        <translation>Izvēlieties saglabāšanas vietu</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="228"/>
         <source>No stop condition is set.</source>
-        <translation>Aptstādināšanas nosacījumi nav izvēlēti</translation>
+        <translation>Apturēšanas nosacījums nav iestatīts.</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="229"/>
         <source>Torrent will stop after metadata is received.</source>
-        <translation>Torrents tiks apstādināts pēc metadatu ielādes. </translation>
+        <translation>Torents tiks apturēts pēc metadatu saņemšanas.</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="231"/>
         <source>Torrent will stop after files are initially checked.</source>
-        <translation>Torrents tiks apstādināts pēc sākotnējo failu pārbaudes.</translation>
+        <translation>Torents tiks apturēts pēc sākotnējās datņu pārbaudes.</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="232"/>
         <source>This will also download metadata if it wasn&apos;t there initially.</source>
-        <translation>Tas ielādēs arī metadatus, ja to nebija jau sākotnēji. </translation>
+        <translation>Tiks lejupielādēti arī metadati, ja to sākotnēji nebija.</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="355"/>
@@ -517,12 +513,12 @@
         <location filename="../gui/addnewtorrentdialog.cpp" line="438"/>
         <location filename="../gui/addnewtorrentdialog.cpp" line="439"/>
         <source>N/A</source>
-        <translation>Nav zināms</translation>
+        <translation>—</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="541"/>
         <source>%1 (Free space on disk: %2)</source>
-        <translation>%1 (Brīvās vietas diskā: %2)</translation>
+        <translation>%1 (brīvā vieta diskā: %2)</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="542"/>
@@ -533,37 +529,37 @@
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="618"/>
         <source>Torrent file (*%1)</source>
-        <translation>Torrenta fails (*%1)</translation>
+        <translation>Torenta datne (*%1)</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="620"/>
         <source>Save as torrent file</source>
-        <translation>Saglabāt kā torrenta failu</translation>
+        <translation>Saglabāt kā torenta datni</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="632"/>
         <source>Couldn&apos;t export torrent metadata file &apos;%1&apos;. Reason: %2.</source>
-        <translation>Neizdevās saglabāt torrenta metadatu failu &apos;%1&apos;. Iemesls: %2</translation>
+        <translation>Neizdevās eksportēt torenta metadatu datni „%1”. Iemesls: %2.</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="742"/>
         <source>Invalid save path</source>
-        <translation type="unfinished"></translation>
+        <translation>Nederīga saglabāšanas vieta</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="743"/>
         <source>The &quot;Save at&quot; path contains invalid characters.</source>
-        <translation type="unfinished"></translation>
+        <translation>Saglabāšanas vietā „Saglabāt šeit” ir nederīgas rakstzīmes.</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="824"/>
         <source>Cannot create v2 torrent until its data is fully downloaded.</source>
-        <translation>Nevar izveidot v2 torrentu kamēr tā datu pilna lejupielāde nav pabeigta. </translation>
+        <translation>Nevar izveidot v2 torentu, kamēr tā dati nav pilnībā lejupielādēti.</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="240"/>
         <source>Filter files...</source>
-        <translation>Meklēt failos...</translation>
+        <translation>Filtrēt datnes...</translation>
     </message>
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="803"/>
@@ -573,7 +569,7 @@
     <message>
         <location filename="../gui/addnewtorrentdialog.cpp" line="807"/>
         <source>Metadata retrieval complete</source>
-        <translation>Metadatu ielāde pabeigta</translation>
+        <translation>Metadatu izgūšana pabeigta</translation>
     </message>
 </context>
 <context>
@@ -581,32 +577,32 @@
     <message>
         <location filename="../base/addtorrentmanager.cpp" line="66"/>
         <source>Downloading torrent... Source: &quot;%1&quot;</source>
-        <translation>Lejupielāde torrentu.... Avots: &quot;%1&quot;</translation>
+        <translation>Lejupielādē torentu... Avots: „%1”</translation>
     </message>
     <message>
         <location filename="../base/addtorrentmanager.cpp" line="173"/>
         <source>Failed to add torrent. Source: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
-        <translation>Neizdevās ielādēt torrentu. Avots: &quot;%1&quot;. Iemesls: &quot;%2&quot;</translation>
+        <translation>Neizdevās pievienot torentu. Avots: „%1”. Iemesls: „%2”</translation>
     </message>
     <message>
         <location filename="../base/addtorrentmanager.cpp" line="191"/>
         <source>Merging of trackers is disabled</source>
-        <translation>Trakeru apvienošanas iespēja ir atslēgta</translation>
+        <translation>Trakeru apvienošana ir atspējota</translation>
     </message>
     <message>
         <location filename="../base/addtorrentmanager.cpp" line="195"/>
         <source>Trackers cannot be merged because it is a private torrent</source>
-        <translation>Trakerus nevar apvienot, jo torrents ir privāts.</translation>
+        <translation>Trakerus nevar apvienot, jo torents ir privāts</translation>
     </message>
     <message>
         <location filename="../base/addtorrentmanager.cpp" line="202"/>
         <source>Trackers are merged from new source</source>
-        <translation>Pievienots trakeris no jaunā avota</translation>
+        <translation>Trakeri apvienoti no jaunā avota</translation>
     </message>
     <message>
         <location filename="../base/addtorrentmanager.cpp" line="205"/>
         <source>Detected an attempt to add a duplicate torrent. Source: %1. Existing torrent: &quot;%2&quot;. Torrent infohash: %3. Result: %4</source>
-        <translation type="unfinished"></translation>
+        <translation>Konstatēts mēģinājums pievienot torenta dublikātu. Avots: %1. Esošais torents: „%2”. Torenta informācijas jaucējvērtība: %3. Rezultāts: %4</translation>
     </message>
 </context>
 <context>
@@ -614,17 +610,17 @@
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="14"/>
         <source>Form</source>
-        <translation>Forma</translation>
+        <translation>Veidlapa</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="22"/>
         <source>Torrent Management Mode:</source>
-        <translation>Torrenta pārvaldības režīms:</translation>
+        <translation>Torenta pārvaldības režīms:</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="29"/>
         <source>Automatic mode means that various torrent properties(eg save path) will be decided by the associated category</source>
-        <translation>Automātiskais režīms nozīmē, ka vairākas torrenta īpašības (piem. saglabāšanas vieta), tiks iestatītas atbilstoši izvēlētajai kategorijai</translation>
+        <translation>Automātiskais režīms nozīmē, ka dažādas torenta īpašības (piem., saglabāšanas vietu) noteiks piesaistītā kategorija</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="51"/>
@@ -634,12 +630,12 @@
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="62"/>
         <source>Note: the current defaults are displayed for reference.</source>
-        <translation>Piezīme: pašreizējie noklusējuma iestatījumi tiek parādīti atsaucei. </translation>
+        <translation>Piezīme: atsaucei tiek rādīti pašreizējie noklusējumi.</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="74"/>
         <source>Use another path for incomplete torrents:</source>
-        <translation>Izmantot citu vietu nepabeigtiem torrentiem:</translation>
+        <translation>Izmantot citu vietu nepabeigtiem torentiem:</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="107"/>
@@ -649,17 +645,17 @@
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="147"/>
         <source>Tags:</source>
-        <translation>Atzīmes:</translation>
+        <translation>Birkas:</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="163"/>
         <source>Click [...] button to add/remove tags.</source>
-        <translation>Spied [...] pogu, lai pievienotu/noņemtu atzīmes.</translation>
+        <translation>Noklikšķiniet uz pogas [...], lai pievienotu/noņemtu birkas.</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="173"/>
         <source>Add/remove tags</source>
-        <translation>Pievienot/Noņemt atzīmi</translation>
+        <translation>Pievienot/noņemt birkas</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="176"/>
@@ -669,7 +665,7 @@
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="209"/>
         <source>Start torrent:</source>
-        <translation>Sākt lejupielādi:</translation>
+        <translation>Sākt torentu:</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="247"/>
@@ -679,33 +675,33 @@
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="285"/>
         <source>Stop condition:</source>
-        <translation>Aptstādināšanas nosacījumi:</translation>
+        <translation>Apturēšanas nosacījums:</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="323"/>
         <source>Add to top of queue:</source>
-        <translation>Novietot saraksta augšā:</translation>
+        <translation>Pievienot rindas sākumā:</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="346"/>
         <source>Seed mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Došanas režīms</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="349"/>
         <source>&lt;p&gt;If set, qBittorrent will assume that all files are present for this torrent and that they all match the hashes in the torrent file. The use case for this mode is if a torrent is created and seeded, or if the user already knows that all the files are complete, this is a way to perform only basic file checks and skip initial hash checks.&lt;/p&gt;&lt;p&gt;The piece hash will be checked when it is requested for the first time by a peer. If a hash check fails, all files in this torrent will be rechecked.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Ja iestatīts, qBittorrent pieņems, ka visas šī torenta datnes ir pieejamas un atbilst torenta datnē esošajām jaucējvērtībām. Šis režīms noder, ja torents ir izveidots un tiek dots vai ja lietotājs jau zina, ka visas datnes ir pilnīgas: tā var veikt tikai pamata datņu pārbaudi un izlaist sākotnējo jaucējvērtību pārbaudi.&lt;/p&gt;&lt;p&gt;Gabala jaucējvērtība tiks pārbaudīta, kad kāds dalībnieks to pieprasīs pirmoreiz. Ja jaucējvērtības pārbaude neizdodas, visas šī torenta datnes tiks pārbaudītas no jauna.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.ui" line="357"/>
         <source>Torrent share limits</source>
-        <translation>Torrenta dalīšanas ierobežojumi</translation>
+        <translation>Torenta došanas ierobežojumi</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.cpp" line="78"/>
         <location filename="../gui/addtorrentparamswidget.cpp" line="81"/>
         <source>Choose save path</source>
-        <translation>Izvēlieties vietu, kur saglabāt</translation>
+        <translation>Izvēlieties saglabāšanas vietu</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.cpp" line="83"/>
@@ -715,7 +711,7 @@
         <location filename="../gui/addtorrentparamswidget.cpp" line="101"/>
         <location filename="../gui/addtorrentparamswidget.cpp" line="105"/>
         <source>Default</source>
-        <translation>Noklusētais</translation>
+        <translation>Noklusējums</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.cpp" line="84"/>
@@ -734,17 +730,17 @@
     <message>
         <location filename="../gui/addtorrentparamswidget.cpp" line="88"/>
         <source>Manual</source>
-        <translation>Manuāli</translation>
+        <translation>Manuāls</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.cpp" line="89"/>
         <source>Automatic</source>
-        <translation>Automātiski</translation>
+        <translation>Automātisks</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.cpp" line="92"/>
         <source>Original</source>
-        <translation>Oriģinālais</translation>
+        <translation>Sākotnējais</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.cpp" line="93"/>
@@ -759,17 +755,17 @@
     <message>
         <location filename="../gui/addtorrentparamswidget.cpp" line="97"/>
         <source>None</source>
-        <translation>(Nevienu)</translation>
+        <translation>Nav</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.cpp" line="98"/>
         <source>Metadata received</source>
-        <translation>Metadati ielādēti</translation>
+        <translation>Saņemti metadati</translation>
     </message>
     <message>
         <location filename="../gui/addtorrentparamswidget.cpp" line="99"/>
         <source>Files checked</source>
-        <translation>Faili pārbaudīti</translation>
+        <translation>Datnes pārbaudītas</translation>
     </message>
 </context>
 <context>
@@ -785,7 +781,7 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="820"/>
         <source>Recheck torrents on completion</source>
-        <translation>Atkārtoti pārbaudīt torrentus pēc ielādes pabeigšanas</translation>
+        <translation>Pēc pabeigšanas atkārtoti pārbaudīt torentus</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="451"/>
@@ -796,7 +792,7 @@
     </message>
     <message>
         <source>Setting</source>
-        <translation type="vanished">Iespējas</translation>
+        <translation type="vanished">Iestatījums</translation>
     </message>
     <message>
         <source>Value</source>
@@ -806,19 +802,19 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="435"/>
         <source> (disabled)</source>
-        <translation>(Atslēgts)</translation>
+        <translation> (atspējots)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="437"/>
         <source> (auto)</source>
-        <translation>(automātiski)</translation>
+        <translation> (automātiski)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="727"/>
         <location filename="../gui/advancedsettings.cpp" line="734"/>
         <source> min</source>
         <comment> minutes</comment>
-        <translation>min</translation>
+        <translation> min</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="473"/>
@@ -851,7 +847,7 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="522"/>
         <source>Fastresume files</source>
-        <translation>Ātri-atsākt failus</translation>
+        <translation>Ātrās atsākšanas datnes</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="523"/>
@@ -861,57 +857,57 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="525"/>
         <source>Resume data storage type (requires restart)</source>
-        <translation>Atsākšanas datu krātuves veids (nepieciešams restarts)</translation>
+        <translation>Atsākšanas datu krātuves tips (jāpārstartē)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="542"/>
         <source>Normal</source>
-        <translation>Normāls</translation>
+        <translation>Parasta</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="543"/>
         <source>Below normal</source>
-        <translation>Zem normāla</translation>
+        <translation>Zem parastās</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="544"/>
         <source>Medium</source>
-        <translation>Vidējs</translation>
+        <translation>Vidēja</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="545"/>
         <source>Low</source>
-        <translation>Zems</translation>
+        <translation>Zema</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="546"/>
         <source>Very low</source>
-        <translation>Ļoti zems</translation>
+        <translation>Ļoti zema</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="538"/>
         <source>Physical memory (RAM) usage limit</source>
-        <translation>Operētājatmiņas (RAM) patēriņa robeža</translation>
+        <translation>Fiziskās atmiņas (RAM) lietojuma ierobežojums</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="568"/>
         <source>Asynchronous I/O threads</source>
-        <translation>Asinhronās I/O plūsmas</translation>
+        <translation>Asinhronās I/O pavedieni</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="576"/>
         <source>Hashing threads</source>
-        <translation>Plūsmu jaukšana</translation>
+        <translation>Jaukšanas pavedieni</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="584"/>
         <source>File pool size</source>
-        <translation>Failu kopas lielums</translation>
+        <translation>Datņu krājuma izmērs</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="598"/>
         <source>Outstanding memory when checking torrents</source>
-        <translation>Atmiņa straumju pārbaudēm</translation>
+        <translation>Neapstrādātā atmiņa, pārbaudot torentus</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="614"/>
@@ -947,17 +943,17 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="662"/>
         <source>Coalesce reads &amp; writes</source>
-        <translation>Apvienot lasīšanas un rakstīšanas darbības</translation>
+        <translation>Apvienot lasīšanu un rakstīšanu</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="667"/>
         <source>Use piece extent affinity</source>
-        <translation>Izmantot līdzīgu daļiņu grupēšanu</translation>
+        <translation>Izmantot gabalu apgabala afinitāti</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="670"/>
         <source>Send upload piece suggestions</source>
-        <translation>Nosūtīt ieteikumus augšupielādes daļiņām</translation>
+        <translation>Sūtīt augšupielādes gabalu ieteikumus</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="728"/>
@@ -966,58 +962,58 @@
         <location filename="../gui/advancedsettings.cpp" line="755"/>
         <location filename="../gui/advancedsettings.cpp" line="883"/>
         <source>0 (disabled)</source>
-        <translation>0 (atslēgts)</translation>
+        <translation>0 (atspējots)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="729"/>
         <source>Save resume data interval [0: disabled]</source>
         <comment>How often the fastresume file is saved.</comment>
-        <translation>Atsākšanas datu saglabāšanas intervāls [0: atslēgts)</translation>
+        <translation>Atsākšanas datu saglabāšanas intervāls [0: atspējots]</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="748"/>
         <source>Outgoing ports (Min) [0: disabled]</source>
-        <translation>Izejošie porti (Min) [0: atslēgts)</translation>
+        <translation>Izejošie porti (min.) [0: atspējots]</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="756"/>
         <source>Outgoing ports (Max) [0: disabled]</source>
-        <translation>Izejošie port (Max) [0: atslēgts]</translation>
+        <translation>Izejošie porti (maks.) [0: atspējots]</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="764"/>
         <source>0 (permanent lease)</source>
-        <translation>0 (beztermiņa noma)</translation>
+        <translation>0 (pastāvīga noma)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="765"/>
         <source>UPnP lease duration [0: permanent lease]</source>
-        <translation>UPnP nomas ilgums [0: neierobežots]</translation>
+        <translation>UPnP nomas ilgums [0: pastāvīga noma]</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="771"/>
         <source>Differentiated Services Code Point (DSCP) for connections to peers</source>
-        <translation type="unfinished"></translation>
+        <translation>Diferencēto pakalpojumu koda punkts (DSCP) savienojumiem ar dalībniekiem</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="823"/>
         <source>It appends the text to the window title to help distinguish qBittorrent instances</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievieno tekstu loga virsrakstam, lai palīdzētu atšķirt qBittorrent instances</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="884"/>
         <source>Stop tracker timeout [0: disabled]</source>
-        <translation>Atcelt trakeru noildzi [0: atslēgta]</translation>
+        <translation>Trakera apturēšanas noildze [0: atspējota]</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="900"/>
         <source>Notification timeout [0: infinite, -1: system default]</source>
-        <translation>Paziņojumu noildze [0: bezgalīga, -1 sistēmas noklusētā]</translation>
+        <translation>Paziņojumu noildze [0: bezgalīga, -1: sistēmas noklusējums]</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="1025"/>
         <source>Maximum outstanding requests to a single peer</source>
-        <translation>Atļautais neapstrādāto pieprasījumu skaits vienam koplietotājam</translation>
+        <translation>Maksimālais neizpildīto pieprasījumu skaits vienam dalībniekam</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="628"/>
@@ -1026,7 +1022,7 @@
         <location filename="../gui/advancedsettings.cpp" line="705"/>
         <location filename="../gui/advancedsettings.cpp" line="713"/>
         <source> KiB</source>
-        <translation>KiB</translation>
+        <translation> KiB</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="447"/>
@@ -1036,22 +1032,22 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="449"/>
         <source> (system default)</source>
-        <translation>(datorsistēmas noklusētais)</translation>
+        <translation> (sistēmas noklusējums)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="527"/>
         <source>Delete files permanently</source>
-        <translation>Neatgriezeniski dzēst failus</translation>
+        <translation>Neatgriezeniski dzēst datnes</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="528"/>
         <source>Move files to trash (if possible)</source>
-        <translation>Pārvietot failus uz atkritni (ja iespējams)</translation>
+        <translation>Pārvietot datnes uz atkritni (ja iespējams)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="530"/>
         <source>Torrent content removing mode</source>
-        <translation>Torrentu satura noņemšanas režīms</translation>
+        <translation>Torenta satura noņemšanas režīms</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="548"/>
@@ -1061,22 +1057,22 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="556"/>
         <source>Bdecode depth limit</source>
-        <translation>Bdekodēšanas dziļuma ierobežojums</translation>
+        <translation>Bdecode dziļuma ierobežojums</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="562"/>
         <source>Bdecode token limit</source>
-        <translation>Bdekodēšanas tokenu ierobežojums</translation>
+        <translation>Bdecode marķieru ierobežojums</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="633"/>
         <source>Default</source>
-        <translation>Noklusētais</translation>
+        <translation>Noklusējums</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="634"/>
         <source>Memory mapped files</source>
-        <translation>Atmiņas kartētie faili</translation>
+        <translation>Atmiņā kartētas datnes</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="635"/>
@@ -1091,48 +1087,48 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="638"/>
         <source>Pread/pwrite</source>
-        <translation type="unfinished"></translation>
+        <translation>Pread/pwrite</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="641"/>
         <source>Disk IO type (requires restart)</source>
-        <translation>Diska Ievades/Izvades tips (nepieciešama pārstartēšana)</translation>
+        <translation>Diska I/O tips (jāpārstartē)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="645"/>
         <location filename="../gui/advancedsettings.cpp" line="651"/>
         <source>Disable OS cache</source>
-        <translation>Atslēgt OS kešatmiņu</translation>
+        <translation>Atspējot OS kešatmiņu</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="648"/>
         <source>Disk IO read mode</source>
-        <translation>Diska Ievades/Izvades lasīšana</translation>
+        <translation>Diska I/O lasīšanas režīms</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="654"/>
         <source>Write-through</source>
-        <translation>Pārrakstīšana</translation>
+        <translation>Tiešā ierakstīšana</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="657"/>
         <source>Disk IO write mode</source>
-        <translation>Diska Ievades/Izvades rakstīšana</translation>
+        <translation>Diska I/O rakstīšanas režīms</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="677"/>
         <source>Send buffer watermark</source>
-        <translation>Nosūtīt bufera slieksni</translation>
+        <translation>Sūtīšanas bufera slieksnis</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="683"/>
         <source>Send buffer low watermark</source>
-        <translation>Zems bufera slieksnis</translation>
+        <translation>Sūtīšanas bufera apakšējais slieksnis</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="689"/>
         <source>Send buffer watermark factor</source>
-        <translation>Bufera sliekšņa koeficents</translation>
+        <translation>Sūtīšanas bufera sliekšņa koeficients</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="695"/>
@@ -1142,59 +1138,59 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="699"/>
         <source>Allow outgoing connections when seeding</source>
-        <translation type="unfinished"></translation>
+        <translation>Atļaut izejošos savienojumus došanas laikā</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="706"/>
         <location filename="../gui/advancedsettings.cpp" line="714"/>
         <source>0 (system default)</source>
-        <translation>0 (datorsistēmas noklusētais)</translation>
+        <translation>0 (sistēmas noklusējums)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="707"/>
         <source>Socket send buffer size [0: system default]</source>
-        <translation>Soketa sūtīšanas bufera izmērs [0: sistēmas noklusējums]</translation>
+        <translation>Ligzdas sūtīšanas bufera izmērs [0: sistēmas noklusējums]</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="715"/>
         <source>Socket receive buffer size [0: system default]</source>
-        <translation>Soketa saņemšanas bufera izmērs [0: sistēmas noklusējums]</translation>
+        <translation>Ligzdas saņemšanas bufera izmērs [0: sistēmas noklusējums]</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="721"/>
         <source>Socket backlog size</source>
-        <translation>Soketa rindas izmērs</translation>
+        <translation>Ligzdas rindas izmērs</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="736"/>
         <source>Save statistics interval [0: disabled]</source>
         <comment>How often the statistics file is saved.</comment>
-        <translation>Statistika saglabāšanas intervāls [0: atslēgts]</translation>
+        <translation>Statistikas saglabāšanas intervāls [0: atspējots]</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="742"/>
         <source>.torrent file size limit</source>
-        <translation>.torrent faila atļautais izmērs</translation>
+        <translation>.torrent datnes izmēra ierobežojums</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="774"/>
         <source>Prefer TCP</source>
-        <translation>Priekšroku TCP</translation>
+        <translation>Priekšroka TCP</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="775"/>
         <source>Peer proportional (throttles TCP)</source>
-        <translation>Vienmērīgi koplietotājiem (regulē TCP)</translation>
+        <translation>Proporcionāli dalībniekiem (ierobežo TCP)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="785"/>
         <source>Internal hostname resolver cache expiry interval</source>
-        <translation type="unfinished"></translation>
+        <translation>Iekšējā resursdatoru nosaukumu atrisinātāja kešatmiņas derīguma intervāls</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="790"/>
         <source>Support internationalized domain name (IDN)</source>
-        <translation>Atbalsts starptautisko domēnu vārdiem (IDN)</translation>
+        <translation>Atbalstīt internacionalizētos domēna nosaukumus (IDN)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="795"/>
@@ -1204,12 +1200,12 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="801"/>
         <source>Allow multiple connections from the same Peer ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Atļaut vairākus savienojumus no viena un tā paša dalībnieka ID</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="807"/>
         <source>Validate HTTPS tracker certificates</source>
-        <translation>Apstiprināt HTTPS trakeru sertifikātus</translation>
+        <translation>Pārbaudīt trakeru HTTPS sertifikātus</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="812"/>
@@ -1219,17 +1215,17 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="817"/>
         <source>Disallow connection to peers on privileged ports</source>
-        <translation>Neatļaut savienojumu, ja koplietotājs izmanto priviliģētus portus</translation>
+        <translation>Neatļaut savienojumus ar dalībniekiem priviliģētajos portos</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="824"/>
         <source>Customize application instance name</source>
-        <translation>Izvēlies programmas instances nosaukumu</translation>
+        <translation>Pielāgot lietotnes instances nosaukumu</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="830"/>
         <source>It controls the internal state update interval which in turn will affect UI updates</source>
-        <translation>Tas kontrolē iekšējā stāvokļa atjaunināšanas intervālu, kas savukārt ietekmēs lietotāja saskarnes atjauninājumus</translation>
+        <translation>Nosaka iekšējā stāvokļa atjaunināšanas intervālu, kas savukārt ietekmē lietotāja saskarnes atjaunināšanu</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="831"/>
@@ -1239,83 +1235,83 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="837"/>
         <source>Resolve peer host names</source>
-        <translation>Rādīt koplietotāju Datoru nosaukumus</translation>
+        <translation>Noteikt dalībnieku resursdatoru nosaukumus</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="864"/>
         <source>IP address reported to trackers (requires restart)</source>
-        <translation>IP adrese, kuru paziņot trakeriem (nepieciešams restarts)</translation>
+        <translation>Trakeriem paziņotā IP adrese (jāpārstartē)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="871"/>
         <source>Port reported to trackers (requires restart) [0: listening port]</source>
-        <translation>Ports, par kuru ziņo trakeriem (nepieciešams restarts) [0: klausīšanās ports]</translation>
+        <translation>Trakeriem paziņotais ports (jāpārstartē) [0: klausīšanās ports]</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="904"/>
         <source>Reannounce to all trackers when IP or port changed</source>
-        <translation>Atjaunināt datus ar trakeriem, ja tiek mainīti IP vai porti</translation>
+        <translation>Mainoties IP vai portam, atkārtoti paziņot visiem trakeriem</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="918"/>
         <source>Enable icons in menus</source>
-        <translation>Rādīt ikonas izvēlnē</translation>
+        <translation>Rādīt ikonas izvēlnēs</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="921"/>
         <source>Attach &quot;Add new torrent&quot; dialog to main window</source>
-        <translation>Pievienot &quot;Pievienot jaunu torrentu&quot; logu galvenajā logā</translation>
+        <translation>Piesaistīt dialoglodziņu „Pievienot jaunu torentu” galvenajam logam</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="933"/>
         <source>Enable port forwarding for embedded tracker</source>
-        <translation>Ieslēgt porta pāradresāciju iebūvētajam trakerim</translation>
+        <translation>Iespējot portu pāradresāciju iebūvētajam trakerim</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="937"/>
         <source>Enable quarantine for downloaded files</source>
-        <translation>Iespējot karantīnu lejupielādētajiem failiem</translation>
+        <translation>Iespējot karantīnu lejupielādētajām datnēm</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="939"/>
         <source>Enable Mark-of-the-Web (MOTW) for downloaded files</source>
-        <translation>Iespējot tīmekļa atzīmi (MOTW) lejupielādētajiem failiem</translation>
+        <translation>Iespējot tīmekļa atzīmi (MOTW) lejupielādētajām datnēm</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="946"/>
         <source>Affects certificate validation and non-torrent protocol activities (e.g. RSS feeds, program updates, torrent files, geoip db, etc)</source>
-        <translation>Ietekmē sertifikātu validāciju un ne-torrentu protokolu darbības (piem., RSS plūsmas, programmas atjauninājumus, torrentu failus, geoip db utt.)</translation>
+        <translation>Ietekmē sertifikātu pārbaudi un ar torentu protokolu nesaistītas darbības (piem., RSS barotnes, programmas atjauninājumus, torentu datnes, geoip datubāzi u. c.)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="947"/>
         <source>Ignore SSL errors</source>
-        <translation>Neņemt vērā SSL kļūdas</translation>
+        <translation>Ignorēt SSL kļūdas</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="950"/>
         <source>Select Python Executable</source>
-        <translation type="unfinished"></translation>
+        <translation>Atlasīt Python izpildāmo datni</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="951"/>
         <source>(Auto detect if empty)</source>
-        <translation>(Automātiski, ja tukšs)</translation>
+        <translation>(ja tukšs, nosaka automātiski)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="953"/>
         <source>Python executable path (may require restart)</source>
-        <translation>Python izpildāmās programma (var būt nepieciešama pārstartēšana)</translation>
+        <translation>Python izpildāmās datnes ceļš (var būt jāpārstartē)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="956"/>
         <source>Start BitTorrent session in paused state</source>
-        <translation>Palaist BitTorrent sesiju apturētā stāvoklī</translation>
+        <translation>Sākt BitTorrent sesiju apturētā stāvoklī</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="961"/>
         <source> sec</source>
         <comment> seconds</comment>
-        <translation>sek</translation>
+        <translation> s</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="962"/>
@@ -1325,37 +1321,37 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="964"/>
         <source>BitTorrent session shutdown timeout [-1: unlimited]</source>
-        <translation>BitTorrent sesijas izslēgšanas noildze [-1: neierobežots]</translation>
+        <translation>BitTorrent sesijas izslēgšanas noildze [-1: neierobežota]</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="989"/>
         <source>Confirm removal of tracker from all torrents</source>
-        <translation>Apstiprināt trakeru dzēšanu no visiem torrentiem</translation>
+        <translation>Apstiprināt trakera noņemšanu no visiem torentiem</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="1007"/>
         <source>Peer turnover disconnect percentage</source>
-        <translation>Koplietotāju atvienošanas procents</translation>
+        <translation>Dalībnieku nomaiņas atvienošanas procents</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="1013"/>
         <source>Peer turnover threshold percentage</source>
-        <translation>Koplietotāju atvienošanas slieksņa procents</translation>
+        <translation>Dalībnieku nomaiņas sliekšņa procents</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="1019"/>
         <source>Peer turnover disconnect interval</source>
-        <translation>Koplietotaju atvienošanas intervāls</translation>
+        <translation>Dalībnieku nomaiņas atvienošanas intervāls</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="1031"/>
         <source>Maximum outstanding block requests from a peer</source>
-        <translation type="unfinished"></translation>
+        <translation>Maksimālais neizpildīto bloku pieprasījumu skaits no viena dalībnieka</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="1034"/>
         <source>Resets to default if empty</source>
-        <translation>Atiestata uz noklusēto, ja atstāts tukšs</translation>
+        <translation>Ja tukšs, atiestata uz noklusējumu</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="1036"/>
@@ -1365,37 +1361,37 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="1041"/>
         <source>STUN server for WebTorrent NAT traversal</source>
-        <translation type="unfinished"></translation>
+        <translation>STUN serveris WebTorrent NAT šķērsošanai</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="1049"/>
         <source>I2P inbound quantity</source>
-        <translation>I2P ienākošais daudzums</translation>
+        <translation>I2P ienākošo tuneļu skaits</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="1054"/>
         <source>I2P outbound quantity</source>
-        <translation>I2P izejošais daudzums</translation>
+        <translation>I2P izejošo tuneļu skaits</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="1059"/>
         <source>I2P inbound length</source>
-        <translation>I2P ienākošais garums</translation>
+        <translation>I2P ienākošo tuneļu garums</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="1064"/>
         <source>I2P outbound length</source>
-        <translation>I2P izejošais garums</translation>
+        <translation>I2P izejošo tuneļu garums</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="1070"/>
         <source>I2P inbound length variance</source>
-        <translation type="unfinished"></translation>
+        <translation>I2P ienākošo tuneļu garuma novirze</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="1075"/>
         <source>I2P outbound length variance</source>
-        <translation type="unfinished"></translation>
+        <translation>I2P izejošo tuneļu garuma novirze</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="888"/>
@@ -1405,12 +1401,12 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="891"/>
         <source>Display notifications for added torrents</source>
-        <translation>Rādīt paziņojumus par pievienotajiem torrentiem</translation>
+        <translation>Rādīt paziņojumus par pievienotajiem torentiem</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="907"/>
         <source>Download tracker&apos;s favicon</source>
-        <translation>Ielādēt trakera adreses ikonu</translation>
+        <translation>Lejupielādēt trakera vietnes ikonu</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="911"/>
@@ -1420,27 +1416,27 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="914"/>
         <source>Enable speed graphs</source>
-        <translation>Ieslēgt ātrumu diagrammas</translation>
+        <translation>Iespējot ātruma grafikus</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="966"/>
         <source>Fixed slots</source>
-        <translation>Fiksētas laika nišas</translation>
+        <translation>Fiksēti sloti</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="967"/>
         <source>Upload rate based</source>
-        <translation>Pamatojoties uz Augšupielādes ātrumu</translation>
+        <translation>Atkarībā no augšupielādes ātruma</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="969"/>
         <source>Upload slots behavior</source>
-        <translation>Augšupielādes nišu darbība:</translation>
+        <translation>Augšupielādes slotu darbība</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="972"/>
         <source>Round-robin</source>
-        <translation>Vienmērīgi sadalīt</translation>
+        <translation>Pēc kārtas (round-robin)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="973"/>
@@ -1450,38 +1446,38 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="974"/>
         <source>Anti-leech</source>
-        <translation>Prioritāte tiko sākušajiem un tuvu beigām esošajiem</translation>
+        <translation>Pret ņēmējiem (anti-leech)</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="976"/>
         <source>Upload choking algorithm</source>
-        <translation>Augšupielādes regulēšanas algoritms</translation>
+        <translation>Augšupielādes aizturēšanas algoritms</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="981"/>
         <source>Confirm torrent recheck</source>
-        <translation>Apstiprināt torrentu atkārtotu pārbaudi</translation>
+        <translation>Apstiprināt torenta atkārtotu pārbaudi</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="985"/>
         <source>Confirm removal of all tags</source>
-        <translation>Apstiprināt visu atzīmju noņemšanu</translation>
+        <translation>Apstiprināt visu birku noņemšanu</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="993"/>
         <source>Always announce to all trackers in a tier</source>
-        <translation>Vienmēr atjaunināt datus ar visiem trakeriem grupā</translation>
+        <translation>Vienmēr paziņot visiem līmeņa trakeriem</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="999"/>
         <source>Always announce to all tiers</source>
-        <translation>Vienmēr atjaunināt datus ar visiem trakeriem visās grupās</translation>
+        <translation>Vienmēr paziņot visiem līmeņiem</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="839"/>
         <source>Any interface</source>
         <comment>i.e. Any network interface</comment>
-        <translation>Automātiski</translation>
+        <translation>Jebkura saskarne</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="777"/>
@@ -1492,27 +1488,27 @@
     <message>
         <location filename="../gui/advancedsettings.cpp" line="834"/>
         <source>Resolve peer countries</source>
-        <translation>Rādīt koplietotāju valstis</translation>
+        <translation>Noteikt dalībnieku valstis</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="858"/>
         <source>Network interface</source>
-        <translation>Interneta savienojums</translation>
+        <translation>Tīkla saskarne</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="861"/>
         <source>Optional IP address to bind to</source>
-        <translation>Piesaistīt papildu IP adresi</translation>
+        <translation>Neobligāta IP adrese, kurai piesaistīties</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="877"/>
         <source>Max concurrent HTTP announces</source>
-        <translation>Atļautais kopējais HTTP trakeru skaits</translation>
+        <translation>Maks. vienlaicīgie HTTP paziņojumi</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="925"/>
         <source>Enable embedded tracker</source>
-        <translation>Ieslēgt iebūvēto trakeri</translation>
+        <translation>Iespējot iebūvēto trakeri</translation>
     </message>
     <message>
         <location filename="../gui/advancedsettings.cpp" line="930"/>
@@ -1595,23 +1591,23 @@
     <message>
         <location filename="../webui/api/appcontroller.cpp" line="978"/>
         <source>WebUI username must be at least 3 characters long</source>
-        <translation type="unfinished"></translation>
+        <translation>WebUI lietotājvārdam jābūt vismaz 3 rakstzīmes garam</translation>
     </message>
     <message>
         <location filename="../webui/api/appcontroller.cpp" line="980"/>
         <source>WebUI username cannot contain a colon</source>
-        <translation type="unfinished"></translation>
+        <translation>WebUI lietotājvārdā nedrīkst būt kols</translation>
     </message>
     <message>
         <location filename="../webui/api/appcontroller.cpp" line="987"/>
         <source>WebUI password must be at least 6 characters long</source>
-        <translation type="unfinished"></translation>
+        <translation>WebUI parolei jābūt vismaz 6 rakstzīmes garai</translation>
     </message>
     <message>
         <location filename="../webui/api/appcontroller.cpp" line="1339"/>
         <location filename="../webui/api/appcontroller.cpp" line="1343"/>
         <source>Invalid directory path</source>
-        <translation>Nederīgs direktorijas ceļš</translation>
+        <translation>Nederīgs mapes ceļš</translation>
     </message>
     <message>
         <location filename="../webui/api/appcontroller.cpp" line="1345"/>
@@ -1632,253 +1628,253 @@
 <context>
     <name>Application</name>
     <message>
-        <location filename="../app/application.cpp" line="396"/>
+        <location filename="../app/application.cpp" line="397"/>
         <source>Running in portable mode. Auto detected profile folder at: %1</source>
-        <translation>Darbojas pārnēsāmajā režīmā. Automātiski atrastā profila mape: %1</translation>
+        <translation>Darbojas pārnēsājamajā režīmā. Automātiski noteiktā profila mape: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="398"/>
+        <location filename="../app/application.cpp" line="399"/>
         <source>Redundant command line flag detected: &quot;%1&quot;. Portable mode implies relative fastresume.</source>
-        <translation>Konstatēts lieks komandrindas karodziņš: &quot;%1&quot;. Pārnēsāmais režīms piedāvā salīdzinoši ātru atsākšanu. </translation>
+        <translation>Konstatēts lieks komandrindas karogs: „%1”. Pārnēsājamais režīms nozīmē relatīvu ātro atsākšanu.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="402"/>
+        <location filename="../app/application.cpp" line="403"/>
         <source>Using config directory: %1</source>
-        <translation>Esošās konfigurācijas mape: %1</translation>
+        <translation>Izmanto konfigurācijas mapi: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="776"/>
+        <location filename="../app/application.cpp" line="777"/>
         <source>Torrent name: %1</source>
         <translation>Torenta nosaukums: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="777"/>
+        <location filename="../app/application.cpp" line="778"/>
         <source>Torrent size: %1</source>
         <translation>Torenta izmērs: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="778"/>
+        <location filename="../app/application.cpp" line="779"/>
         <source>Save path: %1</source>
         <translation>Saglabāšanas vieta: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="779"/>
+        <location filename="../app/application.cpp" line="780"/>
         <source>The torrent was downloaded in %1.</source>
         <comment>The torrent was downloaded in 1 hour and 20 seconds</comment>
-        <translation>Torrents tika lejupielādēts %1.</translation>
+        <translation>Torents tika lejupielādēts %1.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="781"/>
-        <location filename="../app/application.cpp" line="796"/>
+        <location filename="../app/application.cpp" line="782"/>
+        <location filename="../app/application.cpp" line="797"/>
         <source>Thank you for using qBittorrent.</source>
         <translation>Paldies, ka izmantojāt qBittorrent.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="824"/>
+        <location filename="../app/application.cpp" line="825"/>
         <source>Torrent: %1, sending mail notification</source>
-        <translation>Torrents: %1, sūta e-pasta paziņojumu</translation>
+        <translation>Torents: %1, sūta e-pasta paziņojumu</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1040"/>
+        <location filename="../app/application.cpp" line="1049"/>
         <source>Add torrent failed</source>
-        <translation>Torrenta pievienošana neizdevās</translation>
+        <translation>Neizdevās pievienot torentu</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1041"/>
+        <location filename="../app/application.cpp" line="1050"/>
         <source>Couldn&apos;t add torrent &apos;%1&apos;, reason: %2.</source>
-        <translation>Neizdevās pievienot torrentu &apos;%1&apos;, iemesls: %2.</translation>
+        <translation>Neizdevās pievienot torentu „%1”, iemesls: %2.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1090"/>
+        <location filename="../app/application.cpp" line="1099"/>
         <source>The WebUI administrator username is: %1</source>
-        <translation>Tālvadības paneļa (WebUI) administratora lietotājvārds ir: %1</translation>
+        <translation>WebUI administratora lietotājvārds ir: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1091"/>
+        <location filename="../app/application.cpp" line="1100"/>
         <source>The WebUI administrator password was not set. A temporary password is provided for this session: %1</source>
-        <translation>Tālvadības paneļa (WebUI) administratoram nav uzstādīta parole. Tiek izveidota īslaicīga parole esošajai sesijai %1</translation>
+        <translation>WebUI administratora parole nav iestatīta. Šai sesijai ir piešķirta pagaidu parole: %1</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1092"/>
+        <location filename="../app/application.cpp" line="1101"/>
         <source>You should set your own password in program preferences.</source>
-        <translation>Jums vajadzētu uzstādīt savu paroli programmas iestatījumos. </translation>
+        <translation>Ieteicams programmas iestatījumos iestatīt savu paroli.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1098"/>
+        <location filename="../app/application.cpp" line="1107"/>
         <source>The WebUI is disabled! To enable the WebUI, edit the config file manually.</source>
-        <translation>Tālvadības panelis (WebUI) ir atslēgts. Lai ieslēgtu WebUI, veiciet izmaiņas konfigurācijas failā. </translation>
-    </message>
-    <message>
-        <location filename="../app/application.cpp" line="683"/>
-        <source>Running external program. Torrent: &quot;%1&quot;. Command: `%2`</source>
-        <translation>Palaiž ārēju programmu. Torrents: &quot;%1&quot;. Komanda: `%2`</translation>
+        <translation>WebUI ir atspējots! Lai iespējotu WebUI, rediģējiet konfigurācijas datni manuāli.</translation>
     </message>
     <message>
         <location filename="../app/application.cpp" line="684"/>
+        <source>Running external program. Torrent: &quot;%1&quot;. Command: `%2`</source>
+        <translation>Palaiž ārēju programmu. Torents: „%1”. Komanda: `%2`</translation>
+    </message>
+    <message>
+        <location filename="../app/application.cpp" line="685"/>
         <source>Failed to run external program. Torrent: &quot;%1&quot;. Command: `%2`</source>
-        <translation>Neizdevās palaist ārējo programmu. Torrents: &quot;%1&quot;. Komanda: `%2`</translation>
+        <translation>Neizdevās palaist ārēju programmu. Torents: „%1”. Komanda: `%2`</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="786"/>
+        <location filename="../app/application.cpp" line="787"/>
         <source>Torrent &quot;%1&quot; has finished downloading</source>
-        <translation>Torrenta &quot;%1&quot; lejupielāde pabeigta</translation>
+        <translation>Torenta „%1” lejupielāde ir pabeigta</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="931"/>
+        <location filename="../app/application.cpp" line="940"/>
         <source>WebUI will be started shortly after internal preparations. Please wait...</source>
-        <translation>Tālvadības panelis (WebUI) tiks palaists īsi pēc sagatavošanas. Lūdzu uzgaidiet...</translation>
+        <translation>WebUI tiks palaists drīz pēc iekšējās sagatavošanas. Lūdzu, uzgaidiet...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="967"/>
-        <location filename="../app/application.cpp" line="1129"/>
+        <location filename="../app/application.cpp" line="976"/>
+        <location filename="../app/application.cpp" line="1138"/>
         <source>Loading torrents...</source>
-        <translation>Ielādē torrentus...</translation>
+        <translation>Ielādē torentus...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="970"/>
+        <location filename="../app/application.cpp" line="979"/>
         <source>E&amp;xit</source>
-        <translation>Izslēgt qBittorrent</translation>
+        <translation>&amp;Iziet</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1022"/>
+        <location filename="../app/application.cpp" line="1031"/>
         <source>I/O Error</source>
         <comment>i.e: Input/Output Error</comment>
-        <translation>Ievades/izvades kļūda</translation>
+        <translation>I/O kļūda</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1023"/>
+        <location filename="../app/application.cpp" line="1032"/>
         <source>An I/O error occurred for torrent &apos;%1&apos;.
  Reason: %2</source>
         <comment>e.g: An error occurred for torrent &apos;xxx.avi&apos;.
  Reason: disk is full.</comment>
-        <translation>Ievades/Izvades kļūda torrentam &apos;%1&apos;.
-Iemesls: %2</translation>
+        <translation>Torentam „%1” radās I/O kļūda.
+ Iemesls: %2</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1035"/>
+        <location filename="../app/application.cpp" line="1044"/>
         <source>Torrent added</source>
-        <translation>Torrents pievienots</translation>
+        <translation>Torents pievienots</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1035"/>
+        <location filename="../app/application.cpp" line="1044"/>
         <source>&apos;%1&apos; was added.</source>
         <comment>e.g: xxx.avi was added.</comment>
-        <translation>&apos;%1&apos; tika pievienots.</translation>
+        <translation>„%1” tika pievienots.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1029"/>
+        <location filename="../app/application.cpp" line="1038"/>
         <source>Download completed</source>
         <translation>Lejupielāde pabeigta</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="392"/>
+        <location filename="../app/application.cpp" line="393"/>
         <source>qBittorrent %1 started. Process ID: %2</source>
         <comment>qBittorrent v3.2.0alpha started</comment>
-        <translation>qBittorrent %1 palaists. Darbības ID: %2</translation>
+        <translation>qBittorrent %1 palaists. Procesa ID: %2</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="795"/>
+        <location filename="../app/application.cpp" line="796"/>
         <source>This is a test email.</source>
         <translation>Šis ir testa e-pasts.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="800"/>
+        <location filename="../app/application.cpp" line="801"/>
         <source>Test email</source>
         <translation>Testa e-pasts</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1029"/>
+        <location filename="../app/application.cpp" line="1038"/>
         <source>&apos;%1&apos; has finished downloading.</source>
         <comment>e.g: xxx.avi has finished downloading.</comment>
-        <translation>&apos;%1&apos; lejupielāde ir pabeigta.</translation>
+        <translation>„%1” lejupielāde ir pabeigta.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1072"/>
+        <location filename="../app/application.cpp" line="1081"/>
         <source>Information</source>
         <translation>Informācija</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1077"/>
-        <source>To fix the error, you may need to edit the config file manually.</source>
-        <translation>Lai izlabotu kļūdu, jums jāveic izmaiņas konfigurācijas failā.</translation>
-    </message>
-    <message>
         <location filename="../app/application.cpp" line="1086"/>
-        <source>To control qBittorrent, access the WebUI at: %1</source>
-        <translation>Lai piekļūtu qBittorrent tālvadības panelim, atveriet: %1</translation>
+        <source>To fix the error, you may need to edit the config file manually.</source>
+        <translation>Lai izlabotu kļūdu, iespējams, konfigurācijas datne jārediģē manuāli.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1129"/>
+        <location filename="../app/application.cpp" line="1095"/>
+        <source>To control qBittorrent, access the WebUI at: %1</source>
+        <translation>Lai vadītu qBittorrent, atveriet WebUI: %1</translation>
+    </message>
+    <message>
+        <location filename="../app/application.cpp" line="1138"/>
         <source>Exit</source>
         <translation>Iziet</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1175"/>
+        <location filename="../app/application.cpp" line="1184"/>
         <source>Recursive download confirmation</source>
-        <translation>Rekursīvās lejupielādes apstiprināšana</translation>
+        <translation>Rekursīvās lejupielādes apstiprinājums</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1176"/>
+        <location filename="../app/application.cpp" line="1185"/>
         <source>The torrent &apos;%1&apos; contains .torrent files, do you want to proceed with their downloads?</source>
-        <translation>Torrenta fails &apos;%1&apos; satur citus .torrent failus, vai vēlaties veikt to lejupielādi? </translation>
+        <translation>Torentā „%1” ir .torrent datnes. Vai vēlaties turpināt ar to lejupielādi?</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1182"/>
+        <location filename="../app/application.cpp" line="1191"/>
         <source>Never</source>
         <translation>Nekad</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1211"/>
+        <location filename="../app/application.cpp" line="1220"/>
         <source>Recursive download .torrent file within torrent. Source torrent: &quot;%1&quot;. File: &quot;%2&quot;</source>
-        <translation>Rekursīva lejupielāde - torrenta fails iekš cita torrenta. Avots: &quot;%1&quot;. Fails: &quot;%2&quot;</translation>
+        <translation>Rekursīva .torrent datnes lejupielāde no torenta. Avota torents: „%1”. Datne: „%2”</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1302"/>
+        <location filename="../app/application.cpp" line="1311"/>
         <source>Failed to set physical memory (RAM) usage limit. Error code: %1. Error message: &quot;%2&quot;</source>
-        <translation>Neizdevās iestatīt Operētājatmiņas (RAM) patēriņa robežu. Kļūdas kods: %1. Kļūdas ziņojums: &quot;%2&quot;</translation>
+        <translation>Neizdevās iestatīt fiziskās atmiņas (RAM) lietojuma ierobežojumu. Kļūdas kods: %1. Kļūdas ziņojums: „%2”</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1337"/>
+        <location filename="../app/application.cpp" line="1346"/>
         <source>Failed to set physical memory (RAM) usage hard limit. Requested size: %1. System hard limit: %2. Error code: %3. Error message: &quot;%4&quot;</source>
-        <translation>Neizdevās iestatīt Operētājatmiņas (RAM) patēriņa robežu. Noteiktais izmērs: %1. Sistēmas robeža: %2. Kļūdas kods: %3. Kļūdas ziņojums: &quot;%4&quot;</translation>
+        <translation>Neizdevās iestatīt fiziskās atmiņas (RAM) lietojuma stingro ierobežojumu. Pieprasītais izmērs: %1. Sistēmas stingrais ierobežojums: %2. Kļūdas kods: %3. Kļūdas ziņojums: „%4”</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1440"/>
+        <location filename="../app/application.cpp" line="1449"/>
         <source>Load Qt translation successful. Locale: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Qt tulkojums ielādēts. Lokāle: %1.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1444"/>
+        <location filename="../app/application.cpp" line="1455"/>
         <source>Load Qt translation failed. Temporarily falling back to English. Locale not found: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās ielādēt Qt tulkojumu. Pagaidām izmanto angļu valodu. Lokāle nav atrasta: %1.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1452"/>
+        <location filename="../app/application.cpp" line="1464"/>
         <source>Load qBittorrent translation successful. Locale: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>qBittorrent tulkojums ielādēts. Lokāle: %1.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1456"/>
+        <location filename="../app/application.cpp" line="1468"/>
         <source>Load qBittorrent translation failed. Temporarily falling back to English. Locale not found: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās ielādēt qBittorrent tulkojumu. Pagaidām izmanto angļu valodu. Lokāle nav atrasta: %1.</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1474"/>
+        <location filename="../app/application.cpp" line="1486"/>
         <source>qBittorrent termination initiated</source>
-        <translation>qBittorrent izslēgšana aizsākta</translation>
+        <translation>Sākta qBittorrent izslēgšana</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1480"/>
+        <location filename="../app/application.cpp" line="1492"/>
         <source>qBittorrent is shutting down...</source>
         <translation>qBittorrent tiek izslēgts...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1508"/>
+        <location filename="../app/application.cpp" line="1520"/>
         <source>Saving torrent progress...</source>
-        <translation>Saglabā torrenta progresu...</translation>
+        <translation>Saglabā torentu progresu...</translation>
     </message>
     <message>
-        <location filename="../app/application.cpp" line="1550"/>
+        <location filename="../app/application.cpp" line="1562"/>
         <source>qBittorrent is now ready to exit</source>
         <translation>qBittorrent ir gatavs izslēgšanai</translation>
     </message>
@@ -1888,7 +1884,7 @@ Iemesls: %2</translation>
     <message>
         <location filename="../base/asyncfilestorage.cpp" line="46"/>
         <source>Could not create directory &apos;%1&apos;.</source>
-        <translation>Neizdevās izveidot direktoriju &apos;%1&apos;.</translation>
+        <translation>Neizdevās izveidot mapi „%1”.</translation>
     </message>
 </context>
 <context>
@@ -1901,32 +1897,32 @@ Iemesls: %2</translation>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="58"/>
         <source>Download Rules</source>
-        <translation>Lejupielādes filtri</translation>
+        <translation>Lejupielādes noteikumi</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="182"/>
         <source>Use Regular Expressions</source>
-        <translation>Lietot Regulārās izteiksmes</translation>
+        <translation>Izmantot regulārās izteiksmes</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="267"/>
         <source>Use Smart Episode Filter</source>
-        <translation>Lietot Viedo Epizožu filtru</translation>
+        <translation>Izmantot viedo epizožu filtru</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="191"/>
         <source>Must Contain:</source>
-        <translation>Iekļaut:</translation>
+        <translation>Jāsatur:</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="28"/>
         <source>Auto downloading of RSS torrents is currently disabled. You can enable it in application settings.</source>
-        <translation>RSS automātiskais lejupielādētājs ir atslēgts! Jūs to varat ieslēgt programmas iestatījumos. </translation>
+        <translation>RSS torentu automātiskā lejupielāde pašlaik ir atspējota. To var iespējot lietotnes iestatījumos.</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="78"/>
         <source>Rename selected rule. You can also use the F2 hotkey to rename.</source>
-        <translation>Pārdēvēt izvēlēto filtru. Pārdevēšanu vari uzsākt arī ar F2 taustiņu</translation>
+        <translation>Pārdēvēt atlasīto noteikumu. Pārdēvēšanai var izmantot arī taustiņu F2.</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="157"/>
@@ -1936,7 +1932,7 @@ Iemesls: %2</translation>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="211"/>
         <source>Must Not Contain:</source>
-        <translation>Neiekļaut: </translation>
+        <translation>Nedrīkst saturēt:</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="231"/>
@@ -1947,75 +1943,75 @@ Iemesls: %2</translation>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="263"/>
         <source>Smart Episode Filter will check the episode number to prevent downloading of duplicates.
 Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also support - as a separator)</source>
-        <translation>Viedais epizožu filtrs pārbaudīs epizožu nummurus, lai novērstu duplikātu lejupielādi.
-Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā atdalitāju &quot;.&quot; vietā varat izmantot arī &quot;-&quot;)</translation>
+        <translation>Viedais epizožu filtrs pārbaudīs epizodes numuru, lai nelejupielādētu dublikātus.
+Atbalstītie formāti: S01E01, 1x1, 2017.12.31 un 31.12.2017 (datuma formātos par atdalītāju var izmantot arī -)</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="314"/>
         <source>Torrent parameters</source>
-        <translation>Torrenta parametri</translation>
+        <translation>Torenta parametri</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="276"/>
         <source>Ignore Subsequent Matches for (0 to Disable)</source>
         <extracomment>... X days</extracomment>
-        <translation>Ignorēt filtra rezultātus uz (0 atslēgt)</translation>
+        <translation>Ignorēt turpmākās atbilsmes (0 — atspējot)</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="286"/>
         <source>Disabled</source>
-        <translation>Atslēgts</translation>
+        <translation>Atspējots</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="289"/>
         <source> days</source>
-        <translation>dienām</translation>
+        <translation> dienas</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="364"/>
         <source>Apply Rule to Feeds:</source>
-        <translation>Pielāgot filtru šiem kanāliem:</translation>
+        <translation>Lietot noteikumu barotnēm:</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="384"/>
         <source>Matching RSS Articles</source>
-        <translation>Filtra iegūtie rezultāti</translation>
+        <translation>Atbilstošie RSS raksti</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="412"/>
         <source>&amp;Import...</source>
-        <translation>Ievietot filtru...</translation>
+        <translation>&amp;Importēt...</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.ui" line="422"/>
         <source>&amp;Export...</source>
-        <translation>Saglabāt filtru...</translation>
+        <translation>&amp;Eksportēt...</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="117"/>
         <source>Matches articles based on episode filter.</source>
-        <translation>Meklē rezultātus pēc epizožu filtra.</translation>
+        <translation>Atlasa rakstus pēc epizožu filtra.</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="117"/>
         <source>Example: </source>
-        <translation>Piemērs:</translation>
+        <translation>Piemērs: </translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="118"/>
         <source> will match 2, 5, 8 through 15, 30 and onward episodes of season one</source>
         <comment>example X will match</comment>
-        <translation>filtrs atlasīs 2., 5., 8. - 15., 30. un turpmākās pirmās sezonas epizodes</translation>
+        <translation> atlasīs pirmās sezonas 2., 5., 8.–15. un no 30. epizodes uz priekšu</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="119"/>
         <source>Episode filter rules: </source>
-        <translation>Epizožu filtrs:</translation>
+        <translation>Epizožu filtra noteikumi: </translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="119"/>
         <source>Season number is a mandatory non-zero value</source>
-        <translation>Sezonas numurs nedrīkst būt 0</translation>
+        <translation>Sezonas numurs ir obligāts, un tas nedrīkst būt nulle</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="121"/>
@@ -2025,96 +2021,96 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="122"/>
         <source>Three range types for episodes are supported: </source>
-        <translation>Filtram ir atļauti 3 parametru veidi:</translation>
+        <translation>Atbalstīti trīs epizožu diapazonu veidi: </translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="123"/>
         <source>Single number: &lt;b&gt;1x25;&lt;/b&gt; matches episode 25 of season one</source>
-        <translation>Parametrs &lt;b&gt;1x25;&lt;/b&gt; atlasīs tikai 1. sezonas 25. epizodi</translation>
+        <translation>Viens numurs: &lt;b&gt;1x25;&lt;/b&gt; atlasa pirmās sezonas 25. epizodi</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="124"/>
         <source>Normal range: &lt;b&gt;1x25-40;&lt;/b&gt; matches episodes 25 through 40 of season one</source>
-        <translation>Parametrs &lt;b&gt;1x25-40;&lt;/b&gt; atlasīs tikai 1. sezonas epizodes, sākot no 25. līdz 40. </translation>
+        <translation>Parasts diapazons: &lt;b&gt;1x25-40;&lt;/b&gt; atlasa pirmās sezonas 25.–40. epizodi</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="120"/>
         <source>Episode number is a mandatory positive value</source>
-        <translation>Epizodes numurs nedrīkst būt 0</translation>
+        <translation>Epizodes numurs ir obligāts, un tam jābūt pozitīvam</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="67"/>
         <source>Rules</source>
-        <translation>Filtrs</translation>
+        <translation>Noteikumi</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="68"/>
         <source>Rules (legacy)</source>
-        <translation>Filtrs (vecmodīgais)</translation>
+        <translation>Noteikumi (mantotais formāts)</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="100"/>
         <source>Clone selected rule to a new rule.</source>
-        <translation type="unfinished"></translation>
+        <translation>Klonēt atlasīto noteikumu par jaunu noteikumu.</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="101"/>
         <source>The cloned rule will be set as disabled and the downloaded episodes history will be cleared.</source>
-        <translation type="unfinished"></translation>
+        <translation>Klonētais noteikums tiks atspējots, un lejupielādēto epizožu vēsture tiks notīrīta.</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="125"/>
         <source>Infinite range: &lt;b&gt;1x25-;&lt;/b&gt; matches episodes 25 and upward of season one, and all episodes of later seasons</source>
-        <translation>Parametrs &lt;b&gt;1x25-;&lt;/b&gt; atlasīs visas turpmākās epizodes un sezonas, sākot ar 1. sezonas 25. epizodi</translation>
+        <translation>Bezgalīgs diapazons: &lt;b&gt;1x25-;&lt;/b&gt; atlasa pirmās sezonas epizodes no 25. uz priekšu un visas vēlāko sezonu epizodes</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="331"/>
         <source>Last Match: %1 days ago</source>
-        <translation>Pēdējie rezultāti: pirms %1 dienām</translation>
+        <translation>Pēdējā atbilsme: pirms %1 dienām</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="333"/>
         <source>Last Match: Unknown</source>
-        <translation>Pēdējie rezultāti: nav atrasti</translation>
+        <translation>Pēdējā atbilsme: nezināma</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="400"/>
         <source>New rule name</source>
-        <translation>Jaunā filtra nosaukums</translation>
+        <translation>Jaunā noteikuma nosaukums</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="400"/>
         <source>Please type the name of the new download rule.</source>
-        <translation>Lūdzu ievadiet jaunā filtra nosaukumu.</translation>
+        <translation>Ievadiet jaunā lejupielādes noteikuma nosaukumu.</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="406"/>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="582"/>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="603"/>
         <source>Rule name conflict</source>
-        <translation>Neatļauts nosaukums</translation>
+        <translation>Noteikuma nosaukuma konflikts</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="407"/>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="583"/>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="604"/>
         <source>A rule with this name already exists, please choose another name.</source>
-        <translation>Filtrs ar šādu nosaukumu jau pastāv, lūdzu izvēlieties citu nosaukumu.</translation>
+        <translation>Noteikums ar šādu nosaukumu jau pastāv. Izvēlieties citu nosaukumu.</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="424"/>
         <source>Are you sure you want to remove the download rule named &apos;%1&apos;?</source>
-        <translation>Vai esat pārliecināts, ka vēlaties dzēst filtru ar nosaukumu &apos;%1&apos;?</translation>
+        <translation>Vai tiešām noņemt lejupielādes noteikumu „%1”?</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="426"/>
         <source>Are you sure you want to remove the selected download rules?</source>
-        <translation>Vai esat pārliecināts, ka vēlāties dzēst atlasītos lejupielādes filtrus?</translation>
+        <translation>Vai tiešām noņemt atlasītos lejupielādes noteikumus?</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="427"/>
         <source>Rule deletion confirmation</source>
-        <translation>Filtra dzēšanas apstiprināšana</translation>
+        <translation>Noteikuma dzēšanas apstiprinājums</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="443"/>
@@ -2124,97 +2120,97 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="444"/>
         <source>The list is empty, there is nothing to export.</source>
-        <translation>Saraksts ir tukšs, nav ko saglabāt.</translation>
+        <translation>Saraksts ir tukšs, nav ko eksportēt.</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="450"/>
         <source>Export RSS rules</source>
-        <translation>Saglabāt RSS filtru</translation>
+        <translation>Eksportēt RSS noteikumus</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="477"/>
         <source>I/O Error</source>
-        <translation>Ievades/izvades kļūda</translation>
+        <translation>I/O kļūda</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="478"/>
         <source>Failed to create the destination file. Reason: %1</source>
-        <translation>Neizdevās izveidot failu: Iemesls: %1</translation>
+        <translation>Neizdevās izveidot galamērķa datni. Iemesls: %1</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="486"/>
         <source>Import RSS rules</source>
-        <translation>Pievienot RSS filtru</translation>
+        <translation>Importēt RSS noteikumus</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="515"/>
         <source>Failed to import the selected rules file. Reason: %1</source>
-        <translation>Neizdevās importēt izvēlēto filtra failu. Iemesls: %1</translation>
+        <translation>Neizdevās importēt atlasīto noteikumu datni. Iemesls: %1</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="524"/>
         <source>Add new rule...</source>
-        <translation>Pievienot jaunu filtru...</translation>
+        <translation>Pievienot jaunu noteikumu...</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="533"/>
         <source>Delete rule</source>
-        <translation>Dzēst filtru</translation>
+        <translation>Dzēst noteikumu</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="536"/>
         <source>Rename rule...</source>
-        <translation>Pārdēvēt filtru...</translation>
+        <translation>Pārdēvēt noteikumu...</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="539"/>
         <source>Clone rule...</source>
-        <translation type="unfinished"></translation>
+        <translation>Klonēt noteikumu...</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="544"/>
         <source>Delete selected rules</source>
-        <translation>Dzēst atlasītos filtrus</translation>
+        <translation>Dzēst atlasītos noteikumus</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="549"/>
         <source>Clear downloaded episodes...</source>
-        <translation>Noņemt jau lejupielādētās epizodes...</translation>
+        <translation>Notīrīt lejupielādētās epizodes...</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="567"/>
         <source>Rule cloning</source>
-        <translation type="unfinished"></translation>
+        <translation>Noteikuma klonēšana</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="567"/>
         <source>Please type the name for the clone of the download rule.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ievadiet lejupielādes noteikuma klona nosaukumu.</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="596"/>
         <source>Rule renaming</source>
-        <translation>Filtra pārdēvēšana</translation>
+        <translation>Noteikuma pārdēvēšana</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="596"/>
         <source>Please type the new rule name</source>
-        <translation>Lūdzu ievadiet jauno filtra nosaukumu</translation>
+        <translation>Ievadiet jauno noteikuma nosaukumu</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="624"/>
         <source>Clear downloaded episodes</source>
-        <translation>Noņemt jau lejupielādētās epizodes...</translation>
+        <translation>Notīrīt lejupielādētās epizodes</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="625"/>
         <source>Are you sure you want to clear the list of downloaded episodes for the selected rule?</source>
-        <translation>Vai esat pārliecināts, ka vēlaties no saraksta nodzēst jau lejupielādētās epizodes?</translation>
+        <translation>Vai tiešām notīrīt atlasītā noteikuma lejupielādēto epizožu sarakstu?</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="739"/>
         <source>Regex mode: use Perl-compatible regular expressions</source>
-        <translation>Regex režīms: lietot Perl valodas regulārās izteiksmes</translation>
+        <translation>Regulāro izteiksmju režīms: izmantot ar Perl saderīgas regulārās izteiksmes</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="789"/>
@@ -2225,7 +2221,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="743"/>
         <source>Wildcard mode: you can use</source>
-        <translation>Aizstājējzīmju režīms: jūs varat lietot</translation>
+        <translation>Aizstājējzīmju režīms: var izmantot</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="496"/>
@@ -2236,48 +2232,48 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="497"/>
         <source>Failed to read the file. %1</source>
-        <translation>Neizdevās nolasīt failu. %1</translation>
+        <translation>Neizdevās nolasīt datni. %1</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="744"/>
         <source>? to match any single character</source>
-        <translation>? lai aizstātu vienu, jebkuru rakstzīmi</translation>
+        <translation>? — atbilst jebkurai vienai rakstzīmei</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="745"/>
         <source>* to match zero or more of any characters</source>
-        <translation>* lai aizstātu vairākas, jebkuras rakstzīmes</translation>
+        <translation>* — atbilst nullei vai vairāk jebkādām rakstzīmēm</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="746"/>
         <source>Whitespaces count as AND operators (all words, any order)</source>
-        <translation>Atstarpes skaitās kā AND operatori (visi vārdi, jebkurā secībā)</translation>
+        <translation>Atstarpes darbojas kā AND operatori (visi vārdi, jebkurā secībā)</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="747"/>
         <source>| is used as OR operator</source>
-        <translation>| tiek lietots kā  OR operators</translation>
+        <translation>| darbojas kā OR operators</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="748"/>
         <source>If word order is important use * instead of whitespace.</source>
-        <translation>Ja vārdu secība ir svarīga, lietojiet * simbolu.</translation>
+        <translation>Ja vārdu secība ir svarīga, atstarpes vietā izmantojiet *.</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="755"/>
         <source>An expression with an empty %1 clause (e.g. %2)</source>
         <comment>We talk about regex/wildcards in the RSS filters section here. So a valid sentence would be: An expression with an empty | clause (e.g. expr|)</comment>
-        <translation>Izteiksme ar tukšu klauzulu %1 (piemēram %2)</translation>
+        <translation>Izteiksme ar tukšu %1 klauzulu (piem., %2)</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="759"/>
         <source> will match all articles.</source>
-        <translation>meklēs visos ierakstos.</translation>
+        <translation> atbildīs visiem rakstiem.</translation>
     </message>
     <message>
         <location filename="../gui/rss/automatedrssdownloader.cpp" line="760"/>
         <source> will exclude all articles.</source>
-        <translation>izlaidīs visus ierakstus.</translation>
+        <translation> izslēgs visus rakstus.</translation>
     </message>
 </context>
 <context>
@@ -2285,7 +2281,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/banlistoptionsdialog.ui" line="14"/>
         <source>List of banned IP addresses</source>
-        <translation>Saraksts ar bloķētajām IP adresēm</translation>
+        <translation>Bloķēto IP adrešu saraksts</translation>
     </message>
     <message>
         <location filename="../gui/banlistoptionsdialog.ui" line="80"/>
@@ -2301,17 +2297,17 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../gui/banlistoptionsdialog.cpp" line="97"/>
         <location filename="../gui/banlistoptionsdialog.cpp" line="110"/>
         <source>Warning</source>
-        <translation>Uzmanību</translation>
+        <translation>Brīdinājums</translation>
     </message>
     <message>
         <location filename="../gui/banlistoptionsdialog.cpp" line="97"/>
         <source>The entered IP address or range is invalid.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ievadītā IP adrese vai diapazons nav derīgs.</translation>
     </message>
     <message>
         <location filename="../gui/banlistoptionsdialog.cpp" line="110"/>
         <source>The entered IP is already banned.</source>
-        <translation>Ievadītā IP adrese jau ir bloķēto sarakstā</translation>
+        <translation>Ievadītā IP adrese jau ir bloķēta.</translation>
     </message>
 </context>
 <context>
@@ -2319,29 +2315,29 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="175"/>
         <source>Cannot create torrent resume folder: &quot;%1&quot;</source>
-        <translation>Nevar izveidot torrentu atsākšanas mapi: &quot;%1&quot;</translation>
+        <translation>Nevar izveidot torentu atsākšanas mapi: „%1”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="300"/>
         <source>Cannot parse resume data: invalid format</source>
-        <translation>Nespēj parsēt atsākšanas datus: nederīgs formāts</translation>
+        <translation>Nevar parsēt atsākšanas datus: nederīgs formāts</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="378"/>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="390"/>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="399"/>
         <source>Cannot parse torrent info: %1</source>
-        <translation>Nespēj parsēt torrenta informāciju: %1</translation>
+        <translation>Nevar parsēt torenta informāciju: %1</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="381"/>
         <source>Cannot parse torrent info: invalid format</source>
-        <translation>Nespēj parsēt torrenta informāciju: nederīgs formāts</translation>
+        <translation>Nevar parsēt torenta informāciju: nederīgs formāts</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="411"/>
         <source>Mismatching info-hash detected in resume data</source>
-        <translation>Atsākšanas datos atklāts nesaderīgs jaucējkods</translation>
+        <translation>Atsākšanas datos konstatēta nesakrītoša informācijas jaucējvērtība</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="418"/>
@@ -2354,32 +2350,20 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <translation>save_path ir nederīgs</translation>
     </message>
     <message>
-        <source>Couldn&apos;t save torrent metadata to &apos;%1&apos;. Error: %2.</source>
-        <translation type="vanished">Neizdevās saglabāt torrenta metadatus %1&apos;. Iemesls: %2</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t save torrent resume data to &apos;%1&apos;. Error: %2.</source>
-        <translation type="vanished">Neizdevās saglabāt torrenta atsākšanas datus &apos;%1&apos;. Iemesls: %2</translation>
-    </message>
-    <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="254"/>
         <source>Couldn&apos;t load torrents queue: %1</source>
-        <translation>Neizdevās ielādēt torrentu rindu: %1</translation>
+        <translation>Neizdevās ielādēt torentu rindu: %1</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="297"/>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="371"/>
         <source>Cannot parse resume data: %1</source>
-        <translation>Nespēj parsēt atsākšanas datus: %1</translation>
+        <translation>Nevar parsēt atsākšanas datus: %1</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="432"/>
         <source>Resume data is invalid: neither metadata nor info-hash was found</source>
-        <translation>Atsākšanas dati nav nederīgi: netika atrasti metadati nedz arī jaucējkoda</translation>
-    </message>
-    <message>
-        <source>Couldn&apos;t save data to &apos;%1&apos;. Error: %2</source>
-        <translation type="vanished">Neizdevās saglabāt datus &apos;%1&apos;. Kļūda: %2</translation>
+        <translation>Atsākšanas dati nav derīgi: nav atrasti ne metadati, ne informācijas jaucējvērtība</translation>
     </message>
 </context>
 <context>
@@ -2387,12 +2371,12 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="326"/>
         <source>Not found.</source>
-        <translation>.Nav atrasts</translation>
+        <translation>Nav atrasts.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="330"/>
         <source>Couldn&apos;t load resume data of torrent &apos;%1&apos;. Error: %2</source>
-        <translation>Neizdevās ielādēt atsākšanas datus torrentam &quot;%1&quot;. Iemesls: %2</translation>
+        <translation>Neizdevās ielādēt torenta „%1” atsākšanas datus. Kļūda: %2</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="414"/>
@@ -2403,30 +2387,30 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="432"/>
         <source>Couldn&apos;t enable Write-Ahead Logging (WAL) journaling mode. Error: %1.</source>
-        <translation>Nevarēja iespējot Write-Ahead Logging (WAL) žurnāla režīmu. Kļūda: %1.</translation>
+        <translation>Neizdevās iespējot Write-Ahead Logging (WAL) žurnalēšanas režīmu. Kļūda: %1.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="625"/>
         <source>Couldn&apos;t obtain query result.</source>
-        <translation>Nevarēja iegūt vaicājuma rezultātu.</translation>
+        <translation>Neizdevās iegūt vaicājuma rezultātu.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="629"/>
         <source>WAL mode is probably unsupported due to filesystem limitations.</source>
-        <translation>WAL režīms, iespējams, netiek atbalstīts failu sistēmas ierobežojumu dēļ.</translation>
+        <translation>WAL režīms, iespējams, netiek atbalstīts datņu sistēmas ierobežojumu dēļ.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="683"/>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="689"/>
         <source>Cannot parse resume data: %1</source>
-        <translation>Nespēj parsēt atsākšanas datus: %1</translation>
+        <translation>Nevar parsēt atsākšanas datus: %1</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="697"/>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="706"/>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="715"/>
         <source>Cannot parse torrent info: %1</source>
-        <translation>Nespēj parsēt torrenta informāciju: %1</translation>
+        <translation>Nevar parsēt torenta informāciju: %1</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="722"/>
@@ -2441,7 +2425,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="777"/>
         <source>Save resume data transaction failed. Error: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Atsākšanas datu saglabāšanas transakcija neizdevās. Kļūda: %1</translation>
     </message>
 </context>
 <context>
@@ -2449,37 +2433,37 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="908"/>
         <source>Couldn&apos;t save torrent metadata. Error: %1.</source>
-        <translation>Neizdevās saglabāt torrenta metadatus. Iemesls: %1</translation>
+        <translation>Neizdevās saglabāt torenta metadatus. Kļūda: %1.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="969"/>
         <source>Couldn&apos;t store resume data for torrent &apos;%1&apos;. Error: %2</source>
-        <translation>Neizdevās saglabāt atsākšanas datus torrentam &quot;%1&quot;. Iemesls: %2</translation>
+        <translation>Neizdevās saglabāt torenta „%1” atsākšanas datus. Kļūda: %2</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="997"/>
         <source>Couldn&apos;t delete resume data of torrent &apos;%1&apos;. Error: %2</source>
-        <translation>Neizdevās izdzēst atsākšanas datus torrentam &quot;%1&quot;. Iemesls: %2</translation>
+        <translation>Neizdevās izdzēst torenta „%1” atsākšanas datus. Kļūda: %2</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/dbresumedatastorage.cpp" line="1031"/>
         <source>Couldn&apos;t store torrents queue positions. Error: %1</source>
-        <translation>Neizdevās saglabāt ierindoto torrentu secību: Iemesls: %1</translation>
+        <translation>Neizdevās saglabāt torentu pozīcijas rindā. Kļūda: %1</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="566"/>
         <source>Couldn&apos;t save torrent metadata to &apos;%1&apos;. Error: %2.</source>
-        <translation type="unfinished">Neizdevās saglabāt torrenta metadatus %1&apos;. Iemesls: %2</translation>
+        <translation>Neizdevās saglabāt torenta metadatus „%1”. Kļūda: %2.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="604"/>
         <source>Couldn&apos;t save torrent resume data to &apos;%1&apos;. Error: %2.</source>
-        <translation type="unfinished">Neizdevās saglabāt torrenta atsākšanas datus &apos;%1&apos;. Iemesls: %2</translation>
+        <translation>Neizdevās saglabāt torenta atsākšanas datus „%1”. Kļūda: %2.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/bencoderesumedatastorage.cpp" line="639"/>
         <source>Couldn&apos;t save data to &apos;%1&apos;. Error: %2</source>
-        <translation type="unfinished">Neizdevās saglabāt datus &apos;%1&apos;. Kļūda: %2</translation>
+        <translation>Neizdevās saglabāt datus „%1”. Kļūda: %2</translation>
     </message>
 </context>
 <context>
@@ -2488,7 +2472,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1869"/>
         <source>Distributed Hash Table (DHT) support: %1</source>
-        <translation>Necentralizētā tīkla (DHT) atbalsts: %1</translation>
+        <translation>Izkliedētās jaucējtabulas (DHT) atbalsts: %1</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="860"/>
@@ -2498,8 +2482,8 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
         <source>ON</source>
         <translation>IESLĒGTS</translation>
     </message>
@@ -2511,8 +2495,8 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
         <source>OFF</source>
         <translation>IZSLĒGTS</translation>
     </message>
@@ -2520,192 +2504,197 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../base/bittorrent/sessionimpl.cpp" line="875"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1870"/>
         <source>Local Peer Discovery support: %1</source>
-        <translation>Vietējo koplietotāju meklēšana %1</translation>
+        <translation>Lokālo dalībnieku atklāšanas atbalsts: %1</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="889"/>
         <source>Restart is required to toggle Peer Exchange (PeX) support</source>
-        <translation>Nepieciešams pārstartēšana, lai ieslēgtu Apmaiņu koplietotāju starpā (PeX)</translation>
+        <translation>Lai pārslēgtu dalībnieku apmaiņas (PeX) atbalstu, jāpārstartē</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1581"/>
         <source>Failed to resume torrent. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
-        <translation>Neizdevās atsākt torrentu. Torrents: &quot;%1&quot;. Iemesls: &quot;%2&quot;</translation>
+        <translation>Neizdevās atsākt torentu. Torents: „%1”. Iemesls: „%2”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1632"/>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1639"/>
         <source>Failed to resume torrent: inconsistent torrent ID is detected. Torrent: &quot;%1&quot;</source>
-        <translation>Neizdevās atsākt torrentu: nepareizs torrenta ID. Torrents: &quot;%1&quot;</translation>
+        <translation>Neizdevās atsākt torentu: konstatēts nekonsekvents torenta ID. Torents: „%1”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1673"/>
         <source>Detected inconsistent data: category is missing from the configuration file. Category will be recovered but its settings will be reset to default. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
-        <translation>Atrasti nepareizi dati: iestatījumu failā netika atrasta kategorijas iestatījumi. Kategorija tiks atjaunota, bet tās iestatījumi tiks atgriezti uz noklusētajiem. Torrents &quot;%1&quot;. Kategorija: &quot;%2&quot;</translation>
+        <translation>Konstatēti nekonsekventi dati: konfigurācijas datnē trūkst kategorijas. Kategorija tiks atjaunota, bet tās iestatījumi tiks atiestatīti uz noklusējumiem. Torents: „%1”. Kategorija: „%2”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1680"/>
         <source>Detected inconsistent data: invalid category. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
-        <translation>Atrasti nepareizi dati: nepareiza kategorija. Torrents: &quot;%1&quot;. Kategorija: &quot;%2&quot;</translation>
+        <translation>Konstatēti nekonsekventi dati: nederīga kategorija. Torents: „%1”. Kategorija: „%2”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1695"/>
         <source>Detected mismatch between the save paths of the recovered category and the current save path of the torrent. Torrent is now switched to Manual mode. Torrent: &quot;%1&quot;. Category: &quot;%2&quot;</source>
-        <translation>Nav atrasta sakritība patreizējajai saglabāšanas vietai ar atjaunotās kategorijas saglabāšanas vietu torrentam. Torrents tiks pārslēgts Manuālajā pārvaldes režīmā. Torrents: &quot;%1&quot;. Kategorija: &quot;%2&quot;</translation>
+        <translation>Konstatēta neatbilstība starp atjaunotās kategorijas saglabāšanas vietām un torenta pašreizējo saglabāšanas vietu. Torents tagad pārslēgts manuālajā režīmā. Torents: „%1”. Kategorija: „%2”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1709"/>
         <source>Detected inconsistent data: tag is missing from the configuration file. Tag will be recovered. Torrent: &quot;%1&quot;. Tag: &quot;%2&quot;</source>
-        <translation>Atrasti nepareizi dati: iestatījumu failā netika atrasta atzīme. Atzīme tiks atjaunota. Torrents: &quot;%1&quot;. Atzīme: &quot;%2&quot;</translation>
+        <translation>Konstatēti nekonsekventi dati: konfigurācijas datnē trūkst birkas. Birka tiks atjaunota. Torents: „%1”. Birka: „%2”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1715"/>
         <source>Detected inconsistent data: invalid tag. Torrent: &quot;%1&quot;. Tag: &quot;%2&quot;</source>
-        <translation>Atrasti nepareizi dati: nederīga atzīme. Torrents: &quot;%1&quot;. Atzīme: &quot;%2&quot;</translation>
+        <translation>Konstatēti nekonsekventi dati: nederīga birka. Torents: „%1”. Birka: „%2”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1793"/>
         <source>System wake-up event detected. Re-announcing to all the trackers...</source>
-        <translation>Reģistrēta datorsistēmas atmoda no miega režīma. Tiek veikta datu atjaunināšana ar visiem trakeriem...</translation>
+        <translation>Konstatēta sistēmas pamošanās. Atkārtoti paziņo visiem trakeriem...</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1867"/>
         <source>Peer ID: &quot;%1&quot;</source>
-        <translation>Koplietotāja ID: &quot;%1&quot;</translation>
+        <translation>Dalībnieka ID: „%1”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1868"/>
         <source>HTTP User-Agent: &quot;%1&quot;</source>
-        <translation>HTTP Lietotāja Aģents ir &quot;%1&quot;</translation>
+        <translation>HTTP lietotāja aģents: „%1”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1871"/>
         <source>Peer Exchange (PeX) support: %1</source>
-        <translation>Apmaiņa koplietotāju starpā (PeX): %1</translation>
+        <translation>Dalībnieku apmaiņas (PeX) atbalsts: %1</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1872"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4952"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4969"/>
         <source>Anonymous mode: %1</source>
-        <translation>Anonīmais režīms %1</translation>
+        <translation>Anonīmais režīms: %1</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3940"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3957"/>
         <source>Encryption support: %1</source>
         <translation>Šifrēšanas atbalsts: %1</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1873"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3941"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3958"/>
         <source>FORCED</source>
         <translation>PIESPIEDU</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="2351"/>
         <source>Could not find GUID of network interface. Interface: &quot;%1&quot;</source>
-        <translation>Neizdevās iegūt Savienojuma interfeisa GUID: &quot;%1&quot;</translation>
+        <translation>Neizdevās atrast tīkla saskarnes GUID. Saskarne: „%1”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="2368"/>
         <source>Trying to listen on the following list of IP addresses: &quot;%1&quot;</source>
-        <translation>Mēģina savienot ar kādu no sarakstā esošajām IP adresēm: &quot;%1&quot;</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2523"/>
-        <source>Torrent reached the share ratio limit.</source>
-        <translation>Torrents sasniedzis L/A attiecības robežu.</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2541"/>
-        <source>Torrent reached the share limit(s).</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2562"/>
-        <source>Torrent: &quot;%1&quot;.</source>
-        <translation>Torrents: &quot;%1&quot;.</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2582"/>
-        <source>Super seeding enabled.</source>
-        <translation>Super-augšupielāde ieslēgta.</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2715"/>
-        <source>Could not remove .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: %3</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5514"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5537"/>
-        <source>Failed to backup .torrent file. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5543"/>
-        <source>Could not parse backup Magnet URI. Torrent: &quot;%1&quot;. URI: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5686"/>
-        <source>Could not move .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6419"/>
-        <source>Port forwarding failed. Protocol: %1. Local address: &quot;%2&quot;. Message: &quot;%3&quot;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6423"/>
-        <source>Port forwarding failed. Protocol: %1. Message: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6432"/>
-        <source>Port forwarding succeeded. Protocol: %1. Local address: &quot;%2&quot;. External port: %3. Message: &quot;%4&quot;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6436"/>
-        <source>Port forwarding succeeded. Protocol: %1. External port: %2. Message: &quot;%3&quot;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6873"/>
-        <source>IP banned by libtorrent. IP: %1.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7149"/>
-        <source>Failed to load additional trackers from file. Reason: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Mēģina klausīties šajās IP adresēs: „%1”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="2529"/>
-        <source>Torrent reached the seeding time limit.</source>
-        <translation>Torrents sasniedzis augšupielādes laika robežu.</translation>
+        <source>Torrent reached the share ratio limit.</source>
+        <translation>Torents sasniedzis došanas attiecības ierobežojumu.</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2547"/>
+        <source>Torrent reached the share limit(s).</source>
+        <translation>Torents sasniedzis došanas ierobežojumu(-us).</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2568"/>
+        <source>Torrent: &quot;%1&quot;.</source>
+        <translation>Torents: „%1”.</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2588"/>
+        <source>Super seeding enabled.</source>
+        <translation>Superdošana iespējota.</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2721"/>
+        <source>Could not remove .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: %3</source>
+        <translation>Neizdevās noņemt .torrent datnes rezerves kopiju. Torents: „%1”. Datne: „%2”. Iemesls: %3</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3258"/>
+        <source>Failed to add port mapping. Port: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5531"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5554"/>
+        <source>Failed to backup .torrent file. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
+        <translation>Neizdevās izveidot .torrent datnes rezerves kopiju. Torents: „%1”. Galamērķis: „%2”. Iemesls: „%3”</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5560"/>
+        <source>Could not parse backup Magnet URI. Torrent: &quot;%1&quot;. URI: &quot;%2&quot;.</source>
+        <translation>Neizdevās parsēt rezerves kopijas magnētsaites URI. Torents: „%1”. URI: „%2”.</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5703"/>
+        <source>Could not move .torrent file backup. Torrent: &quot;%1&quot;. File: &quot;%2&quot;.</source>
+        <translation>Neizdevās pārvietot .torrent datnes rezerves kopiju. Torents: „%1”. Datne: „%2”.</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6436"/>
+        <source>Port forwarding failed. Protocol: %1. Local address: &quot;%2&quot;. Message: &quot;%3&quot;</source>
+        <translation>Portu pāradresācija neizdevās. Protokols: %1. Lokālā adrese: „%2”. Ziņojums: „%3”</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6440"/>
+        <source>Port forwarding failed. Protocol: %1. Message: &quot;%2&quot;</source>
+        <translation>Portu pāradresācija neizdevās. Protokols: %1. Ziņojums: „%2”</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6449"/>
+        <source>Port forwarding succeeded. Protocol: %1. Local address: &quot;%2&quot;. External port: %3. Message: &quot;%4&quot;</source>
+        <translation>Portu pāradresācija izdevās. Protokols: %1. Lokālā adrese: „%2”. Ārējais ports: %3. Ziņojums: „%4”</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6453"/>
+        <source>Port forwarding succeeded. Protocol: %1. External port: %2. Message: &quot;%3&quot;</source>
+        <translation>Portu pāradresācija izdevās. Protokols: %1. Ārējais ports: %2. Ziņojums: „%3”</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6890"/>
+        <source>IP banned by libtorrent. IP: %1.</source>
+        <translation>libtorrent bloķēja IP adresi. IP: %1.</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7166"/>
+        <source>Failed to load additional trackers from file. Reason: %1</source>
+        <translation>Neizdevās ielādēt papildu trakerus no datnes. Iemesls: %1</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="2535"/>
+        <source>Torrent reached the seeding time limit.</source>
+        <translation>Torents sasniedzis došanas laika ierobežojumu.</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2541"/>
         <source>Torrent reached the inactive seeding time limit.</source>
-        <translation>Torrents sasniedzis neaktīvas augšupielādes laika robežu.</translation>
+        <translation>Torents sasniedzis neaktīvās došanas laika ierobežojumu.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1732"/>
         <source>Failed to load torrent. Reason: &quot;%1&quot;</source>
-        <translation>Neizdevās ielādēt torrentu. Iemesls &quot;%1&quot;</translation>
+        <translation>Neizdevās ielādēt torentu. Iemesls: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6772"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6789"/>
         <source>I2P error. Message: &quot;%1&quot;.</source>
-        <translation>I2P kļūda. Ziņojums: &quot;%1&quot;.</translation>
+        <translation>I2P kļūda. Ziņojums: „%1”.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3212"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3218"/>
         <source>UPnP/NAT-PMP support: ON</source>
-        <translation>UPnP/NAT-PMP ieslēgts</translation>
+        <translation>UPnP/NAT-PMP atbalsts: IESLĒGTS</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="804"/>
@@ -2723,334 +2712,334 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <translation>Sesijas izslēgšanai iestājās noildze.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2566"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2572"/>
         <source>Removing torrent.</source>
-        <translation>Noņem torrentu.</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2571"/>
-        <source>Removing torrent and deleting its content.</source>
-        <translation>Noņem torrentu un dzēš tā saturu.</translation>
+        <translation>Noņem torentu.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="2577"/>
+        <source>Removing torrent and deleting its content.</source>
+        <translation>Noņem torentu un dzēš tā saturu.</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2583"/>
         <source>Torrent stopped.</source>
-        <translation>Torrents apturēts.</translation>
+        <translation>Torents apturēts.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2591"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2597"/>
         <source>Torrent content removed. Torrent: &quot;%1&quot;</source>
-        <translation>Torrenta saturs noņemts. Torrents: &quot;%1&quot;</translation>
+        <translation>Torenta saturs noņemts. Torents: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2595"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2601"/>
         <source>Failed to remove torrent content. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation>Neizdevās noņemt torrenta saturu. Torrents: &quot;%1&quot;. Kļūda: &quot;%2&quot;</translation>
+        <translation>Neizdevās noņemt torenta saturu. Torents: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2723"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2729"/>
         <source>Torrent removed. Torrent: &quot;%1&quot;</source>
-        <translation>Torrents noņemts. Torrents: &quot;%1&quot;</translation>
+        <translation>Torents noņemts. Torents: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2915"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2921"/>
         <source>Merging of trackers is disabled</source>
-        <translation>Trakeru apvienošanas iespēja ir atslēgta</translation>
+        <translation>Trakeru apvienošana ir atspējota</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2925"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2931"/>
         <source>Trackers cannot be merged because it is a private torrent</source>
-        <translation>Trakerus nevar apvienot, jo torrents ir privāts.</translation>
+        <translation>Trakerus nevar apvienot, jo torents ir privāts</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2936"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2942"/>
         <source>Trackers are merged from new source</source>
-        <translation>Pievienots trakeris no jaunā avota</translation>
+        <translation>Trakeri apvienoti no jaunā avota</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3158"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3164"/>
         <source>Failed to add torrent. Reason: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās pievienot torentu. Iemesls: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3231"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3237"/>
         <source>UPnP/NAT-PMP support: OFF</source>
-        <translation>UPnP/NAT-PMP atslēgts</translation>
+        <translation>UPnP/NAT-PMP atbalsts: IZSLĒGTS</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3338"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3355"/>
         <source>Failed to download torrent metadata. Reason: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās lejupielādēt torenta metadatus. Iemesls: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3402"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3419"/>
         <source>Aborted saving resume data. Number of outstanding torrents: %1</source>
-        <translation>Atcelta atsākšanas datu saglabāšana norādītajam skaitam torrentu: %1</translation>
+        <translation>Atsākšanas datu saglabāšana pārtraukta. Neapstrādāto torentu skaits: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3538"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3555"/>
         <source>The configured network address is invalid. Address: &quot;%1&quot;</source>
-        <translation>Uzstādītā tīkla adrese nav derīga: Adrese: &quot;%1&quot;</translation>
+        <translation>Konfigurētā tīkla adrese nav derīga. Adrese: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3579"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3613"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3596"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3630"/>
         <source>Failed to find the configured network address to listen on. Address: &quot;%1&quot;</source>
-        <translation>Neizdevās atrast uzstādītu, derīgu tīkla adresi. Adrese: &quot;%1&quot;</translation>
+        <translation>Neizdevās atrast konfigurēto tīkla adresi, kurā klausīties. Adrese: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3592"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3609"/>
         <source>The configured network interface is invalid. Interface: &quot;%1&quot;</source>
-        <translation>Uzstādītā tīkla adrese nav derīga: Adrese: &quot;%1&quot;</translation>
+        <translation>Konfigurētā tīkla saskarne nav derīga. Saskarne: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4251"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4268"/>
         <source>Tracker list updated</source>
         <translation>Trakeru saraksts atjaunināts</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4255"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4272"/>
         <source>Failed to update tracker list. Reason: &quot;%1&quot;</source>
-        <translation>Neizdevās atjaunināt trakeru sarakstu. Iemesls: &quot;%1&quot;</translation>
+        <translation>Neizdevās atjaunināt trakeru sarakstu. Iemesls: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5586"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5603"/>
         <source>Added tracker to torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
-        <translation>Torrentam pievienots trakeris. Torrents: &quot;%1&quot;. Trakeris: &quot;%2&quot;</translation>
+        <translation>Torentam pievienots trakeris. Torents: „%1”. Trakeris: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5593"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5610"/>
         <source>Removed tracker from torrent. Torrent: &quot;%1&quot;. Tracker: &quot;%2&quot;</source>
-        <translation>Torrentam noņemts trakeris. Torrents: &quot;%1&quot;. Trakeris: &quot;%2&quot;</translation>
+        <translation>No torenta noņemts trakeris. Torents: „%1”. Trakeris: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5605"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5622"/>
         <source>Added URL seed to torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
-        <translation>Torrentam pievienots Tīmekļa devējs. Torrents: &quot;%1&quot;. Devējs: &quot;%2&quot;</translation>
+        <translation>Torentam pievienots URL devējs. Torents: „%1”. URL: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5611"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5628"/>
         <source>Removed URL seed from torrent. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;</source>
-        <translation>Torrentam noņemts Tīmekļa devējs. Torrents: &quot;%1&quot;. Devējs: &quot;%2&quot;</translation>
+        <translation>No torenta noņemts URL devējs. Torents: „%1”. URL: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6901"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6918"/>
         <source>Generate resume data failed. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
-        <translation>Atsākšanas datu izveidošana nesanāca. Torrents: &quot;%1&quot;. Iemesls: &quot;%2&quot;</translation>
+        <translation>Neizdevās izveidot atsākšanas datus. Torents: „%1”. Iemesls: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6917"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6934"/>
         <source>Failed to restore torrent. Files were probably moved or storage isn&apos;t accessible. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;</source>
-        <translation>Neizdevās atjaunot gāzmu. Visticamāk dantes ir pārvietotas vai arī krātuve nav pieejama. Gāzma: &quot;%1&quot;. Iemesls: &quot;%2&quot;</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6944"/>
-        <source>File rename failed. Torrent: &quot;%1&quot;, file: &quot;%2&quot;, reason: &quot;%3&quot;</source>
-        <translation>Datnes pārdēvēšana neizdevās. Gāzma: “%1”, datne: “%2”, iemesls: “%3”</translation>
+        <translation>Neizdevās atjaunot torentu. Iespējams, datnes ir pārvietotas vai krātuve nav pieejama. Torents: „%1”. Iemesls: „%2”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="6961"/>
+        <source>File rename failed. Torrent: &quot;%1&quot;, file: &quot;%2&quot;, reason: &quot;%3&quot;</source>
+        <translation>Neizdevās pārdēvēt datni. Torents: „%1”, datne: „%2”, iemesls: „%3”</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6978"/>
         <source>Performance alert: %1. More info: %2</source>
         <translation>Veiktspējas brīdinājums: %1. Sīkāka informācija: %2</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="7118"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="7135"/>
         <source>Failed to remove partfile. Torrent: &quot;%1&quot;. Reason: &quot;%2&quot;.</source>
-        <translation>Neizdevās noņemt partfile. Torrents: &quot;%1&quot;. Iemesls: &quot;%2&quot;.</translation>
+        <translation>Neizdevās noņemt daļējo datni. Torents: „%1”. Iemesls: „%2”.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5644"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5661"/>
         <source>Torrent resumed. Torrent: &quot;%1&quot;</source>
-        <translation>Torrents atsākts. Torrents: &quot;%1&quot;</translation>
+        <translation>Torents atsākts. Torents: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5860"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5877"/>
         <source>Torrent download finished. Torrent: &quot;%1&quot;</source>
-        <translation>Torrenta lejupielāde pabeigta. Torrents: &quot;%1&quot;</translation>
+        <translation>Torenta lejupielāde pabeigta. Torents: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5763"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5780"/>
         <source>Torrent move canceled. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
-        <translation>Torrenta pārvietošana atcelta. Torrents: &quot;%1&quot;. Avots: &quot;%2&quot;. Galavieta: &quot;%3&quot;</translation>
+        <translation>Torenta pārvietošana atcelta. Torents: „%1”. Avots: „%2”. Galamērķis: „%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2916"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2926"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="2937"/>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3152"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2922"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2932"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="2943"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3158"/>
         <source>Detected an attempt to add a duplicate torrent. Existing torrent: &quot;%1&quot;. Torrent infohash: %2. Result: %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Konstatēts mēģinājums pievienot torenta dublikātu. Esošais torents: „%1”. Torenta informācijas jaucējvērtība: %2. Rezultāts: %3</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5638"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5655"/>
         <source>Torrent stopped. Torrent: &quot;%1&quot;</source>
-        <translation>Torrents apstādināts. Torrents: &quot;%1&quot;</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5774"/>
-        <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: torrent is currently moving to the destination</source>
-        <translation>Neizdevās ierindot torrenta pārvietošanu. Torrents: &quot;%1&quot;. Avots: &quot;%2&quot;. Galavieta: &quot;%3&quot;. Iemesls: torrents jau ir pārvietošanas vidū</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5783"/>
-        <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot; Destination: &quot;%3&quot;. Reason: both paths point to the same location</source>
-        <translation>Neizdevās ierindot torrenta pārvietošanu. Torrents: &quot;%1&quot;. Avots: &quot;%2&quot;. Galavieta: &quot;%3&quot;. Iemesls: Esošā un izvēlētā jaunā galavieta ir tā pati.</translation>
+        <translation>Torents apturēts. Torents: „%1”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="5791"/>
+        <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: torrent is currently moving to the destination</source>
+        <translation>Neizdevās ierindot torenta pārvietošanu. Torents: „%1”. Avots: „%2”. Galamērķis: „%3”. Iemesls: torents pašlaik tiek pārvietots uz galamērķi</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5800"/>
+        <source>Failed to enqueue torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot; Destination: &quot;%3&quot;. Reason: both paths point to the same location</source>
+        <translation>Neizdevās ierindot torenta pārvietošanu. Torents: „%1”. Avots: „%2”. Galamērķis: „%3”. Iemesls: abi ceļi norāda uz vienu un to pašu vietu</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5808"/>
         <source>Enqueued torrent move. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;</source>
-        <translation>Ierindota torrenta pārvietošana. Torrents: &quot;%1&quot;. Avots: &quot;%2&quot;. Galavieta: &quot;%3&quot;</translation>
+        <translation>Torenta pārvietošana ierindota. Torents: „%1”. Avots: „%2”. Galamērķis: „%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5818"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5835"/>
         <source>Start moving torrent. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
-        <translation>Sākt torrenta pārvietošanu. Torrents: &quot;%1&quot;. Galavieta: &quot;%2&quot;</translation>
+        <translation>Sāk pārvietot torentu. Torents: „%1”. Galamērķis: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5891"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5908"/>
         <source>Failed to save Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation>Neizdevās saglabāt Kategoriju uzstādījumus. Fails: &quot;%1&quot;. Kļūda: &quot;%2&quot;</translation>
+        <translation>Neizdevās saglabāt kategoriju konfigurāciju. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5938"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5955"/>
         <source>Failed to parse Categories configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation>Neizdevās parsēt Kategoriju uzstādījumus. Fails: &quot;%1&quot;. Kļūda: &quot;%2&quot;</translation>
+        <translation>Neizdevās parsēt kategoriju konfigurāciju. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6048"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6065"/>
         <source>Successfully parsed the IP filter file. Number of rules applied: %1</source>
-        <translation>Veiksmīgi parsēts IP filtrs. Pievienoto filtru skaits: %1</translation>
+        <translation>IP filtra datne veiksmīgi parsēta. Lietoto noteikumu skaits: %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6058"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6075"/>
         <source>Failed to parse the IP filter file</source>
-        <translation>Neizdevās parsēt norādīto IP filtru</translation>
+        <translation>Neizdevās parsēt IP filtra datni</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="1739"/>
         <source>Restored torrent. Torrent: &quot;%1&quot;</source>
-        <translation>Atjaunots torrents. Torrents: &quot;%1&quot;</translation>
+        <translation>Torents atjaunots. Torents: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="3172"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="3178"/>
         <source>Added new torrent. Torrent: &quot;%1&quot;</source>
-        <translation>Pievienots jauns torrents. Torrents: &quot;%1&quot;</translation>
+        <translation>Pievienots jauns torents. Torents: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="4386"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="4403"/>
         <source>Rejected invalid IP address range while applying the list of banned IP addresses. IP range: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Lietojot bloķēto IP adrešu sarakstu, noraidīts nederīgs IP adrešu diapazons. IP diapazons: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6288"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6305"/>
         <source>Torrent errored. Torrent: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation>Kļūda torrentos. Torrents: &quot;%1&quot;. Kļūda: &quot;%2&quot;</translation>
+        <translation>Torentā radās kļūda. Torents: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6344"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6361"/>
         <source>Torrent is missing SSL parameters. Torrent: &quot;%1&quot;. Message: &quot;%2&quot;</source>
-        <translation>Torrentam iztrūkst SSL parametri. Torrents: &quot;%1&quot;. Ziņojums: &quot;%2&quot;</translation>
+        <translation>Torentam trūkst SSL parametru. Torents: „%1”. Ziņojums: „%2”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6407"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6424"/>
         <source>File error alert. Torrent: &quot;%1&quot;. File: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
-        <translation>Kļūda failos. Torrents: &quot;%1&quot;. Fails: &quot;%2&quot;. Iemesls: &quot;%3&quot;</translation>
+        <translation>Datnes kļūdas brīdinājums. Torents: „%1”. Datne: „%2”. Iemesls: „%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6457"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6474"/>
         <source>IP filter</source>
         <comment>this peer was blocked. Reason: IP filter.</comment>
-        <translation>IP filtra dēļ.</translation>
+        <translation>IP filtrs</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6460"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6477"/>
         <source>filtered port (%1)</source>
         <comment>this peer was blocked. Reason: filtered port (8899).</comment>
-        <translation>neatļautais ports (%1)</translation>
+        <translation>filtrēts ports (%1)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6466"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6483"/>
         <source>privileged port (%1)</source>
         <comment>this peer was blocked. Reason: privileged port (80).</comment>
         <translation>priviliģētais ports (%1)</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6505"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6522"/>
         <source>URL seed connection failed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Error: &quot;%3&quot;</source>
-        <translation>URL sēklas savienojums neizdevās. Torrents: &quot;%1&quot;. URL: &quot;%2&quot;. Kļūda: &quot;%3&quot;</translation>
+        <translation>URL devēja savienojums neizdevās. Torents: „%1”. URL: „%2”. Kļūda: „%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6560"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6577"/>
         <source>BitTorrent session encountered a serious error. Reason: &quot;%1&quot;</source>
-        <translation>BitTorrent sesija saskārusies ar nopietnu kļūdu. Iemesls: &quot;%1&quot;</translation>
+        <translation>BitTorrent sesijā radās nopietna kļūda. Iemesls: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6758"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6775"/>
         <source>SOCKS5 proxy error. Address: %1. Message: &quot;%2&quot;.</source>
-        <translation>SOCKS5 starpniekservera kļūda. Adrese: %1. Ziņojums: &quot;%2&quot;.</translation>
+        <translation>SOCKS5 starpniekservera kļūda. Adrese: %1. Ziņojums: „%2”.</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6463"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6480"/>
         <source>%1 mixed mode restrictions</source>
         <comment>this peer was blocked. Reason: I2P mixed mode restrictions.</comment>
-        <translation>%1 jauktā režīma ierobežojumu dēļ.</translation>
+        <translation>%1 jauktā režīma ierobežojumi</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5930"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5947"/>
         <source>Failed to load Categories. %1</source>
-        <translation>Neizdevās ielādēt Kategorijas. %1</translation>
+        <translation>Neizdevās ielādēt kategorijas. %1</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="5945"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="5962"/>
         <source>Failed to load Categories configuration. File: &quot;%1&quot;. Error: &quot;Invalid data format&quot;</source>
-        <translation>Neizdevās ielādēt Kategoriju uzstādījumus. Fails: &quot;%1&quot;. Iemesls: &quot;nederīgs datu formāts&quot;</translation>
+        <translation>Neizdevās ielādēt kategoriju konfigurāciju. Datne: „%1”. Kļūda: „Nederīgs datu formāts”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6469"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6486"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: uTP is disabled.</comment>
-        <translation>jo %1 ir izslēgts</translation>
+        <translation>%1 ir atspējots</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6472"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6489"/>
         <source>%1 is disabled</source>
         <comment>this peer was blocked. Reason: TCP is disabled.</comment>
-        <translation>jo %1 ir izslēgts</translation>
+        <translation>%1 ir atspējots</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6511"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6528"/>
         <source>Received error message from URL seed. Torrent: &quot;%1&quot;. URL: &quot;%2&quot;. Message: &quot;%3&quot;</source>
-        <translation>Saņemts kļūdas ziņojums no tīmekļa devēja. Torrents: &quot;%1&quot;. URL: &quot;%2&quot;. Ziņojums: &quot;%3&quot;</translation>
+        <translation>No URL devēja saņemts kļūdas ziņojums. Torents: „%1”. URL: „%2”. Ziņojums: „%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6520"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6537"/>
         <source>Successfully listening on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;</source>
-        <translation>Veiksmīgi savienots. IP: &quot;%1&quot;. Ports: &quot;%2/%3&quot;</translation>
+        <translation>Veiksmīgi klausās IP adresē. IP: „%1”. Ports: „%2/%3”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6527"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6544"/>
         <source>Failed to listen on IP. IP: &quot;%1&quot;. Port: &quot;%2/%3&quot;. Reason: &quot;%4&quot;</source>
-        <translation>Neizdevās savienot. IP: &quot;%1&quot;. Ports: &quot;%2/%3&quot;. Iemesls: &quot;%4&quot;</translation>
+        <translation>Neizdevās klausīties IP adresē. IP: „%1”. Ports: „%2/%3”. Iemesls: „%4”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6539"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6556"/>
         <source>Detected external IP. IP: &quot;%1&quot;</source>
-        <translation>Reģistrētā ārējā IP: &quot;%1&quot;</translation>
+        <translation>Konstatēta ārējā IP adrese. IP: „%1”</translation>
     </message>
     <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6685"/>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6702"/>
         <source>Error: Internal alert queue is full and alerts are dropped, you might see degraded performance. Dropped alert type: &quot;%1&quot;. Message: &quot;%2&quot;</source>
-        <translation>Kļūda: iekšējā brīdinājumu rinda ir pilna un brīdinājumi tiek pārtraukti. Var tikt ietekmēta veiktspēja. Pārtraukto brīdinājumu veidi: &quot;%1&quot;. Ziņojums: &quot;%2&quot;</translation>
-    </message>
-    <message>
-        <location filename="../base/bittorrent/sessionimpl.cpp" line="6701"/>
-        <source>Moved torrent successfully. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
-        <translation>Torrents pārvietots veiksmīgi. Torrents: &quot;%1&quot;. Galavieta: &quot;%2&quot;</translation>
+        <translation>Kļūda: iekšējā brīdinājumu rinda ir pilna, un brīdinājumi tiek atmesti; veiktspēja var pasliktināties. Atmestā brīdinājuma tips: „%1”. Ziņojums: „%2”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/sessionimpl.cpp" line="6718"/>
+        <source>Moved torrent successfully. Torrent: &quot;%1&quot;. Destination: &quot;%2&quot;</source>
+        <translation>Torents veiksmīgi pārvietots. Torents: „%1”. Galamērķis: „%2”</translation>
+    </message>
+    <message>
+        <location filename="../base/bittorrent/sessionimpl.cpp" line="6735"/>
         <source>Failed to move torrent. Torrent: &quot;%1&quot;. Source: &quot;%2&quot;. Destination: &quot;%3&quot;. Reason: &quot;%4&quot;</source>
-        <translation>Neizdevās pārvietot torrentu. Torrents: &quot;%1&quot;. Avots: &quot;%2&quot;. Galavieta: &quot;%3&quot;. Iemesls: &quot;%4&quot;</translation>
+        <translation>Neizdevās pārvietot torentu. Torents: „%1”. Avots: „%2”. Galamērķis: „%3”. Iemesls: „%4”</translation>
     </message>
 </context>
 <context>
@@ -3059,39 +3048,39 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="41"/>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="67"/>
         <source>The old path is invalid: &apos;%1&apos;.</source>
-        <translation>Vecais ceļš nav derīgs: &apos;%1&apos;.</translation>
+        <translation>Vecais ceļš nav derīgs: „%1”.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="43"/>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="69"/>
         <source>The new path is invalid: &apos;%1&apos;.</source>
-        <translation>Jaunais ceļš nav derīgs: &apos;%1&apos;.</translation>
+        <translation>Jaunais ceļš nav derīgs: „%1”.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="45"/>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="71"/>
         <source>Absolute path isn&apos;t allowed: &apos;%1&apos;.</source>
-        <translation>Absolūtie ceļi nav atļauti: &apos;%1&apos;.</translation>
+        <translation>Absolūts ceļš nav atļauts: „%1”.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="55"/>
         <source>The file already exists: &apos;%1&apos;.</source>
-        <translation>Šāds fails jau pastāv: &apos;%1&apos;.</translation>
+        <translation>Datne jau pastāv: „%1”.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="59"/>
         <source>No such file: &apos;%1&apos;.</source>
-        <translation>Nav šāda faila: &apos;%1&apos;.</translation>
+        <translation>Nav šādas datnes: „%1”.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="80"/>
         <source>The folder already exists: &apos;%1&apos;.</source>
-        <translation>Šāda mape jau pastāv: &apos;%1&apos;.</translation>
+        <translation>Mape jau pastāv: „%1”.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcontenthandler.cpp" line="87"/>
         <source>No such folder: &apos;%1&apos;.</source>
-        <translation>Nav šādas mapes: &apos;%1&apos;.</translation>
+        <translation>Nav šādas mapes: „%1”.</translation>
     </message>
 </context>
 <context>
@@ -3099,7 +3088,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../base/bittorrent/torrentcreationtask.cpp" line="76"/>
         <source>Failed to start seeding.</source>
-        <translation>Neizdevās uzsākt augšupielādi.</translation>
+        <translation>Neizdevās sākt došanu.</translation>
     </message>
 </context>
 <context>
@@ -3112,14 +3101,14 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../base/bittorrent/torrentcreator.cpp" line="227"/>
         <source>All files have been filtered out by &apos;Ignore dotfiles&apos; option</source>
-        <translation type="unfinished"></translation>
+        <translation>Opcija „Ignorēt punktdatnes” ir izfiltrējusi visas datnes</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentcreator.cpp" line="304"/>
         <location filename="../base/bittorrent/torrentcreator.cpp" line="309"/>
         <location filename="../base/bittorrent/torrentcreator.cpp" line="311"/>
         <source>Create new torrent file failed. Reason: %1.</source>
-        <translation>Neizdevās izveidot jaunu .torrent failu. Iemesls: %1</translation>
+        <translation>Neizdevās izveidot jaunu torenta datni. Iemesls: %1.</translation>
     </message>
 </context>
 <context>
@@ -3127,27 +3116,27 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../base/bittorrent/torrentimpl.cpp" line="862"/>
         <source>Failed to add peer &quot;%1&quot; to torrent &quot;%2&quot;. Reason: %3</source>
-        <translation>Neizdevās pievienot koplietotāju &quot;%1&quot; torrentam &quot;%2&quot;. Iemesls: %3</translation>
+        <translation>Neizdevās pievienot dalībnieku „%1” torentam „%2”. Iemesls: %3</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentimpl.cpp" line="871"/>
         <source>Peer &quot;%1&quot; is added to torrent &quot;%2&quot;</source>
-        <translation>Koplietotājs &quot;%1&quot; tika pievienots torrentam &quot;%2&quot;</translation>
+        <translation>Dalībnieks „%1” pievienots torentam „%2”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentimpl.cpp" line="941"/>
         <source>Unexpected data detected. Torrent: %1. Data: total_wanted=%2 total_wanted_done=%3.</source>
-        <translation>Konstatēti negaidīti dati. Torrents: %1. Dati: total_wanted=%2 total_wanted_done=%3.</translation>
+        <translation>Konstatēti negaidīti dati. Torents: %1. Dati: total_wanted=%2 total_wanted_done=%3.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentimpl.cpp" line="1382"/>
         <source>Couldn&apos;t write to file. Reason: &quot;%1&quot;. Torrent is now in &quot;upload only&quot; mode.</source>
-        <translation>Neizdevās faila rakstīšana. Iemesls: &quot;%1&quot;. Tamdēļ šobrīd torrents būs tikai augšupielādes režīmā.</translation>
+        <translation>Neizdevās rakstīt datnē. Iemesls: „%1”. Torents tagad ir režīmā „tikai augšupielāde”.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentimpl.cpp" line="1775"/>
         <source>Download first and last piece first: %1, torrent: &apos;%2&apos;</source>
-        <translation>Vispirms ielādēt pirmās un pēdējās daļiņas: %1, torrents: &apos;%2&apos;</translation>
+        <translation>Vispirms lejupielādēt pirmo un pēdējo gabalu: %1, torents: „%2”</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentimpl.cpp" line="1776"/>
@@ -3162,7 +3151,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../base/bittorrent/torrentimpl.cpp" line="2005"/>
         <source>Failed to reload torrent. Torrent: %1. Reason: %2</source>
-        <translation>Neizdevās ielādēt torrentu. Torrents: %1. Iemesls: %2</translation>
+        <translation>Neizdevās pārlādēt torentu. Torents: %1. Iemesls: %2</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/torrentimpl.cpp" line="2868"/>
@@ -3175,12 +3164,12 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../base/bittorrent/tracker.cpp" line="231"/>
         <source>Embedded Tracker: Now listening on IP: %1, port: %2</source>
-        <translation>Iebūvētais trakeris: Tagad savienots ar IP: %1, ports: %2</translation>
+        <translation>Iebūvētais trakeris: tagad klausās IP adresē %1, portā %2</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/tracker.cpp" line="236"/>
         <source>Embedded Tracker: Unable to bind to IP: %1, port: %2. Reason: %3</source>
-        <translation>Iebūvētais trakeris: Neizdevās savienot ar IP: %1, ports: %2. Iemesls: %3</translation>
+        <translation>Iebūvētais trakeris: nevar piesaistīties IP adresei %1, portam %2. Iemesls: %3</translation>
     </message>
 </context>
 <context>
@@ -3189,70 +3178,70 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../app/cmdoptions.cpp" line="164"/>
         <source>Parameter &apos;%1&apos; must follow syntax &apos;%1=%2&apos;</source>
         <comment>e.g. Parameter &apos;--webui-port&apos; must follow syntax &apos;--webui-port=value&apos;</comment>
-        <translation>Parametram &apos;%1&apos; ir jāatbilst sintaksei &apos;%1=%2&apos;</translation>
+        <translation>Parametram „%1” jāatbilst sintaksei „%1=%2”</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="213"/>
         <source>Parameter &apos;%1&apos; must follow syntax &apos;%1=%2&apos;</source>
         <comment>e.g. Parameter &apos;--webui-port&apos; must follow syntax &apos;--webui-port=&lt;value&gt;&apos;</comment>
-        <translation>Parametram &apos;%1&apos; ir jāatbilst sintaksei &apos;%1=%2&apos;</translation>
+        <translation>Parametram „%1” jāatbilst sintaksei „%1=%2”</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="229"/>
         <source>Expected integer number in environment variable &apos;%1&apos;, but got &apos;%2&apos;</source>
-        <translation>Gaidītais veselais skaitlis vides mainīgajā &apos;%1&apos;, bet saņemts &apos;%2&apos;</translation>
+        <translation>Vides mainīgajā „%1” gaidīts vesels skaitlis, bet saņemts „%2”</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="293"/>
         <source>Expected %1 in environment variable &apos;%2&apos;, but got &apos;%3&apos;</source>
-        <translation>Gaidīts %1 vides mainīgajā &apos;%2&apos;, bet saņemts &apos;%3&apos;&apos;</translation>
+        <translation>Vides mainīgajā „%2” gaidīts %1, bet saņemts „%3”</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="401"/>
         <source>Seed mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Došanas režīms</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="474"/>
         <location filename="../app/cmdoptions.cpp" line="482"/>
         <source>%1 must specify a valid port (1 to 65535).</source>
-        <translation>%1 norādiet pareizo portu (starp 1 un 65535).</translation>
+        <translation>%1 jānorāda derīgs ports (no 1 līdz 65535).</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="366"/>
         <source>Usage:</source>
-        <translation>Lietojums:</translation>
+        <translation>Lietošana:</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="367"/>
         <source>[options] [(&lt;filename&gt; | &lt;url&gt;)...]</source>
-        <translation>[iespējas] [(&lt;filename&gt; | &lt;url&gt;)...]</translation>
+        <translation>[opcijas] [(&lt;filename&gt; | &lt;url&gt;)...]</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="369"/>
         <source>Options:</source>
-        <translation>Iespējas:</translation>
+        <translation>Opcijas:</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="372"/>
         <source>Display program version and exit</source>
-        <translation>Parādīt programmas versiju un aizvērt</translation>
+        <translation>Parādīt programmas versiju un iziet</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="370"/>
         <source>Display this help message and exit</source>
-        <translation>Parādīt palīdzības ziņojumu un aizvērt</translation>
+        <translation>Parādīt šo palīdzības ziņojumu un iziet</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="274"/>
         <source>Parameter &apos;%1&apos; must follow syntax &apos;%1=%2&apos;</source>
         <comment>e.g. Parameter &apos;--add-stopped&apos; must follow syntax &apos;--add-stopped=&lt;true|false&gt;&apos;</comment>
-        <translation>Parametram &apos;%1&apos; ir jāatbilst sintaksei &apos;%1=%2&apos;</translation>
+        <translation>Parametram „%1” jāatbilst sintaksei „%1=%2”</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="374"/>
         <source>Confirm the legal notice</source>
-        <translation>Aptstiprināt legālo ziņojumu</translation>
+        <translation>Apstiprināt juridisko paziņojumu</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="375"/>
@@ -3263,33 +3252,33 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../app/cmdoptions.cpp" line="376"/>
         <source>Change the WebUI port</source>
-        <translation>Mainīt Tālvadības kontroles paneļa portu</translation>
+        <translation>Mainīt WebUI portu</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="379"/>
         <source>Change the torrenting port</source>
-        <translation>Mainīt torrentēšanas portu</translation>
+        <translation>Mainīt torentu portu</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="382"/>
         <source>Disable splash screen</source>
-        <translation>Atslēgt uzlēcošo logu</translation>
+        <translation>Atspējot sākuma ekrānu</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="384"/>
         <source>Run in daemon-mode (background)</source>
-        <translation>Darbināt fonā (daemon-mode)</translation>
+        <translation>Darbināt dēmona režīmā (fonā)</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="387"/>
         <source>dir</source>
         <extracomment>Use appropriate short form or abbreviation of &quot;directory&quot;</extracomment>
-        <translation>mape</translation>
+        <translation>dir</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="388"/>
         <source>Store configuration files in &lt;dir&gt;</source>
-        <translation>Glabāt konfigurācijas failus šeit &lt;dir&gt;</translation>
+        <translation>Glabāt konfigurācijas datnes direktorijā &lt;dir&gt;</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="389"/>
@@ -3300,67 +3289,67 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../app/cmdoptions.cpp" line="390"/>
         <source>Store configuration files in directories qBittorrent_&lt;name&gt;</source>
-        <translation>Glabāt konfigurācijas failu mapēs qBittorrent_&lt;name&gt;</translation>
+        <translation>Glabāt konfigurācijas datnes direktorijās qBittorrent_&lt;name&gt;</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="392"/>
         <source>Hack into libtorrent fastresume files and make file paths relative to the profile directory</source>
-        <translation>Modificēt libtorrent ātratsākšanas failus un izveidot ceļus relatīvu profila mapei</translation>
+        <translation>Pielāgot libtorrent ātrās atsākšanas datnes, padarot datņu ceļus relatīvus pret profila direktoriju</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="394"/>
         <source>files or URLs</source>
-        <translation>faili vai saites</translation>
+        <translation>datnes vai URL</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="395"/>
         <source>Download the torrents passed by the user</source>
-        <translation>Lejupielādēt lietotāja norādītos torrentus</translation>
+        <translation>Lejupielādēt lietotāja norādītos torentus</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="398"/>
         <source>Options when adding new torrents:</source>
-        <translation>Iespējas, pievienojot jaunu torrentus:</translation>
+        <translation>Opcijas, pievienojot jaunus torentus:</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="399"/>
         <source>path</source>
-        <translation>vieta</translation>
+        <translation>ceļš</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="399"/>
         <source>Torrent save path</source>
-        <translation>Torrenta saglabāšanas vieta</translation>
+        <translation>Torenta saglabāšanas vieta</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="400"/>
         <source>Add torrents as running or stopped</source>
-        <translation>Pievienot torrentus kā palaistus vai apstādinātus</translation>
+        <translation>Pievienot torentus kā palaistus vai apturētus</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="403"/>
         <source>Assign torrents to category. If the category doesn&apos;t exist, it will be created.</source>
-        <translation>Iedalīt torrentus kategorijā. Ja kategorija nepastāv, tā tiks izveidota. </translation>
+        <translation>Piešķirt torentiem kategoriju. Ja kategorija nepastāv, tā tiks izveidota.</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="405"/>
         <source>Download files in sequential order</source>
-        <translation>Lejupielādēt secīgā kārtībā</translation>
+        <translation>Lejupielādēt datnes secīgi</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="407"/>
         <source>Download first and last pieces first</source>
-        <translation>Vispirms ielādēt pirmās un pēdējās daļiņas</translation>
+        <translation>Vispirms lejupielādēt pirmo un pēdējo gabalu</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="409"/>
         <source>Specify whether the &quot;Add New Torrent&quot; dialog opens when adding a torrent.</source>
-        <translation>Norādīt vai, pievienojot torrentu, tiks parādīts &quot;Pievienot jaunu torrentu&quot; logs.</translation>
+        <translation>Norādīt, vai, pievienojot torentu, tiek atvērts dialoglodziņš „Pievienot jaunu torentu”.</translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="413"/>
         <source>Option values may be supplied via environment variables. For option named &apos;parameter-name&apos;, environment variable name is &apos;QBT_PARAMETER_NAME&apos; (in upper case, &apos;-&apos; replaced with &apos;_&apos;). To pass flag values, set the variable to &apos;1&apos; or &apos;TRUE&apos;. For example, to disable the splash screen: </source>
-        <translation>Opciju vērtības var norādīt, izmantojot vides mainīgos. Opcijai ar nosaukumu &apos;parameter-name&apos;, vides mainīgā nosaukums ir &apos;QBT_PARAMETER_NAME&apos; (lielajiem burtiem, &apos;-&apos; aizstāj ar &apos;_&apos;). Lai iesniegtu vērtības, iestatiet mainīgo uz &apos;1&apos; vai &quot;TRUE&quot;. Piemēram, lai atslēgtu sākuma ekrānu:</translation>
+        <translation>Opciju vērtības var norādīt ar vides mainīgajiem. Opcijai ar nosaukumu „parameter-name” vides mainīgā nosaukums ir „QBT_PARAMETER_NAME” (ar lielajiem burtiem, „-” aizstāta ar „_”). Lai nodotu karoga vērtības, iestatiet mainīgo uz „1” vai „TRUE”. Piemēram, lai atspējotu sākuma ekrānu: </translation>
     </message>
     <message>
         <location filename="../app/cmdoptions.cpp" line="418"/>
@@ -3383,7 +3372,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/transferlistfilters/categoryfiltermodel.cpp" line="432"/>
         <source>All</source>
-        <translation>Visi</translation>
+        <translation>Visas</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/categoryfiltermodel.cpp" line="439"/>
@@ -3406,37 +3395,37 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/transferlistfilters/categoryfilterwidget.cpp" line="126"/>
         <source>Edit category...</source>
-        <translation>Labot kategoriju</translation>
+        <translation>Rediģēt kategoriju...</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/categoryfilterwidget.cpp" line="128"/>
         <source>Remove category</source>
-        <translation>Dzēst kategoriju</translation>
+        <translation>Noņemt kategoriju</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/categoryfilterwidget.cpp" line="132"/>
         <source>Remove unused categories</source>
-        <translation>Dzēst nelietotās kategorijas</translation>
+        <translation>Noņemt neizmantotās kategorijas</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/categoryfilterwidget.cpp" line="135"/>
         <source>Start torrents</source>
-        <translation>Palaistie torrenti</translation>
+        <translation>Sākt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/categoryfilterwidget.cpp" line="137"/>
         <source>Force start torrents</source>
-        <translation type="unfinished"></translation>
+        <translation>Piespiedu kārtā sākt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/categoryfilterwidget.cpp" line="139"/>
         <source>Stop torrents</source>
-        <translation>Apstādinātie torrenti</translation>
+        <translation>Apturēt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/categoryfilterwidget.cpp" line="141"/>
         <source>Remove torrents</source>
-        <translation>Dzēst torrentus</translation>
+        <translation>Noņemt torentus</translation>
     </message>
 </context>
 <context>
@@ -3444,17 +3433,17 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../webui/api/clientdatacontroller.cpp" line="61"/>
         <source>`keys` must be an array</source>
-        <translation type="unfinished"></translation>
+        <translation>`keys` jābūt masīvam</translation>
     </message>
     <message>
         <location filename="../webui/api/clientdatacontroller.cpp" line="67"/>
         <source>Items of `keys` must be strings</source>
-        <translation type="unfinished"></translation>
+        <translation>`keys` vienumiem jābūt virknēm</translation>
     </message>
     <message>
         <location filename="../webui/api/clientdatacontroller.cpp" line="83"/>
         <source>`data` must be an object</source>
-        <translation type="unfinished"></translation>
+        <translation>`data` jābūt objektam</translation>
     </message>
 </context>
 <context>
@@ -3462,28 +3451,28 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../webui/clientdatastorage.cpp" line="55"/>
         <source>Failed to load web client data. %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās ielādēt tīmekļa klienta datus. %1</translation>
     </message>
     <message>
         <location filename="../webui/clientdatastorage.cpp" line="63"/>
         <source>Failed to parse web client data. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās parsēt tīmekļa klienta datus. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../webui/clientdatastorage.cpp" line="70"/>
         <source>Failed to load web client data. File: &quot;%1&quot;. Error: &quot;Invalid data format&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās ielādēt tīmekļa klienta datus. Datne: „%1”. Kļūda: „Nederīgs datu formāts”</translation>
     </message>
     <message>
         <location filename="../webui/clientdatastorage.cpp" line="124"/>
         <source>Total web client data must not be larger than %1 bytes</source>
-        <translation type="unfinished"></translation>
+        <translation>Tīmekļa klienta datu kopapjoms nedrīkst pārsniegt %1 baitus</translation>
     </message>
     <message>
         <location filename="../webui/clientdatastorage.cpp" line="133"/>
         <location filename="../webui/clientdatastorage.cpp" line="140"/>
         <source>Failed to save web client data. Error: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās saglabāt tīmekļa klienta datus. Kļūda: „%1”</translation>
     </message>
 </context>
 <context>
@@ -3491,7 +3480,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/uithemedialog.cpp" line="99"/>
         <source>Edit...</source>
-        <translation>Labot...</translation>
+        <translation>Rediģēt...</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.cpp" line="100"/>
@@ -3509,7 +3498,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/cookiesdialog.ui" line="14"/>
         <source>Manage Cookies</source>
-        <translation>Pārvaldīt Sīkfailus</translation>
+        <translation>Pārvaldīt sīkdatnes</translation>
     </message>
 </context>
 <context>
@@ -3537,7 +3526,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/cookiesmodel.cpp" line="59"/>
         <source>Expiration Date</source>
-        <translation>Derīguma termiņš</translation>
+        <translation>Derīguma beigu datums</translation>
     </message>
 </context>
 <context>
@@ -3545,12 +3534,12 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/uithemesource.cpp" line="261"/>
         <source>Failed to load custom theme style sheet. %1</source>
-        <translation>Neizdevās ielādēt pielāgoto saskarni. %1</translation>
+        <translation>Neizdevās ielādēt pielāgotā motīva stila lapu. %1</translation>
     </message>
     <message>
         <location filename="../gui/uithemesource.cpp" line="285"/>
         <source>Failed to load custom theme colors. %1</source>
-        <translation>Neizdevās ielādēt pielāgotās saskarnes krāsas. %1</translation>
+        <translation>Neizdevās ielādēt pielāgotā motīva krāsas. %1</translation>
     </message>
 </context>
 <context>
@@ -3558,7 +3547,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/uithemesource.cpp" line="178"/>
         <source>Failed to load default theme colors. %1</source>
-        <translation>Neizdevās ielādēt noklusētās saskarnes krāsas. %1</translation>
+        <translation>Neizdevās ielādēt noklusējuma motīva krāsas. %1</translation>
     </message>
 </context>
 <context>
@@ -3566,35 +3555,39 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/deletionconfirmationdialog.ui" line="20"/>
         <source>Remove torrent(s)</source>
-        <translation>Dzēst torrentu(s)</translation>
+        <translation>Noņemt torentu(-us)</translation>
     </message>
     <message>
         <source>Remember choice</source>
         <translation type="vanished">Atcerēties izvēli</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.ui" line="77"/>
+        <location filename="../gui/deletionconfirmationdialog.ui" line="71"/>
         <source>Also remove the content files</source>
-        <translation>Arī noņemt satura failus</translation>
+        <translation>Noņemt arī satura datnes</translation>
     </message>
     <message>
         <location filename="../gui/deletionconfirmationdialog.cpp" line="50"/>
         <source>Are you sure you want to remove &apos;%1&apos; from the transfer list?</source>
         <comment>Are you sure you want to remove &apos;ubuntu-linux-iso&apos; from the transfer list?</comment>
-        <translation>Vai esat pārliecināts, ka vēlaties izdzēst &apos;%1&apos; no Torrentu saraksta?</translation>
+        <translation>Vai tiešām noņemt „%1” no pārsūtīšanu saraksta?</translation>
     </message>
     <message>
         <location filename="../gui/deletionconfirmationdialog.cpp" line="52"/>
         <source>Are you sure you want to remove these %1 torrents from the transfer list?</source>
         <comment>Are you sure you want to remove these 5 torrents from the transfer list?</comment>
-        <translation>Vai esat pārliecināts, ka vēlaties izdzēst šos %1 torrentus no Torrentu saraksta? </translation>
+        <translation>Vai tiešām noņemt šos %1 torentus no pārsūtīšanu saraksta?</translation>
+    </message>
+    <message>
+        <source>Remove torrent and content</source>
+        <translation type="vanished">Noņemt torentu un saturu</translation>
     </message>
     <message>
         <source>Remove torrent</source>
-        <translation type="vanished">Dzēst torrentu</translation>
+        <translation type="vanished">Noņemt torentu</translation>
     </message>
     <message>
-        <location filename="../gui/deletionconfirmationdialog.ui" line="87"/>
+        <location filename="../gui/deletionconfirmationdialog.ui" line="81"/>
         <source>This choice is remembered for the next removal.</source>
         <translation>Šī izvēle tiks atcerēta nākamajai noņemšanai.</translation>
     </message>
@@ -3609,17 +3602,17 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/downloadfromurldialog.ui" line="14"/>
         <source>Download from URLs</source>
-        <translation>Lejupielādēt no saitēm</translation>
+        <translation>Lejupielādēt no URL</translation>
     </message>
     <message>
         <location filename="../gui/downloadfromurldialog.ui" line="25"/>
         <source>Add torrent links</source>
-        <translation>Pievienot torrentu saites</translation>
+        <translation>Pievienot torentu saites</translation>
     </message>
     <message>
         <location filename="../gui/downloadfromurldialog.ui" line="47"/>
         <source>One link per line (HTTP links, Magnet links and info-hashes are supported)</source>
-        <translation>Katrā rindā pa vienai saitei (Ir atbalstītas HTTP saites, Magnētsaites un Jaucējkodi)</translation>
+        <translation>Viena saite katrā rindā (atbalstītas HTTP saites, magnētsaites un informācijas jaucējvērtības)</translation>
     </message>
     <message>
         <location filename="../gui/downloadfromurldialog.cpp" line="68"/>
@@ -3629,12 +3622,12 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/downloadfromurldialog.cpp" line="136"/>
         <source>No URL entered</source>
-        <translation>Netika ievadīta adrese</translation>
+        <translation>Nav ievadīts URL</translation>
     </message>
     <message>
         <location filename="../gui/downloadfromurldialog.cpp" line="136"/>
         <source>Please type at least one URL.</source>
-        <translation>Lūdzu ievadiet vismaz vienu adresi.</translation>
+        <translation>Ievadiet vismaz vienu URL.</translation>
     </message>
 </context>
 <context>
@@ -3642,17 +3635,17 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/properties/downloadedpiecesbar.cpp" line="200"/>
         <source>Missing pieces</source>
-        <translation>Iztrūkstošās daliņas</translation>
+        <translation>Trūkstošie gabali</translation>
     </message>
     <message>
         <location filename="../gui/properties/downloadedpiecesbar.cpp" line="201"/>
         <source>Partial pieces</source>
-        <translation>Nepabeigtās daļiņas</translation>
+        <translation>Daļēji gabali</translation>
     </message>
     <message>
         <location filename="../gui/properties/downloadedpiecesbar.cpp" line="202"/>
         <source>Completed pieces</source>
-        <translation>Pabeigtās daļiņas</translation>
+        <translation>Pabeigtie gabali</translation>
     </message>
 </context>
 <context>
@@ -3665,7 +3658,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/executionlogwidget.ui" line="42"/>
         <source>Blocked IPs</source>
-        <translation>Bloķētās IP</translation>
+        <translation>Bloķētās IP adreses</translation>
     </message>
     <message>
         <location filename="../gui/executionlogwidget.cpp" line="98"/>
@@ -3688,18 +3681,18 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/rss/feedlistwidget.cpp" line="111"/>
         <source>RSS feeds</source>
-        <translation>RSS kanāli</translation>
+        <translation>RSS barotnes</translation>
     </message>
     <message>
         <location filename="../gui/rss/feedlistwidget.cpp" line="124"/>
         <source>All</source>
-        <translation>Visi</translation>
+        <translation>Visas</translation>
     </message>
     <message>
         <location filename="../gui/rss/feedlistwidget.cpp" line="131"/>
         <location filename="../gui/rss/feedlistwidget.cpp" line="189"/>
         <source>Unread  (%1)</source>
-        <translation>Neskatīti (%1)</translation>
+        <translation>Nelasītie (%1)</translation>
     </message>
 </context>
 <context>
@@ -3707,7 +3700,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../app/filelogger.cpp" line="182"/>
         <source>An error occurred while trying to open the log file. Logging to file is disabled. File: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mēģinot atvērt žurnāla datni, radās kļūda. Žurnalēšana datnē ir atspējota. Datne: „%1”. Kļūda: „%2”.</translation>
     </message>
 </context>
 <context>
@@ -3722,13 +3715,13 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../gui/fspathedit.cpp" line="61"/>
         <source>&amp;Browse...</source>
         <comment>Launch file dialog button text (full)</comment>
-        <translation>Pārlūkot...</translation>
+        <translation>&amp;Pārlūkot...</translation>
     </message>
     <message>
         <location filename="../gui/fspathedit.cpp" line="63"/>
         <source>Choose a file</source>
         <comment>Caption for file open/save dialog</comment>
-        <translation>Izvēlieties failu</translation>
+        <translation>Izvēlieties datni</translation>
     </message>
     <message>
         <location filename="../gui/fspathedit.cpp" line="65"/>
@@ -3739,7 +3732,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/fspathedit.cpp" line="96"/>
         <source>Any file</source>
-        <translation>Jebkuru failu</translation>
+        <translation>Jebkura datne</translation>
     </message>
 </context>
 <context>
@@ -3749,7 +3742,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../base/bittorrent/filterparserthread.cpp" line="309"/>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="527"/>
         <source>I/O Error: Could not open IP filter file in read mode.</source>
-        <translation>Ievades/Izvades kļūda: Neizdevās nolasīt IP filtra failu.</translation>
+        <translation>I/O kļūda: neizdevās atvērt IP filtra datni lasīšanai.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="228"/>
@@ -3757,43 +3750,43 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../base/bittorrent/filterparserthread.cpp" line="396"/>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="428"/>
         <source>IP filter line %1 is malformed.</source>
-        <translation>IP filtra rindiņa %1 ir kļūdaina</translation>
+        <translation>IP filtra %1. rinda ir nepareizi veidota.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="238"/>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="438"/>
         <source>IP filter line %1 is malformed. Start IP of the range is malformed.</source>
-        <translation>IP filtra rindiņa %1 ir kļūdaina. IP lauka sākums ir kļūdains.</translation>
+        <translation>IP filtra %1. rinda ir nepareizi veidota. Diapazona sākuma IP adrese ir nepareiza.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="248"/>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="448"/>
         <source>IP filter line %1 is malformed. End IP of the range is malformed.</source>
-        <translation>IP filtra rindiņa %1 ir kļūdaina. IP lauka beigas ir kļūdains.</translation>
+        <translation>IP filtra %1. rinda ir nepareizi veidota. Diapazona beigu IP adrese ir nepareiza.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="257"/>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="457"/>
         <source>IP filter line %1 is malformed. One IP is IPv4 and the other is IPv6!</source>
-        <translation>IP filtra rindiņa %1 ir kļūdaina. Viena IP ir IPv4, otra ir IPv6!</translation>
+        <translation>IP filtra %1. rinda ir nepareizi veidota. Viena IP adrese ir IPv4, bet otra — IPv6!</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="265"/>
         <source>IP filter line %1 is malformed. End IP is lower than Start IP!</source>
-        <translation type="unfinished"></translation>
+        <translation>IP filtra %1. rinda ir nepareizi veidota. Beigu IP adrese ir mazāka par sākuma IP adresi!</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="281"/>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="472"/>
         <source>IP filter exception thrown for line %1. Exception is: %2</source>
-        <translation>IP filtra izņēmuma kļūda rindā %1. Izņēmums: %2</translation>
+        <translation>IP filtra %1. rindai radās izņēmums. Izņēmums: %2</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="295"/>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="486"/>
         <source>%1 extra IP filter parsing errors occurred.</source>
         <comment>513 extra IP filter parsing errors occurred.</comment>
-        <translation>%1 papildus IP filtra parsēšanas kļūda. </translation>
+        <translation>Radās vēl %1 IP filtra parsēšanas kļūdas.</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="539"/>
@@ -3804,7 +3797,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../base/bittorrent/filterparserthread.cpp" line="612"/>
         <location filename="../base/bittorrent/filterparserthread.cpp" line="634"/>
         <source>Parsing Error: The filter file is not a valid PeerGuardian P2B file.</source>
-        <translation>Parsēšanas kļūda: Šis filtra fails nav saderīgs are PeerGuardian P2B failu.</translation>
+        <translation>Parsēšanas kļūda: filtra datne nav derīga PeerGuardian P2B datne.</translation>
     </message>
 </context>
 <context>
@@ -3812,7 +3805,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/filterpatternformatmenu.cpp" line="36"/>
         <source>Pattern Format</source>
-        <translation>Parauga formāts</translation>
+        <translation>Šablona formāts</translation>
     </message>
     <message>
         <location filename="../gui/filterpatternformatmenu.cpp" line="41"/>
@@ -3833,24 +3826,24 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
 <context>
     <name>GUIAddTorrentManager</name>
     <message>
-        <location filename="../gui/guiaddtorrentmanager.cpp" line="116"/>
+        <location filename="../gui/guiaddtorrentmanager.cpp" line="117"/>
         <source>Downloading torrent... Source: &quot;%1&quot;</source>
-        <translation>Lejupielāde torrentu.... Avots: &quot;%1&quot;</translation>
+        <translation>Lejupielādē torentu... Avots: „%1”</translation>
     </message>
     <message>
-        <location filename="../gui/guiaddtorrentmanager.cpp" line="222"/>
+        <location filename="../gui/guiaddtorrentmanager.cpp" line="223"/>
         <source>Torrent is already present</source>
-        <translation>Šis torrents jau ir pievienots</translation>
+        <translation>Torents jau ir pievienots</translation>
     </message>
     <message>
-        <location filename="../gui/guiaddtorrentmanager.cpp" line="228"/>
+        <location filename="../gui/guiaddtorrentmanager.cpp" line="229"/>
         <source>Trackers cannot be merged because it is a private torrent.</source>
-        <translation>Trakerus nevar apvienot, jo tas ir privāts torrents.</translation>
+        <translation>Trakerus nevar apvienot, jo tas ir privāts torents.</translation>
     </message>
     <message>
-        <location filename="../gui/guiaddtorrentmanager.cpp" line="234"/>
+        <location filename="../gui/guiaddtorrentmanager.cpp" line="235"/>
         <source>Torrent &apos;%1&apos; is already in the transfer list. Do you want to merge trackers from new source?</source>
-        <translation>Torrents &apos;%&apos;1 jau ir torrentu sarakstā. Vai vēlies apvienot to trakerus?</translation>
+        <translation>Torents „%1” jau ir pārsūtīšanu sarakstā. Vai vēlaties apvienot trakerus no jaunā avota?</translation>
     </message>
 </context>
 <context>
@@ -3859,17 +3852,17 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../base/net/geoipdatabase.cpp" line="98"/>
         <location filename="../base/net/geoipdatabase.cpp" line="119"/>
         <source>Unsupported database file size.</source>
-        <translation>Neatbalstīts datubāzes faila izmērs</translation>
+        <translation>Neatbalstīts datubāzes datnes izmērs.</translation>
     </message>
     <message>
         <location filename="../base/net/geoipdatabase.cpp" line="220"/>
         <source>Metadata error: &apos;%1&apos; entry not found.</source>
-        <translation>Kļūda Metadatos: &quot;%1&apos; ieraksts nav atrasts.</translation>
+        <translation>Metadatu kļūda: ieraksts „%1” nav atrasts.</translation>
     </message>
     <message>
         <location filename="../base/net/geoipdatabase.cpp" line="221"/>
         <source>Metadata error: &apos;%1&apos; entry has invalid type.</source>
-        <translation>Kļūda Metadatos: &apos;%1&apos; nederīgs ieraksts.</translation>
+        <translation>Metadatu kļūda: ierakstam „%1” ir nederīgs tips.</translation>
     </message>
     <message>
         <location filename="../base/net/geoipdatabase.cpp" line="231"/>
@@ -3889,7 +3882,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../base/net/geoipdatabase.cpp" line="279"/>
         <source>Database corrupted: no data section found.</source>
-        <translation>Bojāta datubāze: dati netika atrasti</translation>
+        <translation>Datubāze bojāta: nav atrasta datu sadaļa.</translation>
     </message>
 </context>
 <context>
@@ -3897,17 +3890,17 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../base/http/connection.cpp" line="141"/>
         <source>Http request size exceeds limitation, closing socket. Limit: %1, IP: %2</source>
-        <translation>Http pieprasījuma izmērs pārsniedz robežu, aizveram socketu. Robeža: %1, IP: %2</translation>
+        <translation>HTTP pieprasījuma izmērs pārsniedz ierobežojumu, ligzda tiek aizvērta. Ierobežojums: %1, IP: %2</translation>
     </message>
     <message>
         <location filename="../base/http/connection.cpp" line="154"/>
         <source>Bad Http request method, closing socket. IP: %1. Method: &quot;%2&quot;</source>
-        <translation>Slikta Http pieprasījuma metode, aizveram socketu. IP: %1. Metode: &quot;%2&quot;</translation>
+        <translation>Nederīga HTTP pieprasījuma metode, ligzda tiek aizvērta. IP: %1. Metode: „%2”</translation>
     </message>
     <message>
         <location filename="../base/http/connection.cpp" line="161"/>
         <source>Bad Http request, closing socket. IP: %1</source>
-        <translation>Slikts Http pieprasījums, aizveram socketu. IP: %1</translation>
+        <translation>Nederīgs HTTP pieprasījums, ligzda tiek aizvērta. IP: %1</translation>
     </message>
 </context>
 <context>
@@ -3915,7 +3908,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/ipsubnetwhitelistoptionsdialog.ui" line="14"/>
         <source>List of whitelisted IP subnets</source>
-        <translation>Apakštīklu IP baltais saraksts</translation>
+        <translation>Atļauto IP apakštīklu saraksts</translation>
     </message>
     <message>
         <location filename="../gui/ipsubnetwhitelistoptionsdialog.ui" line="53"/>
@@ -3925,7 +3918,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/ipsubnetwhitelistoptionsdialog.ui" line="64"/>
         <source>Add subnet</source>
-        <translation>Pievienot sarakstam</translation>
+        <translation>Pievienot apakštīklu</translation>
     </message>
     <message>
         <location filename="../gui/ipsubnetwhitelistoptionsdialog.ui" line="71"/>
@@ -3958,12 +3951,12 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/uithemedialog.cpp" line="209"/>
         <source>Select icon</source>
-        <translation>Izvēlies ikonu</translation>
+        <translation>Atlasīt ikonu</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.cpp" line="210"/>
         <source>Supported image files</source>
-        <translation>Atbalstītie attēlu faili</translation>
+        <translation>Atbalstītās attēlu datnes</translation>
     </message>
 </context>
 <context>
@@ -3971,24 +3964,24 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/powermanagement/inhibitordbus.cpp" line="70"/>
         <source>Power management found suitable D-Bus interface. Interface: %1</source>
-        <translation>Energoefektivitātes pārvaldnieks atrada piemērotu D-Bus interfeisu. Interfeiss: %1</translation>
+        <translation>Enerģijas pārvaldība atrada piemērotu D-Bus saskarni. Saskarne: %1</translation>
     </message>
     <message>
         <location filename="../gui/powermanagement/inhibitordbus.cpp" line="75"/>
         <source>Power management error. Did not find a suitable D-Bus interface.</source>
-        <translation type="unfinished"></translation>
+        <translation>Enerģijas pārvaldības kļūda. Nav atrasta piemērota D-Bus saskarne.</translation>
     </message>
     <message>
         <location filename="../gui/powermanagement/inhibitordbus.cpp" line="163"/>
         <location filename="../gui/powermanagement/inhibitordbus.cpp" line="182"/>
         <location filename="../gui/powermanagement/inhibitordbus.cpp" line="200"/>
         <source>Power management error. Action: %1. Error: %2</source>
-        <translation>Energoefektivitātes pārvaldnieka kļūda. Darbība: %1. Kļūda: %2</translation>
+        <translation>Enerģijas pārvaldības kļūda. Darbība: %1. Kļūda: %2</translation>
     </message>
     <message>
         <location filename="../gui/powermanagement/inhibitordbus.cpp" line="220"/>
         <source>Power management unexpected error. State: %1. Error: %2</source>
-        <translation>Negaidīta energoefektivitātes pārvaldnieka kļūda. Stāvoklis: %1. Kļūda: %2</translation>
+        <translation>Enerģijas pārvaldības negaidīta kļūda. Stāvoklis: %1. Kļūda: %2</translation>
     </message>
 </context>
 <context>
@@ -3997,7 +3990,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../gui/powermanagement/inhibitormacos.cpp" line="36"/>
         <source>PMMacOS</source>
         <comment>qBittorrent is active</comment>
-        <translation type="unfinished"></translation>
+        <translation>PMMacOS</translation>
     </message>
 </context>
 <context>
@@ -4005,32 +3998,32 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../base/keyvaluedatastorage.cpp" line="111"/>
         <source>Inserting (updating) database record failed. Database: %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās ievietot (atjaunināt) datubāzes ierakstu. Datubāze: %1. Kļūda: %2</translation>
     </message>
     <message>
         <location filename="../base/keyvaluedatastorage.cpp" line="156"/>
         <source>Fetching database record failed. Database: %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās iegūt datubāzes ierakstu. Datubāze: %1. Kļūda: %2</translation>
     </message>
     <message>
         <location filename="../base/keyvaluedatastorage.cpp" line="193"/>
         <source>Deleting database record failed. Database: %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās dzēst datubāzes ierakstu. Datubāze: %1. Kļūda: %2</translation>
     </message>
     <message>
         <location filename="../base/keyvaluedatastorage.cpp" line="411"/>
         <source>Opening database failed. Database: %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās atvērt datubāzi. Datubāze: %1. Kļūda: %2</translation>
     </message>
     <message>
         <location filename="../base/keyvaluedatastorage.cpp" line="418"/>
         <source>Starting database transaction failed. Database: %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās sākt datubāzes transakciju. Datubāze: %1. Kļūda: %2</translation>
     </message>
     <message>
         <location filename="../base/keyvaluedatastorage.cpp" line="429"/>
         <source>Creating database table failed. Database: %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās izveidot datubāzes tabulu. Datubāze: %1. Kļūda: %2</translation>
     </message>
 </context>
 <context>
@@ -4038,27 +4031,27 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../app/legalnotice.cpp" line="50"/>
         <source>Legal Notice</source>
-        <translation>Juridiskais ziņojums</translation>
+        <translation>Juridisks paziņojums</translation>
     </message>
     <message>
         <location filename="../app/legalnotice.cpp" line="51"/>
         <source>qBittorrent is a file sharing program. When you run a torrent, its data will be made available to others by means of upload. Any content you share is your sole responsibility.</source>
-        <translation>qBittorrent ir failu koplietošanas programma. Katra aktīvi koplietotā torrenta saturs caur augšupielādi būs pieejams citiem lietotājiem internetā. Katrs fails, kuru jūs dalāt ir uz jūsu pašu atbildību. </translation>
+        <translation>qBittorrent ir datņu koplietošanas programma. Kad torents darbojas, tā dati ar augšupielādi tiek padarīti pieejami citiem. Par jebkuru saturu, ko koplietojat, atbildat tikai jūs.</translation>
     </message>
     <message>
         <location filename="../app/legalnotice.cpp" line="52"/>
         <source>No further notices will be issued.</source>
-        <translation>Tālāki atgādinājumi netiks izsniegti.</translation>
+        <translation>Turpmāki paziņojumi netiks rādīti.</translation>
     </message>
     <message>
         <location filename="../app/legalnotice.cpp" line="58"/>
         <source>If you have read the legal notice, you can use command line option `--confirm-legal-notice` to suppress this message.</source>
-        <translation>Ja esat izlasījis legālo ziņojumu, varat izmantot komandu `--confirm-legal-notice`, lai to vairs nerādītu.</translation>
+        <translation>Ja juridiskais paziņojums ir izlasīts, šo ziņojumu var izslēgt ar komandrindas opciju `--confirm-legal-notice`.</translation>
     </message>
     <message>
         <location filename="../app/legalnotice.cpp" line="67"/>
         <source>Press &apos;Enter&apos; key to continue...</source>
-        <translation>Spiediet &quot;Enter&quot;, lai turpinātu...</translation>
+        <translation>Nospiediet taustiņu „Enter”, lai turpinātu...</translation>
     </message>
 </context>
 <context>
@@ -4067,7 +4060,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../gui/log/logmodel.cpp" line="199"/>
         <source>%1 was blocked. Reason: %2.</source>
         <comment>0.0.0.0 was blocked. Reason: reason for blocking.</comment>
-        <translation>%1 tika nobloķēts. Iemesls: %2.</translation>
+        <translation>%1 tika bloķēts. Iemesls: %2.</translation>
     </message>
     <message>
         <location filename="../gui/log/logmodel.cpp" line="200"/>
@@ -4082,53 +4075,53 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../app/main.cpp" line="230"/>
         <source>%1 is an unknown command line parameter.</source>
         <comment>--random-parameter is an unknown command line parameter.</comment>
-        <translation>%1 ir nezināms komandlīnijas parametrs.</translation>
+        <translation>%1 ir nezināms komandrindas parametrs.</translation>
     </message>
     <message>
         <location filename="../app/main.cpp" line="93"/>
         <source>Run application with -h option to read about command line parameters.</source>
-        <translation>Palaist programmu ar -h parametru, lai iegūtu informāciju par komandlīnijas parametriem</translation>
+        <translation>Palaidiet lietotni ar opciju -h, lai uzzinātu par komandrindas parametriem.</translation>
     </message>
     <message>
         <location filename="../app/main.cpp" line="95"/>
         <source>Bad command line</source>
-        <translation>Slikta komandlīnija</translation>
+        <translation>Nederīga komandrinda</translation>
     </message>
     <message>
         <location filename="../app/main.cpp" line="101"/>
         <source>Bad command line: </source>
-        <translation>Slikta komandlīnija:</translation>
+        <translation>Nederīga komandrinda: </translation>
     </message>
     <message>
         <location filename="../app/main.cpp" line="115"/>
         <source>An unrecoverable error occurred.</source>
-        <translation>Notika neatgūstama kļūda.</translation>
+        <translation>Radās neatkopjama kļūda.</translation>
     </message>
     <message>
         <location filename="../app/main.cpp" line="123"/>
         <location filename="../app/main.cpp" line="127"/>
         <source>qBittorrent has encountered an unrecoverable error.</source>
-        <translation>qBittorrent ir saskāries ar neatgūstamu kļūdu.</translation>
+        <translation>qBittorrent radās neatkopjama kļūda.</translation>
     </message>
     <message>
         <location filename="../app/main.cpp" line="241"/>
         <source>You cannot use %1: qBittorrent is already running.</source>
-        <translation>Tu nevari atvērt %1: qBittorrent ir jau atvērts.</translation>
+        <translation>Nevar izmantot %1: qBittorrent jau darbojas.</translation>
     </message>
     <message>
         <location filename="../app/main.cpp" line="248"/>
         <source>Another qBittorrent instance is already running.</source>
-        <translation>Cita qBittorrent instance jau ir atvērta.</translation>
+        <translation>Jau darbojas cita qBittorrent instance.</translation>
     </message>
     <message>
         <location filename="../app/main.cpp" line="303"/>
         <source>Found unexpected qBittorrent instance. Exiting this instance. Current process ID: %1.</source>
-        <translation>Atrasta negaidīta qBittorrent instance. Notiek iziešana no šīs instances. Pašreizējais procesa ID: %1.</translation>
+        <translation>Atrasta negaidīta qBittorrent instance. Šī instance beidz darbu. Pašreizējā procesa ID: %1.</translation>
     </message>
     <message>
         <location filename="../app/main.cpp" line="312"/>
         <source>Error when daemonizing. Reason: &quot;%1&quot;. Error code: %2.</source>
-        <translation>Kļūda dēmonizējot. Iemesls: &quot;%1&quot;. Kļūdas kods: %2.</translation>
+        <translation>Kļūda, pārejot dēmona režīmā. Iemesls: „%1”. Kļūdas kods: %2.</translation>
     </message>
 </context>
 <context>
@@ -4141,12 +4134,12 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.ui" line="69"/>
         <source>&amp;Tools</source>
-        <translation>&amp;Rīki</translation>
+        <translation>R&amp;īki</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="91"/>
         <source>&amp;File</source>
-        <translation>&amp;Fails</translation>
+        <translation>&amp;Datne</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="59"/>
@@ -4156,7 +4149,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.ui" line="73"/>
         <source>On Downloads &amp;Done</source>
-        <translation>Kad lejupielādes pabeigtas</translation>
+        <translation>Kad lejupielādes &amp;pabeigtas</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="101"/>
@@ -4166,28 +4159,28 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.ui" line="194"/>
         <source>&amp;Options...</source>
-        <translation>Iestatījumi...</translation>
+        <translation>&amp;Opcijas...</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="224"/>
         <source>&amp;Remove</source>
-        <translation>Dzēst</translation>
+        <translation>&amp;Noņemt</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="237"/>
         <source>Torrent &amp;Creator</source>
-        <translation>Torrentu veidotājs</translation>
+        <translation>&amp;Torentu veidotājs</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="299"/>
         <location filename="../gui/mainwindow.ui" line="302"/>
         <source>Alternative Speed Limits</source>
-        <translation>Alternatīvie atļautie ātrumi</translation>
+        <translation>Alternatīvie ātruma ierobežojumi</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="310"/>
         <source>&amp;Top Toolbar</source>
-        <translation>Augšējā rīkjosla</translation>
+        <translation>&amp;Augšējā rīkjosla</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="313"/>
@@ -4197,7 +4190,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.ui" line="321"/>
         <source>Status &amp;Bar</source>
-        <translation>Stāvokļa josla</translation>
+        <translation>Statusa &amp;josla</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="329"/>
@@ -4207,47 +4200,47 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.ui" line="337"/>
         <source>S&amp;peed in Title Bar</source>
-        <translation>Ātrums Nosaukuma joslā</translation>
+        <translation>Ātrums &amp;virsraksta joslā</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="340"/>
         <source>Show Transfer Speed in Title Bar</source>
-        <translation>Rādīt ielādes ātrumus Nosaukuma joslā</translation>
+        <translation>Rādīt pārsūtīšanas ātrumu virsraksta joslā</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="348"/>
         <source>&amp;RSS Reader</source>
-        <translation>RSS lasītājs</translation>
+        <translation>&amp;RSS lasītājs</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="356"/>
         <source>Search &amp;Engine</source>
-        <translation>Meklētājs</translation>
+        <translation>&amp;Meklētājs</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="361"/>
         <source>L&amp;ock qBittorrent</source>
-        <translation>Aizslēgt qBittorrent</translation>
+        <translation>Bl&amp;oķēt qBittorrent</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="372"/>
         <source>Do&amp;nate!</source>
-        <translation>Ziedot!</translation>
+        <translation>Zie&amp;dot!</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="407"/>
         <source>Sh&amp;utdown System</source>
-        <translation>I&amp;zslēgt sistēmu</translation>
+        <translation>Iz&amp;slēgt sistēmu</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="415"/>
         <source>&amp;Reboot System</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Pārstartēt sistēmu</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="423"/>
         <source>&amp;Do nothing</source>
-        <translation>Nedarīt neko</translation>
+        <translation>&amp;Nedarīt neko</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="499"/>
@@ -4257,32 +4250,32 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.ui" line="504"/>
         <source>Open Destination Folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Atvērt galamērķa mapi</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="507"/>
         <source>Open Folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Atvērt mapi</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="512"/>
         <source>Manage Plugins...</source>
-        <translation type="unfinished"></translation>
+        <translation>Pārvaldīt spraudņus...</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="515"/>
         <source>Manage installed plugins</source>
-        <translation type="unfinished"></translation>
+        <translation>Pārvaldīt instalētos spraudņus</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="451"/>
         <source>Manage Cookies...</source>
-        <translation>Sīkfailu pārvaldība...</translation>
+        <translation>Pārvaldīt sīkdatnes...</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="454"/>
         <source>Manage stored network cookies</source>
-        <translation>Saglabāto tīkla sīkfailu pārvaldība</translation>
+        <translation>Pārvaldīt saglabātās tīkla sīkdatnes</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="470"/>
@@ -4297,7 +4290,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.ui" line="486"/>
         <source>Warning Messages</source>
-        <translation>Brīdinājumu ziņojumi</translation>
+        <translation>Brīdinājumi</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="494"/>
@@ -4307,12 +4300,12 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.ui" line="105"/>
         <source>&amp;Log</source>
-        <translation>Reģistrs</translation>
+        <translation>Žur&amp;nāls</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="130"/>
         <source>&amp;Plugins</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Spraudņi</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="204"/>
@@ -4322,7 +4315,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.ui" line="209"/>
         <source>Sto&amp;p</source>
-        <translation>A&amp;pstādināt</translation>
+        <translation>A&amp;pturēt</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="214"/>
@@ -4332,92 +4325,92 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.ui" line="219"/>
         <source>Pau&amp;se Session</source>
-        <translation>Ap&amp;turēt sesiju</translation>
+        <translation>Pau&amp;zēt sesiju</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="247"/>
         <source>Set Global Speed Limits...</source>
-        <translation>Uzstādīt atļauto kopējo ātrumu...</translation>
+        <translation>Iestatīt globālos ātruma ierobežojumus...</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="252"/>
         <source>Bottom of Queue</source>
-        <translation>Novietot saraksta apakšā</translation>
+        <translation>Rindas beigās</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="255"/>
         <source>Move to the bottom of the queue</source>
-        <translation>Novietot saraksta apakšā</translation>
+        <translation>Pārvietot uz rindas beigām</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="263"/>
         <source>Top of Queue</source>
-        <translation>Novietot saraksta augšā</translation>
+        <translation>Rindas sākumā</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="266"/>
         <source>Move to the top of the queue</source>
-        <translation>Novietot saraksta augšā</translation>
+        <translation>Pārvietot uz rindas sākumu</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="274"/>
         <source>Move Down Queue</source>
-        <translation>Novietot zemāk sarakstā</translation>
+        <translation>Uz leju rindā</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="277"/>
         <source>Move down in the queue</source>
-        <translation>Novietot zemāk sarakstā</translation>
+        <translation>Pārvietot rindā uz leju</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="285"/>
         <source>Move Up Queue</source>
-        <translation>Novietot augstāk sarakstā</translation>
+        <translation>Uz augšu rindā</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="288"/>
         <source>Move up in the queue</source>
-        <translation>Novietot augstāk sarakstā</translation>
+        <translation>Pārvietot rindā uz augšu</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="383"/>
         <source>&amp;Exit qBittorrent</source>
-        <translation>Aizvērt qBittorrent</translation>
+        <translation>&amp;Iziet no qBittorrent</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="391"/>
         <source>&amp;Suspend System</source>
-        <translation>Pārslēgties miega režīmā</translation>
+        <translation>&amp;Iesnaudināt sistēmu</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="399"/>
         <source>&amp;Hibernate System</source>
-        <translation>Pārslēgties hibernācijas režīmā</translation>
+        <translation>&amp;Hibernēt sistēmu</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="438"/>
         <source>&amp;Statistics</source>
-        <translation>Statistika</translation>
+        <translation>&amp;Statistika</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="443"/>
         <source>Check for Updates</source>
-        <translation>Meklēt atjauninājumus</translation>
+        <translation>Pārbaudīt atjauninājumus</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="446"/>
         <source>Check for Program Updates</source>
-        <translation>Meklēt programmas atjauninājumus</translation>
+        <translation>Pārbaudīt programmas atjauninājumus</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="199"/>
         <source>&amp;About</source>
-        <translation>Par BitTorrent</translation>
+        <translation>&amp;Par</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="181"/>
         <source>&amp;Add Torrent File...</source>
-        <translation>Pievienot Torrentu failus...</translation>
+        <translation>&amp;Pievienot torenta datni...</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="184"/>
@@ -4427,22 +4420,22 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.ui" line="189"/>
         <source>E&amp;xit</source>
-        <translation>Izslēgt qBittorrent</translation>
+        <translation>&amp;Iziet</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="232"/>
         <source>Open URL</source>
-        <translation>Atvērt adresi</translation>
+        <translation>Atvērt URL</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="242"/>
         <source>&amp;Documentation</source>
-        <translation>Dokumentācija</translation>
+        <translation>&amp;Dokumentācija</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="364"/>
         <source>Lock</source>
-        <translation>Aizslēgt</translation>
+        <translation>Bloķēt</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="428"/>
@@ -4454,12 +4447,12 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.cpp" line="1783"/>
         <source>Check for program updates</source>
-        <translation>Meklēt programmas atjauninājumus</translation>
+        <translation>Pārbaudīt, vai ir programmas atjauninājumi</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="229"/>
         <source>Add Torrent &amp;Link...</source>
-        <translation>Pievienot Torrentu &amp;saites...</translation>
+        <translation>Pievienot torenta &amp;saiti...</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.ui" line="375"/>
@@ -4470,7 +4463,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../gui/mainwindow.cpp" line="1867"/>
         <location filename="../gui/mainwindow.cpp" line="1869"/>
         <source>Execution Log</source>
-        <translation>Reģistrs</translation>
+        <translation>Izpildes žurnāls</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="783"/>
@@ -4480,7 +4473,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.cpp" line="271"/>
         <source>&amp;Set Password</source>
-        <translation>Uzstādīt paroli</translation>
+        <translation>&amp;Iestatīt paroli</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="219"/>
@@ -4490,30 +4483,30 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.cpp" line="272"/>
         <source>&amp;Clear Password</source>
-        <translation>Notīrīt paroli</translation>
+        <translation>&amp;Notīrīt paroli</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="352"/>
         <source>Transfers</source>
-        <translation>Torrenti</translation>
+        <translation>Pārsūtīšanas</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="436"/>
         <source>&amp;Window</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Logs</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="568"/>
         <location filename="../gui/mainwindow.cpp" line="1393"/>
         <source>qBittorrent is minimized to tray</source>
-        <translation>qBittorrent ir samazināts tray ikonā</translation>
+        <translation>qBittorrent ir minimizēts sistēmas teknē</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="568"/>
         <location filename="../gui/mainwindow.cpp" line="1300"/>
         <location filename="../gui/mainwindow.cpp" line="1393"/>
         <source>This behavior can be changed in the settings. You won&apos;t be reminded again.</source>
-        <translation>Šī uzvedība var tikt mainīta uzstādījumos. Jums tas vairs netiks atgādināts.</translation>
+        <translation>Šo uzvedību var mainīt iestatījumos. Atgādinājums vairs netiks rādīts.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="681"/>
@@ -4523,7 +4516,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.cpp" line="682"/>
         <source>Text Only</source>
-        <translation>Tikai tekstu</translation>
+        <translation>Tikai teksts</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="683"/>
@@ -4538,29 +4531,29 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.cpp" line="685"/>
         <source>Follow System Style</source>
-        <translation>Sistēmas noklusētais</translation>
+        <translation>Sekot sistēmas stilam</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="766"/>
         <location filename="../gui/mainwindow.cpp" line="1141"/>
         <source>UI lock password</source>
-        <translation>qBittorrent atslēgšanas parole</translation>
+        <translation>Saskarnes bloķēšanas parole</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="767"/>
         <location filename="../gui/mainwindow.cpp" line="1142"/>
         <source>Please type the UI lock password:</source>
-        <translation>Izvēlies paroli qBittorrent atslēgšanai:</translation>
+        <translation>Ievadiet saskarnes bloķēšanas paroli:</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="784"/>
         <source>Are you sure you want to clear the password?</source>
-        <translation>Vai esat pārliecināts, ka vēlaties notīrīt paroli?</translation>
+        <translation>Vai tiešām notīrīt paroli?</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="848"/>
         <source>Use regular expressions</source>
-        <translation>Lietot regulāras izteiksmes (regex)</translation>
+        <translation>Izmantot regulārās izteiksmes</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="871"/>
@@ -4576,58 +4569,58 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.cpp" line="873"/>
         <source>Search has finished</source>
-        <translation>Meklēšana pabeigta.</translation>
+        <translation>Meklēšana pabeigta</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="308"/>
         <location filename="../gui/mainwindow.cpp" line="880"/>
         <source>Search</source>
-        <translation>Meklētājs</translation>
+        <translation>Meklēt</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="905"/>
         <source>Transfers (%1)</source>
-        <translation>Torrenti (%1)</translation>
+        <translation>Pārsūtīšanas (%1)</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1164"/>
         <source>qBittorrent was just updated and needs to be restarted for the changes to be effective.</source>
-        <translation>qBittorrent nupat tika atjaunināts un ir nepieciešams restarts, lai izmaiņas stātos spēkā.</translation>
+        <translation>qBittorrent tikko tika atjaunināts, un, lai izmaiņas stātos spēkā, tas jāpārstartē.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1300"/>
         <source>qBittorrent is closed to tray</source>
-        <translation>qBittorrent ir samazināts tray ikonā</translation>
+        <translation>qBittorrent ir aizvērts uz sistēmas tekni</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1320"/>
         <source>Some files are currently transferring.</source>
-        <translation>Dažu failu ielāde vēl nav pabeigta.</translation>
+        <translation>Dažas datnes pašlaik tiek pārsūtītas.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1320"/>
         <source>Are you sure you want to quit qBittorrent?</source>
-        <translation>Vai esat pārliecināts, ka vēlaties aizvērt qBittorrent?</translation>
+        <translation>Vai tiešām iziet no qBittorrent?</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1322"/>
         <source>&amp;No</source>
-        <translation>Nē</translation>
+        <translation>&amp;Nē</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1323"/>
         <source>&amp;Yes</source>
-        <translation>Jā</translation>
+        <translation>&amp;Jā</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1324"/>
         <source>&amp;Always Yes</source>
-        <translation>Vienmēr jā</translation>
+        <translation>&amp;Vienmēr jā</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1453"/>
         <source>Options saved.</source>
-        <translation>Iestatījumi saglabāti.</translation>
+        <translation>Opcijas saglabātas.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1825"/>
@@ -4638,7 +4631,7 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
         <location filename="../gui/mainwindow.cpp" line="1978"/>
         <source>[PAUSED] %1</source>
         <comment>%1 is the rest of the window title</comment>
-        <translation>[APTURĒTS] %1</translation>
+        <translation>[PAUZĒTS] %1</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1985"/>
@@ -4649,24 +4642,24 @@ Atbalsta formātus: S01E01, 1x1, 2017.12.31 un 31.12.2017 (Datumu formātos kā 
     <message>
         <location filename="../gui/mainwindow.cpp" line="2060"/>
         <source>Failed SHA2-256 hash check for Python installer. File: &quot;%1&quot;. Result hash: &quot;%2&quot;. Expected hash: &quot;%3&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Python instalētāja SHA2-256 jaucējvērtības pārbaude neizdevās. Datne: „%1”. Iegūtā jaucējvērtība: „%2”. Gaidītā jaucējvērtība: „%3”.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="2082"/>
         <source>Python installer could not be downloaded. Error: %1.
 Please install it manually.</source>
-        <translation>Python uzstādīšanas programmu nevarēja lejupielādēt. Kļūda: %1.
-Lūdzu, uzstādiet to paši.</translation>
+        <translation>Python instalētāju neizdevās lejupielādēt. Kļūda: %1.
+Instalējiet to manuāli.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="2090"/>
         <source>Rename Python installer failed. Source: &quot;%1&quot;. Destination: &quot;%2&quot;.</source>
-        <translation>Neizdevās pārdēvēt Python uzstādīšanas programmu. Avots: &quot;%1&quot;. Galamērķis: &quot;%2&quot;.</translation>
+        <translation>Neizdevās pārdēvēt Python instalētāju. Avots: „%1”. Galamērķis: „%2”.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="2107"/>
         <source>Python installation success.</source>
-        <translation>Python veiksmīgi uzstādīts.</translation>
+        <translation>Python instalēšana izdevās.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="2122"/>
@@ -4676,23 +4669,23 @@ Lūdzu, uzstādiet to paši.</translation>
     <message>
         <location filename="../gui/mainwindow.cpp" line="2123"/>
         <source>Reason: installer crashed.</source>
-        <translation>Iemesls: uzstādīšanas programma avarēja.</translation>
+        <translation>Iemesls: instalētājs avarēja.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="2124"/>
         <source>Python installation failed.</source>
-        <translation>Python uzstādīšana neizdevās.</translation>
+        <translation>Python instalēšana neizdevās.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="2127"/>
         <source>Launching Python installer. File: &quot;%1&quot;.</source>
-        <translation>Palaiž Python uzstādīšanas programmu. Fails: &quot;%1&quot;.</translation>
+        <translation>Palaiž Python instalētāju. Datne: „%1”.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1725"/>
         <location filename="../gui/mainwindow.cpp" line="1731"/>
         <source>Missing Python Runtime</source>
-        <translation>Nav atrasts Python interpretētājs</translation>
+        <translation>Trūkst Python izpildlaika</translation>
     </message>
     <message>
         <source>qBittorrent Update Available</source>
@@ -4702,23 +4695,23 @@ Lūdzu, uzstādiet to paši.</translation>
         <location filename="../gui/mainwindow.cpp" line="1726"/>
         <source>Python is required to use the search engine but it does not seem to be installed.
 Do you want to install it now?</source>
-        <translation>Lai lietotu meklētāju, ir nepieciešams uzinstalēt Python.
+        <translation>Meklētāja izmantošanai vajadzīgs Python, bet šķiet, ka tas nav instalēts.
 Vai vēlaties to instalēt tagad?</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1732"/>
         <source>Python is required to use the search engine but it does not seem to be installed.</source>
-        <translation>Lai lietotu meklētāju, ir nepieciešams uzinstalēt Python.</translation>
+        <translation>Meklētāja izmantošanai vajadzīgs Python, bet šķiet, ka tas nav instalēts.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1744"/>
         <location filename="../gui/mainwindow.cpp" line="1751"/>
         <source>Old Python Runtime</source>
-        <translation>Novecojis Python interpretētājs</translation>
+        <translation>Novecojis Python izpildlaiks</translation>
     </message>
     <message>
         <source>A new version is available.</source>
-        <translation type="vanished">Pieejama jauna versija</translation>
+        <translation type="vanished">Pieejama jauna versija.</translation>
     </message>
     <message>
         <source>Do you want to download %1?</source>
@@ -4726,57 +4719,57 @@ Vai vēlaties to instalēt tagad?</translation>
     </message>
     <message>
         <source>Open changelog...</source>
-        <translation type="vanished">Atvērt izmaiņu reģistru...</translation>
+        <translation type="vanished">Atvērt izmaiņu žurnālu...</translation>
     </message>
     <message>
         <source>No updates available.
 You are already using the latest version.</source>
         <translation type="vanished">Atjauninājumi nav pieejami.
-Jūs jau lietojat jaunāko versiju.</translation>
+Jau izmantojat jaunāko versiju.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1782"/>
         <source>&amp;Check for Updates</source>
-        <translation>Meklēt atjauninājumus</translation>
+        <translation>&amp;Pārbaudīt atjauninājumus</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1745"/>
         <source>Your Python version (%1) is outdated. Minimum requirement: %2.
 Do you want to install a newer version now?</source>
-        <translation>Jūsu Pythona versija (%1) ir novecojusi. Vecākā atļautā: %2.
-Vai vēlaties ieinstalēt jaunāku versiju tagad?</translation>
+        <translation>Jūsu Python versija (%1) ir novecojusi. Minimālā prasība: %2.
+Vai vēlaties instalēt jaunāku versiju tagad?</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1752"/>
         <source>Your Python version (%1) is outdated. Please upgrade to latest version for search engines to work.
 Minimum requirement: %2.</source>
-        <translation>Jūsu Python versija (1%) ir novecojusi. Lai darbotos meklētājprogrammas, lūdzu veiciet atjaunināšanu uz jaunāko versiju.
-Vecākā atļautā: %2.</translation>
+        <translation>Jūsu Python versija (%1) ir novecojusi. Lai meklētāji darbotos, atjauniniet to uz jaunāko versiju.
+Minimālā prasība: %2.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="2008"/>
         <source>Paused</source>
-        <translation>Apturēts</translation>
+        <translation>Pauzēts</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="2019"/>
         <source>Checking for Updates...</source>
-        <translation>Meklē atjauninājumus...</translation>
+        <translation>Pārbauda atjauninājumus...</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="2020"/>
         <source>Already checking for program updates in the background</source>
-        <translation>Atjauninājumu meklēšana jau ir procesā</translation>
+        <translation>Programmas atjauninājumi jau tiek pārbaudīti fonā</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="2036"/>
         <source>Python installation in progress...</source>
-        <translation>Notiek Python uzstādīšana…</translation>
+        <translation>Notiek Python instalēšana...</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="2052"/>
         <source>Failed to open Python installer. File: &quot;%1&quot;.</source>
-        <translation>Neizdevās atvērt Python uzstādīšanas programmu. Fails: &quot;%1&quot;.</translation>
+        <translation>Neizdevās atvērt Python instalētāju. Datne: „%1”.</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="2081"/>
@@ -4792,17 +4785,17 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../gui/mainwindow.cpp" line="299"/>
         <source>Filter torrents...</source>
-        <translation>Meklēt torrentu....</translation>
+        <translation>Filtrēt torentus...</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="324"/>
         <source>Filter by:</source>
-        <translation>Meklēt pēc:</translation>
+        <translation>Filtrēt pēc:</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="773"/>
         <source>The password must be at least 3 characters long</source>
-        <translation>Parolei ir jāsatur vismaz 3 rakstzīmes. </translation>
+        <translation>Parolei jābūt vismaz 3 rakstzīmes garai</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="809"/>
@@ -4836,17 +4829,17 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1318"/>
         <source>Exiting qBittorrent</source>
-        <translation>Aizvērt qBittorrent</translation>
+        <translation>Iziet no qBittorrent</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1426"/>
         <source>Open Torrent Files</source>
-        <translation>Izvēlieties Torrentu failus</translation>
+        <translation>Atvērt torentu datnes</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1427"/>
         <source>Torrent Files</source>
-        <translation>Torrentu faili</translation>
+        <translation>Torentu datnes</translation>
     </message>
     <message>
         <location filename="../gui/mainwindow.cpp" line="1796"/>
@@ -4879,52 +4872,52 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/dnsupdater.cpp" line="183"/>
         <source>Your dynamic DNS was successfully updated.</source>
-        <translation>Jūsu dinamiskais DNS ir sekmīgi atjaunināts.</translation>
+        <translation>Dinamiskais DNS veiksmīgi atjaunināts.</translation>
     </message>
     <message>
         <location filename="../base/net/dnsupdater.cpp" line="189"/>
         <source>Dynamic DNS error: The service is temporarily unavailable, it will be retried in 30 minutes.</source>
-        <translation>Dinamiskā DNS kļūme: Pakalpojums īslaicīgi nepieejams; tiks atkārtoti mēģināts pēc 30 minūtēm.</translation>
+        <translation>Dinamiskā DNS kļūda: pakalpojums īslaicīgi nav pieejams; mēģinājums tiks atkārtots pēc 30 minūtēm.</translation>
     </message>
     <message>
         <location filename="../base/net/dnsupdater.cpp" line="200"/>
         <source>Dynamic DNS error: hostname supplied does not exist under specified account.</source>
-        <translation>Dinamiskā DNS kļūme: Norādītais datora nosaukums nav piederīgs norādītajam lietotāja kontam.</translation>
+        <translation>Dinamiskā DNS kļūda: norādītais resursdatora nosaukums norādītajā kontā nepastāv.</translation>
     </message>
     <message>
         <location filename="../base/net/dnsupdater.cpp" line="207"/>
         <source>Dynamic DNS error: Invalid username/password.</source>
-        <translation>Dinamiskā DNS kļūme: Nederīgs lietotājvārds/parole.</translation>
+        <translation>Dinamiskā DNS kļūda: nederīgs lietotājvārds/parole.</translation>
     </message>
     <message>
         <location filename="../base/net/dnsupdater.cpp" line="214"/>
         <source>Dynamic DNS error: qBittorrent was blacklisted by the service, please submit a bug report at https://bugs.qbittorrent.org.</source>
-        <translation>Dinamiskā DNS kļūme: qBittorrent klients ir nobloķēts un iekļauts melnajā sarakstā. Lūdzu noziņojiet šo gadījumu http://bugs.qbittorrent.org</translation>
+        <translation>Dinamiskā DNS kļūda: pakalpojums ir iekļāvis qBittorrent melnajā sarakstā. Iesniedziet kļūdas ziņojumu vietnē https://bugs.qbittorrent.org.</translation>
     </message>
     <message>
         <location filename="../base/net/dnsupdater.cpp" line="222"/>
         <source>Dynamic DNS error: %1 was returned by the service, please submit a bug report at https://bugs.qbittorrent.org.</source>
-        <translation>Dinamiskā DNS kļūme: serviss atbildēja ar %1, lūdzu noziņojiet šo gadījumu http://bugs.qbittorrent.org</translation>
+        <translation>Dinamiskā DNS kļūda: pakalpojums atgrieza %1. Iesniedziet kļūdas ziņojumu vietnē https://bugs.qbittorrent.org.</translation>
     </message>
     <message>
         <location filename="../base/net/dnsupdater.cpp" line="230"/>
         <source>Dynamic DNS error: Your username was blocked due to abuse.</source>
-        <translation>Dinamiskā DNS kļūme: Jūsu lietotāja konts ir bloķēts, noteikumu pārkāpumu pēc. </translation>
+        <translation>Dinamiskā DNS kļūda: jūsu lietotājvārds ir bloķēts ļaunprātīgas izmantošanas dēļ.</translation>
     </message>
     <message>
         <location filename="../base/net/dnsupdater.cpp" line="252"/>
         <source>Dynamic DNS error: supplied domain name is invalid.</source>
-        <translation>Dinamiskā DNS kļūme: norādītais domēna nosaukums ir nepareizs. </translation>
+        <translation>Dinamiskā DNS kļūda: norādītais domēna nosaukums nav derīgs.</translation>
     </message>
     <message>
         <location filename="../base/net/dnsupdater.cpp" line="265"/>
         <source>Dynamic DNS error: supplied username is too short.</source>
-        <translation>Dinamiskā DNS kļūme: norādītais lietotājvārds ir par īsu.</translation>
+        <translation>Dinamiskā DNS kļūda: norādītais lietotājvārds ir par īsu.</translation>
     </message>
     <message>
         <location filename="../base/net/dnsupdater.cpp" line="278"/>
         <source>Dynamic DNS error: supplied password is too short.</source>
-        <translation>Dinamiskā DNS kļūme: norādītā parole ir par īsu.</translation>
+        <translation>Dinamiskā DNS kļūda: norādītā parole ir par īsu.</translation>
     </message>
 </context>
 <context>
@@ -4933,37 +4926,37 @@ Vecākā atļautā: %2.</translation>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="164"/>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="181"/>
         <source>I/O Error: %1</source>
-        <translation>Ievades/izvades kļūda: %1</translation>
+        <translation>I/O kļūda: %1</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="201"/>
         <source>The file size (%1) exceeds the download limit (%2)</source>
-        <translation>Faila izmērs (%1) pārsniedz atļauto (%2)</translation>
+        <translation>Datnes izmērs (%1) pārsniedz lejupielādes ierobežojumu (%2)</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="212"/>
         <source>Exceeded max redirections (%1)</source>
-        <translation>Pārsniedz atļauto pāradresēšanas skaitu (%1)</translation>
+        <translation>Pārsniegts maksimālais pāradresāciju skaits (%1)</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="228"/>
         <source>Redirected to magnet URI</source>
-        <translation>Pāradresēts uz magnētsaiti.</translation>
+        <translation>Pāradresēts uz magnētsaites URI</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="236"/>
         <source>Redirect to unsupported or dangerous protocol: &apos;%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pāradresācija uz neatbalstītu vai bīstamu protokolu: „%1”.</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="244"/>
         <source>Redirect from a secure to an insecure protocol: &apos;%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pāradresācija no droša uz nedrošu protokolu: „%1”.</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="277"/>
         <source>The remote host name was not found (invalid hostname)</source>
-        <translation>Datora nosaukums netika atrasts (nederīgs nosaukums)</translation>
+        <translation>Attālā resursdatora nosaukums nav atrasts (nederīgs resursdatora nosaukums)</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="279"/>
@@ -4973,22 +4966,22 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="281"/>
         <source>The remote server closed the connection prematurely, before the entire reply was received and processed</source>
-        <translation>Serveris pārtrauca savienojumu priekšlaicīgi, pirms tika pagūts saņemt pilnu atbildes ziņojumu no tā.</translation>
+        <translation>Attālais serveris priekšlaicīgi aizvēra savienojumu, pirms tika saņemta un apstrādāta visa atbilde</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="283"/>
         <source>The connection to the remote server timed out</source>
-        <translation>Neizdevās izveidot savienojumu ar serveri</translation>
+        <translation>Savienojumam ar attālo serveri iestājās noildze</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="285"/>
         <source>SSL/TLS handshake failed</source>
-        <translation>SSL/TLS rokasspiediens neizdevās</translation>
+        <translation>SSL/TLS saskaņošana neizdevās</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="287"/>
         <source>The remote server refused the connection</source>
-        <translation>Serveris atteicās izveidot savienojumu</translation>
+        <translation>Attālais serveris atteica savienojumu</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="289"/>
@@ -4998,67 +4991,67 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="291"/>
         <source>The proxy server closed the connection prematurely</source>
-        <translation>Starpniekserveris pārtrauca savienojumu priekšlaicīgi</translation>
+        <translation>Starpniekserveris priekšlaicīgi aizvēra savienojumu</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="293"/>
         <source>The proxy host name was not found</source>
-        <translation>Starpniekservera nosaukums netika atrasts</translation>
+        <translation>Starpniekservera resursdatora nosaukums nav atrasts</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="295"/>
         <source>The connection to the proxy timed out or the proxy did not reply in time to the request sent</source>
-        <translation>Savienojuma prasības laiks iztecējis vai arī starpniekserveris nepaguva laicīgi atbildēt. </translation>
+        <translation>Savienojumam ar starpniekserveri iestājās noildze, vai starpniekserveris laikus neatbildēja uz nosūtīto pieprasījumu</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="297"/>
         <source>The proxy requires authentication in order to honor the request but did not accept any credentials offered</source>
-        <translation>Starpniekserveris pieprasa veikt datu autentifikāciju, lai noslēgtu savienojumu, bet piedāvātie autentifikācijas dati netika pieņemti</translation>
+        <translation>Starpniekserverim pieprasījuma izpildei vajadzīga autentifikācija, bet tas nepieņēma nevienus piedāvātos akreditācijas datus</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="299"/>
         <source>The access to the remote content was denied (403)</source>
-        <translation type="unfinished"></translation>
+        <translation>Piekļuve attālajam saturam tika liegta (403)</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="305"/>
         <source>The remote server requires authentication to serve the content but the credentials provided were not accepted (401)</source>
-        <translation type="unfinished"></translation>
+        <translation>Attālajam serverim satura nodrošināšanai vajadzīga autentifikācija, bet sniegtie akreditācijas dati netika pieņemti (401)</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="301"/>
         <source>The operation requested on the remote content is not permitted</source>
-        <translation>Pieprasītā piekļuve materiālam uz servera nav atļauta</translation>
+        <translation>Pieprasītā darbība ar attālo saturu nav atļauta</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="303"/>
         <source>The remote content was not found at the server (404)</source>
-        <translation>Meklētais materiāls uz servera netika atrasts (error 404)</translation>
+        <translation>Attālais saturs serverī nav atrasts (404)</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="307"/>
         <source>The Network Access API cannot honor the request because the protocol is not known</source>
-        <translation>Protokols nav zināms, līdz ar to tīkla piekļuves API nevar apstrādāt jūsu pieprasījumu</translation>
+        <translation>Tīkla piekļuves API nevar izpildīt pieprasījumu, jo protokols nav zināms</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="309"/>
         <source>The requested operation is invalid for this protocol</source>
-        <translation>Pieprasītā operācija ar šo protokolu nav saderīga</translation>
+        <translation>Pieprasītā darbība šim protokolam nav derīga</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="311"/>
         <source>An unknown network-related error was detected</source>
-        <translation>Atklāta nezināma ar tīklu saistīta kļūda.</translation>
+        <translation>Konstatēta nezināma ar tīklu saistīta kļūda</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="313"/>
         <source>An unknown proxy-related error was detected</source>
-        <translation>Atklāta nezināma ar starpniekserveri saistīta kļūda.</translation>
+        <translation>Konstatēta nezināma ar starpniekserveri saistīta kļūda</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="315"/>
         <source>An unknown error related to the remote content was detected</source>
-        <translation>Atklāta nezināma ar meklēto materiālu saistīta kļūda</translation>
+        <translation>Konstatēta nezināma ar attālo saturu saistīta kļūda</translation>
     </message>
     <message>
         <location filename="../base/net/downloadhandlerimpl.cpp" line="317"/>
@@ -5095,7 +5088,7 @@ Vecākā atļautā: %2.</translation>
         <location filename="../base/net/geoipmanager.cpp" line="403"/>
         <location filename="../base/net/geoipmanager.cpp" line="406"/>
         <source>N/A</source>
-        <translation>Nav zināms</translation>
+        <translation>—</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="153"/>
@@ -5106,7 +5099,7 @@ Vecākā atļautā: %2.</translation>
         <location filename="../base/net/geoipmanager.cpp" line="96"/>
         <location filename="../base/net/geoipmanager.cpp" line="451"/>
         <source>IP geolocation database loaded. Type: %1. Build time: %2.</source>
-        <translation>IP ģeolokācijas datubāze ielādēta. Veids: %1. Jaunāka brūve: %2.</translation>
+        <translation>IP ģeolokācijas datubāze ielādēta. Tips: %1. Būvēšanas laiks: %2.</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="102"/>
@@ -5152,12 +5145,12 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="161"/>
         <source>Antarctica</source>
-        <translation>Antarktīda</translation>
+        <translation>Antarktika</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="162"/>
         <source>Argentina</source>
-        <translation>Agentīna</translation>
+        <translation>Argentīna</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="163"/>
@@ -5232,7 +5225,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="179"/>
         <source>Bermuda</source>
-        <translation>Bermuda</translation>
+        <translation>Bermudu salas</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="180"/>
@@ -5262,7 +5255,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="187"/>
         <source>Botswana</source>
-        <translation>Botsvāna</translation>
+        <translation>Botsvana</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="188"/>
@@ -5282,7 +5275,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="191"/>
         <source>Cocos (Keeling) Islands</source>
-        <translation>Kokosu (Kīlinga) Salas</translation>
+        <translation>Kokosu (Kīlinga) salas</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="192"/>
@@ -5387,7 +5380,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="213"/>
         <source>Dominican Republic</source>
-        <translation>Dominikānas republika</translation>
+        <translation>Dominikānas Republika</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="214"/>
@@ -5442,12 +5435,12 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="224"/>
         <source>Falkland Islands (Malvinas)</source>
-        <translation>Folklenda (Malvinu) Salas</translation>
+        <translation>Folklenda (Malvinu) salas</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="225"/>
         <source>Micronesia, Federated States of</source>
-        <translation>Mikronēzijas Federatīvās Valstis</translation>
+        <translation>Mikronēzija</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="226"/>
@@ -5467,7 +5460,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="229"/>
         <source>United Kingdom</source>
-        <translation>Apvienotā Karaliste</translation>
+        <translation>Lielbritānija</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="230"/>
@@ -5482,7 +5475,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="232"/>
         <source>French Guiana</source>
-        <translation>Franču Gviāna</translation>
+        <translation>Francijas Gviāna</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="234"/>
@@ -5527,7 +5520,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="242"/>
         <source>South Georgia and the South Sandwich Islands</source>
-        <translation>Dienviddžordžija un Dienvidsendviču salas</translation>
+        <translation>Dienviddžordžija un Dienvidsendviču Salas</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="243"/>
@@ -5557,7 +5550,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="248"/>
         <source>Heard Island and McDonald Islands</source>
-        <translation>Hērda Sala un Makdonalda Salas</translation>
+        <translation>Hērda sala un Makdonalda salas</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="249"/>
@@ -5617,7 +5610,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="261"/>
         <source>Iceland</source>
-        <translation>Īslande</translation>
+        <translation>Islande</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="262"/>
@@ -5697,7 +5690,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="278"/>
         <source>Lao People&apos;s Democratic Republic</source>
-        <translation>Laosas Tautas Demokrātiskā Republika</translation>
+        <translation>Laosa</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="279"/>
@@ -5772,7 +5765,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="296"/>
         <source>North Macedonia</source>
-        <translation type="unfinished"></translation>
+        <translation>Ziemeļmaķedonija</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="297"/>
@@ -5792,7 +5785,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="301"/>
         <source>Northern Mariana Islands</source>
-        <translation>Ziemeļu Marianas salas</translation>
+        <translation>Ziemeļu Marianas Salas</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="302"/>
@@ -5862,7 +5855,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="315"/>
         <source>Norfolk Island</source>
-        <translation>Norfolkas Sala</translation>
+        <translation>Norfolkas sala</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="316"/>
@@ -5927,7 +5920,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="328"/>
         <source>Papua New Guinea</source>
-        <translation>Papua Jaungvineja</translation>
+        <translation>Papua-Jaungvineja</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="329"/>
@@ -6007,7 +6000,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="347"/>
         <source>Seychelles</source>
-        <translation>Seišelu salas</translation>
+        <translation>Seišelas</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="348"/>
@@ -6082,12 +6075,12 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="365"/>
         <source>Swaziland</source>
-        <translation>Svazilenda</translation>
+        <translation>Esvatini</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="366"/>
         <source>Turks and Caicos Islands</source>
-        <translation>Tērksas un Kaikosas salas</translation>
+        <translation>Tērksu un Kaikosu salas</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="367"/>
@@ -6097,7 +6090,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="368"/>
         <source>French Southern Territories</source>
-        <translation>Franču Dienvidu Teritorijas</translation>
+        <translation>Francijas Dienvidjūru Zemes</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="369"/>
@@ -6142,22 +6135,22 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="431"/>
         <source>Couldn&apos;t download IP geolocation database file. Reason: %1</source>
-        <translation>Neizdevās lejupielādēt IP ģeolokācijas datubāzes failu. Iemesls: %1</translation>
+        <translation>Neizdevās lejupielādēt IP ģeolokācijas datubāzes datni. Iemesls: %1</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="439"/>
         <source>Could not decompress IP geolocation database file.</source>
-        <translation>Neizdevās atvērt saspiesto IP ģeolokācijas datubāzes failu.</translation>
+        <translation>Neizdevās atspiest IP ģeolokācijas datubāzes datni.</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="466"/>
         <source>Couldn&apos;t save downloaded IP geolocation database file. Reason: %1</source>
-        <translation>Neizdevās saglabāt lejupielādēto IP ģeolokācijas datubāzes failu. Iemesls: %1</translation>
+        <translation>Neizdevās saglabāt lejupielādēto IP ģeolokācijas datubāzes datni. Iemesls: %1</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="462"/>
         <source>Successfully updated IP geolocation database.</source>
-        <translation>Veiksmīgi atjaunota IP ģeolokācijas datubāze.</translation>
+        <translation>IP ģeolokācijas datubāze veiksmīgi atjaunināta.</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="373"/>
@@ -6187,7 +6180,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="293"/>
         <source>Saint Martin (French part)</source>
-        <translation>Sentmārtina (Francijas daļa)</translation>
+        <translation>Senmartēna (Francijas daļa)</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="300"/>
@@ -6197,7 +6190,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="333"/>
         <source>Pitcairn</source>
-        <translation>Pitkērna</translation>
+        <translation>Pitkērna salas</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="335"/>
@@ -6207,7 +6200,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="351"/>
         <source>Saint Helena, Ascension and Tristan da Cunha</source>
-        <translation>Svētās Helēnas sala, Debesbraukšanas salas un Tristana da Kuņas salas</translation>
+        <translation>Svētās Helēnas sala, Debesbraukšanas sala un Tristana da Kuņa</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="360"/>
@@ -6227,7 +6220,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="378"/>
         <source>Trinidad and Tobago</source>
-        <translation>Trinidada un Tobāgo</translation>
+        <translation>Trinidāda un Tobāgo</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="379"/>
@@ -6257,7 +6250,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="384"/>
         <source>United States Minor Outlying Islands</source>
-        <translation>ASV Mazās Aizjūras salas</translation>
+        <translation>ASV Mazās Aizjūras Salas</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="385"/>
@@ -6277,7 +6270,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="388"/>
         <source>Holy See (Vatican City State)</source>
-        <translation>Vatikāns (Svētais krēsls)</translation>
+        <translation>Svētais Krēsls (Vatikāna Pilsētvalsts)</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="389"/>
@@ -6307,7 +6300,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="396"/>
         <source>Samoa</source>
-        <translation>Samoa Neatkarīgā Valsts</translation>
+        <translation>Samoa</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="397"/>
@@ -6362,7 +6355,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="263"/>
         <source>Jersey</source>
-        <translation>Džērsija</translation>
+        <translation>Džersija</translation>
     </message>
     <message>
         <location filename="../base/net/geoipmanager.cpp" line="178"/>
@@ -6380,28 +6373,28 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="319"/>
         <source>STARTTLS is required but was not enabled by the server. Unable to send the email.</source>
-        <translation type="unfinished"></translation>
+        <translation>STARTTLS ir obligāts, bet serveris to nav iespējojis. Nevar nosūtīt e-pastu.</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="345"/>
         <source>Authentication failed, msg: %1</source>
-        <translation>Autentifikācija neizdevās, ziņa: %1</translation>
+        <translation>Autentifikācija neizdevās, ziņojums: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="364"/>
         <location filename="../base/net/smtpclient.cpp" line="379"/>
         <source>&lt;rcpt to&gt; was rejected by server, msg: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Serveris noraidīja &lt;rcpt to&gt;, ziņojums: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="366"/>
         <source>&lt;mail from&gt; was rejected by server, msg: %1</source>
-        <translation>&lt;mail from&gt; serveris noraidīja, ziņa: %1</translation>
+        <translation>Serveris noraidīja &lt;mail from&gt;, ziņojums: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="392"/>
         <source>&lt;data&gt; was rejected by server, msg: %1</source>
-        <translation>&lt;data&gt; serveris noraidīja, ziņa: %1</translation>
+        <translation>Serveris noraidīja &lt;data&gt;, ziņojums: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="406"/>
@@ -6411,17 +6404,17 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="450"/>
         <source>Both EHLO and HELO failed, msg: %1</source>
-        <translation>Kļūda gan EHLO, gan HELO, ziņa: %1</translation>
+        <translation>Neizdevās gan EHLO, gan HELO, ziņojums: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="491"/>
         <source>STARTTLS is required but was not offered by the server. Unable to send the email.</source>
-        <translation type="unfinished"></translation>
+        <translation>STARTTLS ir obligāts, bet serveris to nepiedāvāja. Nevar nosūtīt e-pastu.</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="537"/>
         <source>The SMTP server does not seem to support any of the authentications modes we support [CRAM-MD5|PLAIN|LOGIN], skipping authentication, knowing it is likely to fail... Server Auth Modes: %1</source>
-        <translation>SMTP serveris neatbalsta nevienu no mūsu izmantotajām autentifikācijas metodēm [CRAM-MD5|PLAIN|LOGIN], izlaidīsim autentifikāciju, zinot, ka tas visticamāk nenostrādās... Servera autenfikācijas veids: %1</translation>
+        <translation>Šķiet, ka SMTP serveris neatbalsta nevienu no mūsu atbalstītajiem autentifikācijas režīmiem [CRAM-MD5|PLAIN|LOGIN]; autentifikācija tiek izlaista, lai gan, visticamāk, tā neizdosies... Servera autentifikācijas režīmi: %1</translation>
     </message>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="622"/>
@@ -6431,7 +6424,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../base/net/smtpclient.cpp" line="634"/>
         <source>Check the email server supports SMTPS (SMTP over SSL) and you are using the correct port</source>
-        <translation type="unfinished"></translation>
+        <translation>Pārbaudiet, vai e-pasta serveris atbalsta SMTPS (SMTP pār SSL) un vai izmantojat pareizo portu</translation>
     </message>
 </context>
 <context>
@@ -6478,7 +6471,7 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="14"/>
         <source>Options</source>
-        <translation>Iestatījumi</translation>
+        <translation>Opcijas</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="34"/>
@@ -6513,28 +6506,28 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="74"/>
         <source>Advanced</source>
-        <translation>Papildus</translation>
+        <translation>Papildu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="249"/>
         <source>Customize UI Theme...</source>
-        <translation>Pielāgot saskarni...</translation>
+        <translation>Pielāgot saskarnes motīvu...</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="259"/>
         <source>Transfer List</source>
-        <translation>Torrentu saraksts</translation>
+        <translation>Pārsūtīšanu saraksts</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="268"/>
         <source>Confirm when deleting torrents</source>
-        <translation>Apstiprināt Torrentu dzēšanu</translation>
+        <translation>Apstiprināt torentu dzēšanu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="278"/>
         <source>Use alternating row colors</source>
         <extracomment>In table elements, every other row will have a grey background.</extracomment>
-        <translation>Iekrāsot katru otro rindiņu</translation>
+        <translation>Izmantot mainīgas rindu krāsas</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="307"/>
@@ -6554,13 +6547,13 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="349"/>
         <source>Downloading torrents:</source>
-        <translation>Lejupielādējot torrentus:</translation>
+        <translation>Lejupielādējamie torenti:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="365"/>
         <location filename="../gui/optionsdialog.ui" line="414"/>
         <source>Open destination folder</source>
-        <translation>Atvērt failu atrašanās vietu</translation>
+        <translation>Atvērt galamērķa mapi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="380"/>
@@ -6571,22 +6564,22 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="401"/>
         <source>Completed torrents:</source>
-        <translation>Pabeigtajiem torentiem:</translation>
+        <translation>Pabeigtie torenti:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="440"/>
         <source>Auto hide zero status filters</source>
-        <translation>Automātiski slēpt nulles statusa filtrus</translation>
+        <translation>Automātiski slēpt statusa filtrus ar nulles vērtību</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="447"/>
         <source>Use separate &quot;Tracker status&quot; filter. Otherwise it gets merged with &quot;Trackers&quot; filter.</source>
-        <translation type="unfinished"></translation>
+        <translation>Izmantot atsevišķu filtru „Trakera statuss”. Citādi tas tiek apvienots ar filtru „Trakeri”.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="450"/>
         <source>Use separate &quot;Tracker status&quot; filter</source>
-        <translation type="unfinished"></translation>
+        <translation>Izmantot atsevišķu filtru „Trakera statuss”</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="479"/>
@@ -6596,42 +6589,42 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="485"/>
         <source>Start qBittorrent on Windows start up</source>
-        <translation>Ieslēgt qBittorrent reizē ar Datorsistēmu</translation>
+        <translation>Palaist qBittorrent, startējot Windows</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="492"/>
         <source>Show splash screen on start up</source>
-        <translation>Pirms palaišanas parādīt qBittorrent logo</translation>
+        <translation>Palaišanas laikā rādīt sākuma ekrānu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="536"/>
         <source>Confirmation on exit when torrents are active</source>
-        <translation>Apstiprināt programmas aizvēršanu, ja kāda faila ielāde vēl nav pabeigta</translation>
+        <translation>Apstiprināt iziešanu, ja ir aktīvi torenti</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="546"/>
         <source>Confirmation on auto-exit when downloads finish</source>
-        <translation>Apstiprināt programmas automātisko aizvēršanu pēc lejupielāžu pabeigšanas</translation>
+        <translation>Apstiprināt automātisko iziešanu, kad lejupielādes pabeigtas</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="603"/>
         <source>Monochrome</source>
-        <translation type="unfinished"></translation>
+        <translation>Vienkrāsains</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="718"/>
         <source>Show speed in Dock</source>
-        <translation type="unfinished"></translation>
+        <translation>Rādīt ātrumu Dock joslā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="725"/>
         <source>Show qBittorrent in menu bar</source>
-        <translation type="unfinished"></translation>
+        <translation>Rādīt qBittorrent izvēlņu joslā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="871"/>
         <source> KiB</source>
-        <translation>KiB</translation>
+        <translation> KiB</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="964"/>
@@ -6646,12 +6639,12 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1063"/>
         <source>Torrent content layout:</source>
-        <translation>Torrenta satura izkārtojums:</translation>
+        <translation>Torenta satura izkārtojums:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1074"/>
         <source>Original</source>
-        <translation>Oriģinālais</translation>
+        <translation>Sākotnējais</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1079"/>
@@ -6666,48 +6659,48 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1107"/>
         <source>The torrent will be added to the top of the download queue</source>
-        <translation>Torrenta tiks pievienots lejupielāžu saraksta augšā</translation>
+        <translation>Torents tiks pievienots lejupielāžu rindas sākumā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1110"/>
         <source>Add to top of queue</source>
         <extracomment>The torrent will be added to the top of the download queue</extracomment>
-        <translation>Novietot saraksta augšā</translation>
+        <translation>Pievienot rindas sākumā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1179"/>
         <source>Merge trackers to existing torrent</source>
-        <translation>Apvienot torrentu trakeru saites</translation>
+        <translation>Apvienot trakerus esošajā torentā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1202"/>
         <source>Store backup .torrent file</source>
-        <translation type="unfinished"></translation>
+        <translation>Glabāt .torrent datnes rezerves kopiju</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1208"/>
         <source>Store backup in:</source>
-        <translation type="unfinished"></translation>
+        <translation>Glabāt rezerves kopiju mapē:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1218"/>
         <source>When torrent finished move backup to:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kad torents pabeigts, pārvietot rezerves kopiju uz:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1228"/>
         <source>Remove backup when removing torrent</source>
-        <translation type="unfinished"></translation>
+        <translation>Noņemot torentu, noņemt arī rezerves kopiju</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1241"/>
         <source>De&amp;lete .torrent file afterwards </source>
-        <translation type="unfinished"></translation>
+        <translation>Pēc tam iz&amp;dzēst .torrent datni </translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1310"/>
         <source>Keep unselected files in &quot;.unwanted&quot; folder</source>
-        <translation>Uzglabāt neizvēlētos failus &quot;.unwanted&quot; mapē</translation>
+        <translation>Glabāt neatlasītās datnes mapē „.unwanted”</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1586"/>
@@ -6717,27 +6710,27 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1596"/>
         <source>Options..</source>
-        <translation>Iestatījumi...</translation>
+        <translation>Opcijas...</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1606"/>
         <source>Remove</source>
-        <translation>Dzēst</translation>
+        <translation>Noņemt</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1673"/>
         <source>Email notification &amp;upon download completion</source>
-        <translation>E-pasta paziņojums par lejupielādes pabeigšanu</translation>
+        <translation>E-pasta paziņojums pēc lejupielādes pab&amp;eigšanas</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1731"/>
         <source>SMTP encryption:</source>
-        <translation type="unfinished"></translation>
+        <translation>SMTP šifrēšana:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1743"/>
         <source>Default port: </source>
-        <translation type="unfinished"></translation>
+        <translation>Noklusējuma ports: </translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1812"/>
@@ -6747,27 +6740,27 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1828"/>
         <source>Run on torrent added:</source>
-        <translation>Palaist, kad torrents pievienots:</translation>
+        <translation>Palaist, kad torents pievienots:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1846"/>
         <source>Run on torrent finished:</source>
-        <translation>Palaist, kad torrents pabeigts:</translation>
+        <translation>Palaist, kad torents pabeigts:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1918"/>
         <source>Peer connection protocol:</source>
-        <translation>Koplietotāju savienojumu protokols</translation>
+        <translation>Dalībnieku savienojuma protokols:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1977"/>
         <source>Any</source>
-        <translation>Vienalga</translation>
+        <translation>Jebkurš</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2127"/>
         <source>I2P (experimental)</source>
-        <translation>l2P (eksperimentāls)</translation>
+        <translation>I2P (eksperimentāls)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2189"/>
@@ -6777,52 +6770,52 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2196"/>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished"></translation>
+        <translation>Iespējot I2P dalībnieku apmaiņu (I2P PeX), lai atrastu vairāk dalībnieku (jāpārstartē)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2284"/>
         <source>If checked, hostname lookups are done via the proxy</source>
-        <translation>Ja atzīmēts, arī datoru nosaukumu noteikšanai izmantos starpniekserveri</translation>
+        <translation>Ja atzīmēts, resursdatoru nosaukumi tiek noteikti caur starpniekserveri</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2287"/>
         <source>Perform hostname lookup via proxy</source>
-        <translation>Izmantot starpniekserveri datoru nosaukumu noteikšanai</translation>
+        <translation>Noteikt resursdatoru nosaukumus caur starpniekserveri</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2347"/>
         <source>Use proxy for BitTorrent purposes</source>
-        <translation>Izmantot starpniekserveri tikai BiTtorrent savienojumiem</translation>
+        <translation>Izmantot starpniekserveri BitTorrent vajadzībām</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2372"/>
         <source>RSS feeds will use proxy</source>
-        <translation>RSS kanāli izmantos starpniekserveri</translation>
+        <translation>RSS barotnes izmantos starpniekserveri</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2375"/>
         <source>Use proxy for RSS purposes</source>
-        <translation>Izmantot starpniekserveri RSS kanāliem</translation>
+        <translation>Izmantot starpniekserveri RSS vajadzībām</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2385"/>
         <source>Search engine, software updates or anything else will use proxy</source>
-        <translation>Meklētājiem, atjaunināšanai un visam citam izmantos starpniekserveri</translation>
+        <translation>Meklētājs, programmatūras atjauninājumi un viss pārējais izmantos starpniekserveri</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2388"/>
         <source>Use proxy for general purposes</source>
-        <translation>Izmantot starpniekserveri visiem savienojumiem</translation>
+        <translation>Izmantot starpniekserveri vispārējām vajadzībām</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2401"/>
         <source>IP Fi&amp;ltering</source>
-        <translation>IP filtrēšana</translation>
+        <translation>IP fi&amp;ltrēšana</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2650"/>
         <source>Schedule &amp;the use of alternative rate limits</source>
-        <translation>Uzstādīt laiku Alternatīvo atļauto ātrumu pielietošanai</translation>
+        <translation>Ieplānot alternatīvo ātruma ierobežojumu lie&amp;tošanu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2665"/>
@@ -6839,16 +6832,16 @@ Vecākā atļautā: %2.</translation>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2854"/>
         <source>Find peers on the DHT network</source>
-        <translation>Atrod koplietotājus publiskajā DHT tīklā</translation>
+        <translation>Atrast dalībniekus DHT tīklā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2902"/>
         <source>Allow encryption: Connect to peers regardless of setting
 Require encryption: Only connect to peers with protocol encryption
 Disable encryption: Only connect to peers without protocol encryption</source>
-        <translation>Atļaut šifrēšanu: Veidot savienojumu ar citiem koplietotājiem, neatkarīgi no uzstādījuma
-Pieprasīt šifrēšanu: Veidot tikai šifrētus savienojumus, ar citiem koplietotājiem, kuriem arī tā ieslēgta
-Atslēgt šifrēšanu: Veidot savienojumus ar citiem koplietotājiem, kuriem arī šifrēšana ir atslēgta</translation>
+        <translation>Atļaut šifrēšanu: veidot savienojumu ar dalībniekiem neatkarīgi no iestatījuma
+Pieprasīt šifrēšanu: veidot savienojumu tikai ar dalībniekiem, kuri izmanto protokola šifrēšanu
+Atspējot šifrēšanu: veidot savienojumu tikai ar dalībniekiem, kuri neizmanto protokola šifrēšanu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2908"/>
@@ -6863,37 +6856,37 @@ Atslēgt šifrēšanu: Veidot savienojumus ar citiem koplietotājiem, kuriem ar�
     <message>
         <location filename="../gui/optionsdialog.ui" line="2986"/>
         <source>Maximum active checking torrents:</source>
-        <translation>Atļautais vienlaicīgi pārbaudāmo torrentu skaits:</translation>
+        <translation>Maksimālais vienlaikus pārbaudāmo torentu skaits:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3021"/>
         <source>&amp;Torrent Queueing</source>
-        <translation>Torrentu saraksts</translation>
+        <translation>&amp;Torentu rinda</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3245"/>
         <source>When total seeding time reaches</source>
-        <translation>Kad kopējais augšupielādes laiks sasniedz</translation>
+        <translation>Kad kopējais došanas laiks sasniedz</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3268"/>
         <source>When inactive seeding time reaches</source>
-        <translation>Kad neaktīvais augšupielādes laiks sasniedz</translation>
+        <translation>Kad neaktīvās došanas laiks sasniedz</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3293"/>
         <source>Any of the above</source>
-        <translation type="unfinished"></translation>
+        <translation>Jebkurš no iepriekšminētajiem</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3303"/>
         <source>All the above</source>
-        <translation type="unfinished"></translation>
+        <translation>Visi iepriekšminētie</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="817"/>
         <source>Allow closing tabs with middle-click</source>
-        <translation type="unfinished"></translation>
+        <translation>Atļaut aizvērt cilnes ar vidējo klikšķi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3478"/>
@@ -6903,12 +6896,12 @@ Atslēgt šifrēšanu: Veidot savienojumus ar citiem koplietotājiem, kuriem ar�
     <message>
         <location filename="../gui/optionsdialog.ui" line="3484"/>
         <source>Enable fetching RSS feeds</source>
-        <translation>Ieslēgt RSS kanālu nolasīšanu</translation>
+        <translation>Iespējot RSS barotņu ielādi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3493"/>
         <source>Feeds refresh interval:</source>
-        <translation>Ziņu atsvaidzināšanas intervāls:</translation>
+        <translation>Barotņu atsvaidzināšanas intervāls:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3529"/>
@@ -6918,7 +6911,7 @@ Atslēgt šifrēšanu: Veidot savienojumus ar citiem koplietotājiem, kuriem ar�
     <message>
         <location filename="../gui/optionsdialog.ui" line="3549"/>
         <source>Maximum number of articles per feed:</source>
-        <translation>Atļautais ziņu skaits katram kanālam:</translation>
+        <translation>Maksimālais rakstu skaits barotnē:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3255"/>
@@ -6926,76 +6919,84 @@ Atslēgt šifrēšanu: Veidot savienojumus ar citiem koplietotājiem, kuriem ar�
         <location filename="../gui/optionsdialog.ui" line="3500"/>
         <source> min</source>
         <extracomment>minutes</extracomment>
-        <translation>min</translation>
+        <translation> min</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3206"/>
         <source>Seeding Limits</source>
-        <translation>Augšupielādes ierobežojumi</translation>
+        <translation>Došanas ierobežojumi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3344"/>
         <source>Remove torrent</source>
-        <translation>Dzēst torrentu</translation>
+        <translation>Noņemt torentu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3349"/>
         <source>Remove torrent and its files</source>
-        <translation>Izdzēst torrentu un failus</translation>
+        <translation>Noņemt torentu un tā datnes</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3354"/>
         <source>Enable super seeding for torrent</source>
-        <translation>Ieslēgt torrentu super-augšupielādi</translation>
+        <translation>Iespējot torentam superdošanu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3212"/>
         <source>When ratio reaches</source>
-        <translation>Kad L/A attiecība sasniedz</translation>
+        <translation>Kad attiecība sasniedz</translation>
     </message>
     <message>
         <source>Status Bar</source>
-        <translation type="vanished">Stāvokļa josla</translation>
+        <translation type="vanished">Statusa josla</translation>
+    </message>
+    <message>
+        <source>Show free disk space</source>
+        <translation type="vanished">Rādīt brīvo vietu diskā</translation>
+    </message>
+    <message>
+        <source>Show external IP</source>
+        <translation type="vanished">Rādīt ārējo IP adresi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="682"/>
         <source>To set qBittorrent as the default program for .torrent files and Magnet links, click the button below and add them manually:</source>
-        <translation type="unfinished"></translation>
+        <translation>Lai iestatītu qBittorrent kā noklusējuma programmu .torrent datnēm un magnētsaitēm, noklikšķiniet uz pogas zemāk un pievienojiet tās manuāli:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="698"/>
         <source>Open Windows Default Apps settings page</source>
-        <translation type="unfinished"></translation>
+        <translation>Atvērt Windows noklusējuma lietotņu iestatījumu lappusi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2277"/>
         <source>Some functions are unavailable with the chosen proxy type!</source>
-        <translation type="unfinished"></translation>
+        <translation>Ar izvēlēto starpniekservera tipu dažas funkcijas nav pieejamas!</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2337"/>
         <source>Note: The password is saved unencrypted</source>
-        <translation type="unfinished"></translation>
+        <translation>Piezīme: parole tiek saglabāta nešifrēta</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3339"/>
         <source>Stop torrent</source>
-        <translation>Apstādināt torrentu</translation>
+        <translation>Apturēt torentu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3365"/>
         <source>A&amp;utomatically append these trackers to new downloads:</source>
-        <translation>A&amp;utomātiski pievienot šos trakerus jauniem lejupielādēm:</translation>
+        <translation>A&amp;utomātiski pievienot šos trakerus jaunām lejupielādēm:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3387"/>
         <source>Automatically append trackers from URL to new downloads:</source>
-        <translation>Automātiski pievienot trakerus no URL jauniem lejupielādēm:</translation>
+        <translation>Automātiski pievienot trakerus no URL jaunām lejupielādēm:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3401"/>
         <source>URL:</source>
-        <translation>Adrese:</translation>
+        <translation>URL:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3413"/>
@@ -7025,17 +7026,17 @@ Atslēgt šifrēšanu: Veidot savienojumus ar citiem koplietotājiem, kuriem ar�
     <message>
         <location filename="../gui/optionsdialog.ui" line="3571"/>
         <source>RSS Torrent Auto Downloader</source>
-        <translation>RSS automātiskais torrentu lejupielādētājs</translation>
+        <translation>RSS torentu automātiskais lejupielādētājs</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3577"/>
         <source>Enable auto downloading of RSS torrents</source>
-        <translation>Ieslēgt RSS automātisko lejupielādi</translation>
+        <translation>Iespējot RSS torentu automātisko lejupielādi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3584"/>
         <source>Edit auto downloading rules...</source>
-        <translation>Rediģēt automātiskās lejupielādes nosacījumus...</translation>
+        <translation>Rediģēt automātiskās lejupielādes noteikumus...</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3594"/>
@@ -7055,7 +7056,7 @@ Atslēgt šifrēšanu: Veidot savienojumus ar citiem koplietotājiem, kuriem ar�
     <message>
         <location filename="../gui/optionsdialog.ui" line="3672"/>
         <source>Web User Interface (Remote control)</source>
-        <translation>Tālvadības kontroles panelis (Web UI)</translation>
+        <translation>Tīmekļa lietotāja saskarne (tālvadība)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3698"/>
@@ -7067,47 +7068,47 @@ Atslēgt šifrēšanu: Veidot savienojumus ar citiem koplietotājiem, kuriem ar�
         <source>IP address that the Web UI will bind to.
 Specify an IPv4 or IPv6 address. You can specify &quot;0.0.0.0&quot; for any IPv4 address,
 &quot;::&quot; for any IPv6 address, or &quot;*&quot; for both IPv4 and IPv6.</source>
-        <translation>IP adrese, kurai piesaistīts Tālvadības kontroles panelis (Web UI).
-Norādiet IPv4 vai IPv6 adresi. Varat norādīt &quot;0.0.0.0&quot; jebkurai IPv4 adresei,
-&quot;::&quot; jebkurai IPv6 adresei, vai &quot;*&quot; abām IPv4 un IPv6.</translation>
+        <translation>IP adrese, kurai piesaistīsies WebUI.
+Norādiet IPv4 vai IPv6 adresi. Var norādīt „0.0.0.0” jebkurai IPv4 adresei,
+„::” jebkurai IPv6 adresei vai „*” gan IPv4, gan IPv6 adresēm.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3806"/>
         <source>User</source>
-        <translation type="unfinished">Lietotājs</translation>
+        <translation>Lietotājs</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3852"/>
         <source>API Key</source>
-        <translation type="unfinished"></translation>
+        <translation>API atslēga</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3870"/>
         <source>Generate a key</source>
-        <translation type="unfinished"></translation>
+        <translation>Ģenerēt atslēgu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3880"/>
         <source>Copy API key</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopēt API atslēgu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3891"/>
         <location filename="../gui/optionsdialog.cpp" line="1847"/>
         <location filename="../gui/optionsdialog.cpp" line="1900"/>
         <source>Generate API key</source>
-        <translation type="unfinished"></translation>
+        <translation>Ģenerēt API atslēgu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3902"/>
         <location filename="../gui/optionsdialog.cpp" line="1869"/>
         <source>Delete API key</source>
-        <translation type="unfinished"></translation>
+        <translation>Dzēst API atslēgu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3947"/>
         <source>Ban client after consecutive failures:</source>
-        <translation>Liegt piekļuvi pēc atkārtotiem mēģinājumiem:</translation>
+        <translation>Bloķēt klientu pēc secīgām neveiksmēm:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3967"/>
@@ -7118,7 +7119,7 @@ Norādiet IPv4 vai IPv6 adresi. Varat norādīt &quot;0.0.0.0&quot; jebkurai IPv
     <message>
         <location filename="../gui/optionsdialog.ui" line="3977"/>
         <source>ban for:</source>
-        <translation>liegt piekļuvi uz:</translation>
+        <translation>bloķēt uz:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4001"/>
@@ -7128,12 +7129,12 @@ Norādiet IPv4 vai IPv6 adresi. Varat norādīt &quot;0.0.0.0&quot; jebkurai IPv
     <message>
         <location filename="../gui/optionsdialog.ui" line="4008"/>
         <source>Disabled</source>
-        <translation>Atslēgts</translation>
+        <translation>Atspējots</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4038"/>
         <source>Sessions count limit:</source>
-        <translation type="unfinished"></translation>
+        <translation>Sesiju skaita ierobežojums:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4045"/>
@@ -7152,51 +7153,51 @@ In order to defend against DNS rebinding attack,
 you should put in domain names used by WebUI server.
 
 Use &apos;;&apos; to split multiple entries. Can use wildcard &apos;*&apos;.</source>
-        <translation>HTTP hostu galvenes filtra baltais saraksts.
-Lai aizsargātu pret DNS atkārtotas atsaukšanas uzbrukumiem,
-šeit jāievada domēnu vārdi, kurus izmanto WebUI serveris.
+        <translation>HTTP galvenes „Host” vērtību filtrēšanas atļauto saraksts.
+Lai aizsargātos pret DNS atkārtotas piesaistes uzbrukumu,
+ievadiet domēna nosaukumus, ko izmanto WebUI serveris.
 
-Izmantojiet &apos;;&apos; lai atdalītu vairākus vārdus. Varat izmantot vietturi &apos;*&apos;.</translation>
+Vairākus ierakstus atdaliet ar „;”. Var izmantot aizstājējzīmi „*”.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3746"/>
         <source>&amp;Use HTTPS instead of HTTP</source>
-        <translation>HTTP vietā izmantot HTTPS</translation>
+        <translation>&amp;Izmantot HTTPS, nevis HTTP</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3918"/>
         <source>Bypass authentication for clients on localhost</source>
-        <translation>Izlaist pierakstīšanos uz saimnieka datora (localhost)</translation>
+        <translation>Neprasīt autentifikāciju klientiem resursdatorā localhost</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3925"/>
         <source>Bypass authentication for clients in whitelisted IP subnets</source>
-        <translation>Izlaist pierakstīšanos klientiem, kuri atrodas apakštīklu IP baltajā sarakstā</translation>
+        <translation>Neprasīt autentifikāciju klientiem atļautajos IP apakštīklos</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3938"/>
         <source>IP subnet whitelist...</source>
-        <translation>Apakštīklu IP baltais saraksts...</translation>
+        <translation>Atļauto IP apakštīklu saraksts...</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4073"/>
         <source>Use alternative WebUI</source>
-        <translation>Lietot citu Tālvadības paneļa saskarni</translation>
+        <translation>Izmantot alternatīvu WebUI</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4222"/>
         <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use &apos;;&apos; to split multiple entries.</source>
-        <translation>Norādiet apgriezto starpniekserveru IP adreses (vai apakštīklus, piem. 0.0.0.0/24), lai izmantotu klienta pārsūtīto adresi (X-Forwarded-For atribūts), izmantojiet &quot;;&quot;, lai atdalītu ierakstus. </translation>
+        <translation>Norādiet reversā starpniekservera IP adreses (vai apakštīklus, piem., 0.0.0.0/24), lai izmantotu pārsūtīto klienta adresi (galveni X-Forwarded-For). Vairākus ierakstus atdaliet ar „;”.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4247"/>
         <source>Upda&amp;te my dynamic domain name</source>
-        <translation>Atjaunināt manu dinamisko domēnu</translation>
+        <translation>A&amp;tjaunināt manu dinamisko domēna nosaukumu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="568"/>
         <source>Minimize qBittorrent to notification area</source>
-        <translation>Ar samazināšanas pogu, novietot qBittorrent paziņojumu joslā</translation>
+        <translation>Minimizēt qBittorrent paziņojumu apgabalā</translation>
     </message>
     <message>
         <source>Search</source>
@@ -7205,7 +7206,7 @@ Izmantojiet &apos;;&apos; lai atdalītu vairākus vārdus. Varat izmantot viettu
     <message>
         <location filename="../gui/optionsdialog.ui" line="64"/>
         <source>WebUI</source>
-        <translation>Tālvadības panelis</translation>
+        <translation>WebUI</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="120"/>
@@ -7215,7 +7216,7 @@ Izmantojiet &apos;;&apos; lai atdalītu vairākus vārdus. Varat izmantot viettu
     <message>
         <location filename="../gui/optionsdialog.ui" line="140"/>
         <source>Language:</source>
-        <translation>Valoda</translation>
+        <translation>Valoda:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="167"/>
@@ -7230,85 +7231,85 @@ Izmantojiet &apos;;&apos; lai atdalītu vairākus vārdus. Varat izmantot viettu
     <message>
         <location filename="../gui/optionsdialog.ui" line="288"/>
         <source>Use different text colors by torrent states</source>
-        <translation type="unfinished"></translation>
+        <translation>Izmantot dažādas teksta krāsas atkarībā no torenta stāvokļa</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="298"/>
         <source>Make progress bars follow text colors</source>
         <extracomment>Progress bar color is based on text color.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Progresa joslām izmantot teksta krāsas</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="320"/>
         <source>Stopped torrents only</source>
-        <translation>Tikai apstādinātos torrentus</translation>
+        <translation>Tikai apturētus torentus</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="360"/>
         <location filename="../gui/optionsdialog.ui" line="409"/>
         <source>Start / stop torrent</source>
-        <translation>Palaist / apstādināt torrentu</translation>
+        <translation>Sākt/apturēt torentu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="375"/>
         <location filename="../gui/optionsdialog.ui" line="424"/>
         <source>Open torrent options dialog</source>
-        <translation>Atvērt torrenta iestatījumu dialoglogu</translation>
+        <translation>Atvērt torenta opciju dialoglodziņu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="460"/>
         <source>Torrent Content View</source>
-        <translation type="unfinished"></translation>
+        <translation>Torenta satura skats</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="466"/>
         <source>Replaces multi-selection (hold Alt key to invert)</source>
-        <translation type="unfinished"></translation>
+        <translation>Aizstāj vairākatlasi (turiet taustiņu Alt, lai apvērstu)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="469"/>
         <source>Drag content from qBittorrent</source>
-        <translation type="unfinished"></translation>
+        <translation>Vilkt saturu no qBittorrent</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="590"/>
         <source>Tray icon style:</source>
-        <translation>Paziņojumu joslas ikonas stils:</translation>
+        <translation>Teknes ikonas stils:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="598"/>
         <location filename="../gui/optionsdialog.cpp" line="565"/>
         <source>Normal</source>
-        <translation>Normāls</translation>
+        <translation>Parasta</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="629"/>
         <source>File association</source>
-        <translation>Failu piederība</translation>
+        <translation>Datņu saistīšana</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="650"/>
         <source>Use qBittorrent for .torrent files</source>
-        <translation>Lietot qBittorrent .torrent failiem </translation>
+        <translation>Izmantot qBittorrent .torrent datnēm</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="657"/>
         <source>Use qBittorrent for magnet links</source>
-        <translation>Lietot qBittorrent Magnētsaitēm</translation>
+        <translation>Izmantot qBittorrent magnētsaitēm</translation>
     </message>
     <message>
         <source>Check for program updates</source>
-        <translation type="vanished">Meklēt programmas atjauninājumus</translation>
+        <translation type="vanished">Pārbaudīt, vai ir programmas atjauninājumi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="735"/>
         <source>Power Management</source>
-        <translation>Barošanas pārvaldība</translation>
+        <translation>Enerģijas pārvaldība</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="827"/>
         <source>&amp;Log Files</source>
-        <translation>&amp;Žurnāla faili</translation>
+        <translation>&amp;Žurnāla datnes</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="847"/>
@@ -7318,42 +7319,42 @@ Izmantojiet &apos;;&apos; lai atdalītu vairākus vārdus. Varat izmantot viettu
     <message>
         <location filename="../gui/optionsdialog.ui" line="864"/>
         <source>Backup the log file after:</source>
-        <translation>Izveidot reģistra kopiju ik pēc: </translation>
+        <translation>Izveidot žurnāla datnes rezerves kopiju pēc:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="904"/>
         <source>Delete backup logs older than:</source>
-        <translation>Dzēst reģistra kopijas vecākas par: </translation>
+        <translation>Dzēst žurnālu rezerves kopijas, kas vecākas par:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1033"/>
         <source>When adding a torrent</source>
-        <translation>Pievienojot torrentu</translation>
+        <translation>Pievienojot torentu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1048"/>
         <source>Bring torrent dialog to the front</source>
-        <translation>Novietot torenta dialogu priekšplānā</translation>
+        <translation>Novietot torenta dialoglodziņu priekšplānā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1117"/>
         <source>The torrent will be added to download list in a stopped state</source>
-        <translation>Torrents tiks pievienots lejupielāžu sarakstam apstādinātā stāvoklī</translation>
+        <translation>Torents tiks pievienots lejupielāžu sarakstam apturētā stāvoklī</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1173"/>
         <source>When adding a duplicate torrent</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienojot torenta dublikātu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1189"/>
         <source>Ask to merge trackers for manually added torrent</source>
-        <translation type="unfinished"></translation>
+        <translation>Manuāli pievienotam torentam vaicāt, vai apvienot trakerus</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1253"/>
         <source>Also delete .torrent files whose addition was cancelled</source>
-        <translation>.torrent faili tiks izdzēsti arī pie pievienošanas atcelšanas.</translation>
+        <translation>Dzēst arī .torrent datnes, kuru pievienošana tika atcelta</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1256"/>
@@ -7368,131 +7369,131 @@ Izmantojiet &apos;;&apos; lai atdalītu vairākus vārdus. Varat izmantot viettu
     <message>
         <location filename="../gui/optionsdialog.ui" line="1327"/>
         <source>Saving Management</source>
-        <translation>Saglabāšanas iestatījumi</translation>
+        <translation>Saglabāšanas pārvaldība</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1335"/>
         <source>Default Torrent Management Mode:</source>
-        <translation>Noklusējuma torrentu pārvaldības režīms:</translation>
+        <translation>Noklusējuma torentu pārvaldības režīms:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1352"/>
         <source>Manual</source>
-        <translation>Manuāli</translation>
+        <translation>Manuāls</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1357"/>
         <source>Automatic</source>
-        <translation>Automātiski</translation>
+        <translation>Automātisks</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1380"/>
         <source>When Torrent Category changed:</source>
-        <translation>Mainot torrenta kategoriju:</translation>
+        <translation>Mainot torenta kategoriju:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1390"/>
         <source>Relocate torrent</source>
-        <translation>Pārvietot torrentu</translation>
+        <translation>Pārvietot torentu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1395"/>
         <source>Switch torrent to Manual Mode</source>
-        <translation>Pārslēgt torrentu Manuālajā režīmā</translation>
+        <translation>Pārslēgt torentu manuālajā režīmā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1431"/>
         <location filename="../gui/optionsdialog.ui" line="1472"/>
         <source>Relocate affected torrents</source>
-        <translation>Pārvietot ietekmētos torrentus</translation>
+        <translation>Pārvietot ietekmētos torentus</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1436"/>
         <location filename="../gui/optionsdialog.ui" line="1477"/>
         <source>Switch affected torrents to Manual Mode</source>
-        <translation>Pārslēgt ietekmētos torrentus Manuālajā režīmā</translation>
+        <translation>Pārslēgt ietekmētos torentus manuālajā režīmā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1514"/>
         <source>Default Save Path:</source>
-        <translation>Noklusētā saglabāšanas vieta:</translation>
+        <translation>Noklusējuma saglabāšanas vieta:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="556"/>
         <source>Show &amp;qBittorrent in notification area</source>
-        <translation>Rādīt &amp;qBittorrent paziņojumu joslā</translation>
+        <translation>Rādīt &amp;qBittorrent paziņojumu apgabalā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1039"/>
         <source>Display &amp;torrent content and some options</source>
-        <translation>Parādīt torrenta saturu un iestatījumus</translation>
+        <translation>Rādīt &amp;torenta saturu un dažas opcijas</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1296"/>
         <source>Pre-allocate disk space for all files</source>
-        <translation>Rezervēt brīvu vietu uz diska jaunajiem failiem</translation>
+        <translation>Iepriekš rezervēt vietu diskā visām datnēm</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="214"/>
         <source>Use custom UI Theme</source>
-        <translation>Izmanto pielāgotu saskarni</translation>
+        <translation>Izmantot pielāgotu saskarnes motīvu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="223"/>
         <source>UI Theme file:</source>
-        <translation>Saskarnes fails:</translation>
+        <translation>Saskarnes motīva datne:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="131"/>
         <source>Changing Interface settings requires application restart</source>
-        <translation>Saskarsnes uzstādījumu maiņai nepieciešams programmas restarts</translation>
+        <translation>Saskarnes iestatījumu maiņai jāpārstartē lietotne</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="265"/>
         <source>Shows a confirmation dialog upon torrent deletion</source>
-        <translation>Dzēšot torrentu, tiks parādīts apstiprinājuma logs</translation>
+        <translation>Dzēšot torentu, rāda apstiprinājuma dialoglodziņu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="370"/>
         <location filename="../gui/optionsdialog.ui" line="419"/>
         <source>Preview file, otherwise open destination folder</source>
-        <translation>Priekšskatīt failu. Ja nevar, tad atvērt atrašanās vietu</translation>
+        <translation>Priekšskatīt datni, citādi atvērt galamērķa mapi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="533"/>
         <source>Shows a confirmation dialog when exiting with active torrents</source>
-        <translation>Aizverot programmu ar vēl aktīviem torrentiem, tiks parādīts apstiprinājuma logs</translation>
+        <translation>Izejot, kamēr ir aktīvi torenti, rāda apstiprinājuma dialoglodziņu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="565"/>
         <source>When minimizing, the main window is closed and must be reopened from the systray icon</source>
-        <translation>Samazinot qBittorrent, programmas logs tiek aizvērts un ir atverams ar ikonu paziņojumu joslā</translation>
+        <translation>Minimizējot galvenais logs tiek aizvērts, un to atkal jāatver no sistēmas teknes ikonas</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="578"/>
         <source>The systray icon will still be visible when closing the main window</source>
-        <translation>Pēc programmas loga aizvēršanas, tās ikona vēl aizvien būs redzama paziņojumu joslā</translation>
+        <translation>Aizverot galveno logu, sistēmas teknes ikona joprojām būs redzama</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="581"/>
         <source>Close qBittorrent to notification area</source>
         <extracomment>The systray icon will still be visible when closing the main window</extracomment>
-        <translation>Ar aizvēršanas pogu, novietot qBittorrent paziņojumu joslā</translation>
+        <translation>Aizvērt qBittorrent uz paziņojumu apgabalu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="741"/>
         <source>Inhibit system sleep when torrents are downloading</source>
-        <translation>Neatļaut miega režīmu, ja kādu failu lejupielāde vēl nav pabeigta</translation>
+        <translation>Neļaut sistēmai iemigt, kamēr torenti tiek lejupielādēti</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="748"/>
         <source>Inhibit system sleep when torrents are seeding</source>
-        <translation>Neatļaut miega režīmu, ja kādi faili vēl tiek aktīvi augšupielādēti</translation>
+        <translation>Neļaut sistēmai iemigt, kamēr torenti tiek doti</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="861"/>
         <source>Creates an additional log file after the log file reaches the specified file size</source>
-        <translation>Izveidot papildus reģistra failu, kad esošais sasniedzis norādīto faila izmēru</translation>
+        <translation>Kad žurnāla datne sasniedz norādīto izmēru, izveido papildu žurnāla datni</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="928"/>
@@ -7515,50 +7516,50 @@ Izmantojiet &apos;;&apos; lai atdalītu vairākus vārdus. Varat izmantot viettu
     <message>
         <location filename="../gui/optionsdialog.ui" line="978"/>
         <source>Log performance warnings</source>
-        <translation>Reģistrēt darbības brīdinājumus</translation>
+        <translation>Žurnalēt veiktspējas brīdinājumus</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1120"/>
         <source>Do not start the download automatically</source>
         <extracomment>The torrent will be added to download list in a stopped state</extracomment>
-        <translation>Neuzsākt lejupielādi automātiski</translation>
+        <translation>Nesākt lejupielādi automātiski</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1238"/>
         <source>Whether the .torrent file should be deleted after adding it</source>
-        <translation>Vai .torrent fails ir jāizdzēš pēc tā pievienošanas</translation>
+        <translation>Vai pēc pievienošanas .torrent datne jādzēš</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1293"/>
         <source>Allocate full file sizes on disk before starting downloads, to minimize fragmentation. Only useful for HDDs.</source>
-        <translation>Izbrīvēs pilnu vietu failiem pirms lejupielādes sākšanas, lai mazinātu diska fragmentāciju. Funkcija būtiska tikai HDD diskiem.</translation>
+        <translation>Pirms lejupielāžu sākšanas rezervēt diskā pilnu datņu izmēru, lai mazinātu fragmentāciju. Noder tikai HDD diskiem.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1303"/>
         <source>Append .!qB extension to incomplete files</source>
-        <translation>Pievienot .!qB galotni nepabeigtajiem failiem</translation>
+        <translation>Pievienot nepabeigtajām datnēm paplašinājumu .!qB</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1317"/>
         <source>When a torrent is downloaded, offer to add torrents from any .torrent files found inside it</source>
-        <translation>Kad faili no torrenta ir lejupielādēti, piedāvāt lejupielādēt tajos atrastos citus .torrent failus. </translation>
+        <translation>Kad torents lejupielādēts, piedāvāt pievienot torentus no tajā atrastajām .torrent datnēm</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1320"/>
         <source>Enable recursive download dialog</source>
-        <translation>Parādīt rekursīvās lejupielādes dialogu</translation>
+        <translation>Iespējot rekursīvās lejupielādes dialoglodziņu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1347"/>
         <source>Automatic: Various torrent properties (e.g. save path) will be decided by the associated category
 Manual: Various torrent properties (e.g. save path) must be assigned manually</source>
-        <translation>Automātiski: nozīmē, ka torrenta uzstādījumi (piem. saglabāšanas vieta), tiks iestatīti atbilstoši izvēlētajai kategorijai.
-Manuāli: Nozīmē, ka torrenta uzstādījumi (piem. saglabāšanas vieta) būs jānorāda pašam.</translation>
+        <translation>Automātisks: dažādas torenta īpašības (piem., saglabāšanas vietu) noteiks piesaistītā kategorija
+Manuāls: dažādas torenta īpašības (piem., saglabāšanas vieta) jāpiešķir manuāli</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1418"/>
         <source>When Default Save/Incomplete Path changed:</source>
-        <translation>Mainot noklusēto Saglabāšanas/Nepabeigto vietu:</translation>
+        <translation>Mainot noklusējuma saglabāšanas vietu / nepabeigto torentu vietu:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1459"/>
@@ -7568,32 +7569,32 @@ Manuāli: Nozīmē, ka torrenta uzstādījumi (piem. saglabāšanas vieta) būs 
     <message>
         <location filename="../gui/optionsdialog.ui" line="1505"/>
         <source>Use Category paths in Manual Mode</source>
-        <translation>Izmantot Kategoriju vietas manuālajā režīmā</translation>
+        <translation>Manuālajā režīmā izmantot kategoriju vietas</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1502"/>
         <source>Resolve relative Save Path against appropriate Category path instead of Default one</source>
-        <translation>Noklusētās saglabāšanas vietas vietā izmantot attiecīgās Kategorijas saglabāšanas vietu</translation>
+        <translation>Relatīvu saglabāšanas vietu atrisināt pret attiecīgās kategorijas vietu, nevis pret noklusējuma vietu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="236"/>
         <source>Use icons from system theme</source>
-        <translation>Izmantot systēmas saskarnes ikonas</translation>
+        <translation>Izmantot sistēmas motīva ikonas</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="504"/>
         <source>Window state on start up:</source>
-        <translation>Loga stāvoklis palaišanas brīdī:</translation>
+        <translation>Loga stāvoklis palaišanas laikā:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="511"/>
         <source>qBittorrent window state on start up</source>
-        <translation>qBittorrent loga stāvoklis palaišanas brīdī</translation>
+        <translation>qBittorrent loga stāvoklis palaišanas laikā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1129"/>
         <source>Torrent stop condition:</source>
-        <translation>Torrenta apstādināšanas nosacījumi:</translation>
+        <translation>Torenta apturēšanas nosacījums:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1140"/>
@@ -7601,34 +7602,34 @@ Manuāli: Nozīmē, ka torrenta uzstādījumi (piem. saglabāšanas vieta) būs 
         <location filename="../gui/optionsdialog.cpp" line="944"/>
         <location filename="../gui/optionsdialog.cpp" line="956"/>
         <source>None</source>
-        <translation>Nevienu</translation>
+        <translation>Nav</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1145"/>
         <location filename="../gui/optionsdialog.cpp" line="831"/>
         <source>Metadata received</source>
-        <translation>Metadati ielādēti</translation>
+        <translation>Saņemti metadati</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1150"/>
         <location filename="../gui/optionsdialog.cpp" line="833"/>
         <source>Files checked</source>
-        <translation>Faili pārbaudīti</translation>
+        <translation>Datnes pārbaudītas</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1524"/>
         <source>Use another path for incomplete torrents:</source>
-        <translation>Izmantot citu vietu nepabeigtiem torrentiem:</translation>
+        <translation>Izmantot citu vietu nepabeigtiem torentiem:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1539"/>
         <source>Automatically add torrents from:</source>
-        <translation>Automātiski pievienot torrentus no:</translation>
+        <translation>Automātiski pievienot torentus no:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1633"/>
         <source>Excluded file names</source>
-        <translation>Neiekļaujamo failu nosaukumi</translation>
+        <translation>Izslēgtie datņu nosaukumi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1645"/>
@@ -7645,19 +7646,19 @@ Examples
 readme.txt: filter exact file name.
 ?.txt: filter &apos;a.txt&apos;, &apos;b.txt&apos; but not &apos;aa.txt&apos;.
 readme[0-9].txt: filter &apos;readme1.txt&apos;, &apos;readme2.txt&apos; but not &apos;readme10.txt&apos;.</source>
-        <translation>Melnais saraksts ar failiem, kurus izslēgt no lejupielādējamo failu satura.
-Failiem, kuru nosaukumi sakrīt ar sarakstā norādītajiem, to prioritāte torrentu saturā tiks automātiski iestatīta uz &quot;Nelejupielādēt&quot;.
+        <translation>Liegt lejupielādēt no torenta(-iem) datnes, kuru nosaukumi atbilst filtram.
+Datnēm, kas atbilst kādam no šī saraksta filtriem, prioritāte automātiski tiks iestatīta uz „Nelejupielādēt”.
 
-Katru piemēru ievadīt jaunā rindiņā. Varat izmantot aizstājējzemes pēc zemāk norādītā skaidrojuma:
-*: iekļauj vairākus, jebkurus simbolus.
-?: iekļauj vienu, jebkuru simbolu.
-[...]: rakstzīmju kopas var attēlot kvadrātiekavās.
+Vairākus ierakstus atdaliet ar jaunu rindu. Var izmantot tālāk aprakstītās aizstājējzīmes.
+*: atbilst nullei vai vairāk jebkādām rakstzīmēm.
+?: atbilst jebkurai vienai rakstzīmei.
+[...]: rakstzīmju kopas var norādīt kvadrātiekavās.
 
-Paraugi
-*.exe: neatļaus failus ar &apos;.exe&apos; galotni.
-readme.txt: neatļaus failus ar tieši tādu nosaukumu.
-?.txt: neatļaus &apos;a.txt&apos;, &apos;b.txt&apos;, bet atļaus &apos;aa.txt&apos;.
-readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet atļaus &apos;readme10.txt&apos;.</translation>
+Piemēri
+*.exe: filtrē paplašinājumu „.exe”.
+readme.txt: filtrē tieši šo datnes nosaukumu.
+?.txt: filtrē „a.txt”, „b.txt”, bet ne „aa.txt”.
+readme[0-9].txt: filtrē „readme1.txt”, „readme2.txt”, bet ne „readme10.txt”.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1704"/>
@@ -7668,7 +7669,7 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
         <location filename="../gui/optionsdialog.ui" line="1707"/>
         <source>To:</source>
         <comment>To receiver</comment>
-        <translation>Uz:</translation>
+        <translation>Kam:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1717"/>
@@ -7690,7 +7691,7 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
         <location filename="../gui/optionsdialog.ui" line="1767"/>
         <location filename="../gui/optionsdialog.ui" line="3800"/>
         <source>Authentication</source>
-        <translation>Pierakstīšanās</translation>
+        <translation>Autentifikācija</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1779"/>
@@ -7716,7 +7717,7 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="1864"/>
         <source>Show console window</source>
-        <translation>Parādīt konsoles logu</translation>
+        <translation>Rādīt konsoles logu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1926"/>
@@ -7726,17 +7727,17 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="1959"/>
         <source>Listening Port</source>
-        <translation>Portu iestatījumi</translation>
+        <translation>Klausīšanās ports</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1967"/>
         <source>Port used for incoming connections:</source>
-        <translation>Ports, kuru izmanto ienākošajiem savienojumiem:</translation>
+        <translation>Ienākošajiem savienojumiem izmantotais ports:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1974"/>
         <source>Set to 0 to let your system pick an unused port</source>
-        <translation>Izvēlies 0, ja vēlies, lai sistēma izvēlas neizmantotu portu</translation>
+        <translation>Iestatiet 0, lai sistēma izvēlētos neizmantotu portu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="1987"/>
@@ -7746,7 +7747,7 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="2009"/>
         <source>Use UPnP / NAT-PMP port forwarding from my router</source>
-        <translation>Lietot mana rūtera UPnP / NAT-PMP portu pāradresāciju</translation>
+        <translation>Izmantot maršrutētāja UPnP / NAT-PMP portu pāradresāciju</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2022"/>
@@ -7756,22 +7757,22 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="2067"/>
         <source>Maximum number of connections per torrent:</source>
-        <translation>Atļautais savienojumu skaits katram torrentam:</translation>
+        <translation>Maksimālais savienojumu skaits vienam torentam:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2028"/>
         <source>Global maximum number of connections:</source>
-        <translation>Atlautais kopējais savienojumu skaits:</translation>
+        <translation>Globālais maksimālais savienojumu skaits:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2107"/>
         <source>Maximum number of upload slots per torrent:</source>
-        <translation>Atļautais augšupielādes slotu skaits katram torrentam:</translation>
+        <translation>Maksimālais augšupielādes slotu skaits vienam torentam:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2090"/>
         <source>Global maximum number of upload slots:</source>
-        <translation>Atļautais kopējais augšupielādes slotu skaits:</translation>
+        <translation>Globālais maksimālais augšupielādes slotu skaits:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2209"/>
@@ -7781,7 +7782,7 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="2217"/>
         <source>Type:</source>
-        <translation>Lietot:</translation>
+        <translation>Tips:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1218"/>
@@ -7802,7 +7803,7 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
         <location filename="../gui/optionsdialog.ui" line="2141"/>
         <location filename="../gui/optionsdialog.ui" line="2227"/>
         <source>Host:</source>
-        <translation>Adrese:</translation>
+        <translation>Resursdators:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2151"/>
@@ -7814,22 +7815,22 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="2359"/>
         <source>Otherwise, the proxy server is only used for tracker connections</source>
-        <translation>Pretējā gadījumā, starpniekserveris tiks izmantots tikai savienojumiem ar trakeriem</translation>
+        <translation>Citādi starpniekserveris tiek izmantots tikai savienojumiem ar trakeriem</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2362"/>
         <source>Use proxy for peer connections</source>
-        <translation>Izmantot starpniekserveri koplietotāju savienojumiem</translation>
+        <translation>Izmantot starpniekserveri savienojumiem ar dalībniekiem</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2297"/>
         <source>A&amp;uthentication</source>
-        <translation>Pierakstīšanas</translation>
+        <translation>A&amp;utentifikācija</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2409"/>
         <source>Filter path (.dat, .p2p, .p2b):</source>
-        <translation>Filtra atrašanās vieta (.dat, .p2p, .p2b):</translation>
+        <translation>Filtra ceļš (.dat, .p2p, .p2b):</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2419"/>
@@ -7844,12 +7845,12 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="2441"/>
         <source>Apply to trackers</source>
-        <translation>Pielietot trakeriem</translation>
+        <translation>Lietot arī trakeriem</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2499"/>
         <source>Global Rate Limits</source>
-        <translation>Galvenie atļautie kopējie ātrumi</translation>
+        <translation>Globālie ātruma ierobežojumi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2515"/>
@@ -7870,13 +7871,13 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
         <location filename="../gui/optionsdialog.ui" line="3125"/>
         <location filename="../gui/optionsdialog.ui" line="3161"/>
         <source> KiB/s</source>
-        <translation>KiB/s</translation>
+        <translation> KiB/s</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2508"/>
         <location filename="../gui/optionsdialog.ui" line="2585"/>
         <source>Upload:</source>
-        <translation>Augšupielāde: </translation>
+        <translation>Augšupielāde:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2547"/>
@@ -7887,17 +7888,17 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="2576"/>
         <source>Alternative Rate Limits</source>
-        <translation>Alternatīvie atļautie kopējie ātrumi</translation>
+        <translation>Alternatīvie ātruma ierobežojumi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2662"/>
         <source>Start time</source>
-        <translation>Sākšanas laiks</translation>
+        <translation>Sākuma laiks</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2692"/>
         <source>End time</source>
-        <translation>Beigšanas laiks</translation>
+        <translation>Beigu laiks</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2732"/>
@@ -7907,7 +7908,7 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="2746"/>
         <source>Every day</source>
-        <translation>Katru dienu.</translation>
+        <translation>Katru dienu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2751"/>
@@ -7922,27 +7923,27 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="2770"/>
         <source>Rate Limits Settings</source>
-        <translation>Ielādes ātrumu ierobežojumu iestatījumi</translation>
+        <translation>Ātruma ierobežojumu iestatījumi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2790"/>
         <source>Apply rate limit to peers on LAN</source>
-        <translation>Pielietot ierobežojumus koplietotājiem LAN tīklā</translation>
+        <translation>Lietot ātruma ierobežojumu dalībniekiem LAN tīklā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2783"/>
         <source>Apply rate limit to transport overhead</source>
-        <translation>Pielietot ātruma ierobežojums tikai transporta izmaksām</translation>
+        <translation>Lietot ātruma ierobežojumu transporta papildslodzei</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2186"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If &quot;mixed mode&quot; is enabled I2P torrents are allowed to also get peers from other sources than the tracker, and connect to regular IPs, not providing any anonymization. This may be useful if the user is not interested in the anonymization of I2P, but still wants to be able to connect to I2P peers.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ja &quot;jauktais režīms&quot; ir iespējots, I2P torrentiem ir atļauts iegūt līdzgājējus arī no citiem avotiem, ne tikai no trakera, un savienoties ar parastajām IP adresēm, nenodrošinot anonimizāciju. Tas var būt noderīgi, ja lietotājs nav ieinteresēts I2P anonimizācijā, bet joprojām vēlas spēt savienoties ar I2P līdzgājējiem.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ja ir iespējots „jauktais režīms”, I2P torentiem ir atļauts iegūt dalībniekus arī no citiem avotiem, ne tikai no trakera, un savienoties ar parastām IP adresēm, nenodrošinot nekādu anonimizāciju. Tas var noderēt, ja lietotājam nav svarīga I2P anonimizācija, bet viņš tomēr vēlas savienoties ar I2P dalībniekiem.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2776"/>
         <source>Apply rate limit to µTP protocol</source>
-        <translation>Pielietot ierobežojumus µTP protokolam</translation>
+        <translation>Lietot ātruma ierobežojumu µTP protokolam</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2848"/>
@@ -7952,27 +7953,27 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="2857"/>
         <source>Enable DHT (decentralized network) to find more peers</source>
-        <translation>Ieslēgt DHT (necentralizēto tīklu), lai atrastu vēl vairāk koplietotājus</translation>
+        <translation>Iespējot DHT (decentralizēto tīklu), lai atrastu vairāk dalībnieku</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2867"/>
         <source>Exchange peers with compatible Bittorrent clients (µTorrent, Vuze, ...)</source>
-        <translation>Apmainīties ar koplietotājiem ar saderīgiem Bittorrent klientiem (µTorrent, Vuze, ...)</translation>
+        <translation>Apmainīties ar dalībniekiem ar saderīgiem BitTorrent klientiem (µTorrent, Vuze, ...)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2870"/>
         <source>Enable Peer Exchange (PeX) to find more peers</source>
-        <translation>Ieslēgt datu apmaiņu koplietotāju starpā (PeX), lai atrastu vairāk koplietotājus</translation>
+        <translation>Iespējot dalībnieku apmaiņu (PeX), lai atrastu vairāk dalībnieku</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2880"/>
         <source>Look for peers on your local network</source>
-        <translation>Meklēt koplietotājus privātajā tīklā</translation>
+        <translation>Meklēt dalībniekus lokālajā tīklā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2883"/>
         <source>Enable Local Peer Discovery to find more peers</source>
-        <translation>Ieslēgt Vietējo koplietotāju meklēšanu, lai atrastu vēl vairāk koplietotājus</translation>
+        <translation>Iespējot lokālo dalībnieku atklāšanu, lai atrastu vairāk dalībnieku</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2895"/>
@@ -7987,12 +7988,12 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="2918"/>
         <source>Disable encryption</source>
-        <translation>Atslēgt šifrēšanu</translation>
+        <translation>Atspējot šifrēšanu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2943"/>
         <source>Enable when using a proxy or a VPN connection</source>
-        <translation>Ieslēgt, ja tiek izmantots starpniekserveris vai VPN</translation>
+        <translation>Iespējot, ja izmantojat starpniekserveri vai VPN savienojumu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="2946"/>
@@ -8002,32 +8003,32 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="3033"/>
         <source>Maximum active downloads:</source>
-        <translation>Atļautais aktīvo lejupielāžu skaits:</translation>
+        <translation>Maksimālais aktīvo lejupielāžu skaits:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3066"/>
         <source>Maximum active uploads:</source>
-        <translation>Atļautais aktīvo augšupielāžu skaits:</translation>
+        <translation>Maksimālais aktīvo augšupielāžu skaits:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3086"/>
         <source>Maximum active torrents:</source>
-        <translation>Atļautais kopējais aktīvo torrentu skaits:</translation>
+        <translation>Maksimālais aktīvo torentu skaits:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3106"/>
         <source>Do not count slow torrents in these limits</source>
-        <translation>Neiekļaut šajās robežās lēnos torrentus.</translation>
+        <translation>Neieskaitīt lēnos torentus šajos ierobežojumos</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3154"/>
         <source>Upload rate threshold:</source>
-        <translation>Nepārsniedz Auģsupielādes ātrumu:</translation>
+        <translation>Augšupielādes ātruma slieksnis:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3118"/>
         <source>Download rate threshold:</source>
-        <translation>Nepārsniedz Lejupielādes ātrumu:</translation>
+        <translation>Lejupielādes ātruma slieksnis:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3184"/>
@@ -8037,12 +8038,12 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
         <location filename="../gui/optionsdialog.ui" line="4466"/>
         <source> sec</source>
         <extracomment>seconds</extracomment>
-        <translation>sek</translation>
+        <translation> s</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3177"/>
         <source>Torrent inactivity timer:</source>
-        <translation>Torrentu neaktivitātes skaitītājs:</translation>
+        <translation>Torenta neaktivitātes taimeris:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3325"/>
@@ -8052,12 +8053,12 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="3736"/>
         <source>Use UPnP / NAT-PMP to forward the port from my router</source>
-        <translation>Lietot UPnP / NAT-PMP lai pāradresētu portu manā maršrutētājā</translation>
+        <translation>Izmantot UPnP / NAT-PMP, lai pāradresētu portu maršrutētājā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3761"/>
         <source>Certificate:</source>
-        <translation>Sertifikāts</translation>
+        <translation>Sertifikāts:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="3774"/>
@@ -8073,12 +8074,12 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="3832"/>
         <source>Change current password</source>
-        <translation>Mainīt patreizējo paroli</translation>
+        <translation>Mainīt pašreizējo paroli</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4087"/>
         <source>Files location:</source>
-        <translation>Failu atrašanās vieta:</translation>
+        <translation>Datņu atrašanās vieta:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4099"/>
@@ -8093,22 +8094,22 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="4121"/>
         <source>Enable clickjacking protection</source>
-        <translation>Ieslēgt aizsardzību pret clickjacking</translation>
+        <translation>Iespējot aizsardzību pret klikšķu nolaupīšanu (clickjacking)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4128"/>
         <source>Enable Cross-Site Request Forgery (CSRF) protection</source>
-        <translation>Ieslēgt aizsardzību pret Cross-Site Request Forgery (CSRF)</translation>
+        <translation>Iespējot aizsardzību pret starpvietņu pieprasījumu viltošanu (CSRF)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4135"/>
         <source>Enable cookie Secure flag (requires HTTPS or localhost connection)</source>
-        <translation>Iespējot sīkdatņu Secure parametru (nepieciešams HTTPS vai localhost savienojums)</translation>
+        <translation>Iespējot sīkdatnes karogu Secure (jāizmanto HTTPS vai localhost savienojums)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4142"/>
         <source>Enable Host header validation</source>
-        <translation>Ieslēgt Hosta header apstiprināšanu</translation>
+        <translation>Iespējot galvenes „Host” pārbaudi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4179"/>
@@ -8118,12 +8119,12 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="4194"/>
         <source>Header: value pairs, one per line</source>
-        <translation>Galvene: Katrā rindā pa vienam vērtību pārim</translation>
+        <translation>Pāri „galvene: vērtība”, viens katrā rindā</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4204"/>
         <source>Enable reverse proxy support</source>
-        <translation>Atļaut reversos starptniekserverus</translation>
+        <translation>Iespējot reversā starpniekservera atbalstu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4215"/>
@@ -8138,7 +8139,7 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="4259"/>
         <source>Service:</source>
-        <translation>Serviss:</translation>
+        <translation>Pakalpojums:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.ui" line="4282"/>
@@ -8148,37 +8149,37 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.ui" line="4291"/>
         <source>Domain name:</source>
-        <translation>Domēna vārds:</translation>
+        <translation>Domēna nosaukums:</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="872"/>
         <source>By enabling these options, you can &lt;strong&gt;irrevocably lose&lt;/strong&gt; your .torrent files!</source>
-        <translation>Iespējojot šo opciju, varat &lt;strong&gt;neatgriezeniski zaudēt&lt;/strong&gt; .torrent failus!</translation>
+        <translation>Iespējojot šīs opcijas, .torrent datnes var &lt;strong&gt;neatgriezeniski zaudēt&lt;/strong&gt;!</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="879"/>
         <source>If you enable the second option (&amp;ldquo;Also when addition is cancelled&amp;rdquo;) the .torrent file &lt;strong&gt;will be deleted&lt;/strong&gt; even if you press &amp;ldquo;&lt;strong&gt;Cancel&lt;/strong&gt;&amp;rdquo; in the &amp;ldquo;Add torrent&amp;rdquo; dialog</source>
-        <translation>Ja tu iespējosi otru opciju (&amp;ldquo;Arī atceļot pievienošanu&amp;rdquo;) .torrent fails &lt;strong&gt;tiks izdzēsts&lt;/strong&gt; arī, ja tu piespiedīsi &amp;ldquo;&lt;strong&gt;Atcelt&lt;/strong&gt;&amp;rdquo; &amp;ldquo;Pievienot Torrentu failus&amp;rdquo; logā</translation>
+        <translation>Ja iespējojat otro opciju („Arī atceļot pievienošanu”), .torrent datne &lt;strong&gt;tiks izdzēsta&lt;/strong&gt; arī tad, ja dialoglodziņā „Pievienot torentu” nospiežat „&lt;strong&gt;Atcelt&lt;/strong&gt;”</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="515"/>
         <source>Select qBittorrent UI Theme file</source>
-        <translation>Izvēlēties qBittorrent saskarnes failu</translation>
+        <translation>Atlasīt qBittorrent saskarnes motīva datni</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1675"/>
         <source>Choose Alternative UI files location</source>
-        <translation>Izvēlieties interfeisa failu atrašanās vietu</translation>
+        <translation>Izvēlieties alternatīvās saskarnes datņu atrašanās vietu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="975"/>
         <source>Supported parameters (case sensitive):</source>
-        <translation>Nodrošinātie parametri (reģistrjūtīgi):</translation>
+        <translation>Atbalstītie parametri (reģistrjutīgi):</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="566"/>
         <source>Minimized</source>
-        <translation>Samazināts</translation>
+        <translation>Minimizēts</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="568"/>
@@ -8188,53 +8189,53 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.cpp" line="583"/>
         <source>Disabled due to failed to detect system tray presence</source>
-        <translation>Atslēgts, jo neizdevās noteikt sistēmas teknes klātbūtni</translation>
+        <translation>Atspējots, jo neizdevās noteikt sistēmas teknes klātbūtni</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="830"/>
         <source>No stop condition is set.</source>
-        <translation>Aptstādināšanas nosacījumi nav izvēlēti</translation>
+        <translation>Apturēšanas nosacījums nav iestatīts.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="831"/>
         <source>Torrent will stop after metadata is received.</source>
-        <translation>Torrents tiks apstādināts pēc metadatu ielādes. </translation>
+        <translation>Torents tiks apturēts pēc metadatu saņemšanas.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="833"/>
         <source>Torrent will stop after files are initially checked.</source>
-        <translation>Torrents tiks apstādināts pēc sākotnējo failu pārbaudes.</translation>
+        <translation>Torents tiks apturēts pēc sākotnējās datņu pārbaudes.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="834"/>
         <source>This will also download metadata if it wasn&apos;t there initially.</source>
-        <translation>Tas ielādēs arī metadatus, ja to nebija jau sākotnēji. </translation>
+        <translation>Tiks lejupielādēti arī metadati, ja to sākotnēji nebija.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="852"/>
         <location filename="../gui/optionsdialog.cpp" line="858"/>
         <source>Choose backup directory</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvēlieties rezerves kopiju mapi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="918"/>
         <source>Provide the sending email address.</source>
-        <translation type="unfinished"></translation>
+        <translation>Norādiet sūtītāja e-pasta adresi.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="920"/>
         <source>Provide the recipient email address or addresses.</source>
-        <translation type="unfinished"></translation>
+        <translation>Norādiet saņēmēja e-pasta adresi vai adreses.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="922"/>
         <source>Separate multiple emails with a semicolon.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vairākus e-pasta ziņojumus atdaliet ar semikolu.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="924"/>
         <source>Separate multiple email addresses within each email with a comma.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vairākas e-pasta adreses viena ziņojuma ietvaros atdaliet ar komatu.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="926"/>
@@ -8245,136 +8246,136 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.cpp" line="928"/>
         <source>a@x.com;b@y.com,c@z.com - send two emails: the first to just a@x.com, the second to both b@y.com and c@z.com</source>
-        <translation type="unfinished"></translation>
+        <translation>a@x.com;b@y.com,c@z.com — nosūta divus e-pasta ziņojumus: pirmo tikai uz a@x.com, otro gan uz b@y.com, gan uz c@z.com</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="930"/>
         <source>Note: b@y.com &amp; c@z.com will both see each other&apos;s email addresses, whereas a@x.com will not see them nor be seen.</source>
-        <translation type="unfinished"></translation>
+        <translation>Piezīme: b@y.com un c@z.com redzēs abu šo adresātu e-pasta adreses, bet a@x.com tās neredzēs, un arī a@x.com adrese netiks rādīta pārējiem.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="932"/>
         <source>Provide the SMTP server address for sending email notifications.</source>
-        <translation type="unfinished"></translation>
+        <translation>Norādiet SMTP servera adresi e-pasta paziņojumu sūtīšanai.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="934"/>
         <source>The server address can be entered either as a DNS name or an IP address (DNS name recommended).</source>
-        <translation type="unfinished"></translation>
+        <translation>Servera adresi var ievadīt kā DNS nosaukumu vai kā IP adresi (ieteicams DNS nosaukums).</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="936"/>
         <source>To manually specify the server port, add a colon and then the port number to the end.</source>
-        <translation type="unfinished"></translation>
+        <translation>Lai manuāli norādītu servera portu, beigās pievienojiet kolu un porta numuru.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="940"/>
         <source>smtp.example.com:465 - connect to server smtp.example.com on port 465</source>
-        <translation type="unfinished"></translation>
+        <translation>smtp.example.com:465 — savienoties ar serveri smtp.example.com portā 465</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="942"/>
         <source>Select the encryption type used when sending SMTP emails</source>
-        <translation type="unfinished"></translation>
+        <translation>Atlasiet šifrēšanas tipu, ko izmantot, sūtot SMTP e-pasta ziņojumus</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="944"/>
         <source>no encryption used when sending emails</source>
-        <translation type="unfinished"></translation>
+        <translation>sūtot e-pasta ziņojumus, šifrēšana netiek izmantota</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="945"/>
         <source>(last choice if no other option)</source>
-        <translation type="unfinished"></translation>
+        <translation>(pēdējā izvēle, ja nav citu iespēju)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="945"/>
         <location filename="../gui/optionsdialog.cpp" line="949"/>
         <location filename="../gui/optionsdialog.cpp" line="953"/>
         <source>Default port</source>
-        <translation type="unfinished"></translation>
+        <translation>Noklusējuma ports</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="948"/>
         <location filename="../gui/optionsdialog.cpp" line="957"/>
         <source>STARTTLS</source>
-        <translation type="unfinished"></translation>
+        <translation>STARTTLS</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="948"/>
         <source>use STARTTLS encryption when sending emails</source>
-        <translation type="unfinished"></translation>
+        <translation>sūtot e-pasta ziņojumus, izmantot STARTTLS šifrēšanu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="949"/>
         <source>(alternative choice if supported)</source>
-        <translation type="unfinished"></translation>
+        <translation>(alternatīva izvēle, ja atbalstīts)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="952"/>
         <location filename="../gui/optionsdialog.cpp" line="958"/>
         <source>SMTPS</source>
-        <translation type="unfinished"></translation>
+        <translation>SMTPS</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="952"/>
         <source>use SMTPS encryption when sending emails</source>
-        <translation type="unfinished"></translation>
+        <translation>sūtot e-pasta ziņojumus, izmantot SMTPS šifrēšanu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="953"/>
         <source>(best choice if supported)</source>
-        <translation type="unfinished"></translation>
+        <translation>(labākā izvēle, ja atbalstīts)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="976"/>
         <source>%N: Torrent name</source>
-        <translation>%N: Torrent faila nosaukums</translation>
+        <translation>%N: torenta nosaukums</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="977"/>
         <source>%L: Category</source>
-        <translation>%L: Kategorija</translation>
+        <translation>%L: kategorija</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="979"/>
         <source>%F: Content path (same as root path for multifile torrent)</source>
-        <translation>%F: Satura ceļš (tāpat kā saknes ceļš daudz-failu torrentam)</translation>
+        <translation>%F: satura ceļš (vairākdatņu torentam tas pats, kas saknes ceļš)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="980"/>
         <source>%R: Root path (first torrent subdirectory path)</source>
-        <translation>%R: Saknes ceļš (pirmā torrenta apakšdirektorijas ceļš)</translation>
+        <translation>%R: saknes ceļš (torenta pirmās apakšmapes ceļš)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="981"/>
         <source>%D: Save path</source>
-        <translation>%D: Saglabāšanas vieta</translation>
+        <translation>%D: saglabāšanas vieta</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="982"/>
         <source>%C: Number of files</source>
-        <translation>%C: Failu skaits</translation>
+        <translation>%C: datņu skaits</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="983"/>
         <source>%Z: Torrent size (bytes)</source>
-        <translation>%Z: Torrenta izmērs (baitos)</translation>
+        <translation>%Z: torenta izmērs (baitos)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="984"/>
         <source>%T: Current tracker</source>
-        <translation>%T: Pašreizējais trakeris</translation>
+        <translation>%T: pašreizējais trakeris</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="988"/>
         <source>%M: Comment</source>
-        <translation type="unfinished"></translation>
+        <translation>%M: komentārs</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="989"/>
         <source>Tip: Encapsulate parameter with quotation marks to avoid text being cut off at whitespace (e.g., &quot;%N&quot;)</source>
-        <translation>Padoms: Lai izvairītos no teksta sadalīšanās, ja lietojat atstarpes, ievietojiet parametru pēdiņās (piemēram, &quot;%N&quot;)</translation>
+        <translation>Padoms: ievietojiet parametru pēdiņās, lai teksts netiktu sadalīts pie atstarpēm (piem., &quot;%N&quot;)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1057"/>
@@ -8384,12 +8385,12 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1217"/>
         <source>(None)</source>
-        <translation>(Nevienu)</translation>
+        <translation>(Nav)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1440"/>
         <source>A torrent will be considered slow if its download and upload rates stay below these values for &quot;Torrent inactivity timer&quot; seconds</source>
-        <translation>Par lēnajiem torrentiem tiek reģistrēti tie, kuru ātrumi nepārsniedz zemāk norādītos, ilgāk kā norādīts &quot;Torrentu neaktivātes skaitītājā&quot;. </translation>
+        <translation>Torents tiks uzskatīts par lēnu, ja tā lejupielādes un augšupielādes ātrums „Torenta neaktivitātes taimerī” norādīto sekunžu skaitu paliek zem šīm vērtībām</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1669"/>
@@ -8399,53 +8400,53 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1670"/>
         <source>Select certificate</source>
-        <translation>Izvēlieties sertifikātu</translation>
+        <translation>Atlasīt sertifikātu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1672"/>
         <source>Private key</source>
-        <translation>Privāta atslēga</translation>
+        <translation>Privātā atslēga</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1673"/>
         <source>Select private key</source>
-        <translation>Izvēlieties privātu atslēgu</translation>
+        <translation>Atlasīt privāto atslēgu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1678"/>
         <source>WebUI configuration failed. Reason: %1</source>
-        <translation>Tālvadības paneļa konfigurācija neizdevās. Iemesls: %1</translation>
+        <translation>WebUI konfigurēšana neizdevās. Iemesls: %1</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1848"/>
         <location filename="../gui/optionsdialog.cpp" line="1892"/>
         <source>Rotate API key</source>
-        <translation type="unfinished"></translation>
+        <translation>Mainīt API atslēgu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1850"/>
         <source>Generate an API key? This key can be used to interact with qBittorrent&apos;s API.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ģenerēt API atslēgu? Ar šo atslēgu var mijiedarboties ar qBittorrent API.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1851"/>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mainīt šo API atslēgu? Pašreizējā atslēga uzreiz pārstās darboties, un tiks ģenerēta jauna atslēga.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1870"/>
         <source>Delete this API key? The current key will immediately stop working.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dzēst šo API atslēgu? Pašreizējā atslēga uzreiz pārstās darboties.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2429"/>
         <source>Default port: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Noklusējuma ports: %1</translation>
     </message>
     <message>
         <source>%1 is recommended for best compatibility with Windows dark mode</source>
         <comment>Fusion is recommended for best compatibility with Windows dark mode</comment>
-        <translation type="vanished">%1 ir labākais variants vislabākajai saderībai ar Windows tumšo režīmu</translation>
+        <translation type="vanished">Labākai saderībai ar Windows tumšo režīmu ieteicams %1</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2447"/>
@@ -8494,32 +8495,32 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2588"/>
         <source>Select folder to monitor</source>
-        <translation>Izvēlēties mapi, kuru uzraudzīt</translation>
+        <translation>Atlasiet uzraugāmo mapi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2610"/>
         <source>Adding entry failed</source>
-        <translation>Ieraksta pievienošana neizdevās</translation>
+        <translation>Neizdevās pievienot ierakstu</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2710"/>
         <source>The WebUI username must be at least 3 characters long.</source>
-        <translation>Tālvadības paneļa lietotājvārdam jāsatur vismaz 3 rakstzīmes.</translation>
+        <translation>WebUI lietotājvārdam jābūt vismaz 3 rakstzīmes garam.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2715"/>
         <source>Character Error</source>
-        <translation type="unfinished"></translation>
+        <translation>Rakstzīmes kļūda</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2715"/>
         <source>The WebUI username must not contain a colon.</source>
-        <translation type="unfinished"></translation>
+        <translation>WebUI lietotājvārdā nedrīkst būt kols.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2722"/>
         <source>The WebUI password must be at least 6 characters long.</source>
-        <translation>Tālvadības paneļa parolei jāsatur vismaz 6 rakstzīmes.</translation>
+        <translation>WebUI parolei jābūt vismaz 6 rakstzīmes garai.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2732"/>
@@ -8529,56 +8530,58 @@ readme[0-9].txt: neatļaus &apos;readme1.txt&apos;, &apos;readme2.txt&apos;, bet
     <message>
         <location filename="../gui/optionsdialog.cpp" line="874"/>
         <source>When these options are enabled, qBittorrent will &lt;strong&gt;delete&lt;/strong&gt; .torrent files after they were successfully (the first option) or not (the second option) added to its download queue. This will be applied &lt;strong&gt;not only&lt;/strong&gt; to the files opened via &amp;ldquo;Add torrent&amp;rdquo; menu action but to those opened via &lt;strong&gt;file type association&lt;/strong&gt; as well</source>
-        <translation>Ja šīs opcijas ir iespējotas, qBittorent &lt;strong&gt;dzēsīs&lt;/strong&gt; .torrent failus pēc tam, kad tie tiks veiksmīgi (pirmais variants) vai ne (otrais variants) pievienoti lejupielādes sarakstam. Tas tiks piemērots &lt;strong&gt;ne tikai&lt;/strong&gt; failiem, kas atvērti, izmantojot &amp;ldquo;Pievienot Torrentu failus&amp;rdquo; izvēlnes darbību, bet arī, to atverot, izmantojot &lt;strong&gt;failu tipu piesaistes&lt;/strong&gt;</translation>
+        <translation>Ja šīs opcijas ir iespējotas, qBittorrent &lt;strong&gt;dzēsīs&lt;/strong&gt; .torrent datnes pēc tam, kad tās būs veiksmīgi (pirmā opcija) vai neveiksmīgi (otrā opcija) pievienotas lejupielāžu rindai. Tas attieksies &lt;strong&gt;ne tikai&lt;/strong&gt; uz datnēm, kas atvērtas ar izvēlnes darbību &amp;ldquo;Pievienot torentu&amp;rdquo;, bet arī uz tām, kas atvērtas ar &lt;strong&gt;datņu tipu saistīšanu&lt;/strong&gt;</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="516"/>
         <source>qBittorrent UI Theme file (*.qbtheme config.json)</source>
-        <translation>qBittorrent saskarnes fails (*.qbtheme config.json)</translation>
+        <translation>qBittorrent saskarnes motīva datne (*.qbtheme config.json)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="978"/>
         <source>%G: Tags (separated by comma)</source>
-        <translation>%G: Atzīmes (atdalītas ar komatu)</translation>
+        <translation>%G: birkas (atdalītas ar komatu)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="985"/>
         <source>%I: Info hash v1 (or &apos;-&apos; if unavailable)</source>
-        <translation>%I: Jaucējkods v1 (vai &apos;-&apos; ja nav pieejams)</translation>
+        <translation>%I: informācijas jaucējvērtība v1 (vai „-”, ja nav pieejama)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="986"/>
         <source>%J: Info hash v2 (or &apos;-&apos; if unavailable)</source>
-        <translation>%J: Jaucējkods v2 (vai &apos;-&apos; ja nav pieejams)</translation>
+        <translation>%J: informācijas jaucējvērtība v2 (vai „-”, ja nav pieejama)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="987"/>
         <source>%K: Torrent ID (either sha-1 info hash for v1 torrent or truncated sha-256 info hash for v2/hybrid torrent)</source>
-        <translation>%K: Torrenta ID (Vai nu sha-1 jaucējukods torrentam v1, vai arī saīsināts sha-256 jaucējkods v2/hibrīda torrentam)</translation>
+        <translation>%K: torenta ID (v1 torentam sha-1 informācijas jaucējvērtība, v2/hibrīda torentam saīsināta sha-256 informācijas jaucējvērtība)</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="616"/>
         <location filename="../gui/optionsdialog.cpp" line="896"/>
         <location filename="../gui/optionsdialog.cpp" line="901"/>
         <source>Choose a save directory</source>
-        <translation>Izvēlieties saglabāšanas direktoriju</translation>
+        <translation>Izvēlieties saglabāšanas mapi</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="832"/>
         <source>Torrents that have metadata initially will be added as stopped.</source>
-        <translation>Torrenti, kuriem ir metadati tiks pievienoti apstādināti.</translation>
+        <translation>Torenti, kuriem metadati ir jau sākumā, tiks pievienoti apturēti.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1057"/>
         <source>Attempted to send test email.
 Check your inbox to confirm success.
 Check the Execution Log for errors.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mēģināts nosūtīt testa e-pastu.
+Pārbaudiet iesūtni, lai pārliecinātos, ka tas izdevās.
+Kļūdas skatiet izpildes žurnālā.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1237"/>
         <source>Choose an IP filter file</source>
-        <translation>Izvēlieties IP filtra failu</translation>
+        <translation>Izvēlieties IP filtra datni</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="1239"/>
@@ -8594,7 +8597,7 @@ Check the Execution Log for errors.</source>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2732"/>
         <source>The alternative WebUI files location cannot be blank.</source>
-        <translation>Saskarnes failu atrašanās vieta nevar tikt atstāta tukša.</translation>
+        <translation>Alternatīvā WebUI datņu atrašanās vieta nevar būt tukša.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2795"/>
@@ -8615,7 +8618,7 @@ Check the Execution Log for errors.</source>
         <location filename="../gui/optionsdialog.cpp" line="2797"/>
         <source>Successfully parsed the provided IP filter: %1 rules were applied.</source>
         <comment>%1 is a number</comment>
-        <translation>IP filtra parsēšana veiksmīga: piemēroti %1 nosacījumi.</translation>
+        <translation>Norādītais IP filtrs veiksmīgi parsēts: lietoti %1 noteikumi.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="391"/>
@@ -8630,7 +8633,7 @@ Check the Execution Log for errors.</source>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2806"/>
         <source>The start time and the end time can&apos;t be the same.</source>
-        <translation>Sākuma un beigu laiks nevar būt vienāds</translation>
+        <translation>Sākuma laiks un beigu laiks nevar būt vienādi.</translation>
     </message>
     <message>
         <location filename="../gui/optionsdialog.cpp" line="2710"/>
@@ -8763,42 +8766,42 @@ Tomēr saglabāt?</translation>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="314"/>
         <source>Interested (local) and choked (peer)</source>
-        <translation>Ieinteresēti (vietējie) un aizņemti (koplietotāji)</translation>
+        <translation>Ieinteresēts (lokālais) un aizturēts (dalībnieks)</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="319"/>
         <source>Interested (local) and unchoked (peer)</source>
-        <translation>Ieinteresēti (vietējie) un nav aizņemti (koplietotāji)</translation>
+        <translation>Ieinteresēts (lokālais) un neaizturēts (dalībnieks)</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="328"/>
         <source>Interested (peer) and choked (local)</source>
-        <translation>Ieinteresēti (koplietotāji) un aizņemti (vietējie)</translation>
+        <translation>Ieinteresēts (dalībnieks) un aizturēts (lokālais)</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="333"/>
         <source>Interested (peer) and unchoked (local)</source>
-        <translation>Ieinteresēti (koplietotāji) un nav aizņemti (vietējie)</translation>
+        <translation>Ieinteresēts (dalībnieks) un neaizturēts (lokālais)</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="339"/>
         <source>Not interested (local) and unchoked (peer)</source>
-        <translation>Nav ieinteresēti (vietējie) un nav aizņemti (koplietotāji)</translation>
+        <translation>Neieinteresēts (lokālais) un neaizturēts (dalībnieks)</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="343"/>
         <source>Not interested (peer) and unchoked (local)</source>
-        <translation>Nav ieinteresēti (koplietotāji) un nav aizņemti (vietējie)</translation>
+        <translation>Neieinteresēts (dalībnieks) un neaizturēts (lokālais)</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="347"/>
         <source>Optimistic unchoke</source>
-        <translation>Optimistisks unchoke</translation>
+        <translation>Optimistiska neaizturēšana</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="351"/>
         <source>Peer snubbed</source>
-        <translation>Koplietotājs noraidīts</translation>
+        <translation>Dalībnieks ignorē</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="355"/>
@@ -8808,32 +8811,32 @@ Tomēr saglabāt?</translation>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="359"/>
         <source>Peer from DHT</source>
-        <translation>Koplietotājs no DHT</translation>
+        <translation>Dalībnieks no DHT</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="363"/>
         <source>Peer from PEX</source>
-        <translation>Koplietotājs no PEX</translation>
+        <translation>Dalībnieks no PEX</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="367"/>
         <source>Peer from LSD</source>
-        <translation>Koplietotājs no LSD</translation>
+        <translation>Dalībnieks no LSD</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="371"/>
         <source>Encrypted traffic</source>
-        <translation>Šifrēta datplūsma </translation>
+        <translation>Šifrēta datplūsma</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="375"/>
         <source>Encrypted handshake</source>
-        <translation>Šifrēts rokasspiediens</translation>
+        <translation>Šifrēta saskaņošana</translation>
     </message>
     <message>
         <location filename="../base/bittorrent/peerinfo.cpp" line="383"/>
         <source>Peer is using NAT hole punching</source>
-        <translation>Līdzgājējs izmanto NAT caurduršanu</translation>
+        <translation>Dalībnieks izmanto NAT caurumošanu</translation>
     </message>
 </context>
 <context>
@@ -8841,12 +8844,12 @@ Tomēr saglabāt?</translation>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="115"/>
         <source>Country/Region</source>
-        <translation>Valsts/Apgabals</translation>
+        <translation>Valsts/reģions</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="116"/>
         <source>IP/Address</source>
-        <translation>IP/Adrese</translation>
+        <translation>IP/adrese</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="117"/>
@@ -8873,13 +8876,13 @@ Tomēr saglabāt?</translation>
         <location filename="../gui/properties/peerlistwidget.cpp" line="121"/>
         <source>Peer ID Client</source>
         <comment>i.e.: Client resolved from Peer ID</comment>
-        <translation>Koplietotāja klienta ID</translation>
+        <translation>Klients pēc dalībnieka ID</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="122"/>
         <source>Progress</source>
         <comment>i.e: % downloaded</comment>
-        <translation>Pabeigti</translation>
+        <translation>Progress</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="123"/>
@@ -8897,31 +8900,31 @@ Tomēr saglabāt?</translation>
         <location filename="../gui/properties/peerlistwidget.cpp" line="125"/>
         <source>Downloaded</source>
         <comment>i.e: total data downloaded</comment>
-        <translation>Lejupielādēti</translation>
+        <translation>Lejupielādēts</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="126"/>
         <source>Uploaded</source>
         <comment>i.e: total data uploaded</comment>
-        <translation>Augšupielādēti</translation>
+        <translation>Augšupielādēts</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="127"/>
         <source>Relevance</source>
         <comment>i.e: How relevant this peer is to us. How many pieces it has that we don&apos;t.</comment>
-        <translation>Koplietotāja pārsvars</translation>
+        <translation>Atbilstība</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="128"/>
         <source>Contribution</source>
         <comment>i.e: How much of this peer&apos;s current progress was provided by us</comment>
-        <translation type="unfinished"></translation>
+        <translation>Ieguldījums</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="129"/>
         <source>Files</source>
         <comment>i.e. files that are being downloaded right now</comment>
-        <translation>Faili</translation>
+        <translation>Datnes</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="211"/>
@@ -8931,79 +8934,79 @@ Tomēr saglabāt?</translation>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="237"/>
         <source>Resize columns</source>
-        <translation>Mainīt kolonnu izmērus</translation>
+        <translation>Mainīt kolonnu platumu</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="246"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
-        <translation>Pielāgot visu kolonnu izmērus attiecīgi to saturam</translation>
+        <translation>Pielāgot visu neslēpto kolonnu platumu to saturam</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="306"/>
         <source>Add peers...</source>
-        <translation>Pievienot koplietotājus...</translation>
+        <translation>Pievienot dalībniekus...</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="315"/>
         <location filename="../gui/properties/peerlistwidget.cpp" line="317"/>
         <source>Adding peers</source>
-        <translation>Pievieno koplietotājus</translation>
+        <translation>Dalībnieku pievienošana</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="315"/>
         <source>Some peers cannot be added. Check the Log for details.</source>
-        <translation>Dažus koplietotājus neizdevās pievienot. Iemeslu skatīt Reģistrā.</translation>
+        <translation>Dažus dalībniekus nevar pievienot. Sīkāku informāciju skatiet žurnālā.</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="317"/>
         <source>Peers are added to this torrent.</source>
-        <translation>Koplietotāji tika veiksmīgi pievienoti torrentam.</translation>
+        <translation>Dalībnieki pievienoti šim torentam.</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="322"/>
         <location filename="../gui/properties/peerlistwidget.cpp" line="365"/>
         <source>Ban peer permanently</source>
-        <translation>Nobloķēt koplietotāju</translation>
+        <translation>Neatgriezeniski bloķēt dalībnieku</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="333"/>
         <source>Cannot add peers to a private torrent</source>
-        <translation>Nevar pievienot koplietotājus privātiem torrentiem</translation>
+        <translation>Privātam torentam nevar pievienot dalībniekus</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="335"/>
         <source>Cannot add peers when the torrent is checking</source>
-        <translation>Nevar pievienot koplietotājus torrenta pārbaudes vidū</translation>
+        <translation>Kamēr torents tiek pārbaudīts, dalībniekus nevar pievienot</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="337"/>
         <source>Cannot add peers when the torrent is queued</source>
-        <translation>Nevar pievienot koplietotājus rindā gaidošiem torrentiem</translation>
+        <translation>Kamēr torents ir rindā, dalībniekus nevar pievienot</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="341"/>
         <source>No peer was selected</source>
-        <translation>Neviens koplietotājs nav atlasīts</translation>
+        <translation>Nav atlasīts neviens dalībnieks</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="366"/>
         <source>Are you sure you want to permanently ban the selected peers?</source>
-        <translation>Vai esat pārliecināts, ka vēlāties aizliegt atlasītos koplietotājus?</translation>
+        <translation>Vai tiešām neatgriezeniski bloķēt atlasītos dalībniekus?</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="372"/>
         <source>Peer &quot;%1&quot; is manually banned</source>
-        <translation>Koplietotājs &quot;%1&quot; tika manuāli aizliegts</translation>
+        <translation>Dalībnieks „%1” ir manuāli bloķēts</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="463"/>
         <source>N/A</source>
-        <translation>Nav zināms</translation>
+        <translation>—</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="319"/>
         <source>Copy IP:port</source>
-        <translation>Kopēt IP un portu</translation>
+        <translation>Kopēt IP:portu</translation>
     </message>
     <message>
         <location filename="../gui/properties/peerlistwidget.cpp" line="247"/>
@@ -9021,37 +9024,37 @@ Tomēr saglabāt?</translation>
     <message>
         <location filename="../gui/properties/peersadditiondialog.ui" line="14"/>
         <source>Add Peers</source>
-        <translation>Koplietotāju pievienošana</translation>
+        <translation>Pievienot dalībniekus</translation>
     </message>
     <message>
         <location filename="../gui/properties/peersadditiondialog.ui" line="20"/>
         <source>List of peers to add (one IP per line):</source>
-        <translation>Saraksts ar jaunajiem koplietotājiem (katrā rindā pa vienam):</translation>
+        <translation>Pievienojamo dalībnieku saraksts (viena IP adrese katrā rindā):</translation>
     </message>
     <message>
         <location filename="../gui/properties/peersadditiondialog.ui" line="36"/>
         <source>Format: IPv4:port / [IPv6]:port</source>
-        <translation>Paraugs: IPv4:ports / [IPv6]:ports</translation>
+        <translation>Formāts: IPv4:ports / [IPv6]:ports</translation>
     </message>
     <message>
         <location filename="../gui/properties/peersadditiondialog.cpp" line="64"/>
         <source>No peer entered</source>
-        <translation>Koplietotājs netika norādīts</translation>
+        <translation>Nav ievadīts neviens dalībnieks</translation>
     </message>
     <message>
         <location filename="../gui/properties/peersadditiondialog.cpp" line="65"/>
         <source>Please type at least one peer.</source>
-        <translation>Lūdzu norādiet vismaz vienu koplietotāju.</translation>
+        <translation>Ievadiet vismaz vienu dalībnieku.</translation>
     </message>
     <message>
         <location filename="../gui/properties/peersadditiondialog.cpp" line="78"/>
         <source>Invalid peer</source>
-        <translation>Nederīgs koplietotājs</translation>
+        <translation>Nederīgs dalībnieks</translation>
     </message>
     <message>
         <location filename="../gui/properties/peersadditiondialog.cpp" line="79"/>
         <source>The peer &apos;%1&apos; is invalid.</source>
-        <translation>Koplietotājs &apos;%1&apos; nav derīgs.</translation>
+        <translation>Dalībnieks „%1” nav derīgs.</translation>
     </message>
 </context>
 <context>
@@ -9059,12 +9062,12 @@ Tomēr saglabāt?</translation>
     <message>
         <location filename="../gui/properties/pieceavailabilitybar.cpp" line="175"/>
         <source>Unavailable pieces</source>
-        <translation>Nepiejamās daļiņas</translation>
+        <translation>Nepieejamie gabali</translation>
     </message>
     <message>
         <location filename="../gui/properties/pieceavailabilitybar.cpp" line="176"/>
         <source>Available pieces</source>
-        <translation>Pieejamās daļiņas</translation>
+        <translation>Pieejamie gabali</translation>
     </message>
 </context>
 <context>
@@ -9072,50 +9075,50 @@ Tomēr saglabāt?</translation>
     <message>
         <location filename="../gui/properties/piecesbar.cpp" line="296"/>
         <source>Files in this piece:</source>
-        <translation>Faili šajā daļā:</translation>
+        <translation>Datnes šajā gabalā:</translation>
     </message>
     <message>
         <location filename="../gui/properties/piecesbar.cpp" line="298"/>
         <source>File in this piece:</source>
-        <translation>Fails šajā daļā:</translation>
+        <translation>Datne šajā gabalā:</translation>
     </message>
     <message>
         <location filename="../gui/properties/piecesbar.cpp" line="300"/>
         <source>File in these pieces:</source>
-        <translation>Fails šajās daļās:</translation>
+        <translation>Datne šajos gabalos:</translation>
     </message>
     <message>
         <location filename="../gui/properties/piecesbar.cpp" line="319"/>
         <source>Wait until metadata become available to see detailed information</source>
-        <translation>Uzgaidiet līdz kļūs pieejami Metadati, lai iegūtu sīkāku informāciju.</translation>
+        <translation>Lai redzētu sīkāku informāciju, uzgaidiet, līdz būs pieejami metadati</translation>
     </message>
     <message>
         <location filename="../gui/properties/piecesbar.cpp" line="321"/>
         <source>Hold Shift key for detailed information</source>
-        <translation>Plašākai informācijai turiet nospiestu Shift taustiņu</translation>
+        <translation>Lai redzētu sīkāku informāciju, turiet nospiestu taustiņu Shift</translation>
     </message>
 </context>
 <context>
     <name>Plugin</name>
     <message>
-        <location filename="../base/plugins/plugin.cpp" line="60"/>
+        <location filename="../base/plugins/plugin.cpp" line="59"/>
         <source>Timed out.</source>
-        <translation type="unfinished"></translation>
+        <translation>Iestājās noildze.</translation>
     </message>
     <message>
-        <location filename="../base/plugins/plugin.cpp" line="74"/>
+        <location filename="../base/plugins/plugin.cpp" line="73"/>
         <source>Failed to allocate Lua state.</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās piešķirt Lua stāvokli.</translation>
     </message>
     <message>
-        <location filename="../base/plugins/plugin.cpp" line="132"/>
+        <location filename="../base/plugins/plugin.cpp" line="131"/>
         <source>Plugin name is missing or invalid.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudņa nosaukums trūkst vai nav derīgs.</translation>
     </message>
     <message>
-        <location filename="../base/plugins/plugin.cpp" line="140"/>
+        <location filename="../base/plugins/plugin.cpp" line="139"/>
         <source>Plugin version is missing or invalid.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudņa versija trūkst vai nav derīga.</translation>
     </message>
 </context>
 <context>
@@ -9271,12 +9274,12 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="17"/>
         <source>Plugins</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudņi</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="29"/>
         <source>Installed plugins:</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalētie spraudņi:</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="52"/>
@@ -9296,23 +9299,23 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="67"/>
         <source>Invocable</source>
-        <translation type="unfinished"></translation>
+        <translation>Izsaucams</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="70"/>
         <source>Plugin provides &apos;invoke&apos; function that is called when user triggers corresponding plugin action from &apos;Plugins&apos; menu.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudnis nodrošina funkciju „invoke”, kas tiek izsaukta, kad lietotājs izvēlnē „Spraudņi” palaiž attiecīgo spraudņa darbību.</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="75"/>
         <location filename="../gui/plugins/pluginsdialog.ui" line="117"/>
         <source>Enabled</source>
-        <translation>Ieslēgts</translation>
+        <translation>Iespējots</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="98"/>
         <source>Install/Update plugins</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalēt/atjaunināt spraudņus</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.ui" line="105"/>
@@ -9327,12 +9330,12 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="143"/>
         <source>Select plugins</source>
-        <translation type="unfinished"></translation>
+        <translation>Atlasīt spraudņus</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="144"/>
         <source>qBittorrent plugin</source>
-        <translation type="unfinished"></translation>
+        <translation>qBittorrent spraudnis</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="213"/>
@@ -9356,52 +9359,55 @@ Esošie spraudņi tika atslēgti. </translation>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="314"/>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="323"/>
         <source>Plugin install</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudņa instalēšana</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="314"/>
         <source>Plugin &apos;%1&apos; installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudnis „%1” instalēts.</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="324"/>
         <source>Couldn&apos;t install plugin from file &apos;%1&apos;.
 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās instalēt spraudni no datnes „%1”.
+%2</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="335"/>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="346"/>
         <source>Plugin update</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudņa atjaunināšana</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="335"/>
         <source>Plugin &apos;%1&apos; updated to version %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudnis „%1” atjaunināts uz versiju %2.</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="347"/>
         <source>Couldn&apos;t update plugin &apos;%1&apos; from file &apos;%2&apos;.
 %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās atjaunināt spraudni „%1” no datnes „%2”.
+%3</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="362"/>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="377"/>
         <source>Plugin uninstall</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudņa atinstalēšana</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="362"/>
         <source>Plugin &apos;%1&apos; uninstalled.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudnis „%1” atinstalēts.</translation>
     </message>
     <message>
         <location filename="../gui/plugins/pluginsdialog.cpp" line="378"/>
         <source>Failed to uninstall plugin &apos;%1&apos;.
 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās atinstalēt spraudni „%1”.
+%2</translation>
     </message>
 </context>
 <context>
@@ -9409,27 +9415,27 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="119"/>
         <source>Failed to load plugins configuration. %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās ielādēt spraudņu konfigurāciju. %1</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="127"/>
         <source>Failed to parse plugins configuration from %1. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās parsēt spraudņu konfigurāciju no %1. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="134"/>
         <source>Failed to load plugins configuration from %1. Error: &quot;Invalid data format.&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās ielādēt spraudņu konfigurāciju no %1. Kļūda: „Nederīgs datu formāts.”</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="162"/>
         <source>Couldn&apos;t store plugins configuration to %1. Error: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās saglabāt spraudņu konfigurāciju %1. Kļūda: %2</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="208"/>
         <source>&apos;%1&apos; is invalid plugin path. An absolute path is expected.</source>
-        <translation type="unfinished"></translation>
+        <translation>„%1” nav derīgs spraudņa ceļš. Gaidīts absolūts ceļš.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="209"/>
@@ -9438,17 +9444,17 @@ Esošie spraudņi tika atslēgti. </translation>
         <location filename="../base/plugins/pluginsengine.cpp" line="296"/>
         <location filename="../base/plugins/pluginsengine.cpp" line="314"/>
         <source>Couldn&apos;t install plugin. File: %1. Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās instalēt spraudni. Datne: %1. Iemesls: %2</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="216"/>
         <source>&apos;%1&apos; is already scheduled to install.</source>
-        <translation type="unfinished"></translation>
+        <translation>„%1” instalēšana jau ir ieplānota.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="270"/>
         <source>The same version of plugin &apos;%1&apos; is already installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Jau ir instalēta tā pati spraudņa „%1” versija.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="271"/>
@@ -9456,70 +9462,74 @@ Esošie spraudņi tika atslēgti. </translation>
         <location filename="../base/plugins/pluginsengine.cpp" line="291"/>
         <location filename="../base/plugins/pluginsengine.cpp" line="309"/>
         <source>Couldn&apos;t update plugin. File: %1. Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās atjaunināt spraudni. Datne: %1. Iemesls: %2</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="278"/>
         <source>The newest version of plugin &apos;%1&apos; is already installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Jau ir instalēta jaunākā spraudņa „%1” versija.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="287"/>
         <source>Couldn&apos;t remove file &apos;%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās noņemt datni „%1”.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="305"/>
         <source>Couldn&apos;t copy file &apos;%1&apos; to plugins directory.</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās kopēt datni „%1” spraudņu mapē.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="328"/>
         <source>Updated plugin. ID: %1. Version: %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudnis atjaunināts. ID: %1. Versija: %2.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="333"/>
         <source>Installed plugin. ID: %1. Version: %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudnis instalēts. ID: %1. Versija: %2.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="344"/>
         <source>Plugin &apos;%1&apos; is not installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudnis „%1” nav instalēts.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="345"/>
         <location filename="../base/plugins/pluginsengine.cpp" line="353"/>
         <location filename="../base/plugins/pluginsengine.cpp" line="389"/>
         <source>Couldn&apos;t uninstall plugin. ID: %1. Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās atinstalēt spraudni. ID: %1. Iemesls: %2</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="352"/>
         <source>Plugin &apos;%1&apos; is already scheduled to uninstall.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudņa „%1” atinstalēšana jau ir ieplānota.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="382"/>
         <source>Uninstalled plugin. ID: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudnis atinstalēts. ID: %1.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="406"/>
         <source>Loaded plugin. ID: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spraudnis ielādēts. ID: %1.</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="410"/>
         <source>Couldn&apos;t load plugin. File: %1. Reason: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās ielādēt spraudni. Datne: %1. Iemesls: %2</translation>
     </message>
     <message>
         <location filename="../base/plugins/pluginsengine.cpp" line="479"/>
-        <location filename="../base/plugins/pluginsengine.cpp" line="517"/>
-        <source>Failed to call the plugin. Plugin: %1. Reason: %2</source>
+        <source>Failed to call the plugin. Plugin: %1. Function: %2. Reason: %3</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/plugins/pluginsengine.cpp" line="518"/>
+        <source>Failed to call the plugin. Plugin: %1. Reason: %2</source>
+        <translation>Neizdevās izsaukt spraudni. Spraudnis: %1. Iemesls: %2</translation>
     </message>
 </context>
 <context>
@@ -9527,7 +9537,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/previewselectdialog.cpp" line="65"/>
         <source>The following files from torrent &quot;%1&quot; support previewing, please select one of them:</source>
-        <translation>Sekojošie faili no torrenta &quot;%1&quot; atbalsta priekšskatīšanu, lūdzu izvēlieties vienu no tiem:</translation>
+        <translation>Šīs torenta „%1” datnes var priekšskatīt. Izvēlieties vienu no tām:</translation>
     </message>
     <message>
         <location filename="../gui/previewselectdialog.cpp" line="68"/>
@@ -9547,7 +9557,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/previewselectdialog.cpp" line="78"/>
         <source>Progress</source>
-        <translation>Pabeigti</translation>
+        <translation>Progress</translation>
     </message>
     <message>
         <location filename="../gui/previewselectdialog.cpp" line="145"/>
@@ -9557,22 +9567,22 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/previewselectdialog.cpp" line="146"/>
         <source>Sorry, we can&apos;t preview this file: &quot;%1&quot;.</source>
-        <translation>Atvainojiet, šo failu nevar priekšskatīt: &quot;%1&quot;.</translation>
+        <translation>Diemžēl šo datni nevar priekšskatīt: „%1”.</translation>
     </message>
     <message>
         <location filename="../gui/previewselectdialog.cpp" line="162"/>
         <source>Resize columns</source>
-        <translation>Mainīt kolonnu izmērus</translation>
+        <translation>Mainīt kolonnu platumu</translation>
     </message>
     <message>
         <location filename="../gui/previewselectdialog.cpp" line="170"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
-        <translation>Pielāgot visu kolonnu izmērus attiecīgi to saturam</translation>
+        <translation>Pielāgot visu neslēpto kolonnu platumu to saturam</translation>
     </message>
     <message>
         <location filename="../gui/previewselectdialog.ui" line="14"/>
         <source>Preview selection</source>
-        <translation>Priekšskatīt izvēlēto</translation>
+        <translation>Priekšskatīt atlasīto</translation>
     </message>
 </context>
 <context>
@@ -9580,27 +9590,27 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/fspathedit_p.cpp" line="305"/>
         <source>Path does not exist</source>
-        <translation>Norādītā vieta nepastāv</translation>
+        <translation>Ceļš nepastāv</translation>
     </message>
     <message>
         <location filename="../gui/fspathedit_p.cpp" line="307"/>
         <source>Path does not point to a directory</source>
-        <translation>Šajā ceļā nav norādīta mape</translation>
+        <translation>Ceļš nenorāda uz mapi</translation>
     </message>
     <message>
         <location filename="../gui/fspathedit_p.cpp" line="309"/>
         <source>Path does not point to a file</source>
-        <translation>Šajā ceļā nav norādīts fails</translation>
+        <translation>Ceļš nenorāda uz datni</translation>
     </message>
     <message>
         <location filename="../gui/fspathedit_p.cpp" line="311"/>
         <source>Don&apos;t have read permission to path</source>
-        <translation>Nav lasīšanas tiesību šajā vietā</translation>
+        <translation>Nav lasīšanas atļaujas šim ceļam</translation>
     </message>
     <message>
         <location filename="../gui/fspathedit_p.cpp" line="313"/>
         <source>Don&apos;t have write permission to path</source>
-        <translation>Nav rakstīšanas tiesību šajā vietā</translation>
+        <translation>Nav rakstīšanas atļaujas šim ceļam</translation>
     </message>
 </context>
 <context>
@@ -9609,7 +9619,7 @@ Esošie spraudņi tika atslēgti. </translation>
         <location filename="../gui/programupdater.cpp" line="149"/>
         <location filename="../gui/programupdater.cpp" line="159"/>
         <source>Failed to download the program update info. URL: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās lejupielādēt programmas atjauninājuma informāciju. URL: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../gui/programupdater.cpp" line="160"/>
@@ -9637,7 +9647,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/properties/proptabbar.cpp" line="68"/>
         <source>Peers</source>
-        <translation>Koplietotāji</translation>
+        <translation>Dalībnieki</translation>
     </message>
     <message>
         <location filename="../gui/properties/proptabbar.cpp" line="77"/>
@@ -9660,7 +9670,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="262"/>
         <source>Downloaded:</source>
-        <translation>Lejupielādēti:</translation>
+        <translation>Lejupielādēts:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="117"/>
@@ -9670,28 +9680,28 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="81"/>
         <source>Progress:</source>
-        <translation>Pabeigti</translation>
+        <translation>Progress:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="157"/>
         <source>Transfer</source>
-        <translation>Koplietošanas dati</translation>
+        <translation>Pārsūtīšana</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="175"/>
         <source>Time Active:</source>
         <extracomment>Time (duration) the torrent is active (not stopped)</extracomment>
-        <translation>Aktīvs jau:</translation>
+        <translation>Aktīvs:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="204"/>
         <source>ETA:</source>
-        <translation>Aptuvenais ielādes laiks:</translation>
+        <translation>Atlikušais laiks:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="291"/>
         <source>Uploaded:</source>
-        <translation>Augšupielādēti:</translation>
+        <translation>Augšupielādēts:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="320"/>
@@ -9711,22 +9721,22 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="407"/>
         <source>Peers:</source>
-        <translation>Ņēmēji:</translation>
+        <translation>Dalībnieki:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="436"/>
         <source>Download Limit:</source>
-        <translation>Lejupielādes robeža:</translation>
+        <translation>Lejupielādes ierobežojums:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="465"/>
         <source>Upload Limit:</source>
-        <translation>Augšupielādes robeža:</translation>
+        <translation>Augšupielādes ierobežojums:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="494"/>
         <source>Wasted:</source>
-        <translation>Izmesti:</translation>
+        <translation>Izšķiests:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="233"/>
@@ -9741,12 +9751,12 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="866"/>
         <source>Info Hash v1:</source>
-        <translation>Jaucējkods v1:</translation>
+        <translation>Informācijas jaucējvērtība v1:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="898"/>
         <source>Info Hash v2:</source>
-        <translation>Jaucējkods v2:</translation>
+        <translation>Informācijas jaucējvērtība v2:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="965"/>
@@ -9756,33 +9766,33 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="1125"/>
         <source>Select All</source>
-        <translation>Izvēlēties visus</translation>
+        <translation>Atlasīt visu</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="1132"/>
         <source>Select None</source>
-        <translation>Neizvēlēties nevienu</translation>
+        <translation>Noņemt atlasi</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="523"/>
         <source>Share Ratio:</source>
-        <translation>Lejup/Augšup attiecība:</translation>
+        <translation>Došanas attiecība:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="552"/>
         <source>Reannounce In:</source>
-        <translation>Savienojums ar trakeri pēc:</translation>
+        <translation>Atkārtots paziņojums pēc:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="581"/>
         <source>Last Seen Complete:</source>
-        <translation>Pēdējo reizi koplietots:</translation>
+        <translation>Pēdējoreiz redzēts pilns:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="610"/>
         <location filename="../gui/properties/propertieswidget.ui" line="629"/>
         <source>Ratio / Time Active (in months), indicates how popular the torrent is</source>
-        <translation>Attiecība / Aktīvais laiks (mēnešos), norāda, cik populārs ir torrents</translation>
+        <translation>Attiecība / aktīvais laiks (mēnešos) — rāda, cik populārs ir torents</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="613"/>
@@ -9797,12 +9807,12 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="689"/>
         <source>Pieces:</source>
-        <translation>Daļiņas:</translation>
+        <translation>Gabali:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="718"/>
         <source>Created By:</source>
-        <translation>Izveidots ar:</translation>
+        <translation>Izveidoja:</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.ui" line="747"/>
@@ -9838,7 +9848,7 @@ Esošie spraudņi tika atslēgti. </translation>
         <location filename="../gui/properties/propertieswidget.cpp" line="470"/>
         <source>%1 x %2 (have %3)</source>
         <comment>(torrent pieces) eg 152 x 4MB (have 25)</comment>
-        <translation>%1 x %2 (ielādētas %3)</translation>
+        <translation>%1 x %2 (ir %3)</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="405"/>
@@ -9851,7 +9861,7 @@ Esošie spraudņi tika atslēgti. </translation>
         <location filename="../gui/properties/propertieswidget.cpp" line="321"/>
         <location filename="../gui/properties/propertieswidget.cpp" line="340"/>
         <source>N/A</source>
-        <translation>Nav zināms</translation>
+        <translation>—</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="336"/>
@@ -9867,13 +9877,13 @@ Esošie spraudņi tika atslēgti. </translation>
         <location filename="../gui/properties/propertieswidget.cpp" line="418"/>
         <source>%1 (seeded for %2)</source>
         <comment>e.g. 4m39s (seeded for 3m10s)</comment>
-        <translation>%1 (augšupielādē jau %2)</translation>
+        <translation>%1 (dots %2)</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="428"/>
         <source>%1 (%2 max)</source>
         <comment>%1 and %2 are numbers, e.g. 3 (10 max)</comment>
-        <translation>%1 (%2 atļauti)</translation>
+        <translation>%1 (maks. %2)</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="444"/>
@@ -9887,7 +9897,7 @@ Esošie spraudņi tika atslēgti. </translation>
         <location filename="../gui/properties/propertieswidget.cpp" line="459"/>
         <source>%1 (%2 avg.)</source>
         <comment>%1 and %2 are speed rates, e.g. 200KiB/s (100KiB/s avg.)</comment>
-        <translation>%1 (%2 vidējais)</translation>
+        <translation>%1 (vidēji %2)</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="612"/>
@@ -9909,12 +9919,12 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="83"/>
         <source>Filter files...</source>
-        <translation>Meklēt failos...</translation>
+        <translation>Filtrēt datnes...</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="549"/>
         <source>Add web seed...</source>
-        <translation>Pievienot tīmekļa devēju…</translation>
+        <translation>Pievienot tīmekļa devēju...</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="553"/>
@@ -9924,32 +9934,32 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="556"/>
         <source>Copy web seed URL</source>
-        <translation>Kopēt tīmekļa devēja adresi</translation>
+        <translation>Kopēt tīmekļa devēja URL</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="558"/>
         <source>Edit web seed URL...</source>
-        <translation>Rediģēt tīmekļa sēklas URL...</translation>
+        <translation>Rediģēt tīmekļa devēja URL...</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="598"/>
         <source>Speed graphs are disabled</source>
-        <translation>Ātrumu diagrammas ir atslēgtas</translation>
+        <translation>Ātruma grafiki ir atspējoti</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="598"/>
         <source>You can enable it in Advanced Options</source>
-        <translation>Varat tās ieslēgt Papildus Iestatījumos</translation>
+        <translation>Tos var iespējot papildu opcijās</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="664"/>
         <source>Web seed editing</source>
-        <translation>Tīmekļa devēja labošana</translation>
+        <translation>Tīmekļa devēja rediģēšana</translation>
     </message>
     <message>
         <location filename="../gui/properties/propertieswidget.cpp" line="665"/>
         <source>Web seed URL:</source>
-        <translation>Tīmekļa devēja adrese:</translation>
+        <translation>Tīmekļa devēja URL:</translation>
     </message>
 </context>
 <context>
@@ -9963,32 +9973,32 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../base/rss/rss_autodownloader.cpp" line="122"/>
         <source>Couldn&apos;t save RSS AutoDownloader data in %1. Error: %2</source>
-        <translation>Neizdevās saglabāt RSS automātiskā ielādētāja datus %1. Kļūda: %2</translation>
+        <translation>Neizdevās saglabāt RSS automātiskā lejupielādētāja datus %1. Kļūda: %2</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_autodownloader.cpp" line="326"/>
         <source>Invalid data format</source>
-        <translation>Nederīgs datu formāts.</translation>
+        <translation>Nederīgs datu formāts</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_autodownloader.cpp" line="498"/>
         <source>RSS article &apos;%1&apos; is accepted by rule &apos;%2&apos;. Trying to add torrent...</source>
-        <translation>&apos;%2&apos; filtrs atzīmējis RSS ierakstu &apos;%1&apos;. Mēģina pievienot torrentu...</translation>
+        <translation>Noteikums „%2” akceptēja RSS rakstu „%1”. Mēģina pievienot torentu...</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_autodownloader.cpp" line="504"/>
         <source>Failed to add torrent from RSS article. Reason: unsupported torrent URL. Only HTTP(S) URLs, magnet URIs and info hashes are supported. Article: &quot;%1&quot;. URL: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās pievienot torentu no RSS raksta. Iemesls: neatbalstīts torenta URL. Atbalstīti tikai HTTP(S) URL, magnētsaišu URI un informācijas jaucējvērtības. Raksts: „%1”. URL: „%2”</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_autodownloader.cpp" line="543"/>
         <source>Failed to read RSS AutoDownloader rules. %1</source>
-        <translation>Neizdevās ielādēt RSS automātiskā ielādētāja filtru. %1</translation>
+        <translation>Neizdevās nolasīt RSS automātiskā lejupielādētāja noteikumus. %1</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_autodownloader.cpp" line="561"/>
         <source>Couldn&apos;t load RSS AutoDownloader rules. Reason: %1</source>
-        <translation>Neizdevās ielādēt RSS automātiskā ielādētāja filtru. Iemesls: %1</translation>
+        <translation>Neizdevās ielādēt RSS automātiskā lejupielādētāja noteikumus. Iemesls: %1</translation>
     </message>
 </context>
 <context>
@@ -9996,22 +10006,22 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../base/rss/rss_feed.cpp" line="249"/>
         <source>Failed to download RSS feed at &apos;%1&apos;. Reason: %2</source>
-        <translation>Neizdevās ielādēt RSS kanālu no &apos;%1&apos;. Iemesls: %2</translation>
+        <translation>Neizdevās lejupielādēt RSS barotni „%1”. Iemesls: %2</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_feed.cpp" line="285"/>
         <source>RSS feed at &apos;%1&apos; updated. Added %2 new articles.</source>
-        <translation>RSS kanāls &apos;%1&apos; veiksmīgi atjaunināts. Tika pievienoti %2 jauni ieraksti. </translation>
+        <translation>RSS barotne „%1” atjaunināta. Pievienoti %2 jauni raksti.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_feed.cpp" line="282"/>
         <source>Failed to parse RSS feed at &apos;%1&apos;. Reason: %2</source>
-        <translation>Neizdevās parsēt RSS kanālu no &apos;%1&apos;. Iemesls: %2</translation>
+        <translation>Neizdevās parsēt RSS barotni „%1”. Iemesls: %2</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_feed.cpp" line="236"/>
         <source>RSS feed at &apos;%1&apos; is successfully downloaded. Starting to parse it.</source>
-        <translation>RSS kanāla &apos;%1&apos; saturs veiksmīgi lejupielādēts. Tiek sākta datu pārstrāde.</translation>
+        <translation>RSS barotne „%1” veiksmīgi lejupielādēta. Sāk to parsēt.</translation>
     </message>
 </context>
 <context>
@@ -10024,7 +10034,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../base/rss/feed_serializer.cpp" line="79"/>
         <source>Failed to save RSS feed in &apos;%1&apos;, Reason: %2</source>
-        <translation>Neizdevās saglabāt RSS kanālu &apos;%1&quot;, Iemesls: %2</translation>
+        <translation>Neizdevās saglabāt RSS barotni „%1”. Iemesls: %2</translation>
     </message>
     <message>
         <location filename="../base/rss/feed_serializer.cpp" line="90"/>
@@ -10039,7 +10049,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../base/rss/feed_serializer.cpp" line="109"/>
         <source>Couldn&apos;t load RSS article &apos;%1#%2&apos;. Invalid data format.</source>
-        <translation>Neizdevās ielādēt RSS ierakstus &apos;%1#%2&apos;. Nederīgs datu formāts.</translation>
+        <translation>Neizdevās ielādēt RSS rakstu „%1#%2”. Nederīgs datu formāts.</translation>
     </message>
 </context>
 <context>
@@ -10047,7 +10057,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../base/rss/rss_parser.cpp" line="594"/>
         <source>Invalid RSS feed.</source>
-        <translation>Nederīgs RSS kanāls.</translation>
+        <translation>Nederīga RSS barotne.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_parser.cpp" line="588"/>
@@ -10060,44 +10070,44 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="80"/>
         <source>Couldn&apos;t save RSS session configuration. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation>Neizdevās saglabāt RSS sesijas iestatījumus. Fails: &quot;%1&quot;. Iemesls: &quot;%2&quot;</translation>
+        <translation>Neizdevās saglabāt RSS sesijas konfigurāciju. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="89"/>
         <source>Couldn&apos;t save RSS session data. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation>Neizdevās saglabāt RSS sesijas datus. Fails: &quot;%1&quot;. Iemesls: &quot;%2&quot;</translation>
+        <translation>Neizdevās saglabāt RSS sesijas datus. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="157"/>
         <location filename="../base/rss/rss_session.cpp" line="190"/>
         <source>RSS feed with given URL already exists: %1.</source>
-        <translation>Šis RSS kanāls jau ir pievienots: %1.</translation>
+        <translation>RSS barotne ar šo URL jau pastāv: %1.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="177"/>
         <source>Feed doesn&apos;t exist: %1.</source>
-        <translation>Kanāls nepastāv: %1.</translation>
+        <translation>Barotne nepastāv: %1.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="204"/>
         <source>Cannot move root folder.</source>
-        <translation>Nevar pārvietot root mapi.</translation>
+        <translation>Nevar pārvietot saknes mapi.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="208"/>
         <location filename="../base/rss/rss_session.cpp" line="251"/>
         <source>Item doesn&apos;t exist: %1.</source>
-        <translation>Fails nepastāv: %1.</translation>
+        <translation>Vienums nepastāv: %1.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="224"/>
         <source>Can&apos;t move a folder into itself or its subfolders.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mapi nevar pārvietot pašu sevī vai tās apakšmapēs.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="247"/>
         <source>Cannot delete root folder.</source>
-        <translation>Nevar izdzēst root mapi.</translation>
+        <translation>Nevar izdzēst saknes mapi.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="288"/>
@@ -10107,62 +10117,62 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="296"/>
         <source>Failed to parse RSS session data. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation>Neizdevās parsēt RSS sesijas datus. Fails: &quot;%1&quot;. Iemesls: &quot;%2&quot;</translation>
+        <translation>Neizdevās parsēt RSS sesijas datus. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="303"/>
         <source>Failed to load RSS session data. File: &quot;%1&quot;. Error: &quot;Invalid data format.&quot;</source>
-        <translation>Neizdevās ielādēt RSS sesijas datus. Fails: &quot;%1&quot;. Iemesls: &quot;Nederīgs datu formāts.&quot;</translation>
+        <translation>Neizdevās ielādēt RSS sesijas datus. Datne: „%1”. Kļūda: „Nederīgs datu formāts.”</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="334"/>
         <source>Couldn&apos;t load RSS feed. Feed: &quot;%1&quot;. Reason: URL is required.</source>
-        <translation>Neizdevās ielādēt RSS kanālu. Kanāls: &quot;%1&quot;. Iemesls: Nepieciešama kanāla adrese.</translation>
+        <translation>Neizdevās ielādēt RSS barotni. Barotne: „%1”. Iemesls: jānorāda URL.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="345"/>
         <source>Couldn&apos;t load RSS feed. Feed: &quot;%1&quot;. Reason: UID is invalid.</source>
-        <translation>Neizdevās ielādēt RSS kanālu. Kanāls: &quot;%1&quot;. Iemesls: UID nav derīga.</translation>
+        <translation>Neizdevās ielādēt RSS barotni. Barotne: „%1”. Iemesls: nederīgs UID.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="352"/>
         <source>Duplicate RSS feed found. UID: &quot;%1&quot;. Error: Configuration seems to be corrupted.</source>
-        <translation>Atrasts RSS kanāla duplikāts. UID: &quot;%1&quot;. Kļūda: Satur kļūdainu informāciju. </translation>
+        <translation>Atrasts RSS barotnes dublikāts. UID: „%1”. Kļūda: šķiet, ka konfigurācija ir bojāta.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="376"/>
         <source>Couldn&apos;t load RSS item. Item: &quot;%1&quot;. Invalid data format.</source>
-        <translation>Neizdevās ielādēt ziņu no RSS kanāla. Ziņa: &quot;%1&quot;. Nederīgs datu formāts.</translation>
+        <translation>Neizdevās ielādēt RSS vienumu. Vienums: „%1”. Nederīgs datu formāts.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="390"/>
         <source>Corrupted RSS list, not loading it.</source>
-        <translation>Kļūdaina RSS informācija, to neielādēs. </translation>
+        <translation>Bojāts RSS saraksts, tas netiek ielādēts.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="411"/>
         <source>Failed to add RSS folder item. Reason: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās pievienot RSS mapes vienumu. Iemesls: „%1”</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="418"/>
         <source>Failed to add RSS feed item. Reason: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās pievienot RSS barotnes vienumu. Iemesls: „%1”</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="432"/>
         <source>Incorrect RSS Item path: %1.</source>
-        <translation>Nepareiza vieta failam no RSS: %1.</translation>
+        <translation>Nepareizs RSS vienuma ceļš: %1.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="435"/>
         <source>RSS item with given path already exists: %1.</source>
-        <translation>Fails no RSS ar norādīto vietu jau pastāv: %1.</translation>
+        <translation>RSS vienums ar šo ceļu jau pastāv: %1.</translation>
     </message>
     <message>
         <location filename="../base/rss/rss_session.cpp" line="440"/>
         <source>Parent folder doesn&apos;t exist: %1.</source>
-        <translation>Virsmape nepastāv: %1.</translation>
+        <translation>Vecākmape nepastāv: %1.</translation>
     </message>
 </context>
 <context>
@@ -10170,17 +10180,17 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../webui/api/rsscontroller.cpp" line="94"/>
         <source>Invalid &apos;refreshInterval&apos; value</source>
-        <translation type="unfinished"></translation>
+        <translation>Nederīga „refreshInterval” vērtība</translation>
     </message>
     <message>
         <location filename="../webui/api/rsscontroller.cpp" line="99"/>
         <source>Feed doesn&apos;t exist: %1.</source>
-        <translation>Kanāls nepastāv: %1.</translation>
+        <translation>Barotne nepastāv: %1.</translation>
     </message>
     <message>
         <location filename="../webui/api/rsscontroller.cpp" line="201"/>
         <source>Exactly one rules file is required</source>
-        <translation type="unfinished"></translation>
+        <translation>Vajadzīga tieši viena noteikumu datne</translation>
     </message>
 </context>
 <context>
@@ -10188,12 +10198,12 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/rss/rssfeeddialog.ui" line="14"/>
         <source>RSS Feed Options</source>
-        <translation type="unfinished"></translation>
+        <translation>RSS barotnes opcijas</translation>
     </message>
     <message>
         <location filename="../gui/rss/rssfeeddialog.ui" line="22"/>
         <source>URL:</source>
-        <translation>Adrese:</translation>
+        <translation>URL:</translation>
     </message>
     <message>
         <location filename="../gui/rss/rssfeeddialog.ui" line="32"/>
@@ -10203,7 +10213,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/rss/rssfeeddialog.cpp" line="43"/>
         <source> sec</source>
-        <translation>sek</translation>
+        <translation> s</translation>
     </message>
     <message>
         <location filename="../gui/rss/rssfeeddialog.cpp" line="44"/>
@@ -10219,21 +10229,25 @@ Esošie spraudņi tika atslēgti. </translation>
         <translation>Meklēt</translation>
     </message>
     <message>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;a href=&quot;#&quot;&gt;&lt;span style=&quot; text-decoration: none; color:#ff0000;&quot;&gt;Fetching of RSS feeds is disabled now! You can enable it in application settings.&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;a href=&quot;#&quot;&gt;&lt;span style=&quot; text-decoration: none; color:#ff0000;&quot;&gt;RSS barotņu ielāde pašlaik ir atspējota! To var iespējot lietotnes iestatījumos.&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
         <location filename="../gui/rss/rsswidget.ui" line="25"/>
         <source>New subscription</source>
-        <translation>Pievienot kanālu</translation>
+        <translation>Jauns abonements</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.ui" line="32"/>
         <location filename="../gui/rss/rsswidget.ui" line="171"/>
         <location filename="../gui/rss/rsswidget.ui" line="174"/>
         <source>Mark items read</source>
-        <translation>Atzīmēt visus kā skatītus</translation>
+        <translation>Atzīmēt vienumus kā lasītus</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.ui" line="39"/>
         <source>Refresh RSS streams</source>
-        <translation>Atsvaidzināt RSS kanālus</translation>
+        <translation>Atsvaidzināt RSS plūsmas</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.ui" line="42"/>
@@ -10253,7 +10267,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="146"/>
         <source>Torrents: (double-click to download)</source>
-        <translation>Torrenti: (dubultklikšķis, lai lejupielādētu)</translation>
+        <translation>Torenti (lai lejupielādētu, veiciet dubultklikšķi):</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.ui" line="134"/>
@@ -10280,28 +10294,28 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/rss/rsswidget.ui" line="158"/>
         <source>New subscription...</source>
-        <translation>Pievienot kanālu...</translation>
+        <translation>Jauns abonements...</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.ui" line="163"/>
         <location filename="../gui/rss/rsswidget.ui" line="166"/>
         <source>Update all feeds</source>
-        <translation>Atsvaidzināt visus kanālus</translation>
+        <translation>Atsvaidzināt visas barotnes</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.ui" line="179"/>
         <source>Download torrent</source>
-        <translation>Lejupielādēt torrentu</translation>
+        <translation>Lejupielādēt torentu</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.ui" line="184"/>
         <source>Open news URL</source>
-        <translation>Atvērt ieraksta adresi</translation>
+        <translation>Atvērt ziņas URL</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.ui" line="189"/>
         <source>Copy feed URL</source>
-        <translation>Kopēt kanāla adresi</translation>
+        <translation>Kopēt barotnes URL</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.ui" line="194"/>
@@ -10311,17 +10325,17 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/rss/rsswidget.ui" line="199"/>
         <source>Feed options...</source>
-        <translation type="unfinished"></translation>
+        <translation>Barotnes opcijas...</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="169"/>
         <source>Filter feed items...</source>
-        <translation type="unfinished"></translation>
+        <translation>Filtrēt barotnes vienumus...</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="356"/>
         <source>Please choose a folder name</source>
-        <translation>Lūdzu, izvēlēties mapes nosaukumu</translation>
+        <translation>Izvēlieties mapes nosaukumu</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="356"/>
@@ -10336,57 +10350,60 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="450"/>
         <source>Deletion confirmation</source>
-        <translation>Dzēšanas apstiprināšana</translation>
+        <translation>Dzēšanas apstiprinājums</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="450"/>
         <source>Are you sure you want to delete the selected RSS feeds?</source>
-        <translation>Vai esat pārliecināts, ka vēlaties izdzēst atlasītos RSS kanālus?</translation>
+        <translation>Vai tiešām dzēst atlasītās RSS barotnes?</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="563"/>
         <source>Blocked opening RSS article URL. URL pointing to local file might be malicious behaviour. Article: &quot;%1&quot;. URL: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bloķēta RSS raksta URL atvēršana. URL, kas norāda uz lokālu datni, var liecināt par ļaunprātīgu darbību. Raksts: „%1”. URL: „%2”.</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="574"/>
         <source>Blocked opening RSS article URL. The following article URL is pointing to local file and it may be malicious behaviour:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Bloķēta RSS raksta URL atvēršana. Šī raksta URL norāda uz lokālu datni, un tā var būt ļaunprātīga darbība:
+%1</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="531"/>
         <location filename="../gui/rss/rsswidget.cpp" line="576"/>
         <location filename="../gui/rss/rsswidget.cpp" line="583"/>
         <source>There are %1 more articles with the same issue.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vēl %1 rakstiem ir tāda pati problēma.</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="517"/>
         <source>Blocked adding torrent from RSS article. Unsupported torrent URL. Only HTTP(S) URLs, magnet URIs and info hashes are supported. Article: &quot;%1&quot;. URL: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bloķēta torenta pievienošana no RSS raksta. Neatbalstīts torenta URL. Atbalstīti tikai HTTP(S) URL, magnētsaišu URI un informācijas jaucējvērtības. Raksts: „%1”. URL: „%2”.</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="529"/>
         <source>Blocked adding torrent from RSS article. The following article has an unsupported torrent URL and it may be malicious behaviour:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Bloķēta torenta pievienošana no RSS raksta. Šim rakstam ir neatbalstīts torenta URL, un tā var būt ļaunprātīga darbība:
+%1</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="581"/>
         <source>The following article has no news URL provided:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Šim rakstam nav norādīts ziņas URL:
+%1</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="603"/>
         <source>Please choose a new name for this RSS feed</source>
-        <translation>Lūdzu izvēlēties jaunu nosaukumu šim RSS kanālam</translation>
+        <translation>Izvēlieties šai RSS barotnei jaunu nosaukumu</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="603"/>
         <source>New feed name:</source>
-        <translation>Jaunais kanāla nosaukums:</translation>
+        <translation>Jaunais barotnes nosaukums:</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="611"/>
@@ -10396,22 +10413,22 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="815"/>
         <source>Date: </source>
-        <translation>Datums:</translation>
+        <translation>Datums: </translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="817"/>
         <source>Feed: </source>
-        <translation>Kanāls:</translation>
+        <translation>Barotne: </translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="819"/>
         <source>Author: </source>
-        <translation>Autors:</translation>
+        <translation>Autors: </translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="821"/>
         <source>Open link</source>
-        <translation type="unfinished"></translation>
+        <translation>Atvērt saiti</translation>
     </message>
     <message>
         <location filename="../gui/rss/rsswidget.cpp" line="147"/>
@@ -10424,18 +10441,18 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../webui/api/searchcontroller.cpp" line="105"/>
         <source>Python must be installed to use the Search Engine.</source>
-        <translation>Lai lietotu Meklētāju, ir nepieciešams Python.</translation>
+        <translation>Lai izmantotu meklētāju, jābūt instalētam Python.</translation>
     </message>
     <message>
         <location filename="../webui/api/searchcontroller.cpp" line="185"/>
         <location filename="../webui/api/searchcontroller.cpp" line="191"/>
         <source>Offset is out of range</source>
-        <translation>Nobīde ir ārpus robežas</translation>
+        <translation>Nobīde ir ārpus diapazona</translation>
     </message>
     <message>
         <location filename="../webui/api/searchcontroller.cpp" line="296"/>
         <source>All plugins are already up to date.</source>
-        <translation>Visi jūsu spraudņi jau ir atjaunināti. </translation>
+        <translation>Visi spraudņi jau ir atjaunināti.</translation>
     </message>
     <message>
         <location filename="../webui/api/searchcontroller.cpp" line="300"/>
@@ -10450,7 +10467,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../webui/api/searchcontroller.cpp" line="314"/>
         <source>Failed to check for plugin updates: %1</source>
-        <translation>Neizdevās sameklēt spraudņu atjauninājumus: %1</translation>
+        <translation>Neizdevās pārbaudīt spraudņu atjauninājumus: %1</translation>
     </message>
 </context>
 <context>
@@ -10458,7 +10475,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../base/search/searchdownloadhandler.cpp" line="72"/>
         <source>Error occurred when downloading torrent via search engine. Engine: &quot;%1&quot;. URL: &quot;%2&quot;. Error: &quot;%3&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Lejupielādējot torentu ar meklētāju, radās kļūda. Meklētājs: „%1”. URL: „%2”. Kļūda: „%3”.</translation>
     </message>
 </context>
 <context>
@@ -10466,42 +10483,42 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="71"/>
         <source>Process failed to start</source>
-        <translation type="unfinished"></translation>
+        <translation>Procesu neizdevās palaist</translation>
     </message>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="73"/>
         <source>Process crashed</source>
-        <translation type="unfinished"></translation>
+        <translation>Process avarēja</translation>
     </message>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="75"/>
         <source>Process timed out</source>
-        <translation type="unfinished"></translation>
+        <translation>Procesam iestājās noildze</translation>
     </message>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="77"/>
         <source>Process write error</source>
-        <translation type="unfinished"></translation>
+        <translation>Procesa rakstīšanas kļūda</translation>
     </message>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="79"/>
         <source>Process read error</source>
-        <translation type="unfinished"></translation>
+        <translation>Procesa lasīšanas kļūda</translation>
     </message>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="81"/>
         <source>Process unknown error</source>
-        <translation type="unfinished"></translation>
+        <translation>Procesa nezināma kļūda</translation>
     </message>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="118"/>
         <source>Search process failed. Search query: &quot;%1&quot;. Category: &quot;%2&quot;. Engines: &quot;%3&quot;. Error: &quot;%4&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Meklēšanas process neizdevās. Meklēšanas vaicājums: „%1”. Kategorija: „%2”. Meklētāji: „%3”. Kļūda: „%4”.</translation>
     </message>
     <message>
         <location filename="../base/search/searchhandler.cpp" line="167"/>
         <source>Error occurred in search engine. Search query: &quot;%1&quot;. Category: &quot;%2&quot;. Engines: &quot;%3&quot;. Error: &quot;%4&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Meklētājā radās kļūda. Meklēšanas vaicājums: „%1”. Kategorija: „%2”. Meklētāji: „%3”. Kļūda: „%4”.</translation>
     </message>
 </context>
 <context>
@@ -10509,44 +10526,40 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../webui/searchjobmanager.cpp" line="135"/>
         <source>Unable to create more than %1 concurrent searches.</source>
-        <translation>Nevar veikt vairāk kā %1 meklējumus vienlaicīgi.</translation>
+        <translation>Nevar izveidot vairāk nekā %1 vienlaicīgus meklējumus.</translation>
     </message>
     <message>
         <location filename="../webui/searchjobmanager.cpp" line="250"/>
         <source>Failed to load WebUI search session. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās ielādēt WebUI meklēšanas sesiju. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../webui/searchjobmanager.cpp" line="260"/>
         <source>Failed to parse WebUI search session. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās parsēt WebUI meklēšanas sesiju. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../webui/searchjobmanager.cpp" line="330"/>
         <source>Failed to save WebUI search session. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās saglabāt WebUI meklēšanas sesiju. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../webui/searchjobmanager.cpp" line="366"/>
         <source>Failed to save WebUI search results. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās saglabāt WebUI meklēšanas rezultātus. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
 </context>
 <context>
     <name>SearchJobWidget</name>
     <message>
-        <source>Results(xxx)</source>
-        <translation type="vanished">Rezultāti(xxx)</translation>
-    </message>
-    <message>
         <location filename="../gui/search/searchjobwidget.ui" line="40"/>
         <source>Search in:</source>
-        <translation>Meklēt:</translation>
+        <translation>Meklēt vietā:</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.ui" line="47"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Some search engines search in torrent description and in torrent file names too. Whether such results will be shown in the list below is controlled by this mode.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Everywhere &lt;/span&gt;disables filtering and shows everything returned by the search engines.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Torrent names only&lt;/span&gt; shows only torrents whose names match the search query.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Daži meklētāji meklē meklētājā ierakstītos vārdus gan torrentu aprakstā, gan arī torrentu nosaukumos. Izvēles iespējām tiek piešķirt divi sekojošie režīmi.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Visur &lt;/span&gt;parāda pilnīgi visus rezultātus&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Tikai torrentu nosaukumos&lt;/span&gt; parāda tikai torrentus, kura nosaukumi satur meklētājā ierakstītos vārdus.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Daži meklētāji meklē arī torentu aprakstos un torentu datņu nosaukumos. Šis režīms nosaka, vai šādi rezultāti tiks rādīti zemāk esošajā sarakstā.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Visur &lt;/span&gt;atspējo filtrēšanu un rāda visu, ko atgrieza meklētāji.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Tikai torentu nosaukumos&lt;/span&gt; rāda tikai torentus, kuru nosaukumi atbilst meklēšanas vaicājumam.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.ui" line="72"/>
@@ -10566,17 +10579,17 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/search/searchjobwidget.ui" line="130"/>
         <source>Set minimum and maximum allowed size of a torrent</source>
-        <translation>Iestatīt minimālo un maksimālo atļauto torrenta izmēru</translation>
+        <translation>Iestatīt minimālo un maksimālo atļauto torenta izmēru</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.ui" line="142"/>
         <source>Minimum torrent size</source>
-        <translation>Minimālais torrenta izmērs</translation>
+        <translation>Minimālais torenta izmērs</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.ui" line="166"/>
         <source>Maximum torrent size</source>
-        <translation>Maksimālais torrenta izmērs</translation>
+        <translation>Maksimālais torenta izmērs</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.ui" line="75"/>
@@ -10604,7 +10617,7 @@ Esošie spraudņi tika atslēgti. </translation>
         <location filename="../gui/search/searchjobwidget.cpp" line="135"/>
         <source>Name</source>
         <comment>i.e: file name</comment>
-        <translation>Nosaukuma</translation>
+        <translation>Nosaukums</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="136"/>
@@ -10627,33 +10640,34 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="201"/>
         <source>Filter search results...</source>
-        <translation>Meklēt rezultātos...</translation>
+        <translation>Filtrēt meklēšanas rezultātus...</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="398"/>
         <source>Blocked opening search result description page URL. URL pointing to local file might be malicious behaviour. Name: &quot;%1&quot;. URL: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bloķēta meklēšanas rezultāta apraksta lappuses URL atvēršana. URL, kas norāda uz lokālu datni, var liecināt par ļaunprātīgu darbību. Nosaukums: „%1”. URL: „%2”.</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="409"/>
         <source>Blocked opening search result description page URL. The following result URL is pointing to local file and it may be malicious behaviour:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Bloķēta meklēšanas rezultāta apraksta lappuses URL atvēršana. Šī rezultāta URL norāda uz lokālu datni, un tā var būt ļaunprātīga darbība:
+%1</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="411"/>
         <source>There are %1 more results with the same issue.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vēl %1 rezultātiem ir tāda pati problēma.</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="416"/>
         <source>Entry &quot;%1&quot; has no description page URL provided.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ierakstam „%1” nav norādīts apraksta lappuses URL.</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="418"/>
         <source>There are %1 more entries with the same issue.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vēl %1 ierakstiem ir tāda pati problēma.</translation>
     </message>
     <message>
         <source>Results (showing &lt;i&gt;%1&lt;/i&gt; out of &lt;i&gt;%2&lt;/i&gt;):</source>
@@ -10663,7 +10677,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="632"/>
         <source>Torrent names only</source>
-        <translation>Tikai torrentu nosaukumos</translation>
+        <translation>Tikai torentu nosaukumos</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="633"/>
@@ -10673,7 +10687,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="661"/>
         <source>Use regular expressions</source>
-        <translation>Lietot Regulārās izteiksmes</translation>
+        <translation>Izmantot regulārās izteiksmes</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="676"/>
@@ -10690,7 +10704,7 @@ Esošie spraudņi tika atslēgti. </translation>
         <location filename="../gui/search/searchjobwidget.ui" line="210"/>
         <location filename="../gui/search/searchjobwidget.cpp" line="680"/>
         <source>Open description page</source>
-        <translation>Atvērt torrenta apraksta lapu</translation>
+        <translation>Atvērt apraksta lappusi</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="684"/>
@@ -10710,7 +10724,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="690"/>
         <source>Description page URL</source>
-        <translation>Apraksta lapas adresi</translation>
+        <translation>Apraksta lappuses URL</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="79"/>
@@ -10720,7 +10734,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="81"/>
         <source>Search has finished</source>
-        <translation>Meklēšana pabeigta.</translation>
+        <translation>Meklēšana pabeigta</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="83"/>
@@ -10740,12 +10754,12 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="139"/>
         <source>Engine</source>
-        <translation>Dzinējs</translation>
+        <translation>Meklētājs</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="140"/>
         <source>Engine URL</source>
-        <translation>Dzinēja URL</translation>
+        <translation>Meklētāja URL</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="141"/>
@@ -10777,12 +10791,12 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="745"/>
         <source>Resize columns</source>
-        <translation>Mainīt kolonnu izmērus</translation>
+        <translation>Mainīt kolonnu platumu</translation>
     </message>
     <message>
         <location filename="../gui/search/searchjobwidget.cpp" line="754"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
-        <translation>Pielāgot visu kolonnu izmērus attiecīgi to saturam</translation>
+        <translation>Pielāgot visu neslēpto kolonnu platumu to saturam</translation>
     </message>
     <message>
         <source>%1 of %2 shown (%3 hidden)</source>
@@ -10823,23 +10837,27 @@ Esošie spraudņi tika atslēgti. </translation>
         <source>Unknown</source>
         <translation>Nezināms</translation>
     </message>
+    <message>
+        <source>Results(xxx)</source>
+        <translation type="vanished">Rezultāti(xxx)</translation>
+    </message>
 </context>
 <context>
     <name>SearchPluginManager</name>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="240"/>
         <source>Unknown search engine plugin file format.</source>
-        <translation>Nezināms meklētāja spraudņa faila formāts.</translation>
+        <translation>Nezināms meklētāja spraudņa datnes formāts.</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="252"/>
         <source>A more recent version of this plugin is already installed.</source>
-        <translation>Šobrīd jau ir ieinstalēta šī  spraudņa jaunāka versija.</translation>
+        <translation>Jau ir instalēta jaunāka šī spraudņa versija.</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="329"/>
         <source>Plugin is not supported.</source>
-        <translation>Spraudnis nav atbalstīts</translation>
+        <translation>Spraudnis netiek atbalstīts.</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="405"/>
@@ -10854,7 +10872,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="413"/>
         <source>TV shows</source>
-        <translation>TV raidījumi</translation>
+        <translation>TV šovi</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="410"/>
@@ -10869,7 +10887,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="406"/>
         <source>Anime</source>
-        <translation>Animācija</translation>
+        <translation>Anime</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="412"/>
@@ -10884,22 +10902,22 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="250"/>
         <source>Same or newer version of search plugin is already installed. Plugin name: &quot;%1&quot;. Current version: %2. Incoming version: %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Jau ir instalēta tā pati vai jaunāka meklētāja spraudņa versija. Spraudņa nosaukums: „%1”. Pašreizējā versija: %2. Ienākošā versija: %3</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="287"/>
         <source>Search plugin installation failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Meklētāja spraudņa instalēšana neizdevās.</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="304"/>
         <source>Search plugin has been updated. Plugin name: &quot;%1&quot;. Version: %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Meklētāja spraudnis atjaunināts. Spraudņa nosaukums: „%1”. Versija: %2.</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="311"/>
         <source>Search plugin installation failed. Plugin name: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Meklētāja spraudņa instalēšana neizdevās. Spraudņa nosaukums: „%1”</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="407"/>
@@ -10909,33 +10927,33 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="522"/>
         <source>Update server is temporarily unavailable. %1</source>
-        <translation>Atjauninājumu serveris šobrīd nav pieejams. %1</translation>
+        <translation>Atjauninājumu serveris īslaicīgi nav pieejams. %1</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="542"/>
         <location filename="../base/search/searchpluginmanager.cpp" line="544"/>
         <source>Failed to download the plugin file. %1</source>
-        <translation>Neizdevās lejupielādēt spraudņa failu. %1</translation>
+        <translation>Neizdevās lejupielādēt spraudņa datni. %1</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="606"/>
         <source>Error occurred when fetching search engine capabilities. Error: &quot;%1&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Iegūstot meklētāja iespējas, radās kļūda. Kļūda: „%1”.</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="701"/>
         <source>Plugin &quot;%1&quot; is outdated, updating to version %2</source>
-        <translation>Spraudnis &quot;%1&quot; ir novecojis, atjauninām uz versiju %2</translation>
+        <translation>Spraudnis „%1” ir novecojis, atjaunina uz versiju %2</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="708"/>
         <source>Incorrect update info received for %1 out of %2 plugins.</source>
-        <translation>Par %1 no %2 spraudņiem saņemta kļūdaina atjauninājumu informācija. </translation>
+        <translation>Saņemta nepareiza atjauninājumu informācija %1 no %2 spraudņiem.</translation>
     </message>
     <message>
         <location filename="../base/search/searchpluginmanager.cpp" line="751"/>
         <source>Search plugin &apos;%1&apos; contains invalid version string (&apos;%2&apos;)</source>
-        <translation>Meklētāja spraudnis &apos;%1&apos; satur nederīgus datus par versiju (&apos;%22&apos;)</translation>
+        <translation>Meklētāja spraudnī „%1” ir nederīga versijas virkne („%2”)</translation>
     </message>
 </context>
 <context>
@@ -10948,7 +10966,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="29"/>
         <source>Installed search plugins:</source>
-        <translation>Ieinstalētie meklētāju spraudņi:</translation>
+        <translation>Instalētie meklētāju spraudņi:</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="52"/>
@@ -10963,23 +10981,23 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="62"/>
         <source>Url</source>
-        <translation>Adrese</translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="67"/>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="140"/>
         <source>Enabled</source>
-        <translation>Ieslēgts</translation>
+        <translation>Iespējots</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="80"/>
         <source>Warning: Be sure to comply with your country&apos;s copyright laws when downloading torrents from any of these search engines.</source>
-        <translation>Uzmanību: Pārliecinieties, ka ievērojat jūsu valsts autortiesību likumus, pirms lejupielādējat šajos meklētājos atrastos torrentus.</translation>
+        <translation>Brīdinājums: lejupielādējot torentus no jebkura no šiem meklētājiem, noteikti ievērojiet savas valsts autortiesību likumus.</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="95"/>
         <source>You can get new search engine plugins here: &lt;a href=&quot;https://plugins.qbittorrent.org&quot;&gt;https://plugins.qbittorrent.org&lt;/a&gt;</source>
-        <translation>Jūs varat atrast jaunus meklētāju spraudņus šeit: &lt;a href=&quot;https://plugins.qbittorrent.org&quot;&gt;https://plugins.qbittorrent.org&lt;/a&gt;</translation>
+        <translation>Jaunus meklētāju spraudņus var iegūt šeit: &lt;a href=&quot;https://plugins.qbittorrent.org&quot;&gt;https://plugins.qbittorrent.org&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="107"/>
@@ -10989,7 +11007,7 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="121"/>
         <source>Check for updates</source>
-        <translation>Meklēt atjauninājumus</translation>
+        <translation>Pārbaudīt atjauninājumus</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="128"/>
@@ -11025,18 +11043,18 @@ Esošie spraudņi tika atslēgti. </translation>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="222"/>
         <source>Some plugins could not be uninstalled because they are included in qBittorrent. Only the ones you added yourself can be uninstalled.
 Those plugins were disabled.</source>
-        <translation>Dažus spraudņus nav iespējams atinstalēt, jo tie ir iekļauti qBittorrent. Jūs varat atinstalēt tikai tos spraudņus, kurus pats ieinstalējāt.
-Esošie spraudņi tika atslēgti. </translation>
+        <translation>Dažus spraudņus nevar atinstalēt, jo tie ir iekļauti qBittorrent. Atinstalēt var tikai pašu pievienotos spraudņus.
+Šie spraudņi tika atspējoti.</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="224"/>
         <source>Uninstall success</source>
-        <translation>Atinstalācija veiksmīga</translation>
+        <translation>Atinstalēšana izdevās</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="224"/>
         <source>All selected plugins were uninstalled successfully</source>
-        <translation>Visi meklētāju spraudņi tika veiksmīgi atinstalēti</translation>
+        <translation>Visi atlasītie spraudņi tika veiksmīgi atinstalēti</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="347"/>
@@ -11044,7 +11062,7 @@ Esošie spraudņi tika atslēgti. </translation>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="469"/>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="501"/>
         <source>Search plugin update</source>
-        <translation>Meklētāju spraudņu atjaunināšana</translation>
+        <translation>Meklētāja spraudņa atjaunināšana</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="347"/>
@@ -11055,13 +11073,13 @@ Esošie spraudņi tika atslēgti. </translation>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="369"/>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="377"/>
         <source>New search engine plugin URL</source>
-        <translation>Jaunā meklētāja spraudņa adrese</translation>
+        <translation>Jaunā meklētāja spraudņa URL</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="370"/>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="378"/>
         <source>URL:</source>
-        <translation>Adrese:</translation>
+        <translation>URL:</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="375"/>
@@ -11071,42 +11089,42 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="375"/>
         <source>The link doesn&apos;t seem to point to a search engine plugin.</source>
-        <translation>Zem šīs saites netika atrasts neviens meklētāja spraudnis. </translation>
+        <translation>Šķiet, ka saite nenorāda uz meklētāja spraudni.</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="392"/>
         <source>Select search plugins</source>
-        <translation>Izvēlieties meklētāju spraudņus</translation>
+        <translation>Atlasiet meklētāju spraudņus</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="393"/>
         <source>qBittorrent search plugin</source>
-        <translation>qBittorrent meklēšanas spraudnis</translation>
+        <translation>qBittorrent meklētāja spraudnis</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="454"/>
         <source>All your plugins are already up to date.</source>
-        <translation>Visi jūsu spraudņi jau ir atjaunināti. </translation>
+        <translation>Visi spraudņi jau ir atjaunināti.</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="469"/>
         <source>Sorry, couldn&apos;t check for plugin updates. %1</source>
-        <translation>Atvainojiet, neizdevās sameklēt spraudņu atjauninājumus. %1</translation>
+        <translation>Diemžēl neizdevās pārbaudīt spraudņu atjauninājumus. %1</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="483"/>
         <source>Search plugin install</source>
-        <translation>Meklētāju spraudņu instalācija</translation>
+        <translation>Meklētāja spraudņa instalēšana</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="484"/>
         <source>Couldn&apos;t install &quot;%1&quot; search engine plugin. %2</source>
-        <translation>Neizdevās ieinstalēt &quot;%1&quot; meklētāja spraudni. %2</translation>
+        <translation>Neizdevās instalēt meklētāja spraudni „%1”. %2</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.cpp" line="502"/>
         <source>Couldn&apos;t update &quot;%1&quot; search engine plugin. %2</source>
-        <translation>Neizdevās atjaunināt &quot;%1&quot; meklētāja spraudni. %2</translation>
+        <translation>Neizdevās atjaunināt meklētāja spraudni „%1”. %2</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginselectdialog.ui" line="114"/>
@@ -11124,17 +11142,17 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <location filename="../gui/search/searchpluginsourcedialog.ui" line="26"/>
         <source>Search plugin source:</source>
-        <translation>Meklēt spraudņa avotu:</translation>
+        <translation>Meklētāja spraudņa avots:</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginsourcedialog.ui" line="35"/>
         <source>Local file</source>
-        <translation>Datorā</translation>
+        <translation>Lokāla datne</translation>
     </message>
     <message>
         <location filename="../gui/search/searchpluginsourcedialog.ui" line="42"/>
         <source>Web link</source>
-        <translation>Internetā</translation>
+        <translation>Tīmekļa saite</translation>
     </message>
 </context>
 <context>
@@ -11148,8 +11166,8 @@ Esošie spraudņi tika atslēgti. </translation>
     <message>
         <source>There aren&apos;t any search plugins installed.
 Click the &quot;Search plugins...&quot; button at the bottom right of the window to install some.</source>
-        <translation type="vanished">Nav atrasti uzinstalēti meklētāju spraudņi.
-Spiediet uz &quot;Meklētāju spraudņi...&quot; pogas, lai kādu uzinstalētu. </translation>
+        <translation type="vanished">Nav instalēts neviens meklētāja spraudnis.
+Lai kādu instalētu, noklikšķiniet uz pogas „Meklētāju spraudņi...” loga apakšējā labajā stūrī.</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.ui" line="160"/>
@@ -11164,7 +11182,7 @@ Spiediet uz &quot;Meklētāju spraudņi...&quot; pogas, lai kādu uzinstalētu. 
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="443"/>
         <source>Spaces in a search term may be protected by double quotes.</source>
-        <translation>Meklējot terminu ar atstarpēm, iekļaujiet to pēdiņās.</translation>
+        <translation>Atstarpes meklēšanas terminā var aizsargāt ar dubultpēdiņām.</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="445"/>
@@ -11176,7 +11194,7 @@ Spiediet uz &quot;Meklētāju spraudņi...&quot; pogas, lai kādu uzinstalētu. 
         <location filename="../gui/search/searchwidget.cpp" line="451"/>
         <source>&lt;b&gt;&amp;quot;foo bar&amp;quot;&lt;/b&gt;: search for &lt;b&gt;foo bar&lt;/b&gt;</source>
         <comment>Search phrase example, illustrates quotes usage, double quotedpair of space delimited words, the whole pair is highlighted</comment>
-        <translation>&lt;b&gt;&amp;quot;foo bar&amp;quot;&lt;/b&gt;: meklēs &lt;b&gt;foo bar&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;&amp;quot;foo bar&amp;quot;&lt;/b&gt;: meklē &lt;b&gt;foo bar&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="748"/>
@@ -11186,7 +11204,7 @@ Spiediet uz &quot;Meklētāju spraudņi...&quot; pogas, lai kādu uzinstalētu. 
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="747"/>
         <source>Only enabled</source>
-        <translation>Tikai ieslēgtie</translation>
+        <translation>Tikai iespējotie</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="208"/>
@@ -11198,7 +11216,7 @@ Spiediet uz &quot;Meklētāju spraudņi...&quot; pogas, lai kādu uzinstalētu. 
         <location filename="../gui/search/searchwidget.cpp" line="447"/>
         <source>&lt;b&gt;foo bar&lt;/b&gt;: search for &lt;b&gt;foo&lt;/b&gt; and &lt;b&gt;bar&lt;/b&gt;</source>
         <comment>Search phrase example, illustrates quotes usage, a pair of space delimited words, individual words are highlighted</comment>
-        <translation>&lt;b&gt;foo bar&lt;/b&gt;: meklēs &lt;b&gt;foo&lt;/b&gt; un &lt;b&gt;bar&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;foo bar&lt;/b&gt;: meklē &lt;b&gt;foo&lt;/b&gt; un &lt;b&gt;bar&lt;/b&gt;</translation>
     </message>
     <message>
         <source>Close tab</source>
@@ -11211,12 +11229,16 @@ Spiediet uz &quot;Meklētāju spraudņi...&quot; pogas, lai kādu uzinstalētu. 
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="749"/>
         <source>Select...</source>
-        <translation>Izvēlēties...</translation>
+        <translation>Atlasīt...</translation>
+    </message>
+    <message>
+        <source>Refresh tab</source>
+        <translation type="vanished">Atsvaidzināt cilni</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="1080"/>
         <source>Stop search</source>
-        <translation type="unfinished"></translation>
+        <translation>Apturēt meklēšanu</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="1127"/>
@@ -11228,22 +11250,22 @@ Spiediet uz &quot;Meklētāju spraudņi...&quot; pogas, lai kādu uzinstalētu. 
         <location filename="../gui/search/searchwidget.cpp" line="1127"/>
         <location filename="../gui/search/searchwidget.cpp" line="1206"/>
         <source>Please install Python to use the Search Engine.</source>
-        <translation>Lūdzu uzinstalējiet Python, lai lietotu meklētāju.</translation>
+        <translation>Lai izmantotu meklētāju, instalējiet Python.</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="1121"/>
         <source>Empty search pattern</source>
-        <translation>Ievadiet atslēgas vārdus</translation>
+        <translation>Tukšs meklēšanas šablons</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="1121"/>
         <source>Please type a search pattern first</source>
-        <translation>Lūdzu meklētājā ievadiet atslēgas vārdus</translation>
+        <translation>Vispirms ievadiet meklēšanas šablonu</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.ui" line="153"/>
         <source>Stop</source>
-        <translation>Pārtraukt</translation>
+        <translation>Apturēt</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.ui" line="45"/>
@@ -11308,32 +11330,32 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="1221"/>
         <source>Failed to load Search UI saved state data. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation>Neizdevās ielādēt Meklēšanas UI saglabāto stāvokļa datus. Fails: &quot;%1&quot;. Kļūda: &quot;%2&quot;</translation>
+        <translation>Neizdevās ielādēt meklēšanas saskarnes saglabātā stāvokļa datus. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="1242"/>
         <source>Failed to load saved search results. Tab: &quot;%1&quot;. File: &quot;%2&quot;. Error: &quot;%3&quot;</source>
-        <translation>Neizdevās ielādēt saglabātos meklēšanas rezultātus. Cilne: &quot;%1&quot;. Fails: &quot;%2&quot;. Kļūda: &quot;%3&quot;</translation>
+        <translation>Neizdevās ielādēt saglabātos meklēšanas rezultātus. Cilne: „%1”. Datne: „%2”. Kļūda: „%3”</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="1274"/>
         <source>Failed to save Search UI state. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation>Neizdevās saglabāt Meklēšanas UI stāvokli. Fails: &quot;%1&quot;. Kļūda: &quot;%2&quot;</translation>
+        <translation>Neizdevās saglabāt meklēšanas saskarnes stāvokli. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="1306"/>
         <source>Failed to save search results. Tab: &quot;%1&quot;. File: &quot;%2&quot;. Error: &quot;%3&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās saglabāt meklēšanas rezultātus. Cilne: „%1”. Datne: „%2”. Kļūda: „%3”</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="1322"/>
         <source>Failed to load Search UI history. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās ielādēt meklēšanas saskarnes vēsturi. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../gui/search/searchwidget.cpp" line="1336"/>
         <source>Failed to save search history. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās saglabāt meklēšanas vēsturi. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
 </context>
 <context>
@@ -11341,22 +11363,22 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../base/settingsstorage.cpp" line="149"/>
         <source>Detected unclean program exit. Using fallback file to restore settings: %1</source>
-        <translation>Programma netika droši aizvērta. Izmantojam kopijas, lai atjaunotu iestatījumus: %1</translation>
+        <translation>Konstatēta nekorekta programmas iziešana. Iestatījumu atjaunošanai izmanto rezerves datni: %1</translation>
     </message>
     <message>
         <location filename="../base/settingsstorage.cpp" line="198"/>
         <source>An access error occurred while trying to write the configuration file.</source>
-        <translation>Piekļuves kļūda mēģinot rakstīt konfigurācijas failā.</translation>
+        <translation>Mēģinot rakstīt konfigurācijas datnē, radās piekļuves kļūda.</translation>
     </message>
     <message>
         <location filename="../base/settingsstorage.cpp" line="201"/>
         <source>A format error occurred while trying to write the configuration file.</source>
-        <translation>Formāta kļūda mēģinot rakstīt konfigurācijas failā.</translation>
+        <translation>Mēģinot rakstīt konfigurācijas datnē, radās formāta kļūda.</translation>
     </message>
     <message>
         <location filename="../base/settingsstorage.cpp" line="204"/>
         <source>An unknown error occurred while trying to write the configuration file.</source>
-        <translation>Radās nezināma kļūda, mēģinot rakstīt konfigurācijas failā.</translation>
+        <translation>Mēģinot rakstīt konfigurācijas datnē, radās nezināma kļūda.</translation>
     </message>
 </context>
 <context>
@@ -11367,84 +11389,84 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
         <translation>Vairs nerādīt</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="118"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="112"/>
         <source>qBittorrent will now exit.</source>
-        <translation>qBittorrent klients tagad tiks aizvērts.</translation>
+        <translation>qBittorrent tagad beigs darbu.</translation>
+    </message>
+    <message>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="113"/>
+        <source>E&amp;xit Now</source>
+        <translation>&amp;Iziet tūlīt</translation>
+    </message>
+    <message>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="114"/>
+        <source>Exit confirmation</source>
+        <translation>Iziešanas apstiprinājums</translation>
+    </message>
+    <message>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="117"/>
+        <source>The computer is going to shutdown.</source>
+        <translation>Dators tiks izslēgts.</translation>
+    </message>
+    <message>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="118"/>
+        <source>&amp;Shutdown Now</source>
+        <translation>&amp;Izslēgt tūlīt</translation>
     </message>
     <message>
         <location filename="../gui/shutdownconfirmdialog.cpp" line="119"/>
-        <source>E&amp;xit Now</source>
-        <translation>Aizvērt tagad</translation>
+        <source>Shutdown confirmation</source>
+        <translation>Izslēgšanas apstiprinājums</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="120"/>
-        <source>Exit confirmation</source>
-        <translation>Aizvēršanas apstiprināšana</translation>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="122"/>
+        <source>The computer is going to enter suspend mode.</source>
+        <translation>Dators tiks iesnaudināts.</translation>
     </message>
     <message>
         <location filename="../gui/shutdownconfirmdialog.cpp" line="123"/>
-        <source>The computer is going to shutdown.</source>
-        <translation>Dators tagad tiks izslēgts.</translation>
+        <source>&amp;Suspend Now</source>
+        <translation>&amp;Iesnaudināt tūlīt</translation>
     </message>
     <message>
         <location filename="../gui/shutdownconfirmdialog.cpp" line="124"/>
-        <source>&amp;Shutdown Now</source>
-        <translation>Izslēgt tagad</translation>
+        <source>Suspend confirmation</source>
+        <translation>Iesnaudināšanas apstiprinājums</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="125"/>
-        <source>Shutdown confirmation</source>
-        <translation>Izslēgšanas apstiprināšana</translation>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="127"/>
+        <source>The computer is going to enter hibernation mode.</source>
+        <translation>Dators tiks hibernēts.</translation>
     </message>
     <message>
         <location filename="../gui/shutdownconfirmdialog.cpp" line="128"/>
-        <source>The computer is going to enter suspend mode.</source>
-        <translation>Dators tiks pārslēgts miega režīmā.</translation>
+        <source>&amp;Hibernate Now</source>
+        <translation>&amp;Hibernēt tūlīt</translation>
     </message>
     <message>
         <location filename="../gui/shutdownconfirmdialog.cpp" line="129"/>
-        <source>&amp;Suspend Now</source>
-        <translation>Pārslēgties miega režīmā</translation>
+        <source>Hibernate confirmation</source>
+        <translation>Hibernēšanas apstiprinājums</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="130"/>
-        <source>Suspend confirmation</source>
-        <translation>Miega režīma apstiprināšana</translation>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="132"/>
+        <source>The computer is going to reboot.</source>
+        <translation>Dators tiks pārstartēts.</translation>
     </message>
     <message>
         <location filename="../gui/shutdownconfirmdialog.cpp" line="133"/>
-        <source>The computer is going to enter hibernation mode.</source>
-        <translation>Dators tiks pārslēgts hibernācijas režīmā.</translation>
+        <source>&amp;Reboot Now</source>
+        <translation>&amp;Pārstartēt tūlīt</translation>
     </message>
     <message>
         <location filename="../gui/shutdownconfirmdialog.cpp" line="134"/>
-        <source>&amp;Hibernate Now</source>
-        <translation>Pārslēgties hibernācijas režīmā</translation>
-    </message>
-    <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="135"/>
-        <source>Hibernate confirmation</source>
-        <translation>Hibernācijas režīma apstiprināšana</translation>
-    </message>
-    <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="138"/>
-        <source>The computer is going to reboot.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="139"/>
-        <source>&amp;Reboot Now</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="140"/>
         <source>Reboot confirmation</source>
-        <translation type="unfinished"></translation>
+        <translation>Pārstartēšanas apstiprinājums</translation>
     </message>
     <message>
-        <location filename="../gui/shutdownconfirmdialog.cpp" line="150"/>
+        <location filename="../gui/shutdownconfirmdialog.cpp" line="144"/>
         <source>You can cancel the action within %1 seconds.</source>
-        <translation>Jūs varat atcelt izvēli %1 sekundēs.</translation>
+        <translation>Darbību var atcelt %1 sekunžu laikā.</translation>
     </message>
 </context>
 <context>
@@ -11452,18 +11474,18 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/speedlimitdialog.ui" line="14"/>
         <source>Global Speed Limits</source>
-        <translation>Atļautie Kopējie ātrumi</translation>
+        <translation>Globālie ātruma ierobežojumi</translation>
     </message>
     <message>
         <location filename="../gui/speedlimitdialog.ui" line="20"/>
         <source>Speed limits</source>
-        <translation>Ātrumu ierobežojumi</translation>
+        <translation>Ātruma ierobežojumi</translation>
     </message>
     <message>
         <location filename="../gui/speedlimitdialog.ui" line="33"/>
         <location filename="../gui/speedlimitdialog.ui" line="109"/>
         <source>Upload:</source>
-        <translation>Augšupielāde: </translation>
+        <translation>Augšupielāde:</translation>
     </message>
     <message>
         <location filename="../gui/speedlimitdialog.ui" line="47"/>
@@ -11479,7 +11501,7 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
         <location filename="../gui/speedlimitdialog.ui" line="126"/>
         <location filename="../gui/speedlimitdialog.ui" line="156"/>
         <source> KiB/s</source>
-        <translation>KiB/s</translation>
+        <translation> KiB/s</translation>
     </message>
     <message>
         <location filename="../gui/speedlimitdialog.ui" line="63"/>
@@ -11490,7 +11512,7 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/speedlimitdialog.ui" line="96"/>
         <source>Alternative speed limits</source>
-        <translation>Alternatīvie ātrumu ierobežojumi</translation>
+        <translation>Alternatīvie ātruma ierobežojumi</translation>
     </message>
 </context>
 <context>
@@ -11508,42 +11530,42 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/properties/speedplotview.cpp" line="182"/>
         <source>Payload Upload</source>
-        <translation>Lietotāju datu augšupielāde</translation>
+        <translation>Lietderīgo datu augšupielāde</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedplotview.cpp" line="183"/>
         <source>Payload Download</source>
-        <translation>Lietotāju datu lejupielāde</translation>
+        <translation>Lietderīgo datu lejupielāde</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedplotview.cpp" line="187"/>
         <source>Overhead Upload</source>
-        <translation>Administratīvo datu augšupielāde</translation>
+        <translation>Papildslodzes augšupielāde</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedplotview.cpp" line="188"/>
         <source>Overhead Download</source>
-        <translation>Administratīvo datu lejupielāde</translation>
+        <translation>Papildslodzes lejupielāde</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedplotview.cpp" line="192"/>
         <source>DHT Upload</source>
-        <translation>Augšupielāde DHT tīklā</translation>
+        <translation>DHT augšupielāde</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedplotview.cpp" line="193"/>
         <source>DHT Download</source>
-        <translation>Lejupielāde DHT tīklā</translation>
+        <translation>DHT lejupielāde</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedplotview.cpp" line="197"/>
         <source>Tracker Upload</source>
-        <translation>Augšupielāde trakeros</translation>
+        <translation>Trakeru augšupielāde</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedplotview.cpp" line="198"/>
         <source>Tracker Download</source>
-        <translation>Lejupielāde trakeros</translation>
+        <translation>Trakeru lejupielāde</translation>
     </message>
 </context>
 <context>
@@ -11576,7 +11598,7 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/properties/speedwidget.cpp" line="107"/>
         <source>Select Graphs</source>
-        <translation>Izvēlēties diagrammas</translation>
+        <translation>Atlasīt grafikus</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedwidget.cpp" line="85"/>
@@ -11606,42 +11628,42 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/properties/speedwidget.cpp" line="87"/>
         <source>Payload Upload</source>
-        <translation>Lietotāju datu augšupielāde</translation>
+        <translation>Lietderīgo datu augšupielāde</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedwidget.cpp" line="88"/>
         <source>Payload Download</source>
-        <translation>Lietotāju datu lejupielāde</translation>
+        <translation>Lietderīgo datu lejupielāde</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedwidget.cpp" line="89"/>
         <source>Overhead Upload</source>
-        <translation>Administratīvo datu augšupielāde</translation>
+        <translation>Papildslodzes augšupielāde</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedwidget.cpp" line="90"/>
         <source>Overhead Download</source>
-        <translation>Administratīvo datu lejupielāde</translation>
+        <translation>Papildslodzes lejupielāde</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedwidget.cpp" line="91"/>
         <source>DHT Upload</source>
-        <translation>Augšupielāde DHT tīklā</translation>
+        <translation>DHT augšupielāde</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedwidget.cpp" line="92"/>
         <source>DHT Download</source>
-        <translation>Lejupielāde DHT tīklā</translation>
+        <translation>DHT lejupielāde</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedwidget.cpp" line="93"/>
         <source>Tracker Upload</source>
-        <translation>Augšupielāde trakeros</translation>
+        <translation>Trakeru augšupielāde</translation>
     </message>
     <message>
         <location filename="../gui/properties/speedwidget.cpp" line="94"/>
         <source>Tracker Download</source>
-        <translation>Lejupielāde trakeros</translation>
+        <translation>Trakeru lejupielāde</translation>
     </message>
 </context>
 <context>
@@ -11649,7 +11671,7 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/stacktracedialog.ui" line="14"/>
         <source>Crash info</source>
-        <translation>Informācija par kļūmi</translation>
+        <translation>Avārijas informācija</translation>
     </message>
 </context>
 <context>
@@ -11665,12 +11687,12 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation type="vanished">Kešatmiņa:</translation>
+        <translation type="vanished">Kešatmiņas statistika</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.cpp" line="352"/>
         <source>Read cache hits:</source>
-        <translation>Veiksmīga piekļuve buferim:</translation>
+        <translation>Lasīšanas kešatmiņas trāpījumi:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.cpp" line="347"/>
@@ -11678,35 +11700,43 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
         <translation>Vidējais laiks rindā:</translation>
     </message>
     <message>
+        <source>The time it takes from receiving a request from a peer until we&apos;re sending the response back on the socket</source>
+        <translation type="vanished">Laiks no pieprasījuma saņemšanas no dalībnieka līdz brīdim, kad atbilde tiek sūtīta atpakaļ caur ligzdu</translation>
+    </message>
+    <message>
         <location filename="../gui/statsdialog.cpp" line="349"/>
         <source>Request latency:</source>
-        <translation type="unfinished"></translation>
+        <translation>Pieprasījuma latentums:</translation>
+    </message>
+    <message>
+        <source>Tracker statistics</source>
+        <translation type="vanished">Trakeru statistika</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.cpp" line="357"/>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished"></translation>
+        <translation>Rindā gaidošie paziņojumi trakeriem:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.cpp" line="294"/>
         <source>Connected peers:</source>
-        <translation>Pievienotie koplietotāji:</translation>
+        <translation>Savienotie dalībnieki:</translation>
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation type="vanished">Kopējā Lejup/Augšup attiecība:</translation>
+        <translation type="vanished">Kopējā došanas attiecība:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation type="vanished">Kopējais lejupielādes daudzums:</translation>
+        <translation type="vanished">Kopējā lejupielāde:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation type="vanished">Izmesti šajā sesijā:</translation>
+        <translation type="vanished">Sesijas zudumi:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation type="vanished">Kopējais augšupielādes daudzums:</translation>
+        <translation type="vanished">Kopējā augšupielāde:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.cpp" line="350"/>
@@ -11720,24 +11750,20 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/statsdialog.cpp" line="346"/>
         <source>Queued I/O jobs:</source>
-        <translation>I/O darbības rindā:</translation>
+        <translation>Rindā gaidošie I/O darbi:</translation>
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation type="vanished">Kešatmiņas rakstīšanas noslodze:</translation>
+        <translation type="vanished">Rakstīšanas kešatmiņas pārslodze:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation type="vanished">Kešatmiņas lasīšanas noslodze:</translation>
+        <translation type="vanished">Lasīšanas kešatmiņas pārslodze:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.cpp" line="348"/>
         <source>Total queued size:</source>
         <translation>Kopējais rindas izmērs:</translation>
-    </message>
-    <message>
-        <source>%1 ms</source>
-        <translation type="vanished">%1 ms</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.cpp" line="174"/>
@@ -11946,7 +11972,7 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/statsdialog.cpp" line="536"/>
         <source>%1 μs</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 μs</translation>
     </message>
 </context>
 <context>
@@ -11960,29 +11986,29 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
         <location filename="../gui/statusbar.cpp" line="81"/>
         <location filename="../gui/statusbar.cpp" line="242"/>
         <source>No direct connections. This may indicate network configuration problems.</source>
-        <translation>Nav tieša savienojuma. Tas var norādīt uz nepareizi nokonfigurētu tīkla savienojumu.</translation>
+        <translation>Nav tiešu savienojumu. Tas var liecināt par tīkla konfigurācijas problēmām.</translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="102"/>
         <source>Free space: N/A</source>
-        <translation type="unfinished"></translation>
+        <translation>Brīvā vieta: —</translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="106"/>
         <location filename="../gui/statusbar.cpp" line="279"/>
         <source>External IP: N/A</source>
-        <translation type="unfinished"></translation>
+        <translation>Ārējā IP adrese: —</translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="110"/>
         <location filename="../gui/statusbar.cpp" line="254"/>
         <source>DHT: %1 nodes</source>
-        <translation>DHT: %1 serveri</translation>
+        <translation>DHT: %1 mezgli</translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="207"/>
         <source>qBittorrent needs to be restarted!</source>
-        <translation>qBittorrent ir nepieciešams restarts!</translation>
+        <translation>qBittorrent ir jāpārstartē!</translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="227"/>
@@ -11994,37 +12020,37 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/statusbar.cpp" line="227"/>
         <source>Offline. This usually means that qBittorrent failed to listen on the selected port for incoming connections.</source>
-        <translation>Atslēdzies. Tas parasti nozīmē to, ka qBittorrent neizdevās izveidot kontaktu ar ienākošo savienojumu portu. </translation>
+        <translation>Bezsaistē. Parasti tas nozīmē, ka qBittorrent neizdevās klausīties izvēlētajā portā ienākošos savienojumus.</translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="236"/>
         <source>Online</source>
-        <translation>Pieslēdzies. Tas parasti nozīmē, ka vajadzīgie porti ir atvērti un viss strādā kā nākas. </translation>
+        <translation>Tiešsaistē</translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="265"/>
         <source>Free space: </source>
-        <translation type="unfinished"></translation>
+        <translation>Brīvā vieta: </translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="285"/>
         <source>External IPs: %1, %2</source>
-        <translation>Publiskās IP adreses: %1, %2</translation>
+        <translation>Ārējās IP adreses: %1, %2</translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="287"/>
         <source>External IP: %1%2</source>
-        <translation>Publiskā IP adrese: %1%2</translation>
+        <translation>Ārējā IP adrese: %1%2</translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="337"/>
         <source>Click to switch to alternative speed limits</source>
-        <translation>Klikšķiniet šeit, lai pielietotu alternatīvos ielādes ātrumus</translation>
+        <translation>Noklikšķiniet, lai pārslēgtos uz alternatīvajiem ātruma ierobežojumiem</translation>
     </message>
     <message>
         <location filename="../gui/statusbar.cpp" line="331"/>
         <source>Click to switch to regular speed limits</source>
-        <translation>Klikšķiniet šeit, lai pielietotu regulāros ielādes ātrumus</translation>
+        <translation>Noklikšķiniet, lai pārslēgtos uz parastajiem ātruma ierobežojumiem</translation>
     </message>
 </context>
 <context>
@@ -12043,7 +12069,7 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="53"/>
         <source>Seeding (0)</source>
-        <translation>Augšupielādē (0)</translation>
+        <translation>Dod (0)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="56"/>
@@ -12053,12 +12079,12 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="59"/>
         <source>Running (0)</source>
-        <translation type="unfinished"></translation>
+        <translation>Darbojas (0)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="62"/>
         <source>Stopped (0)</source>
-        <translation>Apstādināti (0)</translation>
+        <translation>Apturēti (0)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="65"/>
@@ -12078,12 +12104,12 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="74"/>
         <source>Stalled Uploading (0)</source>
-        <translation>Apstājušās Augšupielādes (0)</translation>
+        <translation>Apstājusies augšupielāde (0)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="77"/>
         <source>Stalled Downloading (0)</source>
-        <translation>Apstājušās Lejupielādes (0)</translation>
+        <translation>Apstājusies lejupielāde (0)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="80"/>
@@ -12098,7 +12124,7 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="86"/>
         <source>Errored (0)</source>
-        <translation>Kļūdaini (0)</translation>
+        <translation>Ar kļūdām (0)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="164"/>
@@ -12113,7 +12139,7 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="166"/>
         <source>Seeding (%1)</source>
-        <translation>Augšupielādē (%1)</translation>
+        <translation>Dod (%1)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="167"/>
@@ -12123,27 +12149,27 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="168"/>
         <source>Running (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Darbojas (%1)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="169"/>
         <source>Stopped (%1)</source>
-        <translation>Apstādināti (%1)</translation>
+        <translation>Apturēti (%1)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="219"/>
         <source>Start torrents</source>
-        <translation>Palaistie torrenti</translation>
+        <translation>Sākt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="221"/>
         <source>Force start torrents</source>
-        <translation type="unfinished"></translation>
+        <translation>Piespiedu kārtā sākt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="223"/>
         <source>Stop torrents</source>
-        <translation>Apstādinātie torrenti</translation>
+        <translation>Apturēt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="176"/>
@@ -12153,7 +12179,7 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="225"/>
         <source>Remove torrents</source>
-        <translation>Dzēst torrentus</translation>
+        <translation>Noņemt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="170"/>
@@ -12173,12 +12199,12 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="173"/>
         <source>Stalled Uploading (%1)</source>
-        <translation>Apstājušās Augšupielādes (%1)</translation>
+        <translation>Apstājusies augšupielāde (%1)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="174"/>
         <source>Stalled Downloading (%1)</source>
-        <translation>Apstājušās Lejupielādes (%1)</translation>
+        <translation>Apstājusies lejupielāde (%1)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="175"/>
@@ -12188,7 +12214,7 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/transferlistfilters/statusfilterwidget.cpp" line="177"/>
         <source>Errored (%1)</source>
-        <translation>Kļūdaini (%1)</translation>
+        <translation>Ar kļūdām (%1)</translation>
     </message>
 </context>
 <context>
@@ -12196,7 +12222,7 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/transferlistfilters/tagfiltermodel.cpp" line="146"/>
         <source>Tags</source>
-        <translation>Atzīmes</translation>
+        <translation>Birkas</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/tagfiltermodel.cpp" line="114"/>
@@ -12206,7 +12232,7 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/transferlistfilters/tagfiltermodel.cpp" line="116"/>
         <source>Untagged</source>
-        <translation>Bez atzīmes</translation>
+        <translation>Bez birkas</translation>
     </message>
 </context>
 <context>
@@ -12214,42 +12240,42 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="107"/>
         <source>Add tag...</source>
-        <translation>Pievienot atzīmi...</translation>
+        <translation>Pievienot birku...</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="113"/>
         <source>Remove tag</source>
-        <translation>Dzēst atzīmi</translation>
+        <translation>Noņemt birku</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="117"/>
         <source>Remove unused tags</source>
-        <translation>Dzēst neizmantotās atzīmes</translation>
+        <translation>Noņemt neizmantotās birkas</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="126"/>
         <source>Remove torrents</source>
-        <translation>Dzēst torrentus</translation>
+        <translation>Noņemt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="120"/>
         <source>Start torrents</source>
-        <translation>Palaistie torrenti</translation>
+        <translation>Sākt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="122"/>
         <source>Force start torrents</source>
-        <translation type="unfinished"></translation>
+        <translation>Piespiedu kārtā sākt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="124"/>
         <source>Stop torrents</source>
-        <translation>Apstādinātie torrenti</translation>
+        <translation>Apturēt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="169"/>
         <source>Tag:</source>
-        <translation>Atzīme:</translation>
+        <translation>Birka:</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="169"/>
@@ -12259,22 +12285,22 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="176"/>
         <source>Invalid tag name</source>
-        <translation>Nederīgs Atzīmes nosaukums</translation>
+        <translation>Nederīgs birkas nosaukums</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="177"/>
         <source>Tag name &apos;%1&apos; is invalid</source>
-        <translation>Atzīmes nosaukums &apos;%1&apos; nav derīgs</translation>
+        <translation>Birkas nosaukums „%1” nav derīgs</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="193"/>
         <source>Tag exists</source>
-        <translation>Kļūda nosaukumā</translation>
+        <translation>Birka pastāv</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/tagfilterwidget.cpp" line="193"/>
         <source>Tag name already exists.</source>
-        <translation>Atzīme ar šādu nosaukumu jau pastāv.</translation>
+        <translation>Birka ar šādu nosaukumu jau pastāv.</translation>
     </message>
 </context>
 <context>
@@ -12282,7 +12308,7 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/torrentcategorydialog.ui" line="14"/>
         <source>Torrent Category Properties</source>
-        <translation>Torrentu kategorijas īpašības</translation>
+        <translation>Torentu kategorijas īpašības</translation>
     </message>
     <message>
         <location filename="../gui/torrentcategorydialog.ui" line="35"/>
@@ -12292,17 +12318,17 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/torrentcategorydialog.ui" line="64"/>
         <source>Save path for incomplete torrents:</source>
-        <translation>Saglabāšanas vieta nepabeigtiem torrentiem:</translation>
+        <translation>Nepabeigto torentu saglabāšanas vieta:</translation>
     </message>
     <message>
         <location filename="../gui/torrentcategorydialog.ui" line="72"/>
         <source>Use another path for incomplete torrents:</source>
-        <translation>Izmantot citu vietu nepabeigtiem torrentiem:</translation>
+        <translation>Izmantot citu vietu nepabeigtiem torentiem:</translation>
     </message>
     <message>
         <location filename="../gui/torrentcategorydialog.ui" line="83"/>
         <source>Default</source>
-        <translation>Noklusētais</translation>
+        <translation>Noklusējums</translation>
     </message>
     <message>
         <location filename="../gui/torrentcategorydialog.ui" line="88"/>
@@ -12317,12 +12343,12 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/torrentcategorydialog.ui" line="124"/>
         <source>Path:</source>
-        <translation>Vieta:</translation>
+        <translation>Ceļš:</translation>
     </message>
     <message>
         <location filename="../gui/torrentcategorydialog.ui" line="146"/>
         <source>Torrent share limits</source>
-        <translation>Torrenta dalīšanas ierobežojumi</translation>
+        <translation>Torenta došanas ierobežojumi</translation>
     </message>
     <message>
         <location filename="../gui/torrentcategorydialog.ui" line="45"/>
@@ -12332,12 +12358,12 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
     <message>
         <location filename="../gui/torrentcategorydialog.cpp" line="49"/>
         <source>Choose save path</source>
-        <translation>Izvēlieties vietu, kur saglabāt</translation>
+        <translation>Izvēlieties saglabāšanas vietu</translation>
     </message>
     <message>
         <location filename="../gui/torrentcategorydialog.cpp" line="52"/>
         <source>Choose download path</source>
-        <translation>Izvēlies saglabāšanas vietu</translation>
+        <translation>Izvēlieties lejupielādes vietu</translation>
     </message>
     <message>
         <location filename="../gui/torrentcategorydialog.cpp" line="90"/>
@@ -12354,21 +12380,21 @@ Lai instalētu, noklikšķiniet uz pogas „Meklēšanas spraudņi...” loga au
         <source>Category name cannot contain &apos;\&apos;.
 Category name cannot start/end with &apos;/&apos;.
 Category name cannot contain &apos;//&apos; sequence.</source>
-        <translation>Kategorijas nosaukums nedrīkst saturēt &apos;\&apos;.
-Kategorijas nosaukums nedrīkst sākties vai beigties ar &apos;/&apos;.
-Kategorijas nosaukums nedrīkst saturēt &apos;//&apos; simbolus.</translation>
+        <translation>Kategorijas nosaukumā nedrīkst būt „\”.
+Kategorijas nosaukums nedrīkst sākties/beigties ar „/”.
+Kategorijas nosaukumā nedrīkst būt virkne „//”.</translation>
     </message>
     <message>
         <location filename="../gui/torrentcategorydialog.cpp" line="108"/>
         <source>Category creation error</source>
-        <translation>Kļūda nosaukumā</translation>
+        <translation>Kategorijas izveides kļūda</translation>
     </message>
     <message>
         <location filename="../gui/torrentcategorydialog.cpp" line="109"/>
         <source>Category with the given name already exists.
 Please choose a different name and try again.</source>
-        <translation>Kategorija ar šādu nosaukumu jau pastāv.
-Lūdzu izvēlieties citu nosaukumu.</translation>
+        <translation>Kategorija ar šo nosaukumu jau pastāv.
+Izvēlieties citu nosaukumu un mēģiniet vēlreiz.</translation>
     </message>
 </context>
 <context>
@@ -12383,7 +12409,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/torrentcontentitemdelegate.cpp" line="80"/>
         <source>Normal</source>
         <comment>Normal (priority)</comment>
-        <translation>Normāla</translation>
+        <translation>Parasta</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentitemdelegate.cpp" line="81"/>
@@ -12395,7 +12421,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/torrentcontentitemdelegate.cpp" line="82"/>
         <source>Maximum</source>
         <comment>Maximum (priority)</comment>
-        <translation>Augstākā</translation>
+        <translation>Maksimālā</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentitemdelegate.cpp" line="88"/>
@@ -12409,37 +12435,37 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.ui" line="14"/>
         <source>Manage Torrent Content</source>
-        <translation type="unfinished"></translation>
+        <translation>Pārvaldīt torenta saturu</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.ui" line="35"/>
         <source>Common path:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopējais ceļš:</translation>
     </message>
     <message numerus="yes">
         <location filename="../gui/torrentcontentlayoutdialog.cpp" line="122"/>
         <source>There are %n more renaming error(s).</source>
         <comment>There are 5 more renaming errors.</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Ir vēl %n pārdēvēšanas kļūda.</numerusform>
+            <numerusform>Ir vēl %n pārdēvēšanas kļūdas.</numerusform>
+            <numerusform>Ir vēl %n pārdēvēšanas kļūdu.</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.cpp" line="126"/>
         <source>Rename error</source>
-        <translation>Kļūda pārdēvēšanā</translation>
+        <translation>Pārdēvēšanas kļūda</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.cpp" line="156"/>
         <source>Resize columns</source>
-        <translation>Mainīt kolonnu izmērus</translation>
+        <translation>Mainīt kolonnu platumu</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentlayoutdialog.cpp" line="166"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
-        <translation>Pielāgot visu kolonnu izmērus attiecīgi to saturam</translation>
+        <translation>Pielāgot visu neslēpto kolonnu platumu to saturam</translation>
     </message>
 </context>
 <context>
@@ -12447,7 +12473,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcontentlayoutmodel.cpp" line="59"/>
         <source>Index</source>
-        <translation type="unfinished"></translation>
+        <translation>Indekss</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentlayoutmodel.cpp" line="62"/>
@@ -12465,7 +12491,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Progress</source>
-        <translation>Pabeigti</translation>
+        <translation>Progress</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
@@ -12475,7 +12501,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
         <source>Remaining</source>
-        <translation>Atlikuši</translation>
+        <translation>Atlicis</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentmodel.cpp" line="185"/>
@@ -12490,15 +12516,15 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcontentmodel.cpp" line="323"/>
         <source>The name is invalid: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nosaukums nav derīgs: „%1”</translation>
     </message>
     <message numerus="yes">
-        <location filename="../gui/torrentcontentmodel.cpp" line="791"/>
+        <location filename="../gui/torrentcontentmodel.cpp" line="804"/>
         <source>Failed to rename folder &apos;%1&apos; to &apos;%2&apos;. There are %n file(s) left in the old folder.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Neizdevās pārdēvēt mapi „%1” par „%2”. Vecajā mapē palikusi %n datne.</numerusform>
+            <numerusform>Neizdevās pārdēvēt mapi „%1” par „%2”. Vecajā mapē palikušas %n datnes.</numerusform>
+            <numerusform>Neizdevās pārdēvēt mapi „%1” par „%2”. Vecajā mapē palicis %n datņu.</numerusform>
         </translation>
     </message>
 </context>
@@ -12526,18 +12552,18 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/torrentcontentmodelitem.cpp" line="115"/>
         <source>Maximum</source>
         <comment>Maximum (priority)</comment>
-        <translation>Augstākā</translation>
+        <translation>Maksimālā</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentmodelitem.cpp" line="117"/>
         <source>Normal</source>
         <comment>Normal (priority)</comment>
-        <translation>Normāla</translation>
+        <translation>Parasta</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentmodelitem.cpp" line="131"/>
         <source>N/A</source>
-        <translation>Nav zināms</translation>
+        <translation>—</translation>
     </message>
 </context>
 <context>
@@ -12545,7 +12571,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="92"/>
         <source>Rename error</source>
-        <translation>Kļūda pārdēvēšanā</translation>
+        <translation>Pārdēvēšanas kļūda</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="291"/>
@@ -12565,27 +12591,27 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="410"/>
         <source>Resize columns</source>
-        <translation>Pielāgot kolonnu izmērus</translation>
+        <translation>Mainīt kolonnu platumu</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="420"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
-        <translation>Pielāgot visu kolonnu izmērus attiecīgi to saturam</translation>
+        <translation>Pielāgot visu neslēpto kolonnu platumu to saturam</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="446"/>
         <source>Open</source>
-        <translation>Atvērt failu</translation>
+        <translation>Atvērt</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="448"/>
         <source>Open containing folder</source>
-        <translation>Atvērt failu atrašanās vietu</translation>
+        <translation>Atvērt saturošo mapi</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="450"/>
         <source>Copy path</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopēt ceļu</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="453"/>
@@ -12595,7 +12621,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="457"/>
         <source>Batch rename...</source>
-        <translation type="unfinished"></translation>
+        <translation>Pārdēvēt grupveidā...</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="461"/>
@@ -12610,7 +12636,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="466"/>
         <source>Normal</source>
-        <translation>Normāla</translation>
+        <translation>Parasta</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="470"/>
@@ -12620,12 +12646,12 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="474"/>
         <source>Maximum</source>
-        <translation>Augstākā</translation>
+        <translation>Maksimālā</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="479"/>
         <source>By shown file order</source>
-        <translation>Pēc redzamās failu secības</translation>
+        <translation>Pēc redzamās datņu secības</translation>
     </message>
     <message>
         <location filename="../gui/torrentcontentwidget.cpp" line="421"/>
@@ -12643,17 +12669,17 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../webui/api/torrentcreatorcontroller.cpp" line="156"/>
         <source>Too many active tasks</source>
-        <translation>Pārāk daudz aktīvu darbību</translation>
+        <translation>Pārāk daudz aktīvu uzdevumu</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentcreatorcontroller.cpp" line="244"/>
         <source>Torrent creation is still unfinished.</source>
-        <translation>Torrenta izveide vēl nav pabeigta.</translation>
+        <translation>Torenta izveide vēl nav pabeigta.</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentcreatorcontroller.cpp" line="247"/>
         <source>Torrent creation failed.</source>
-        <translation>Torrenta izveida neizdevās.</translation>
+        <translation>Torenta izveide neizdevās.</translation>
     </message>
 </context>
 <context>
@@ -12661,34 +12687,34 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="17"/>
         <source>Torrent Creator</source>
-        <translation>Torrentu veidotājs</translation>
+        <translation>Torentu veidotājs</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="56"/>
         <source>Select file/folder to share</source>
-        <translation>Izvēlieties failu vai mapi, kuru pievienot torrentam</translation>
+        <translation>Atlasiet koplietojamo datni/mapi</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="64"/>
         <source>Path:</source>
-        <translation>Vieta:</translation>
+        <translation>Ceļš:</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="91"/>
         <source>[Drag and drop area]</source>
-        <translation>[Ievelc un Nomet]</translation>
+        <translation>[Vilkšanas un nomešanas apgabals]</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="101"/>
         <location filename="../gui/torrentcreatordialog.cpp" line="188"/>
         <source>Select file</source>
-        <translation>Izvēlies failu</translation>
+        <translation>Atlasīt datni</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="108"/>
         <location filename="../gui/torrentcreatordialog.cpp" line="180"/>
         <source>Select folder</source>
-        <translation>Izvēlies mapi</translation>
+        <translation>Atlasīt mapi</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="120"/>
@@ -12698,7 +12724,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="141"/>
         <source>Torrent format:</source>
-        <translation>Torrenta formāts:</translation>
+        <translation>Torenta formāts:</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="154"/>
@@ -12708,57 +12734,57 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="185"/>
         <source>Piece size:</source>
-        <translation>Daļiņas izmērs:</translation>
+        <translation>Gabala izmērs:</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="128"/>
         <source>Auto</source>
-        <translation>Automātiski</translation>
+        <translation>Automātisks</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="202"/>
         <source>Calculate number of pieces:</source>
-        <translation>Aprēķināt daļiņu skaitu:</translation>
+        <translation>Aprēķināt gabalu skaitu:</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="231"/>
         <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ja atzīmēts, datņu nosaukumi, kas sākas ar punktu „.”, netiks pievienoti izveidotajam torentam.</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="234"/>
         <source>Ignore dotfiles</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignorēt punktdatnes</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="244"/>
         <source>Private torrent (Won&apos;t distribute on DHT network)</source>
-        <translation>Privāts torrents (netiks koplietots DHT tīklā)</translation>
+        <translation>Privāts torents (netiks izplatīts DHT tīklā)</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="251"/>
         <source>Start seeding immediately</source>
-        <translation>Sākt koplietošanu uzreiz pēc torrenta izveides</translation>
+        <translation>Sākt došanu nekavējoties</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="261"/>
         <source>Ignore share ratio limits for this torrent</source>
-        <translation>Ignorēt L/A attiecības ierobežojumu šim torrentam</translation>
+        <translation>Ignorēt šī torenta došanas attiecības ierobežojumus</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="268"/>
         <source>Optimize alignment</source>
-        <translation>Optimizēt izvietojumu</translation>
+        <translation>Optimizēt līdzināšanu</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="279"/>
         <source>Align to piece boundary for files larger than:</source>
-        <translation>Pielāgot daļiņu robežas failiem, kuri lielāki par:</translation>
+        <translation>Līdzināt pie gabala robežas datnēm, kas lielākas par:</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="286"/>
         <source>Disabled</source>
-        <translation>Atslēgts</translation>
+        <translation>Atspējots</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="289"/>
@@ -12768,27 +12794,27 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="326"/>
         <source>Fields</source>
-        <translation>Laukumi</translation>
+        <translation>Lauki</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="339"/>
         <source>You can separate tracker tiers / groups with an empty line.</source>
-        <translation>Jūs varat atdalīt trakeru adrešu grupas ar tukšu līniju</translation>
+        <translation>Trakeru līmeņus/grupas var atdalīt ar tukšu rindu.</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="352"/>
         <source>Web seed URLs:</source>
-        <translation>Tīmekļa devēju adreses:</translation>
+        <translation>Tīmekļa devēju URL:</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="332"/>
         <source>Tracker URLs:</source>
-        <translation>Trakeru adreses:</translation>
+        <translation>Trakeru URL:</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="369"/>
         <source>Comments:</source>
-        <translation>Komentārs:</translation>
+        <translation>Komentāri:</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="386"/>
@@ -12798,73 +12824,73 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentcreatordialog.ui" line="405"/>
         <source>Progress:</source>
-        <translation>Pabeigti:</translation>
+        <translation>Progress:</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="136"/>
         <source>Create Torrent</source>
-        <translation>Izveidot torrentu</translation>
+        <translation>Izveidot torentu</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="244"/>
         <source>Calculating...</source>
-        <translation type="unfinished"></translation>
+        <translation>Aprēķina...</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="291"/>
         <location filename="../gui/torrentcreatordialog.cpp" line="348"/>
         <source>Torrent creation failed</source>
-        <translation>Torrenta izveida neizdevās</translation>
+        <translation>Torenta izveide neizdevās</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="291"/>
         <source>Reason: Path to file/folder is not readable.</source>
-        <translation>Iemesls: Faila/mapes atrašanās vieta nav nolasāma.</translation>
+        <translation>Iemesls: datnes/mapes ceļš nav nolasāms.</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="297"/>
         <source>Select where to save the new torrent</source>
-        <translation>Izvēlieties, kur saglabāt jauno torrentu</translation>
+        <translation>Atlasiet, kur saglabāt jauno torentu</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="297"/>
         <source>Torrent Files (*.torrent)</source>
-        <translation>Torrentu faili (*.torrent)</translation>
+        <translation>Torentu datnes (*.torrent)</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="302"/>
         <source>Invalid file name</source>
-        <translation type="unfinished"></translation>
+        <translation>Nederīgs datnes nosaukums</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="302"/>
         <source>The name is invalid: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nosaukums nav derīgs: „%1”</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="387"/>
         <source>Add torrent to transfer list failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās pievienot torentu pārsūtīšanu sarakstam.</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="387"/>
         <source>Reason: &quot;%1&quot;</source>
-        <translation>Iemesls: &quot;%1&quot;</translation>
+        <translation>Iemesls: „%1”</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="388"/>
         <source>Add torrent failed</source>
-        <translation>Torrenta pievienošana neizdevās</translation>
+        <translation>Neizdevās pievienot torentu</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="357"/>
         <source>Torrent creator</source>
-        <translation>Torrentu veidotājs</translation>
+        <translation>Torentu veidotājs</translation>
     </message>
     <message>
         <location filename="../gui/torrentcreatordialog.cpp" line="358"/>
         <source>Torrent created:</source>
-        <translation>Torrents izveidots:</translation>
+        <translation>Torents izveidots:</translation>
     </message>
 </context>
 <context>
@@ -12872,32 +12898,32 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="169"/>
         <source>Failed to load Watched Folders configuration. %1</source>
-        <translation>Neizdevās ielādēt Uzraudzīto mapju uzstādījumus. %1</translation>
+        <translation>Neizdevās ielādēt uzraugāmo mapju konfigurāciju. %1</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="177"/>
         <source>Failed to parse Watched Folders configuration from %1. Error: &quot;%2&quot;</source>
-        <translation>Neizdevās parsēt Uzraudzīto mapju uzstādījumus no %1. Iemesls: &quot;%2&quot;</translation>
+        <translation>Neizdevās parsēt uzraugāmo mapju konfigurāciju no %1. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="184"/>
         <source>Failed to load Watched Folders configuration from %1. Error: &quot;Invalid data format.&quot;</source>
-        <translation>Neizdevās ielādēt Uzraudzīto mapju uzstādījumus no %1. Iemesls: &quot;Nederīgs datu formāts.&quot;</translation>
+        <translation>Neizdevās ielādēt uzraugāmo mapju konfigurāciju no %1. Kļūda: „Nederīgs datu formāts.”</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="257"/>
         <source>Couldn&apos;t store Watched Folders configuration to %1. Error: %2</source>
-        <translation>Neizdevās saglabāt Uzraudzīto mapju uzstādījumus %1. Iemesls: %2</translation>
+        <translation>Neizdevās saglabāt uzraugāmo mapju konfigurāciju %1. Kļūda: %2</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="276"/>
         <source>Watched folder Path cannot be empty.</source>
-        <translation>Uzraudzītās mapes atrašanās vietu nevar atstāt tukšu.</translation>
+        <translation>Uzraugāmās mapes ceļš nevar būt tukšs.</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="279"/>
         <source>Watched folder Path cannot be relative.</source>
-        <translation>Uzraudzītās mapes atrašanās vieta nevar būt relatīva.</translation>
+        <translation>Uzraugāmās mapes ceļš nevar būt relatīvs.</translation>
     </message>
 </context>
 <context>
@@ -12905,27 +12931,27 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="412"/>
         <source>Invalid Magnet URI. URI: %1. Reason: %2</source>
-        <translation>Nederīga Magnētsaite. Magnētsaite: %1. Iemesls: %2</translation>
+        <translation>Nederīgs magnētsaites URI. URI: %1. Iemesls: %2</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="420"/>
         <source>Magnet file too big. File: %1</source>
-        <translation>Magnētfails pārāk liels. Fails: %1</translation>
+        <translation>Magnētsaites datne ir pārāk liela. Datne: %1</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="425"/>
         <source>Failed to open magnet file: %1</source>
-        <translation>Neizdevās atvērt magnētsaiti: %1</translation>
+        <translation>Neizdevās atvērt magnētsaites datni: %1</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="495"/>
         <source>Rejecting failed torrent file: %1</source>
-        <translation>Noraidīts neizdevies torrenta fails: %1</translation>
+        <translation>Noraida neizdevušos torenta datni: %1</translation>
     </message>
     <message>
         <location filename="../base/torrentfileswatcher.cpp" line="534"/>
         <source>Watching folder: &quot;%1&quot;</source>
-        <translation>Uzraugāmā mape: &quot;%1&quot;</translation>
+        <translation>Uzrauga mapi: „%1”</translation>
     </message>
 </context>
 <context>
@@ -12933,17 +12959,17 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="14"/>
         <source>Torrent Options</source>
-        <translation>Torrenta iestatījumi</translation>
+        <translation>Torenta opcijas</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="35"/>
         <source>Automatic mode means that various torrent properties (e.g. save path) will be decided by the associated category</source>
-        <translation>Automātiskais režīms nozīmē, ka vairāki torrenta iestatījumi (piem. saglabāšanas vieta), tiks pielāgoti atbilstoši izvēlētajai kategorijai</translation>
+        <translation>Automātiskais režīms nozīmē, ka dažādas torenta īpašības (piem., saglabāšanas vietu) noteiks piesaistītā kategorija</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="38"/>
         <source>Automatic Torrent Management</source>
-        <translation>Automātiska torrentu pārvaldība</translation>
+        <translation>Automātiska torentu pārvaldība</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="45"/>
@@ -12953,7 +12979,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="54"/>
         <source>Use another path for incomplete torrent</source>
-        <translation>Izmantot citu vietu nepabeigtiem torrentiem</translation>
+        <translation>Izmantot citu vietu nepabeigtam torentam</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="73"/>
@@ -12963,7 +12989,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="177"/>
         <source>Torrent Share Limits</source>
-        <translation>Torrenta dalīšanas ierobežojumi</translation>
+        <translation>Torenta došanas ierobežojumi</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="137"/>
@@ -12979,28 +13005,28 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="101"/>
         <source>Torrent Speed Limits</source>
-        <translation>Torrenta ātrumu ierobežojumi</translation>
+        <translation>Torenta ātruma ierobežojumi</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="124"/>
         <location filename="../gui/torrentoptionsdialog.ui" line="154"/>
         <source> KiB/s</source>
-        <translation>KiB/s</translation>
+        <translation> KiB/s</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="167"/>
         <source>These will not exceed the global limits</source>
-        <translation>Šie ierobežojumi nepārsniegs Galvenos ātruma ierobežojumus</translation>
+        <translation>Tie nepārsniegs globālos ierobežojumus</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="107"/>
         <source>Upload:</source>
-        <translation>Augšupielāde: </translation>
+        <translation>Augšupielāde:</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="191"/>
         <source>Disable DHT for this torrent</source>
-        <translation>Atslēgt DHT šim torrentam</translation>
+        <translation>Atspējot DHT šim torentam</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="198"/>
@@ -13010,22 +13036,22 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="218"/>
         <source>Disable PeX for this torrent</source>
-        <translation>Atslēgt PeX šim torrentam</translation>
+        <translation>Atspējot PeX šim torentam</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="225"/>
         <source>Download first and last pieces first</source>
-        <translation>Vispirms ielādēt pirmās un pēdējās daļiņas</translation>
+        <translation>Vispirms lejupielādēt pirmo un pēdējo gabalu</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.ui" line="232"/>
         <source>Disable LSD for this torrent</source>
-        <translation>Atslēgt LSD šim torrentam</translation>
+        <translation>Atspējot LSD šim torentam</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.cpp" line="66"/>
         <source>Currently used categories</source>
-        <translation>Patreiz izmantotās kategorijas </translation>
+        <translation>Pašlaik izmantotās kategorijas</translation>
     </message>
     <message>
         <location filename="../gui/torrentoptionsdialog.cpp" line="78"/>
@@ -13036,7 +13062,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrentoptionsdialog.cpp" line="343"/>
         <source>Not applicable to private torrents</source>
-        <translation>Nav pielāgojams privātiem torrentiem</translation>
+        <translation>Nav piemērojams privātiem torentiem</translation>
     </message>
 </context>
 <context>
@@ -13050,7 +13076,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="476"/>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="481"/>
         <source>Default</source>
-        <translation>Noklusētais</translation>
+        <translation>Noklusējums</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="111"/>
@@ -13064,12 +13090,12 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="117"/>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="122"/>
         <source>Set to</source>
-        <translation>Uzstādīt</translation>
+        <translation>Iestatīt uz</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.ui" line="42"/>
         <source>Seeding time:</source>
-        <translation>Augšupielādes laiks:</translation>
+        <translation>Došanas laiks:</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.ui" line="55"/>
@@ -13082,64 +13108,64 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="457"/>
         <source> min</source>
         <extracomment>minutes</extracomment>
-        <translation>min</translation>
+        <translation> min</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.ui" line="68"/>
         <source>Inactive seeding time:</source>
-        <translation>Neaktīvais augšupielādes laiks:</translation>
+        <translation>Neaktīvās došanas laiks:</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.ui" line="98"/>
         <source>Mode:</source>
-        <translation type="unfinished"></translation>
+        <translation>Režīms:</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.ui" line="125"/>
         <source>Action when the limit is reached:</source>
-        <translation>Darbība, kad limits ir sasniegts:</translation>
+        <translation>Darbība, kad sasniegts ierobežojums:</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="68"/>
         <source>Stop torrent</source>
-        <translation>Apstādināt torrentu</translation>
+        <translation>Apturēt torentu</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="71"/>
         <source>Remove torrent</source>
-        <translation>Dzēst torrentu</translation>
+        <translation>Noņemt torentu</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="74"/>
         <source>Remove torrent and its content</source>
-        <translation type="unfinished"></translation>
+        <translation>Noņemt torentu un tā saturu</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="77"/>
         <source>Enable super seeding for torrent</source>
-        <translation>Ieslēgt torrentu super-augšupielādi</translation>
+        <translation>Iespējot torentam superdošanu</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="91"/>
         <source>Match any limit</source>
-        <translation type="unfinished"></translation>
+        <translation>Atbilst jebkuram ierobežojumam</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="94"/>
         <source>Match all the limits</source>
-        <translation type="unfinished"></translation>
+        <translation>Atbilst visiem ierobežojumiem</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="477"/>
         <source>Default (%1)</source>
         <comment>Default (share limit action)</comment>
-        <translation type="unfinished"></translation>
+        <translation>Noklusējums (%1)</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="482"/>
         <source>Default (%1)</source>
         <comment>Default (share limits mode)</comment>
-        <translation type="unfinished"></translation>
+        <translation>Noklusējums (%1)</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="486"/>
@@ -13148,24 +13174,24 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="492"/>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="497"/>
         <source>From category</source>
-        <translation type="unfinished"></translation>
+        <translation>No kategorijas</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="493"/>
         <source>From category (%1)</source>
         <comment>From category (share limit action)</comment>
-        <translation type="unfinished"></translation>
+        <translation>No kategorijas (%1)</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.cpp" line="498"/>
         <source>From category (%1)</source>
         <comment>From category (share limits mode)</comment>
-        <translation type="unfinished"></translation>
+        <translation>No kategorijas (%1)</translation>
     </message>
     <message>
         <location filename="../gui/torrentsharelimitswidget.ui" line="19"/>
         <source>Ratio:</source>
-        <translation>L/A Attiecība: </translation>
+        <translation>Attiecība:</translation>
     </message>
 </context>
 <context>
@@ -13173,7 +13199,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrenttagsdialog.ui" line="14"/>
         <source>Torrent Tags</source>
-        <translation>Torrenta atzīmes</translation>
+        <translation>Torenta birkas</translation>
     </message>
     <message>
         <location filename="../gui/torrenttagsdialog.cpp" line="100"/>
@@ -13183,27 +13209,27 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/torrenttagsdialog.cpp" line="101"/>
         <source>Tag:</source>
-        <translation>Atzīme:</translation>
+        <translation>Birka:</translation>
     </message>
     <message>
         <location filename="../gui/torrenttagsdialog.cpp" line="107"/>
         <source>Invalid tag name</source>
-        <translation>Nederīgs Atzīmes nosaukums</translation>
+        <translation>Nederīgs birkas nosaukums</translation>
     </message>
     <message>
         <location filename="../gui/torrenttagsdialog.cpp" line="107"/>
         <source>Tag name &apos;%1&apos; is invalid.</source>
-        <translation>Atzīmes nosaukums &apos;%1&apos; nav derīgs.</translation>
+        <translation>Birkas nosaukums „%1” nav derīgs.</translation>
     </message>
     <message>
         <location filename="../gui/torrenttagsdialog.cpp" line="111"/>
         <source>Tag exists</source>
-        <translation>Kļūda nosaukumā</translation>
+        <translation>Birka pastāv</translation>
     </message>
     <message>
         <location filename="../gui/torrenttagsdialog.cpp" line="111"/>
         <source>Tag name already exists.</source>
-        <translation>Atzīme ar šādu nosaukumu jau pastāv.</translation>
+        <translation>Birka ar šādu nosaukumu jau pastāv.</translation>
     </message>
 </context>
 <context>
@@ -13211,7 +13237,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1331"/>
         <source>Error: &apos;%1&apos; is not a valid torrent file.</source>
-        <translation>Kļūda. &apos;%1&apos; nav derīgs torrenta fails.</translation>
+        <translation>Kļūda: „%1” nav derīga torenta datne.</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="570"/>
@@ -13227,7 +13253,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../webui/api/torrentscontroller.cpp" line="1974"/>
         <location filename="../webui/api/torrentscontroller.cpp" line="2013"/>
         <source>&apos;%1&apos; parameter has invalid value</source>
-        <translation type="unfinished"></translation>
+        <translation>Parametram „%1” ir nederīga vērtība</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="572"/>
@@ -13237,78 +13263,78 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1181"/>
         <source>Cannot specify filePriorities when adding multiple torrents</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienojot vairākus torentus, nevar norādīt filePriorities</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1183"/>
         <source>Cannot specify filePriorities when uploading torrent files</source>
-        <translation type="unfinished"></translation>
+        <translation>Augšupielādējot torentu datnes, nevar norādīt filePriorities</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1197"/>
         <source>`downloader` must be a valid search plugin</source>
-        <translation type="unfinished"></translation>
+        <translation>„downloader” jābūt derīgam meklētāja spraudnim</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1260"/>
         <source>Length of filePriorities must equal number of files in torrent</source>
-        <translation type="unfinished"></translation>
+        <translation>filePriorities garumam jābūt vienādam ar torenta datņu skaitu</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1277"/>
         <location filename="../webui/api/torrentscontroller.cpp" line="1292"/>
         <source>`filePriorities` may only be specified when metadata has already been fetched</source>
-        <translation type="unfinished"></translation>
+        <translation>„filePriorities” var norādīt tikai tad, kad metadati jau ir iegūti</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1378"/>
         <source>Must specify at least one of [newUrl, tier]</source>
-        <translation type="unfinished"></translation>
+        <translation>Jānorāda vismaz viens no [newUrl, tier]</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1386"/>
         <source>tier must be an integer</source>
-        <translation type="unfinished"></translation>
+        <translation>tier jābūt veselam skaitlim</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1388"/>
         <source>tier must be between 0 and 255</source>
-        <translation type="unfinished"></translation>
+        <translation>tier jābūt no 0 līdz 255</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1398"/>
         <source>New tracker URL is invalid</source>
-        <translation type="unfinished"></translation>
+        <translation>Jaunais trakera URL nav derīgs</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1416"/>
         <source>New tracker URL already exists</source>
-        <translation type="unfinished"></translation>
+        <translation>Jaunais trakera URL jau pastāv</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1439"/>
         <source>Tracker not found</source>
-        <translation type="unfinished"></translation>
+        <translation>Trakeris nav atrasts</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1480"/>
         <source>No valid peers were specified</source>
-        <translation type="unfinished"></translation>
+        <translation>Nav norādīts neviens derīgs dalībnieks</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1536"/>
         <source>Torrent&apos;s metadata has not yet downloaded</source>
-        <translation>Torrenta metadati vēl nav lejupielādēti</translation>
+        <translation>Torenta metadati vēl nav lejupielādēti</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1546"/>
         <source>File IDs must be integers</source>
-        <translation>Failu ID jānorāda veseli skaitļi</translation>
+        <translation>Datņu ID jābūt veseliem skaitļiem</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1548"/>
         <source>File ID is not valid</source>
-        <translation>Faila ID nav derīgs</translation>
+        <translation>Datnes ID nav derīgs</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1714"/>
@@ -13316,25 +13342,25 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../webui/api/torrentscontroller.cpp" line="1740"/>
         <location filename="../webui/api/torrentscontroller.cpp" line="1753"/>
         <source>Torrent queueing must be enabled</source>
-        <translation>Ir jāieslēdz Torrentu ierindošana</translation>
+        <translation>Jābūt iespējotai torentu rindošanai</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1769"/>
         <location filename="../webui/api/torrentscontroller.cpp" line="1794"/>
         <source>Save path cannot be empty</source>
-        <translation>Saglabāšanas vietu nevar atstāt tukšu</translation>
+        <translation>Saglabāšanas vieta nevar būt tukša</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1798"/>
         <location filename="../webui/api/torrentscontroller.cpp" line="1824"/>
         <source>Cannot create target directory</source>
-        <translation>Neizdevās izveidot norādīto mapi</translation>
+        <translation>Nevar izveidot mērķa mapi</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1954"/>
         <location filename="../webui/api/torrentscontroller.cpp" line="1992"/>
         <source>Category cannot be empty</source>
-        <translation>Kategoriju nevar atstāt tukšu</translation>
+        <translation>Kategorija nevar būt tukša</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1981"/>
@@ -13344,109 +13370,109 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2020"/>
         <source>Category does not exist</source>
-        <translation type="unfinished"></translation>
+        <translation>Kategorija nepastāv</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2157"/>
         <source>File name has invalid characters</source>
-        <translation type="unfinished"></translation>
+        <translation>Datnes nosaukumā ir nederīgas rakstzīmes</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2185"/>
         <source>Folder name has invalid characters</source>
-        <translation type="unfinished"></translation>
+        <translation>Mapes nosaukumā ir nederīgas rakstzīmes</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2218"/>
         <source>Unable to export torrent file. Error: %1</source>
-        <translation>Neizdevās eksportēt .torrent failu. Kļūda: %1</translation>
+        <translation>Neizdevās eksportēt torenta datni. Kļūda: %1</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2277"/>
         <location filename="../webui/api/torrentscontroller.cpp" line="2390"/>
         <source>Must specify URI or hash</source>
-        <translation type="unfinished"></translation>
+        <translation>Jānorāda URI vai jaucējvērtība</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2281"/>
         <source>downloader must be a valid search plugin</source>
-        <translation type="unfinished"></translation>
+        <translation>downloader jābūt derīgam meklētāja spraudnim</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2312"/>
         <source>Unable to download metadata for &apos;%1&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās lejupielādēt „%1” metadatus</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2355"/>
         <source>Unable to parse &apos;%1&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās parsēt „%1”</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2364"/>
         <source>Must specify torrent file(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Jānorāda torenta datne(-s)</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2325"/>
         <location filename="../webui/api/torrentscontroller.cpp" line="2377"/>
         <source>&apos;%1&apos; is not a valid torrent file.</source>
-        <translation type="unfinished"></translation>
+        <translation>„%1” nav derīga torenta datne.</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2406"/>
         <source>Metadata is not yet available</source>
-        <translation type="unfinished"></translation>
+        <translation>Metadati vēl nav pieejami</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2410"/>
         <source>Unable to export torrent metadata. Error: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās eksportēt torenta metadatus. Kļūda: %1</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2422"/>
         <source>Torrent not found</source>
-        <translation type="unfinished"></translation>
+        <translation>Torents nav atrasts</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2425"/>
         <source>Torrent metadata not available</source>
-        <translation type="unfinished"></translation>
+        <translation>Torenta metadati nav pieejami</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2434"/>
         <source>&quot;%1&quot; is not a valid file index</source>
-        <translation type="unfinished"></translation>
+        <translation>„%1” nav derīgs datnes indekss</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2437"/>
         <source>File index %1 is out of bounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Datnes indekss %1 ir ārpus robežām</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2453"/>
         <source>&quot;%1&quot; is not a valid file path</source>
-        <translation type="unfinished"></translation>
+        <translation>„%1” nav derīgs datnes ceļš</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2457"/>
         <source>File not fully downloaded</source>
-        <translation type="unfinished"></translation>
+        <translation>Datne nav pilnībā lejupielādēta</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2482"/>
         <source>Parse magnet URI failed. URI: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās parsēt magnētsaites URI. URI: „%1”. Kļūda: „%2”.</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2528"/>
         <source>Reading downloaded torrent data failed. Data: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās nolasīt lejupielādētos torenta datus. Dati: „%1”. Kļūda: „%2”.</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="2545"/>
         <source>Parse torrent failed. URL: &quot;%1&quot;. Error: &quot;%2&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās parsēt torentu. URL: „%1”. Kļūda: „%2”.</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1773"/>
@@ -13456,48 +13482,48 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="448"/>
         <source>&quot;%1&quot; is not a valid URL</source>
-        <translation type="unfinished"></translation>
+        <translation>„%1” nav derīgs URL</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="451"/>
         <source>URL scheme must be one of [%1]</source>
-        <translation type="unfinished"></translation>
+        <translation>URL shēmai jābūt vienai no [%1]</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="713"/>
         <source>&apos;sort&apos; parameter is invalid</source>
-        <translation>&apos;sort&apos; parameters nav derīgs</translation>
+        <translation>Parametrs „sort” nav derīgs</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="983"/>
         <source>&quot;%1&quot; is not an existing URL</source>
-        <translation type="unfinished"></translation>
+        <translation>„%1” nav eksistējošs URL</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1051"/>
         <source>&quot;%1&quot; is not a valid file index.</source>
-        <translation>&quot;%1&quot; nav derīgs failu indekss.</translation>
+        <translation>„%1” nav derīgs datnes indekss.</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1053"/>
         <source>Index %1 is out of bounds.</source>
-        <translation>Indekss %1 ir ārpus robežas.</translation>
+        <translation>Indekss %1 ir ārpus robežām.</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1802"/>
         <location filename="../webui/api/torrentscontroller.cpp" line="1828"/>
         <source>Cannot write to directory</source>
-        <translation>Šajā mapē nevar saglabāt</translation>
+        <translation>Nevar rakstīt mapē</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1777"/>
         <source>WebUI Set location: moving &quot;%1&quot;, from &quot;%2&quot; to &quot;%3&quot;</source>
-        <translation>Pārvietošana: pārvietot &quot;%1&quot;, no &quot;%2&quot; uz &quot;%3&quot;</translation>
+        <translation>WebUI vietas iestatīšana: pārvieto „%1” no „%2” uz „%3”</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1848"/>
         <source>Incorrect torrent name</source>
-        <translation>Nepareizs torrenta nosaukums</translation>
+        <translation>Nepareizs torenta nosaukums</translation>
     </message>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="1942"/>
@@ -13521,12 +13547,12 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
 - All trackers within the same group will belong to the same tier.
 - The group on top will be tier 0, the next group tier 1 and so on.
 - Below will show the common subset of trackers of the selected torrents.</source>
-        <translation>Katrā rindā pa vienam trakerim.
+        <translation>Viens trakera URL katrā rindā.
 
-- Jūs varat sadalīt trakerus grupās, atdalot tās ar tukšu rindu.
-- Visiem trakeriem katrā grupā tiks piešķirts grupas apzīmējums.
-- Pirmā grupa tiks apzīmēta ar 0, nākamā ar 1 un tā tālāk.
-- Zemāk parādīti esošie trakeri izvēlētajam torrentam. </translation>
+- Trakerus var sadalīt grupās, ievietojot tukšas rindas.
+- Visi vienas grupas trakeri piederēs vienam līmenim.
+- Augšējā grupa būs 0. līmenis, nākamā — 1. līmenis utt.
+- Zemāk tiks parādīta atlasīto torentu kopīgā trakeru apakškopa.</translation>
     </message>
 </context>
 <context>
@@ -13534,27 +13560,27 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="66"/>
         <source>Working</source>
-        <translation>Strādā</translation>
+        <translation>Darbojas</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="67"/>
         <source>Disabled</source>
-        <translation>Atslēgts</translation>
+        <translation>Atspējots</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="68"/>
         <source>Disabled for this torrent</source>
-        <translation>Atslēgts šim torrentam</translation>
+        <translation>Atspējots šim torentam</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="69"/>
         <source>This torrent is private</source>
-        <translation>Privāts torrents</translation>
+        <translation>Šis torents ir privāts</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="73"/>
         <source>N/A</source>
-        <translation>Nav zināms</translation>
+        <translation>—</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="219"/>
@@ -13564,7 +13590,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="226"/>
         <source>Not working</source>
-        <translation>Nestrādā</translation>
+        <translation>Nedarbojas</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="228"/>
@@ -13579,47 +13605,47 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="232"/>
         <source>Not contacted yet</source>
-        <translation>Vēl nav savienots</translation>
+        <translation>Vēl nav sazināts</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="235"/>
         <source>Invalid state!</source>
-        <translation type="unfinished"></translation>
+        <translation>Nederīgs stāvoklis!</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="499"/>
         <source>URL/Announce Endpoint</source>
-        <translation type="unfinished"></translation>
+        <translation>URL/paziņošanas galapunkts</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="503"/>
         <source>BT Protocol</source>
-        <translation>BT Protokols</translation>
+        <translation>BT protokols</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="517"/>
         <source>Next Announce</source>
-        <translation type="unfinished"></translation>
+        <translation>Nākamais paziņojums</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="519"/>
         <source>Min Announce</source>
-        <translation type="unfinished"></translation>
+        <translation>Min. paziņojums</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="501"/>
         <source>Tier</source>
-        <translation>Grupa</translation>
+        <translation>Līmenis</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="505"/>
         <source>Status</source>
-        <translation>Stāvoklis</translation>
+        <translation>Statuss</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="507"/>
         <source>Peers</source>
-        <translation>Koplietotāji</translation>
+        <translation>Dalībnieki</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistmodel.cpp" line="509"/>
@@ -13647,7 +13673,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../webui/api/torrentscontroller.cpp" line="296"/>
         <source>This torrent is private</source>
-        <translation>Privāts torrents</translation>
+        <translation>Šis torents ir privāts</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="276"/>
@@ -13657,7 +13683,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="276"/>
         <source>Tracker URL:</source>
-        <translation>Trakera adrese:</translation>
+        <translation>Trakera URL:</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="283"/>
@@ -13668,17 +13694,17 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="283"/>
         <source>The tracker URL entered is invalid.</source>
-        <translation>Ievadītā trakera adrese nav derīga.</translation>
+        <translation>Ievadītais trakera URL nav derīgs.</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="301"/>
         <source>The tracker URL already exists.</source>
-        <translation>Šī trakera adrese jau ir pievienota.</translation>
+        <translation>Šāds trakera URL jau pastāv.</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="372"/>
         <source>Edit tracker URL...</source>
-        <translation>Rediģēt trakeri adresi...</translation>
+        <translation>Rediģēt trakera URL...</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="374"/>
@@ -13688,27 +13714,27 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="376"/>
         <source>Copy tracker URL</source>
-        <translation>Kopēt trakera adresi</translation>
+        <translation>Kopēt trakera URL</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="380"/>
         <source>Force reannounce to selected trackers</source>
-        <translation>Piespiedu datu atjaunināšana ar izvēlētajiem trakeriem</translation>
+        <translation>Piespiedu kārtā atkārtoti paziņot atlasītajiem trakeriem</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="388"/>
         <source>Force reannounce to all trackers</source>
-        <translation>Piespiedu datu atjaunināšana ar visiem trakeriem</translation>
+        <translation>Piespiedu kārtā atkārtoti paziņot visiem trakeriem</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="453"/>
         <source>Resize columns</source>
-        <translation>Mainīt kolonnu izmērus</translation>
+        <translation>Mainīt kolonnu platumu</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="462"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
-        <translation>Pielāgot visu kolonnu izmērus attiecīgi to saturam</translation>
+        <translation>Pielāgot visu neslēpto kolonnu platumu to saturam</translation>
     </message>
     <message>
         <location filename="../gui/trackerlist/trackerlistwidget.cpp" line="367"/>
@@ -13742,7 +13768,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistfilters/trackerstatusfilterwidget.cpp" line="62"/>
         <source>Warning (%1)</source>
-        <translation>Brīdinājums (%1)</translation>
+        <translation>Brīdinājumi (%1)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackerstatusfilterwidget.cpp" line="64"/>
@@ -13757,22 +13783,22 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistfilters/trackerstatusfilterwidget.cpp" line="146"/>
         <source>Start torrents</source>
-        <translation>Palaist torrentus</translation>
+        <translation>Sākt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackerstatusfilterwidget.cpp" line="148"/>
         <source>Force start torrents</source>
-        <translation type="unfinished"></translation>
+        <translation>Piespiedu kārtā sākt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackerstatusfilterwidget.cpp" line="150"/>
         <source>Stop torrents</source>
-        <translation>Apstādināt torrentus</translation>
+        <translation>Apturēt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackerstatusfilterwidget.cpp" line="152"/>
         <source>Remove torrents</source>
-        <translation>Dzēst torrentus</translation>
+        <translation>Noņemt torentus</translation>
     </message>
 </context>
 <context>
@@ -13785,17 +13811,17 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/trackersadditiondialog.ui" line="20"/>
         <source>List of trackers to add (one per line):</source>
-        <translation>Saraksts ar jaunajiem trakeriem (katrā rindā pa vienam):</translation>
+        <translation>Pievienojamo trakeru saraksts (pa vienam katrā rindā):</translation>
     </message>
     <message>
         <location filename="../gui/trackersadditiondialog.ui" line="40"/>
         <source>µTorrent compatible list URL:</source>
-        <translation>Ar µTorrent saderīgas sarakstes URL:</translation>
+        <translation>Ar µTorrent saderīga saraksta URL:</translation>
     </message>
     <message>
         <location filename="../gui/trackersadditiondialog.ui" line="52"/>
         <source>Download trackers list</source>
-        <translation>Ielādēt trakeru sarakstu</translation>
+        <translation>Lejupielādēt trakeru sarakstu</translation>
     </message>
     <message>
         <location filename="../gui/trackersadditiondialog.cpp" line="58"/>
@@ -13805,22 +13831,22 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/trackersadditiondialog.cpp" line="94"/>
         <source>Trackers list URL error</source>
-        <translation>Trakeru saraksta adreses kļūda</translation>
+        <translation>Trakeru saraksta URL kļūda</translation>
     </message>
     <message>
         <location filename="../gui/trackersadditiondialog.cpp" line="94"/>
         <source>The trackers list URL cannot be empty</source>
-        <translation>Trakeru saraksta adresi nevar atstāt tukšu</translation>
+        <translation>Trakeru saraksta URL nevar būt tukšs</translation>
     </message>
     <message>
         <location filename="../gui/trackersadditiondialog.cpp" line="114"/>
         <source>Download trackers list error</source>
-        <translation>Kļūda trakeru saraksta ielādē</translation>
+        <translation>Trakeru saraksta lejupielādes kļūda</translation>
     </message>
     <message>
         <location filename="../gui/trackersadditiondialog.cpp" line="115"/>
         <source>Error occurred when downloading the trackers list. Reason: &quot;%1&quot;</source>
-        <translation>Radās kļūda, lejupielādējot trakeru sarakstu. Iemesls: &quot;%1&quot;</translation>
+        <translation>Lejupielādējot trakeru sarakstu, radās kļūda. Iemesls: „%1”</translation>
     </message>
 </context>
 <context>
@@ -13828,7 +13854,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="124"/>
         <source>Warning (%1)</source>
-        <translation>Brīdinājums (%1)</translation>
+        <translation>Brīdinājumi (%1)</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="118"/>
@@ -13853,37 +13879,37 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="551"/>
         <source>Start torrents</source>
-        <translation>Palaistie torrenti</translation>
+        <translation>Sākt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="553"/>
         <source>Force start torrents</source>
-        <translation type="unfinished"></translation>
+        <translation>Piespiedu kārtā sākt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="555"/>
         <source>Stop torrents</source>
-        <translation>Apstādinātie torrenti</translation>
+        <translation>Apturēt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="557"/>
         <source>Remove torrents</source>
-        <translation>Dzēst torrentus</translation>
+        <translation>Noņemt torentus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="685"/>
         <source>Removal confirmation</source>
-        <translation>Dzēšanas apstiprināšana</translation>
+        <translation>Noņemšanas apstiprinājums</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="686"/>
         <source>Are you sure you want to remove tracker &quot;%1&quot; from all torrents?</source>
-        <translation>Vai esat pārliecināts, ka vēlaties noņemt trakeri &quot;%1&quot; no visiem torrentiem?</translation>
+        <translation>Vai tiešām noņemt trakeri „%1” no visiem torentiem?</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="688"/>
         <source>Don&apos;t ask me again.</source>
-        <translation>Vairs neprasīt</translation>
+        <translation>Vairs nejautāt.</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilters/trackersfilterwidget.cpp" line="116"/>
@@ -13897,7 +13923,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../webui/api/transfercontroller.cpp" line="193"/>
         <source>&apos;mode&apos;: invalid argument</source>
-        <translation type="unfinished"></translation>
+        <translation>„mode”: nederīgs arguments</translation>
     </message>
 </context>
 <context>
@@ -13905,7 +13931,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistfilterswidget.cpp" line="80"/>
         <source>Status</source>
-        <translation>Stāvoklis</translation>
+        <translation>Statuss</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilterswidget.cpp" line="102"/>
@@ -13915,7 +13941,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistfilterswidget.cpp" line="126"/>
         <source>Tags</source>
-        <translation>Atzīmes</translation>
+        <translation>Birkas</translation>
     </message>
     <message>
         <location filename="../gui/transferlistfilterswidget.cpp" line="142"/>
@@ -13925,7 +13951,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistfilterswidget.cpp" line="171"/>
         <source>Tracker status</source>
-        <translation type="unfinished"></translation>
+        <translation>Trakera statuss</translation>
     </message>
 </context>
 <context>
@@ -13945,39 +13971,39 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/transferlistmodel.cpp" line="124"/>
         <source>Downloading metadata</source>
         <comment>Used when loading a magnet link</comment>
-        <translation>Lejupielādējam metadatus</translation>
+        <translation>Lejupielādē metadatus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="125"/>
         <source>[F] Downloading metadata</source>
         <comment>Used when forced to load a magnet link. You probably shouldn&apos;t translate the F.</comment>
-        <translation>[P] Lejupielādē metadatus</translation>
+        <translation>[F] Lejupielādē metadatus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="126"/>
         <source>[F] Downloading</source>
         <comment>Used when the torrent is forced started. You probably shouldn&apos;t translate the F.</comment>
-        <translation>[P] Lejupielādē</translation>
+        <translation>[F] Lejupielādē</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="127"/>
         <location filename="../gui/transferlistmodel.cpp" line="128"/>
         <source>Seeding</source>
         <comment>Torrent is complete and in upload-only mode</comment>
-        <translation>Augšupielādē</translation>
+        <translation>Dod</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="129"/>
         <source>[F] Seeding</source>
         <comment>Used when the torrent is forced started. You probably shouldn&apos;t translate the F.</comment>
-        <translation>[P] Augšupielādē</translation>
+        <translation>[F] Dod</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="130"/>
         <location filename="../gui/transferlistmodel.cpp" line="131"/>
         <source>Queued</source>
         <comment>Torrent is queued</comment>
-        <translation>Ierindots</translation>
+        <translation>Rindā</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="132"/>
@@ -13990,7 +14016,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/transferlistmodel.cpp" line="134"/>
         <source>Checking resume data</source>
         <comment>Used when loading the torrents from disk after qbt is launched. It checks the correctness of the .fastresume file. Normally it is completed in a fraction of a second, unless loading many many torrents.</comment>
-        <translation>Pārbaudām atsākšanas datus</translation>
+        <translation>Pārbauda atsākšanas datus</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="136"/>
@@ -14006,13 +14032,13 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="138"/>
         <source>Missing Files</source>
-        <translation>Trūkst faili</translation>
+        <translation>Trūkst datņu</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="139"/>
         <source>Errored</source>
         <comment>Torrent status, the torrent has an error</comment>
-        <translation>Kļūdaini</translation>
+        <translation>Kļūda</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="189"/>
@@ -14030,18 +14056,18 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/transferlistmodel.cpp" line="191"/>
         <source>Progress</source>
         <comment>% Done</comment>
-        <translation>Pabeigti</translation>
+        <translation>Progress</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="135"/>
         <source>Stopped</source>
-        <translation>Apstādināts</translation>
+        <translation>Apturēts</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="192"/>
         <source>Status</source>
         <comment>Torrent status (e.g. downloading, seeding, stopped)</comment>
-        <translation>Stāvoklis</translation>
+        <translation>Statuss</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="193"/>
@@ -14053,7 +14079,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/transferlistmodel.cpp" line="194"/>
         <source>Peers</source>
         <comment>i.e. partial sources (often untranslated)</comment>
-        <translation>Ņēmēji</translation>
+        <translation>Dalībnieki</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="195"/>
@@ -14071,7 +14097,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/transferlistmodel.cpp" line="197"/>
         <source>Ratio</source>
         <comment>Share ratio</comment>
-        <translation>L/A Attiecība</translation>
+        <translation>Attiecība</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="198"/>
@@ -14082,7 +14108,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/transferlistmodel.cpp" line="199"/>
         <source>ETA</source>
         <comment>i.e: Estimated Time of Arrival / Time left</comment>
-        <translation>Apt. Ielādes laiks</translation>
+        <translation>Atlikušais laiks</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="200"/>
@@ -14092,13 +14118,13 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="201"/>
         <source>Tags</source>
-        <translation>Atzīmes</translation>
+        <translation>Birkas</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="202"/>
         <source>Created On</source>
         <comment>Torrent was initially created on 01/01/2010 08:00</comment>
-        <translation type="unfinished"></translation>
+        <translation>Izveidots</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="203"/>
@@ -14121,37 +14147,37 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/transferlistmodel.cpp" line="206"/>
         <source>Down Limit</source>
         <comment>i.e: Download limit</comment>
-        <translation>Lejupielādes robeža</translation>
+        <translation>Lejupielādes ierobežojums</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="207"/>
         <source>Up Limit</source>
         <comment>i.e: Upload limit</comment>
-        <translation>Augšupielādes robeža</translation>
+        <translation>Augšupielādes ierobežojums</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="208"/>
         <source>Downloaded</source>
         <comment>Amount of data downloaded (e.g. in MB)</comment>
-        <translation>Lejupielādēti</translation>
+        <translation>Lejupielādēts</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="209"/>
         <source>Uploaded</source>
         <comment>Amount of data uploaded (e.g. in MB)</comment>
-        <translation>Augšupielādēti</translation>
+        <translation>Augšupielādēts</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="212"/>
         <source>Remaining</source>
         <comment>Amount of data left to download (e.g. in MB)</comment>
-        <translation>Atlikuši</translation>
+        <translation>Atlicis</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="213"/>
         <source>Time Active</source>
         <comment>Time (duration) the torrent is active (not stopped)</comment>
-        <translation>Aktīvs jau</translation>
+        <translation>Aktīvs</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="369"/>
@@ -14173,37 +14199,37 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/transferlistmodel.cpp" line="210"/>
         <source>Session Downloaded</source>
         <comment>Amount of data downloaded since program open (e.g. in MB)</comment>
-        <translation type="unfinished"></translation>
+        <translation>Lejupielādēts sesijā</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="211"/>
         <source>Session Uploaded</source>
         <comment>Amount of data uploaded since program open (e.g. in MB)</comment>
-        <translation type="unfinished"></translation>
+        <translation>Augšupielādēts sesijā</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="215"/>
         <source>Incomplete Save Path</source>
         <comment>Torrent incomplete save path</comment>
-        <translation>Saglabāšanas vieta nepabeigtajam</translation>
+        <translation>Nepabeigtā saglabāšanas vieta</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="216"/>
         <source>Completed</source>
         <comment>Amount of data completed (e.g. in MB)</comment>
-        <translation>Pabeigti</translation>
+        <translation>Pabeigts</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="217"/>
         <source>Ratio Limit</source>
         <comment>Upload share ratio limit</comment>
-        <translation>L/A attiecības robeža</translation>
+        <translation>Attiecības ierobežojums</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="218"/>
         <source>Last Seen Complete</source>
         <comment>Indicates the time when the torrent was last seen complete/whole</comment>
-        <translation>Pēdējo reizi koplietots</translation>
+        <translation>Pēdējoreiz redzēts pilns</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="219"/>
@@ -14227,19 +14253,19 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/transferlistmodel.cpp" line="222"/>
         <source>Info Hash v1</source>
         <comment>i.e: torrent info hash v1</comment>
-        <translation>Jaucējkods v1</translation>
+        <translation>Informācijas jaucējvērtība v1</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="223"/>
         <source>Info Hash v2</source>
         <comment>i.e: torrent info hash v2</comment>
-        <translation>Jaucējkods v2</translation>
+        <translation>Informācijas jaucējvērtība v2</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="224"/>
         <source>Reannounce In</source>
         <comment>Indicates the time until next trackers reannounce</comment>
-        <translation>Kontakts ar trakeri pēc</translation>
+        <translation>Atkārtots paziņojums pēc</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="225"/>
@@ -14250,14 +14276,14 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="233"/>
         <source>Ratio / Time Active (in months), indicates how popular the torrent is</source>
-        <translation>Attiecība / Aktīvais laiks (mēnešos), norāda, cik populārs ir torrents</translation>
+        <translation>Attiecība / aktīvais laiks (mēnešos) — rāda, cik populārs ir torents</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="261"/>
         <location filename="../gui/transferlistmodel.cpp" line="354"/>
         <location filename="../gui/transferlistmodel.cpp" line="370"/>
         <source>N/A</source>
-        <translation>Nav zināms</translation>
+        <translation>—</translation>
     </message>
     <message>
         <location filename="../gui/transferlistmodel.cpp" line="318"/>
@@ -14269,7 +14295,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/transferlistmodel.cpp" line="331"/>
         <source>%1 (seeded for %2)</source>
         <comment>e.g. 4m39s (seeded for 3m10s)</comment>
-        <translation>%1 (augšupielādē jau %2)</translation>
+        <translation>%1 (dots %2)</translation>
     </message>
 </context>
 <context>
@@ -14282,12 +14308,12 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="664"/>
         <source>Recheck confirmation</source>
-        <translation>Pārbaudes apstiprināšana</translation>
+        <translation>Atkārtotas pārbaudes apstiprinājums</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="664"/>
         <source>Are you sure you want to recheck the selected torrent(s)?</source>
-        <translation>Vai esat pārliecināts, ka vēlāties pārbaudīt izvēlētos torrentus?()</translation>
+        <translation>Vai tiešām atkārtoti pārbaudīt atlasītos torentus?</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="969"/>
@@ -14302,7 +14328,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="351"/>
         <source>Choose save path</source>
-        <translation>Izvēlieties vietu, kur saglabāt</translation>
+        <translation>Izvēlieties saglabāšanas vietu</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="644"/>
@@ -14312,131 +14338,131 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="644"/>
         <source>The selected torrent &quot;%1&quot; does not contain previewable files</source>
-        <translation>Izvēlētais torrents &quot;%1&quot; nesatur priekšskatāmus failus</translation>
+        <translation>Atlasītajā torentā „%1” nav priekšskatāmu datņu</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="727"/>
         <source>Resize columns</source>
-        <translation>Mainīt kolonnu izmērus</translation>
+        <translation>Mainīt kolonnu platumu</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="736"/>
         <source>Resize all non-hidden columns to the size of their contents</source>
-        <translation>Pielāgot visu kolonnu izmērus attiecīgi to saturam</translation>
+        <translation>Pielāgot visu neslēpto kolonnu platumu to saturam</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="772"/>
         <source>Enable automatic torrent management</source>
-        <translation>Ieslēgt Automātisko torrentu pārvaldību</translation>
+        <translation>Iespējot automātisku torentu pārvaldību</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="773"/>
         <source>Are you sure you want to enable Automatic Torrent Management for the selected torrent(s)? They may be relocated.</source>
-        <translation>Vai esat drošs, ka vēlaties ieslēgt Automātisko torrentu pārvaldību priekš atlasītājiem torrentiem? Attiecīgi Auto uzstādījumiem, to saturs var tikt pārvietots. </translation>
+        <translation>Vai tiešām iespējot automātisku torentu pārvaldību atlasītajiem torentiem? Tos var pārvietot.</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="854"/>
         <source>Choose folder to save exported .torrent files</source>
-        <translation>Izvēlies mapi, kur eksportēt .torrent failus</translation>
+        <translation>Izvēlieties mapi eksportēto .torrent datņu saglabāšanai</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="868"/>
         <source>Export .torrent file failed. Torrent: &quot;%1&quot;. Save path: &quot;%2&quot;. Reason: &quot;%3&quot;</source>
-        <translation>.torrent faila eksportēšana neizdvās: &quot;%1&quot;. Saglabāšanas vieta: &quot;%2&quot;. Iemesls: &quot;%3&quot;</translation>
+        <translation>.torrent datnes eksportēšana neizdevās. Torents: „%1”. Saglabāšanas vieta: „%2”. Iemesls: „%3”</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="893"/>
         <source>Export .torrent file error</source>
-        <translation>.torrent faila eksportēšanas kļūda</translation>
+        <translation>.torrent datnes eksportēšanas kļūda</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="904"/>
         <source>Remove All Tags</source>
-        <translation>Dzēst visas atzīmes</translation>
+        <translation>Noņemt visas birkas</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="904"/>
         <source>Remove all tags from selected torrents?</source>
-        <translation>Noņemt visas atzīmes no atlasītajiem torrentiem?</translation>
+        <translation>Noņemt visas birkas no atlasītajiem torentiem?</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="919"/>
         <source>Comma-separated tags:</source>
-        <translation>Atdalīt atzīmes ar komatu:</translation>
+        <translation>Ar komatiem atdalītas birkas:</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="930"/>
         <source>Invalid tag</source>
-        <translation>Nederīga atzīme</translation>
+        <translation>Nederīga birka</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="930"/>
         <source>Tag name: &apos;%1&apos; is invalid</source>
-        <translation>Atzīmes nosaukums: &apos;%1&apos; nav derīgs</translation>
+        <translation>Birkas nosaukums „%1” nav derīgs</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1018"/>
         <source>Pre&amp;view file...</source>
-        <translation>Priekšskatīt failu...</translation>
+        <translation>Priekšsk&amp;atīt datni...</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1020"/>
         <source>Torrent &amp;options...</source>
-        <translation>Torrenta iestatījumi...</translation>
+        <translation>Torenta &amp;opcijas...</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1022"/>
         <source>Open destination &amp;folder</source>
-        <translation>Atvērt failu atrašanās vietu</translation>
+        <translation>Atvērt galamērķa &amp;mapi</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1024"/>
         <source>Move &amp;up</source>
         <comment>i.e. move up in the queue</comment>
-        <translation>Novietot augstāk sarakstā</translation>
+        <translation>Pārvietot &amp;augšup</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1026"/>
         <source>Move &amp;down</source>
         <comment>i.e. Move down in the queue</comment>
-        <translation>Novietot zemāk sarakstā</translation>
+        <translation>Pārvietot &amp;lejup</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1028"/>
         <source>Move to &amp;top</source>
         <comment>i.e. Move to top of the queue</comment>
-        <translation>Novietot saraksta augšā</translation>
+        <translation>Pārvietot uz &amp;sākumu</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1030"/>
         <source>Move to &amp;bottom</source>
         <comment>i.e. Move to bottom of the queue</comment>
-        <translation>Novietot saraksta apakšā</translation>
+        <translation>Pārvietot uz &amp;beigām</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1032"/>
         <source>Set loc&amp;ation...</source>
-        <translation>Mainīt saglabāšanas vietu...</translation>
+        <translation>Iestatīt &amp;vietu...</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1034"/>
         <source>Force rec&amp;heck</source>
-        <translation>Piespiedu pārbaude</translation>
+        <translation>Piespiedu atkārtota pā&amp;rbaude</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1036"/>
         <source>Force r&amp;eannounce</source>
-        <translation>Piespiedu datu atjaunošana ar trakeri</translation>
+        <translation>Piespiedu atkārtots pa&amp;ziņojums</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1038"/>
         <source>&amp;Magnet link</source>
-        <translation>Magnētsaite</translation>
+        <translation>&amp;Magnētsaite</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1040"/>
         <source>Torrent &amp;ID</source>
-        <translation>Torrenta ID</translation>
+        <translation>Torenta &amp;ID</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1042"/>
@@ -14446,96 +14472,96 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1044"/>
         <source>&amp;Name</source>
-        <translation>Nosaukums</translation>
+        <translation>&amp;Nosaukums</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1046"/>
         <source>Info &amp;hash v1</source>
-        <translation>Jaucējkods v1</translation>
+        <translation>Informācijas &amp;jaucējvērtība v1</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1048"/>
         <source>Info h&amp;ash v2</source>
-        <translation>Jaucējkods v2</translation>
+        <translation>Informācijas j&amp;aucējvērtība v2</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1050"/>
         <source>Content &amp;Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Satura &amp;ceļš</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1054"/>
         <source>Re&amp;name...</source>
-        <translation>Pārdēvēt...</translation>
+        <translation>Pār&amp;dēvēt...</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1056"/>
         <source>Manage content...</source>
-        <translation type="unfinished"></translation>
+        <translation>Pārvaldīt saturu...</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1065"/>
         <source>Edit trac&amp;kers...</source>
-        <translation>Rediģēt trakerus...</translation>
+        <translation>Rediģēt &amp;trakerus...</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1067"/>
         <source>E&amp;xport .torrent...</source>
-        <translation>Eksportēt .torrent failu...</translation>
+        <translation>&amp;Eksportēt .torrent...</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1214"/>
         <source>Categor&amp;y</source>
-        <translation>Kategorija</translation>
+        <translation>Kategori&amp;ja</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1216"/>
         <source>&amp;New...</source>
         <comment>New category...</comment>
-        <translation>Jauna...</translation>
+        <translation>&amp;Jauna...</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1218"/>
         <source>&amp;Reset</source>
         <comment>Reset category</comment>
-        <translation>Noņemt</translation>
+        <translation>&amp;Atiestatīt</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1236"/>
         <source>Ta&amp;gs</source>
-        <translation>Atzīmes</translation>
+        <translation>&amp;Birkas</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1238"/>
         <source>&amp;Add...</source>
         <comment>Add / assign multiple tags...</comment>
-        <translation>Pievienot...</translation>
+        <translation>&amp;Pievienot...</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1240"/>
         <source>&amp;Remove All</source>
         <comment>Remove all tags</comment>
-        <translation>Dzēst visas</translation>
+        <translation>&amp;Noņemt visas</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1316"/>
         <source>Can not force reannounce if torrent is Stopped/Queued/Errored/Checking</source>
-        <translation type="unfinished"></translation>
+        <translation>Piespiedu atkārtots paziņojums nav iespējams, ja torents ir apturēts/rindā/ar kļūdu/tiek pārbaudīts</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1323"/>
         <source>&amp;Queue</source>
-        <translation>Rindošana</translation>
+        <translation>R&amp;inda</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1330"/>
         <source>&amp;Copy</source>
-        <translation>Kopēt</translation>
+        <translation>&amp;Kopēt</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1341"/>
         <source>Exported torrent is not necessarily the same as the imported</source>
-        <translation>Eksportētais torrents ne obligāti būs tāds pats kā importētais</translation>
+        <translation>Eksportētais torents ne obligāti būs tāds pats kā importētais</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1058"/>
@@ -14550,51 +14576,51 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="894"/>
         <source>Errors occurred when exporting .torrent files. Check execution log for details.</source>
-        <translation>Radās kļūda, eksportējot .torrent failus. Vairāk informācijas reģistrā.</translation>
+        <translation>Eksportējot .torrent datnes, radās kļūdas. Sīkāku informāciju skatiet izpildes žurnālā.</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1010"/>
         <source>&amp;Start</source>
         <comment>Resume/start the torrent</comment>
-        <translation>Palai&amp;st</translation>
+        <translation>&amp;Sākt</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1012"/>
         <source>Sto&amp;p</source>
         <comment>Stop the torrent</comment>
-        <translation>A&amp;pstādināt</translation>
+        <translation>A&amp;pturēt</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1014"/>
         <source>Force Star&amp;t</source>
         <comment>Force Resume/start the torrent</comment>
-        <translation type="unfinished"></translation>
+        <translation>Piespiedu s&amp;ākšana</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1016"/>
         <source>&amp;Remove</source>
         <comment>Remove the torrent</comment>
-        <translation>Dzēst</translation>
+        <translation>&amp;Noņemt</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1060"/>
         <source>Download first and last pieces first</source>
-        <translation>Vispirms ielādēt pirmās un pēdējās daļiņas</translation>
+        <translation>Vispirms lejupielādēt pirmo un pēdējo gabalu</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1062"/>
         <source>Automatic Torrent Management</source>
-        <translation>Automātiska torrentu pārvaldība</translation>
+        <translation>Automātiska torentu pārvaldība</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1063"/>
         <source>Automatic mode means that various torrent properties (e.g. save path) will be decided by the associated category</source>
-        <translation>Automātiskais režīms nozīmē, ka vairāki torrenta iestatījumi (piem. saglabāšanas vieta), tiks pielāgoti atbilstoši izvēlētajai kategorijai</translation>
+        <translation>Automātiskais režīms nozīmē, ka dažādas torenta īpašības (piem., saglabāšanas vietu) noteiks piesaistītā kategorija</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="1052"/>
         <source>Super seeding mode</source>
-        <translation>Super-augšupielādēšanas režīms</translation>
+        <translation>Superdošanas režīms</translation>
     </message>
     <message>
         <location filename="../gui/transferlistwidget.cpp" line="737"/>
@@ -14612,7 +14638,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/uithemedialog.ui" line="14"/>
         <source>UI Theme Configuration</source>
-        <translation>Saskarnes iestatījumi</translation>
+        <translation>Saskarnes motīva konfigurācija</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.ui" line="33"/>
@@ -14622,7 +14648,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/uithemedialog.ui" line="78"/>
         <source>Note that some custom colors may not be applied in some desktop environments.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ņemiet vērā, ka dažās darbvirsmas vidēs dažas pielāgotās krāsas var netikt lietotas.</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.ui" line="100"/>
@@ -14633,13 +14659,13 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../gui/uithemedialog.ui" line="112"/>
         <location filename="../gui/uithemedialog.ui" line="215"/>
         <source>Light Mode</source>
-        <translation>Gaišais izskats</translation>
+        <translation>Gaišais režīms</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.ui" line="124"/>
         <location filename="../gui/uithemedialog.ui" line="227"/>
         <source>Dark Mode</source>
-        <translation>Tumšais izskats</translation>
+        <translation>Tumšais režīms</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.ui" line="151"/>
@@ -14654,28 +14680,28 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/uithemedialog.cpp" line="265"/>
         <source>UI Theme Configuration.</source>
-        <translation>Saskarnes iestatījumi.</translation>
+        <translation>Saskarnes motīva konfigurācija.</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.cpp" line="266"/>
         <source>The UI Theme changes could not be fully applied. The details can be found in the Log.</source>
-        <translation>Saskarnes izmaiņas netika pilnībā pielāgotas. Sīkākā informācija atrodama reģistrā.</translation>
+        <translation>Saskarnes motīva izmaiņas neizdevās lietot pilnībā. Sīkāka informācija atrodama žurnālā.</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.cpp" line="353"/>
         <source>Couldn&apos;t save UI Theme configuration. Reason: %1</source>
-        <translation>Neizdevās saglabāt Saskarnes iestatījumus. Iemesls: %1</translation>
+        <translation>Neizdevās saglabāt saskarnes motīva konfigurāciju. Iemesls: %1</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.cpp" line="384"/>
         <location filename="../gui/uithemedialog.cpp" line="393"/>
         <source>Couldn&apos;t remove icon file. File: %1.</source>
-        <translation>Neizdevās izdzēst ikonas failu. Fails: %1.</translation>
+        <translation>Neizdevās noņemt ikonas datni. Datne: %1.</translation>
     </message>
     <message>
         <location filename="../gui/uithemedialog.cpp" line="402"/>
         <source>Couldn&apos;t copy icon file. Source: %1. Destination: %2.</source>
-        <translation>Neizdevās nokopēt ikonas failu. Avots: %1. Galavieta: %2.</translation>
+        <translation>Neizdevās kopēt ikonas datni. Avots: %1. Galamērķis: %2.</translation>
     </message>
 </context>
 <context>
@@ -14683,12 +14709,12 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/uithememanager.cpp" line="882"/>
         <source>Set app style failed. Unknown style: &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Neizdevās iestatīt lietotnes stilu. Nezināms stils: „%1”</translation>
     </message>
     <message>
         <location filename="../gui/uithememanager.cpp" line="792"/>
         <source>Failed to load UI theme from file: &quot;%1&quot;</source>
-        <translation>Neizdevās ielādēt saskarni no faila: &quot;%1&quot;</translation>
+        <translation>Neizdevās ielādēt saskarnes motīvu no datnes: „%1”</translation>
     </message>
 </context>
 <context>
@@ -14696,12 +14722,12 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/uithemesource.cpp" line="55"/>
         <source>Couldn&apos;t parse UI Theme configuration file. Reason: %1</source>
-        <translation>Neizdevās parsēt Saskarnes iestatījumu failu. Iemesls: %1</translation>
+        <translation>Neizdevās parsēt saskarnes motīva konfigurācijas datni. Iemesls: %1</translation>
     </message>
     <message>
         <location filename="../gui/uithemesource.cpp" line="62"/>
         <source>UI Theme configuration file has invalid format. Reason: %1</source>
-        <translation>Saskarnes iestatījumu failam nav derīgs formāts. Iemesls: %1</translation>
+        <translation>Saskarnes motīva konfigurācijas datnei ir nederīgs formāts. Iemesls: %1</translation>
     </message>
     <message>
         <location filename="../gui/uithemesource.cpp" line="63"/>
@@ -14711,7 +14737,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/uithemesource.cpp" line="78"/>
         <source>Invalid color for ID &quot;%1&quot; is provided by theme</source>
-        <translation>Tēma sniedza nederīgu krāsu priekš ID: &quot;%1&quot;</translation>
+        <translation>Motīvs norāda nederīgu krāsu ID „%1”</translation>
     </message>
 </context>
 <context>
@@ -14851,23 +14877,23 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
 <context>
     <name>Upgrade</name>
     <message>
-        <location filename="../app/upgrade.cpp" line="64"/>
+        <location filename="../app/upgrade.cpp" line="65"/>
         <source>Migrate preferences failed: WebUI https, file: &quot;%1&quot;, error: &quot;%2&quot;</source>
-        <translation>Uzstādījumu pārkopēšana neizdevās: WebUI https, fails: &quot;%1&quot;, kļūda: &quot;%2&quot;</translation>
+        <translation>Neizdevās migrēt iestatījumus: WebUI https, datne: „%1”, kļūda: „%2”</translation>
     </message>
     <message>
-        <location filename="../app/upgrade.cpp" line="79"/>
+        <location filename="../app/upgrade.cpp" line="80"/>
         <source>Migrated preferences: WebUI https, exported data to file: &quot;%1&quot;</source>
-        <translation>Pārkopētie uzstādījumi: WebUI https, data saglabāti failā: &quot;%1&quot;</translation>
+        <translation>Migrēti iestatījumi: WebUI https, dati eksportēti datnē: „%1”</translation>
     </message>
     <message>
-        <location filename="../app/upgrade.cpp" line="176"/>
-        <location filename="../app/upgrade.cpp" line="209"/>
-        <location filename="../app/upgrade.cpp" line="242"/>
-        <location filename="../app/upgrade.cpp" line="413"/>
-        <location filename="../app/upgrade.cpp" line="514"/>
+        <location filename="../app/upgrade.cpp" line="177"/>
+        <location filename="../app/upgrade.cpp" line="210"/>
+        <location filename="../app/upgrade.cpp" line="243"/>
+        <location filename="../app/upgrade.cpp" line="414"/>
+        <location filename="../app/upgrade.cpp" line="515"/>
         <source>Invalid value found in configuration file, reverting it to default. Key: &quot;%1&quot;. Invalid value: &quot;%2&quot;.</source>
-        <translation>Konfigurācijas failā atrasta nederīga vērtība, tiek pārmainīta uz noklusēto. Atslēga: &quot;%1&quot;. Nederīgā vērtība: &quot;%2&quot;.</translation>
+        <translation>Konfigurācijas datnē atrasta nederīga vērtība, tā tiek atiestatīta uz noklusējumu. Atslēga: „%1”. Nederīgā vērtība: „%2”.</translation>
     </message>
 </context>
 <context>
@@ -15188,27 +15214,27 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../base/utils/foreignapps.cpp" line="93"/>
         <source>Found Python executable. Name: &quot;%1&quot;. Version: &quot;%2&quot;</source>
-        <translation>Atrasta Python izpildāmā programma. Nosaukums: &quot;%1&quot;. Versija: &quot;%2&quot;</translation>
+        <translation>Atrasta Python izpildāmā datne. Nosaukums: „%1”. Versija: „%2”</translation>
     </message>
     <message>
         <location filename="../base/utils/foreignapps.cpp" line="198"/>
         <source>Python failed to meet minimum version requirement. Path: &quot;%1&quot;. Found version: &quot;%2&quot;. Minimum supported version: &quot;%3&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Python neatbilst minimālās versijas prasībai. Ceļš: „%1”. Atrastā versija: „%2”. Minimālā atbalstītā versija: „%3”.</translation>
     </message>
     <message>
         <location filename="../base/utils/foreignapps.cpp" line="213"/>
         <source>Failed to find Python executable. Path: &quot;%1&quot;.</source>
-        <translation>Neizdevās atrast Python izpildāmo programmu. Vieta: &quot;%1&quot;</translation>
+        <translation>Neizdevās atrast Python izpildāmo datni. Ceļš: „%1”.</translation>
     </message>
     <message>
         <location filename="../base/utils/foreignapps.cpp" line="237"/>
         <source>Failed to find `%1` executable in PATH environment variable. PATH: &quot;%2&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Vides mainīgajā PATH neizdevās atrast izpildāmo datni „%1”. PATH: „%2”</translation>
     </message>
     <message>
         <location filename="../base/utils/foreignapps.cpp" line="256"/>
         <source>Failed to find Python executable</source>
-        <translation>Neizdevās atrast Python izpildāmo programmu</translation>
+        <translation>Neizdevās atrast Python izpildāmo datni</translation>
     </message>
 </context>
 <context>
@@ -15216,27 +15242,27 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../base/utils/io.cpp" line="83"/>
         <source>File open error. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation>Faila atvēršanas kļūda. Fails: &quot;%1&quot;. Kļūda: &quot;%2&quot;</translation>
+        <translation>Datnes atvēršanas kļūda. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../base/utils/io.cpp" line="91"/>
         <source>File size exceeds limit. File: &quot;%1&quot;. File size: %2. Size limit: %3</source>
-        <translation>Faila izmērs pārāk liels. Fails. &quot;%1&quot;. Faila izmērs: %2. Izmēra robeža: %3</translation>
+        <translation>Datnes izmērs pārsniedz ierobežojumu. Datne: „%1”. Datnes izmērs: %2. Izmēra ierobežojums: %3</translation>
     </message>
     <message>
         <location filename="../base/utils/io.cpp" line="97"/>
         <source>File size exceeds data size limit. File: &quot;%1&quot;. File size: %2. Array limit: %3</source>
-        <translation>Faila izmērs pārsniedz izmēra robežu. Fails: &quot;%1&quot;. Faila izmērs: %2. Izmēra robeža: %3</translation>
+        <translation>Datnes izmērs pārsniedz datu izmēra ierobežojumu. Datne: „%1”. Datnes izmērs: %2. Masīva ierobežojums: %3</translation>
     </message>
     <message>
         <location filename="../base/utils/io.cpp" line="107"/>
         <source>File read error. File: &quot;%1&quot;. Error: &quot;%2&quot;</source>
-        <translation>Faila atvēršanas kļūda. Fails: &quot;%1&quot;. Kļūda: &quot;%2&quot;</translation>
+        <translation>Datnes lasīšanas kļūda. Datne: „%1”. Kļūda: „%2”</translation>
     </message>
     <message>
         <location filename="../base/utils/io.cpp" line="122"/>
         <source>Read size mismatch. File: &quot;%1&quot;. Expected: %2. Actual: %3</source>
-        <translation>Izmēra nesakritība. Fails: &quot;%1&quot;. Gaidītais: %2. Esošais: %3</translation>
+        <translation>Nolasītā izmēra neatbilstība. Datne: „%1”. Gaidīts: %2. Faktiski: %3</translation>
     </message>
 </context>
 <context>
@@ -15244,12 +15270,12 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/watchedfolderoptionsdialog.ui" line="14"/>
         <source>Watched Folder Options</source>
-        <translation>Uzraugāmās mapes iestatījumi</translation>
+        <translation>Uzraugāmās mapes opcijas</translation>
     </message>
     <message>
         <location filename="../gui/watchedfolderoptionsdialog.ui" line="22"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Will watch the folder and all its subfolders. In Manual torrent management mode it will also add subfolder name to the selected Save path.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Uzraudzīs mapi un visas tās apakšmapes. Manuālajā torrenta pārvaldes režīmā arī tiks izveidota apakšmape izvēlētajai saglabāšanas vietai.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Uzraudzīs mapi un visas tās apakšmapes. Manuālajā torentu pārvaldības režīmā izvēlētajai saglabāšanas vietai tiks pievienots arī apakšmapes nosaukums.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/watchedfolderoptionsdialog.ui" line="25"/>
@@ -15259,7 +15285,7 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/watchedfolderoptionsdialog.ui" line="47"/>
         <source>Torrent parameters</source>
-        <translation>Torrenta parametri</translation>
+        <translation>Torenta parametri</translation>
     </message>
 </context>
 <context>
@@ -15267,32 +15293,32 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../gui/watchedfoldersmodel.cpp" line="76"/>
         <source>Watched Folder</source>
-        <translation>Uzraudzītā mape</translation>
+        <translation>Uzraugāmā mape</translation>
     </message>
     <message>
         <location filename="../gui/watchedfoldersmodel.cpp" line="106"/>
         <source>Watched folder path cannot be empty.</source>
-        <translation>Uzraudzītās mapes atrašanās vietu nevar atstāt tukšu.</translation>
+        <translation>Uzraugāmās mapes ceļš nevar būt tukšs.</translation>
     </message>
     <message>
         <location filename="../gui/watchedfoldersmodel.cpp" line="109"/>
         <source>Watched folder path cannot be relative.</source>
-        <translation>Uzraudzītās mapes atrašanās vieta nevar būt relatīva.</translation>
+        <translation>Uzraugāmās mapes ceļš nevar būt relatīvs.</translation>
     </message>
     <message>
         <location filename="../gui/watchedfoldersmodel.cpp" line="112"/>
         <source>Folder &apos;%1&apos; is already in watch list.</source>
-        <translation>Mape &apos;%1&apos; jau ir uzraudzīto sarakstā.</translation>
+        <translation>Mape „%1” jau ir uzraugāmo sarakstā.</translation>
     </message>
     <message>
         <location filename="../gui/watchedfoldersmodel.cpp" line="116"/>
         <source>Folder &apos;%1&apos; doesn&apos;t exist.</source>
-        <translation>Mape &apos;%1&apos; nepastāv.</translation>
+        <translation>Mape „%1” nepastāv.</translation>
     </message>
     <message>
         <location filename="../gui/watchedfoldersmodel.cpp" line="118"/>
         <source>Folder &apos;%1&apos; isn&apos;t readable.</source>
-        <translation>Mape &apos;%1&apos; nav nolasāma.</translation>
+        <translation>Mape „%1” nav nolasāma.</translation>
     </message>
 </context>
 <context>
@@ -15300,47 +15326,47 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../webui/webapplication.cpp" line="268"/>
         <source>Unacceptable file type, only regular file is allowed.</source>
-        <translation>Nepieņemams faila tips, atļauts ir tikai parasts fails.</translation>
+        <translation>Nepieņemams datnes tips, atļauta tikai parasta datne.</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="286"/>
         <source>Symlinks inside alternative UI folder are forbidden.</source>
-        <translation>Alternatīvās lietotāja saskarnes mapē nav atļautas simboliskās saites.</translation>
+        <translation>Alternatīvās saskarnes mapē simboliskās saites nav atļautas.</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="557"/>
         <source>Using built-in WebUI.</source>
-        <translation>Izmanto iebūvēto Tālvadības paneli.</translation>
+        <translation>Izmanto iebūvēto WebUI.</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="559"/>
         <source>Using custom WebUI. Location: &quot;%1&quot;.</source>
-        <translation>Izmanto pielāgotu Tālvadības paneli. Vieta: &quot;%1&quot;.</translation>
+        <translation>Izmanto pielāgotu WebUI. Vieta: „%1”.</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="571"/>
         <source>WebUI translation for selected locale (%1) has been successfully loaded.</source>
-        <translation>Tālvadības paneļa tulkojums izvēlētajai valodai (%1) veiksmīgi ielādēts.</translation>
+        <translation>WebUI tulkojums izvēlētajai lokālei (%1) veiksmīgi ielādēts.</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="576"/>
         <source>Couldn&apos;t load WebUI translation for selected locale (%1).</source>
-        <translation>Neizdevās ielādēt Tālvadības paneļa tulkojumu izvēlētajai valodai (%1).</translation>
+        <translation>Neizdevās ielādēt WebUI tulkojumu izvēlētajai lokālei (%1).</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="643"/>
         <source>Missing &apos;:&apos; separator in WebUI custom HTTP header: &quot;%1&quot;</source>
-        <translation>Tīmekļa saskarnes (WebUI) pielāgotajā HTTP galvenē &quot;%1&quot; trūkst atdalītāja &apos;:&apos;</translation>
+        <translation>WebUI pielāgotajā HTTP galvenē trūkst atdalītāja „:”: „%1”</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="714"/>
         <source>Web server error. %1</source>
-        <translation>Web servera kļūda. %1</translation>
+        <translation>Tīmekļa servera kļūda. %1</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="734"/>
         <source>Web server error. Unknown error.</source>
-        <translation>Web servera kļūda. Neatpazīstama kļūda.</translation>
+        <translation>Tīmekļa servera kļūda. Nezināma kļūda.</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="832"/>
@@ -15350,27 +15376,27 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../webui/webapplication.cpp" line="1143"/>
         <source>WebUI: Cross-site request blocked. Source IP: &apos;%1&apos;. Sec-Fetch-Site header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>WebUI: starpvietņu pieprasījums bloķēts. Avota IP: „%1”. Sec-Fetch-Site galvene: „%2”. Mērķa izcelsme: „%3”</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="1159"/>
         <source>WebUI: Origin header &amp; Target origin mismatch! Source IP: &apos;%1&apos;. Origin header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
-        <translation>WebUI: Izcelsmes galvene un Mērķa izcelsme nesakrīt! Avota IP: &apos;%1&apos;. Izcelsmes galvene: &apos;%2&apos;. Mērķa izcelsme: &apos;%3&apos;</translation>
+        <translation>WebUI: Origin galvenes un mērķa izcelsmes neatbilstība! Avota IP: „%1”. Origin galvene: „%2”. Mērķa izcelsme: „%3”</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="1171"/>
         <source>WebUI: Referer header &amp; Target origin mismatch! Source IP: &apos;%1&apos;. Referer header: &apos;%2&apos;. Target origin: &apos;%3&apos;</source>
-        <translation>WebUI: Atsauces galvene un Mērķa izcelsme nesakrīt! Avota IP: &apos;%1&apos;. Atsauces galvene: &apos;%2&apos;. Mērķa izcelsme: &apos;%3&apos;</translation>
+        <translation>WebUI: Referer galvenes un mērķa izcelsmes neatbilstība! Avota IP: „%1”. Referer galvene: „%2”. Mērķa izcelsme: „%3”</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="1192"/>
         <source>WebUI: Invalid Host header, port mismatch. Request source IP: &apos;%1&apos;. Server port: &apos;%2&apos;. Received Host header: &apos;%3&apos;</source>
-        <translation>WebUI: nederīga Resursdatora galvene, porti nesakrīt. Pieprasīt avota IP: &apos;%1&apos;. Servera ports: &apos;%2&apos;. Saņemtā Resursdatora galvene: &apos;%3&apos;</translation>
+        <translation>WebUI: nederīga Host galvene, portu neatbilstība. Pieprasījuma avota IP: „%1”. Servera ports: „%2”. Saņemtā Host galvene: „%3”</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="1212"/>
         <source>WebUI: Invalid Host header. Request source IP: &apos;%1&apos;. Received Host header: &apos;%2&apos;</source>
-        <translation>WebUI: Nederīga Resursdatora galvene. Pieprasīt avota IP: &apos;%1&apos;. Saņemtā Resursdatora galvene: &apos;%2&apos;</translation>
+        <translation>WebUI: nederīga Host galvene. Pieprasījuma avota IP: „%1”. Saņemtā Host galvene: „%2”</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="1257"/>
@@ -15381,12 +15407,12 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../webui/webapplication.cpp" line="1270"/>
         <source>WebAPI login failure. Reason: IP has been banned, IP: %1, username: %2</source>
-        <translation>WebAPI autorizācijas kļūda. Iemesls: IP ir bloķēta, IP: %1, lietotājs: %2</translation>
+        <translation>WebAPI pierakstīšanās neizdevās. Iemesls: IP adrese ir aizliegta, IP: %1, lietotājvārds: %2</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="1273"/>
         <source>Your IP address has been banned after too many failed authentication attempts.</source>
-        <translation>Jūsu IP adrese ir tikusi nobloķēta, vairāku neveiksmīgu pierakstīšanās mēģinājumu dēļ.</translation>
+        <translation>Pēc pārāk daudziem neveiksmīgiem autentifikācijas mēģinājumiem jūsu IP adrese ir aizliegta.</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="1290"/>
@@ -15402,12 +15428,12 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../webui/webapplication.cpp" line="1316"/>
         <source>WebAPI login success. IP: %1</source>
-        <translation>WebAPI autorizācija veiksmīga. IP: %1</translation>
+        <translation>WebAPI pierakstīšanās izdevās. IP: %1</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="1328"/>
         <source>WebAPI login failure. Reason: invalid credentials, attempt count: %1, IP: %2, username: %3</source>
-        <translation>WebAPI autorizācijas kļūda. Iemesls: nederīgi autorizācijas dati, mēģinājumu skaits: %1, IP: %2, lietotājvārds: %3</translation>
+        <translation>WebAPI pierakstīšanās neizdevās. Iemesls: nederīgi akreditācijas dati, mēģinājumu skaits: %1, IP: %2, lietotājvārds: %3</translation>
     </message>
     <message>
         <location filename="../webui/webapplication.cpp" line="836"/>
@@ -15440,27 +15466,27 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../webui/webui.cpp" line="69"/>
         <source>Credentials are not set</source>
-        <translation>Nav iestatīti autorizācijas dati</translation>
+        <translation>Akreditācijas dati nav iestatīti</translation>
     </message>
     <message>
         <location filename="../webui/webui.cpp" line="120"/>
         <source>WebUI: HTTPS setup successful</source>
-        <translation>Tālvadības panelis: HTTPS uzstādīts veiksmīgi</translation>
+        <translation>WebUI: HTTPS iestatīšana izdevās</translation>
     </message>
     <message>
         <location filename="../webui/webui.cpp" line="122"/>
         <source>WebUI: HTTPS setup failed, fallback to HTTP</source>
-        <translation>Tālvadības panelis: HTTPS uzstādīšana neizdevās, atgriežamies pie HTTP</translation>
+        <translation>WebUI: HTTPS iestatīšana neizdevās, izmanto HTTP</translation>
     </message>
     <message>
         <location filename="../webui/webui.cpp" line="134"/>
         <source>WebUI: Now listening on IP: %1, port: %2</source>
-        <translation>Tālvadības panelis: Tagad savienots ar IP: %1, ports: %2</translation>
+        <translation>WebUI: tagad klausās IP: %1, ports: %2</translation>
     </message>
     <message>
         <location filename="../webui/webui.cpp" line="138"/>
         <source>Unable to bind to IP: %1, port: %2. Reason: %3</source>
-        <translation>Neizdevās savienot ar IP: %1, ports: %2. Iemesls: %3</translation>
+        <translation>Neizdevās piesaistīt IP: %1, ports: %2. Iemesls: %3</translation>
     </message>
 </context>
 <context>
@@ -15628,31 +15654,31 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
         <location filename="../base/utils/misc.cpp" line="242"/>
         <source>%1s</source>
         <comment>e.g: 10 seconds</comment>
-        <translation>%1s</translation>
+        <translation>%1 s</translation>
     </message>
     <message>
         <location filename="../base/utils/misc.cpp" line="247"/>
         <source>%1m</source>
         <comment>e.g: 10 minutes</comment>
-        <translation>%1m</translation>
+        <translation>%1 min</translation>
     </message>
     <message>
         <location filename="../base/utils/misc.cpp" line="253"/>
         <source>%1h %2m</source>
         <comment>e.g: 3 hours 5 minutes</comment>
-        <translation>%1st %2m</translation>
+        <translation>%1 h %2 min</translation>
     </message>
     <message>
         <location filename="../base/utils/misc.cpp" line="260"/>
         <source>%1d %2h</source>
         <comment>e.g: 2 days 10 hours</comment>
-        <translation>%1d %2st</translation>
+        <translation>%1 d %2 h</translation>
     </message>
     <message>
         <location filename="../base/utils/misc.cpp" line="265"/>
         <source>%1y %2d</source>
         <comment>e.g: 2 years 10 days</comment>
-        <translation>%1g %2d</translation>
+        <translation>%1 g. %2 d</translation>
     </message>
     <message>
         <location filename="../base/utils/misc.cpp" line="112"/>
@@ -15664,18 +15690,18 @@ Lūdzu izvēlieties citu nosaukumu.</translation>
     <message>
         <location filename="../base/utils/os.cpp" line="92"/>
         <source>qBittorrent will shutdown the computer now because all downloads are complete.</source>
-        <translation>qBittorent tagad izslēgs datoru, jo visas lejupielādes ir pabeigtas.</translation>
+        <translation>qBittorrent tagad izslēgs datoru, jo visas lejupielādes ir pabeigtas.</translation>
     </message>
     <message>
         <location filename="../base/utils/os.cpp" line="98"/>
         <source>qBittorrent will reboot the computer now because all downloads are complete.</source>
-        <translation type="unfinished"></translation>
+        <translation>qBittorrent tagad pārstartēs datoru, jo visas lejupielādes ir pabeigtas.</translation>
     </message>
     <message>
         <location filename="../base/utils/misc.cpp" line="240"/>
         <source>&lt; 1m</source>
         <comment>&lt; 1 minute</comment>
-        <translation>&lt; 1m</translation>
+        <translation>&lt; 1 min</translation>
     </message>
 </context>
 </TS>

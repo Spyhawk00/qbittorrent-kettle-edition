@@ -4798,10 +4798,6 @@ sunucusu tarafından kullanılan etki alanı adlarına eklemelisiniz.
         <translation>Çevirmenler</translation>
     </message>
     <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">qBittorrent aşağıdaki kütüphaneler ile yapıldı:</translation>
-    </message>
-    <message>
         <source>Nationality:</source>
         <translation>Uyruk:</translation>
     </message>
@@ -4855,7 +4851,7 @@ sunucusu tarafından kullanılan etki alanı adlarına eklemelisiniz.
     </message>
     <message>
         <source>qBittorrent is using the following libraries:</source>
-        <translation type="unfinished" />
+        <translation>qBittorrent aşağıdaki kütüphaneleri kullanıyor:</translation>
     </message>
     <message>
         <source>N/A</source>

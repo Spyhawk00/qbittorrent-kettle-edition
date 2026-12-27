@@ -4797,10 +4797,6 @@ Utiliser ';' pour diviser plusieurs entrées. Le caractère générique '*' peut
         <translation>Traducteurs</translation>
     </message>
     <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">qBittorrent a été conçu à l'aide des bibliothèques logicielles suivantes :</translation>
-    </message>
-    <message>
         <source>Nationality:</source>
         <translation>Nationalité :</translation>
     </message>
@@ -4854,7 +4850,7 @@ Utiliser ';' pour diviser plusieurs entrées. Le caractère générique '*' peut
     </message>
     <message>
         <source>qBittorrent is using the following libraries:</source>
-        <translation type="unfinished" />
+        <translation>qBittorrent utilise les bibliothèques suivantes :</translation>
     </message>
     <message>
         <source>N/A</source>

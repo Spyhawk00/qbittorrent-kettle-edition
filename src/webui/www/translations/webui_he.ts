@@ -92,7 +92,7 @@
     </message>
     <message>
         <source>Add torrent</source>
-        <translation type="unfinished" />
+        <translation>הוסף טורנט</translation>
     </message>
     <message>
         <source>Not available</source>
@@ -140,7 +140,7 @@
     </message>
     <message>
         <source>Save as .torrent file</source>
-        <translation type="unfinished" />
+        <translation>שמירה כקובץ טורנט</translation>
     </message>
     <message>
         <source>All</source>
@@ -168,7 +168,7 @@
     </message>
     <message>
         <source>Unable to download torrent file</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן להוריד את קובץ הטורנט</translation>
     </message>
     <message>
         <source>Info hash v2:</source>
@@ -193,11 +193,12 @@
     <message>
         <source>If set, qBittorrent will assume that all files are present for this torrent and that they all match the hashes in the torrent file. The use case for this mode is if a torrent is created and seeded, or if the user already knows that all the files are complete, this is a way to perform only basic file checks and skip initial hash checks.
 The piece hash will be checked when it is requested for the first time by a peer. If a hash check fails, all files in this torrent will be rechecked.</source>
-        <translation type="unfinished" />
+        <translation>אם האפשרות מופעלת, qBittorrent יניח שכל הקבצים של הטורנט הזה קיימים ושכולם תואמים ל-hashes שבקובץ הטורנט. השימוש במצב זה מיועד למקרה שבו טורנט נוצר ונזרע, או שהמשתמש כבר יודע שכל הקבצים שלמים. זו דרך לבצע בדיקות קבצים בסיסיות בלבד ולדלג על בדיקות ה-hash הראשוניות.
+ה-hash של החלק ייבדק כאשר peer יבקש אותו בפעם הראשונה. אם בדיקת hash נכשלת, כל הקבצים בטורנט הזה ייבדקו מחדש.</translation>
     </message>
     <message>
         <source>Seed mode</source>
-        <translation type="unfinished" />
+        <translation>מצב זריעה</translation>
     </message>
     <message>
         <source>Download</source>
@@ -238,6 +239,14 @@ The piece hash will be checked when it is requested for the first time by a peer
     <message>
         <source>More options</source>
         <translation type="unfinished" />
+    </message>
+    <message>
+        <source>%1 free</source>
+        <translation type="vanished">%1 פנוי</translation>
+    </message>
+    <message>
+        <source>%1 needed · %2 free</source>
+        <translation type="vanished">נדרש %1 · פנוי %2</translation>
     </message>
 </context>
 <context>
@@ -291,7 +300,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>הפעלה בכפייה של טורנטים</translation>
     </message>
 </context>
 <context>
@@ -481,23 +490,23 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>The port used for the WebUI must be between 1 and 65535.</source>
-        <translation type="unfinished" />
+        <translation>הפורט המשמש ל-WebUI חייב להיות בין 1 ל-65535.</translation>
     </message>
     <message>
         <source>%1 has been shutdown</source>
-        <translation type="unfinished" />
+        <translation>בוצע כיבוי של %1</translation>
     </message>
     <message>
         <source>JavaScript Required! You must enable JavaScript for the WebUI to work properly</source>
-        <translation type="unfinished" />
+        <translation>נדרש JavaScript! יש להפעיל JavaScript כדי שה-WebUI יפעל כראוי</translation>
     </message>
     <message>
         <source>External IP: N/A</source>
-        <translation type="unfinished" />
+        <translation>כתובת IP חיצונית: לא זמינה</translation>
     </message>
     <message>
         <source>Reverse proxy setup examples</source>
-        <translation type="unfinished" />
+        <translation>דוגמאות להגדרת פרוקסי הפוך</translation>
     </message>
     <message>
         <source>Remember choice</source>
@@ -509,7 +518,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Unable to delete torrents.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן למחוק טורנטים.</translation>
     </message>
     <message>
         <source>URL</source>
@@ -517,123 +526,123 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>External IP: %1%2</source>
-        <translation type="unfinished" />
+        <translation>כתובת IP חיצונית: %1%2</translation>
     </message>
     <message>
         <source>Edit web seed</source>
-        <translation type="unfinished" />
+        <translation>עריכת web seed</translation>
     </message>
     <message>
         <source>Are you sure you want to remove %1 from the transfer list?</source>
-        <translation type="unfinished" />
+        <translation>האם להסיר את %1 מרשימת ההעברות?</translation>
     </message>
     <message>
         <source>Unable to set Auto Torrent Management for the selected torrents.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן להגדיר ניהול טורנטים אוטומטי עבור הטורנטים שנבחרו.</translation>
     </message>
     <message>
         <source>Unable to stop torrents.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן לעצור טורנטים.</translation>
     </message>
     <message>
         <source>Unable to download file</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן להוריד את הקובץ</translation>
     </message>
     <message>
         <source>External IPs: %1, %2</source>
-        <translation type="unfinished" />
+        <translation>כתובות IP חיצוניות: %1, %2</translation>
     </message>
     <message>
         <source>Unable to recheck torrents.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן לבדוק מחדש טורנטים.</translation>
     </message>
     <message>
         <source>List of web seeds to add (one per line):</source>
-        <translation type="unfinished" />
+        <translation>רשימת web seeds להוספה (אחד בכל שורה):</translation>
     </message>
     <message>
         <source>Unable to start torrents.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן להפעיל טורנטים.</translation>
     </message>
     <message>
         <source>Add web seeds</source>
-        <translation type="unfinished" />
+        <translation> הוסף web seeds</translation>
     </message>
     <message>
         <source>Unable to delete API key.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן למחוק את מפתח ה-API.</translation>
     </message>
     <message>
         <source>Seeding time limit must not have a negative value.</source>
-        <translation type="unfinished" />
+        <translation>מגבלת זמן הזריעה אינה יכולה להיות שלילית.</translation>
     </message>
     <message>
         <source>Share ratio limit must not have a negative value.</source>
-        <translation type="unfinished" />
+        <translation>מגבלת יחס השיתוף אינה יכולה להיות שלילית.</translation>
     </message>
     <message>
         <source>Peer turnover interval must be greater than or equal to 0.</source>
-        <translation type="unfinished" />
+        <translation>מרווח החלפת ה-peers חייב להיות גדול מ-0 או שווה לו.</translation>
     </message>
     <message>
         <source>Unable to parse response.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן לנתח את התגובה.</translation>
     </message>
     <message>
         <source>Unable to rotate API key.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן להחליף את מפתח ה-API.</translation>
     </message>
     <message>
         <source>Peer turnover must be between 0 and 100.</source>
-        <translation type="unfinished" />
+        <translation>החלפת ה-peers חייבת להיות בין 0 ל-100.</translation>
     </message>
     <message>
         <source>Outstanding memory when checking torrents must be greater than 0 and less than 1024.</source>
-        <translation type="unfinished" />
+        <translation>הזיכרון הממתין בעת בדיקת טורנטים חייב להיות גדול מ-0 וקטן מ-1024.</translation>
     </message>
     <message>
         <source>Unable to load program preferences, qBittorrent is probably unreachable.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן לטעון את העדפות התוכנה, כנראה ש-qBittorrent אינו נגיש.</translation>
     </message>
     <message>
         <source>Peer turnover cutoff must be between 0 and 100.</source>
-        <translation type="unfinished" />
+        <translation>רף החלפת ה-peers חייב להיות בין 0 ל-100.</translation>
     </message>
     <message>
         <source>Peer DSCP must be between 0 and 255.</source>
-        <translation type="unfinished" />
+        <translation>ה-DSCP של peer חייב להיות בין 0 ל-255.</translation>
     </message>
     <message>
         <source>Unable to add torrents.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן להוסיף טורנטים.</translation>
     </message>
     <message>
         <source>Unable to save preferences, qBittorrent is probably unreachable.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן לשמור את ההעדפות, כנראה ש-qBittorrent אינו נגיש.</translation>
     </message>
     <message>
         <source>Error:</source>
-        <translation type="unfinished" />
+        <translation>שגיאה:</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout must be between -1 and 2147483647.</source>
-        <translation type="unfinished" />
+        <translation>הזמן הקצוב לכיבוי סשן BitTorrent חייב להיות בין -1 ל-2147483647.</translation>
     </message>
     <message>
         <source>Unable to resume the session.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן לחדש את הסשן.</translation>
     </message>
     <message>
         <source>Unable to force start torrents.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן להפעיל טורנטים בכפייה.</translation>
     </message>
     <message>
         <source>Invalid path to Python executable. Path contains unnecessary leading and trailing quotes.</source>
-        <translation type="unfinished" />
+        <translation>נתיב לא תקין לקובץ ההפעלה של Python. הנתיב מכיל מרכאות מיותרות בתחילתו ובסופו.</translation>
     </message>
     <message>
         <source>Unable to pause the session.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן להשהות את הסשן.</translation>
     </message>
     <message>
         <source>More</source>
@@ -844,7 +853,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>[D: %1, U: %2]</source>
-        <translation type="unfinished" />
+        <translation>[D: %1, U: %2]</translation>
     </message>
     <message>
         <source>Filter by:</source>
@@ -860,15 +869,15 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Use regular expression</source>
-        <translation type="unfinished" />
+        <translation>שימוש בביטוי רגולרי</translation>
     </message>
     <message>
         <source>Would you like to start all torrents?</source>
-        <translation type="unfinished" />
+        <translation>האם להפעיל את כל הטורנטים?</translation>
     </message>
     <message>
         <source>Start</source>
-        <translation type="unfinished" />
+        <translation>הפעל</translation>
     </message>
     <message>
         <source>Manage Cookies...</source>
@@ -876,7 +885,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Unable to export torrent file</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן לייצא את קובץ הטורנט</translation>
     </message>
     <message>
         <source>Name</source>
@@ -884,15 +893,15 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Would you like to stop all torrents?</source>
-        <translation type="unfinished" />
+        <translation>האם לעצור את כל הטורנטים?</translation>
     </message>
     <message>
         <source>Start All</source>
-        <translation type="unfinished" />
+        <translation>הפעל הכול</translation>
     </message>
     <message>
         <source>Stop All</source>
-        <translation type="unfinished" />
+        <translation>עצור הכול</translation>
     </message>
     <message>
         <source>Torrent Creator</source>
@@ -900,15 +909,15 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Filter feed items...</source>
-        <translation type="unfinished" />
+        <translation>סינון פריטי הזנה...</translation>
     </message>
     <message>
         <source>Info Hash v1</source>
-        <translation type="unfinished" />
+        <translation>Info Hash v1</translation>
     </message>
     <message>
         <source>Invert Selection</source>
-        <translation type="unfinished" />
+        <translation>הפוך בחירה</translation>
     </message>
     <message>
         <source>Select All</source>
@@ -919,12 +928,16 @@ The piece hash will be checked when it is requested for the first time by a peer
         <translation type="vanished">הסר טורנט</translation>
     </message>
     <message>
+        <source>Remove torrent and content</source>
+        <translation type="vanished">הסרת הטורנט והתוכן</translation>
+    </message>
+    <message>
         <source>Info Hash v2</source>
-        <translation type="unfinished" />
+        <translation>Info Hash v2</translation>
     </message>
     <message>
         <source>Resume session</source>
-        <translation>המשך הפעלה</translation>
+        <translation>חידוש הסשן</translation>
     </message>
     <message>
         <source>[PAUSED]</source>
@@ -936,15 +949,15 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Pause session</source>
-        <translation>השהה הפעלה</translation>
+        <translation>השהיית הסשן</translation>
     </message>
     <message>
         <source>Pause Session</source>
-        <translation>השהה הפעלה</translation>
+        <translation>השהיית הסשן</translation>
     </message>
     <message>
         <source>Resume Session</source>
-        <translation>המשך הפעלה</translation>
+        <translation>חידוש הסשן</translation>
     </message>
     <message>
         <source>Your account can't add torrents.</source>
@@ -1753,11 +1766,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>It controls the internal state update interval which in turn will affect UI updates</source>
-        <translation type="unfinished" />
+        <translation>שולט במרווח העדכון של המצב הפנימי, ובכך משפיע על עדכוני ממשק המשתמש</translation>
     </message>
     <message>
         <source>Disk IO read mode:</source>
-        <translation type="unfinished" />
+        <translation>מצב קריאת IO של הדיסק:</translation>
     </message>
     <message>
         <source>Disable OS cache</source>
@@ -1765,11 +1778,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Disk IO write mode:</source>
-        <translation type="unfinished" />
+        <translation>מצב כתיבת IO של הדיסק:</translation>
     </message>
     <message>
         <source>Use piece extent affinity:</source>
-        <translation type="unfinished" />
+        <translation>שימוש ב-piece extent affinity:</translation>
     </message>
     <message>
         <source>Max concurrent HTTP announces:</source>
@@ -1789,11 +1802,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Excluded file names</source>
-        <translation type="unfinished" />
+        <translation>שמות קבצים מוחרגים</translation>
     </message>
     <message>
         <source>Support internationalized domain name (IDN):</source>
-        <translation type="unfinished" />
+        <translation>תמיכה בשם דומיין בינלאומי (IDN):</translation>
     </message>
     <message>
         <source>Whitelist for filtering HTTP Host header values.
@@ -1809,15 +1822,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>HTTPS certificate should not be empty</source>
-        <translation type="unfinished" />
+        <translation>תעודת HTTPS לא אמורה להיות ריקה</translation>
     </message>
     <message>
         <source>Specify reverse proxy IPs (or subnets, e.g. 0.0.0.0/24) in order to use forwarded client address (X-Forwarded-For header). Use ';' to split multiple entries.</source>
-        <translation type="unfinished" />
+        <translation>ציין כתובות IP של פרוקסי הפוך (או תת-רשתות, למשל 0.0.0.0/24) כדי להשתמש בכתובת הלקוח המועברת (כותרת X-Forwarded-For). השתמש ב-';' כדי להפריד בין ערכים מרובים.</translation>
     </message>
     <message>
         <source>HTTPS key should not be empty</source>
-        <translation type="unfinished" />
+        <translation>מפתח HTTPS לא אמור להיות ריק</translation>
     </message>
     <message>
         <source>Run external program</source>
@@ -1829,11 +1842,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Enable port forwarding for embedded tracker:</source>
-        <translation type="unfinished" />
+        <translation>הפעלת העברת פורטים עבור הטראקר המוטמע:</translation>
     </message>
     <message>
         <source>If checked, hostname lookups are done via the proxy.</source>
-        <translation type="unfinished" />
+        <translation>אם האפשרות מסומנת, חיפושי שמות מארחים מתבצעים דרך הפרוקסי.</translation>
     </message>
     <message>
         <source>Metadata received</source>
@@ -1857,7 +1870,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Resume data storage type (requires restart):</source>
-        <translation type="unfinished" />
+        <translation>סוג אחסון נתוני ההמשכה (דורש הפעלה מחדש):</translation>
     </message>
     <message>
         <source>Fastresume files</source>
@@ -1881,7 +1894,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Use proxy for BitTorrent purposes</source>
-        <translation type="unfinished" />
+        <translation>שימוש בפרוקסי לצורכי BitTorrent</translation>
     </message>
     <message>
         <source>years</source>
@@ -1897,27 +1910,27 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Remember Multi-Rename settings</source>
-        <translation type="unfinished" />
+        <translation>זכירת הגדרות שינוי שם קבוצתי</translation>
     </message>
     <message>
         <source>Use proxy for general purposes</source>
-        <translation type="unfinished" />
+        <translation>שימוש בפרוקסי לצרכים כלליים</translation>
     </message>
     <message>
         <source>Use proxy for RSS purposes</source>
-        <translation type="unfinished" />
+        <translation>שימוש בפרוקסי לצורכי RSS</translation>
     </message>
     <message>
         <source>Socket send buffer size [0: system default]:</source>
-        <translation type="unfinished" />
+        <translation>גודל מאגר השליחה של ה-Socket [0: ברירת מחדל של המערכת]:</translation>
     </message>
     <message>
         <source>Outgoing ports (Max) [0: disabled]:</source>
-        <translation type="unfinished" />
+        <translation>פורטים יוצאים (מקסימום) [0: מושבת]:</translation>
     </message>
     <message>
         <source>Socket receive buffer size [0: system default]:</source>
-        <translation type="unfinished" />
+        <translation>גודל מאגר הקבלה של ה-Socket [0: ברירת מחדל של המערכת]:</translation>
     </message>
     <message>
         <source>Add to top of queue</source>
@@ -1925,27 +1938,27 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Stop tracker timeout [0: disabled]:</source>
-        <translation type="unfinished" />
+        <translation>זמן קצוב לעצירת טראקר [0: מושבת]:</translation>
     </message>
     <message>
         <source>Outgoing ports (Min) [0: disabled]:</source>
-        <translation type="unfinished" />
+        <translation>פורטים יוצאים (מינימום) [0: מושבת]:</translation>
     </message>
     <message>
         <source>UPnP lease duration [0: permanent lease]:</source>
-        <translation type="unfinished" />
+        <translation>משך חכירת UPnP [0: חכירה קבועה]:</translation>
     </message>
     <message>
         <source>Bdecode depth limit:</source>
-        <translation type="unfinished" />
+        <translation>מגבלת עומק Bdecode:</translation>
     </message>
     <message>
         <source>Bdecode token limit:</source>
-        <translation type="unfinished" />
+        <translation>מגבלת טוקנים של Bdecode:</translation>
     </message>
     <message>
         <source>When total seeding time reaches</source>
-        <translation type="unfinished" />
+        <translation>כאשר זמן הזריעה הכולל מגיע ל</translation>
     </message>
     <message>
         <source>(None)</source>
@@ -1953,7 +1966,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Python executable path (may require restart):</source>
-        <translation type="unfinished" />
+        <translation>נתיב קובץ ההפעלה של Python (ייתכן שידרוש הפעלה מחדש):</translation>
     </message>
     <message>
         <source>Resets to default if empty</source>
@@ -1961,19 +1974,19 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Perform hostname lookup via proxy</source>
-        <translation type="unfinished" />
+        <translation>ביצוע חיפוש שם מארח דרך הפרוקסי</translation>
     </message>
     <message>
         <source>If &amp;quot;mixed mode&amp;quot; is enabled, I2P torrents are allowed to also get peers from other sources than the tracker, and connect to regular IPs, not providing any anonymization. This may be useful if the user is not interested in the anonymization of I2P, but still wants to be able to connect to I2P peers.</source>
-        <translation type="unfinished" />
+        <translation>אם &amp;quot;מצב מעורב&amp;quot; מופעל, טורנטים של I2P יוכלו לקבל peers גם ממקורות אחרים מלבד הטראקר, ולהתחבר לכתובות IP רגילות, ללא אספקת אנונימיות כלשהי. הדבר עשוי להיות שימושי אם המשתמש אינו מעוניין באנונימיות של I2P, אך עדיין רוצה להיות מסוגל להתחבר ל-peers של I2P.</translation>
     </message>
     <message>
         <source>DHT bootstrap nodes:</source>
-        <translation type="unfinished" />
+        <translation>צמתי Bootstrap של DHT:</translation>
     </message>
     <message>
         <source>When inactive seeding time reaches</source>
-        <translation type="unfinished" />
+        <translation>כאשר זמן הזריעה הלא פעילה מגיע ל</translation>
     </message>
     <message>
         <source>Mixed mode</source>
@@ -1981,7 +1994,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>.torrent file size limit:</source>
-        <translation type="unfinished" />
+        <translation>מגבלת גודל קובץ טורנט:</translation>
     </message>
     <message>
         <source>(Auto detect if empty)</source>
@@ -1989,11 +2002,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Keep unselected files in ".unwanted" folder</source>
-        <translation type="unfinished" />
+        <translation>שמירת קבצים שלא נבחרו בתיקיית ".unwanted"</translation>
     </message>
     <message>
         <source>Enable Mark-of-the-Web (MOTW) for downloaded files (require macOS or Windows):</source>
-        <translation type="unfinished" />
+        <translation>הפעלת Mark-of-the-Web (MOTW) עבור קבצים שהורדו (דורש macOS או Windows):</translation>
     </message>
     <message>
         <source> sec</source>
@@ -2001,15 +2014,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>I2P outbound quantity:</source>
-        <translation type="unfinished" />
+        <translation>כמות I2P יוצאת:</translation>
     </message>
     <message>
         <source>I2P inbound quantity:</source>
-        <translation type="unfinished" />
+        <translation>כמות I2P נכנסת:</translation>
     </message>
     <message>
         <source>Hashing threads:</source>
-        <translation type="unfinished" />
+        <translation>תהליכוני Hashing:</translation>
     </message>
     <message>
         <source>Physical memory (RAM) usage limit:</source>
@@ -2017,7 +2030,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Use alternative WebUI</source>
-        <translation type="unfinished" />
+        <translation>שימוש ב-WebUI חלופי</translation>
     </message>
     <message>
         <source>Disk cache expiry interval:</source>
@@ -2025,15 +2038,19 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>I2P outbound length:</source>
-        <translation type="unfinished" />
+        <translation>אורך I2P יוצא:</translation>
+    </message>
+    <message>
+        <source>I2P (Experimental)</source>
+        <translation type="vanished">I2P (ניסיוני)</translation>
     </message>
     <message>
         <source>Disk IO type (requires restart):</source>
-        <translation type="unfinished" />
+        <translation>סוג IO של הדיסק (דורש הפעלה מחדש):</translation>
     </message>
     <message>
         <source>The alternative WebUI files location cannot be blank.</source>
-        <translation type="unfinished" />
+        <translation>מיקום קבצי ה-WebUI החלופי אינו יכול להיות ריק.</translation>
     </message>
     <message>
         <source>Disk cache:</source>
@@ -2041,43 +2058,43 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Write-through</source>
-        <translation type="unfinished" />
+        <translation>Write-through</translation>
     </message>
     <message>
         <source>WebUI</source>
-        <translation type="unfinished" />
+        <translation>WebUI</translation>
     </message>
     <message>
         <source>The WebUI password must be at least 6 characters long.</source>
-        <translation type="unfinished" />
+        <translation>הסיסמה של ה-WebUI חייבת להכיל לפחות 6 תווים.</translation>
     </message>
     <message>
         <source>Coalesce reads &amp;amp; writes:</source>
-        <translation type="unfinished" />
+        <translation>איחוד קריאות וכתיבות:</translation>
     </message>
     <message>
         <source>I2P inbound length:</source>
-        <translation type="unfinished" />
+        <translation>אורך I2P נכנס:</translation>
     </message>
     <message>
         <source>The WebUI username must be at least 3 characters long.</source>
-        <translation type="unfinished" />
+        <translation>שם המשתמש של ה-WebUI חייב להכיל לפחות 3 תווים.</translation>
     </message>
     <message>
         <source>Same host request delay:</source>
-        <translation type="unfinished" />
+        <translation>השהיית בקשות לאותו מארח:</translation>
     </message>
     <message>
         <source>Customize application instance name:</source>
-        <translation type="unfinished" />
+        <translation>התאמה אישית של שם מופע האפליקציה:</translation>
     </message>
     <message>
         <source>Color scheme:</source>
-        <translation type="unfinished" />
+        <translation>ערכת צבעים:</translation>
     </message>
     <message>
         <source>Fetched trackers</source>
-        <translation type="unfinished" />
+        <translation>טראקרים שנשלפו</translation>
     </message>
     <message>
         <source>Confirm when deleting torrents</source>
@@ -2085,11 +2102,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Ignore SSL errors:</source>
-        <translation type="unfinished" />
+        <translation>התעלמות משגיאות SSL:</translation>
     </message>
     <message>
         <source>Dark</source>
-        <translation type="unfinished" />
+        <translation>כהה</translation>
     </message>
     <message>
         <source>Delete files permanently</source>
@@ -2105,7 +2122,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Display full announce URL in the Tracker column</source>
-        <translation type="unfinished" />
+        <translation>הצגת כתובת ה-URL המלאה של ההכרזה בעמודת הטראקר</translation>
     </message>
     <message>
         <source>URL:</source>
@@ -2113,15 +2130,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>The announce port must be between 0 and 65535.</source>
-        <translation type="unfinished" />
+        <translation>פורט ההכרזה חייב להיות בין 0 ל-65535.</translation>
     </message>
     <message>
         <source>Light</source>
-        <translation type="unfinished" />
+        <translation>בהיר</translation>
     </message>
     <message>
         <source>Automatically append these trackers to new downloads:</source>
-        <translation type="unfinished" />
+        <translation>הוספה אוטומטית של הטראקרים הבאים להורדות חדשות:</translation>
     </message>
     <message>
         <source>Downloading torrents:</source>
@@ -2129,7 +2146,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Start / stop torrent</source>
-        <translation type="unfinished" />
+        <translation>הפעלה / עצירה של טורנט</translation>
     </message>
     <message>
         <source>Send test email</source>
@@ -2141,11 +2158,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Enable cookie Secure flag (requires HTTPS or localhost connection)</source>
-        <translation type="unfinished" />
+        <translation>הפעלת דגל Secure של עוגיות (דורש חיבור HTTPS או localhost)</translation>
     </message>
     <message>
         <source>Action on double-click</source>
         <translation>פעולה בלחיצה כפולה</translation>
+    </message>
+    <message>
+        <source>Save statistics interval:</source>
+        <translation type="vanished">מרווח שמירת סטטיסטיקות:</translation>
     </message>
     <message>
         <source>Shows a confirmation dialog upon torrent deletion</source>
@@ -2153,15 +2174,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Run on torrent finished:</source>
-        <translation type="unfinished" />
+        <translation>הרצה בסיום הורדת טורנט:</translation>
     </message>
     <message>
         <source>Automatically append trackers from URL to new downloads:</source>
-        <translation type="unfinished" />
+        <translation>הוספה אוטומטית של טראקרים מכתובת URL להורדות חדשות:</translation>
     </message>
     <message>
         <source>Torrent content removing mode:</source>
-        <translation type="unfinished" />
+        <translation>מצב הסרת תוכן הטורנט:</translation>
     </message>
     <message>
         <source>Move files to trash (if possible)</source>
@@ -2177,35 +2198,39 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>List of alternative WebUI</source>
-        <translation type="unfinished" />
+        <translation>רשימת WebUI חלופיים</translation>
     </message>
     <message>
         <source>Run on torrent added:</source>
-        <translation type="unfinished" />
+        <translation>הפעלה בעת הוספת טורנט:</translation>
     </message>
     <message>
         <source>Port reported to trackers (requires restart) [0: listening port]:</source>
-        <translation type="unfinished" />
+        <translation>הפורט המדווח לטראקרים (דורש הפעלה מחדש) [0: פורט ההאזנה]:</translation>
+    </message>
+    <message>
+        <source>User interface language:</source>
+        <translation type="vanished">שפת ממשק המשתמש:</translation>
     </message>
     <message>
         <source>Merge trackers to existing torrent</source>
-        <translation type="unfinished" />
+        <translation>מיזוג טראקרים לטורנט הקיים</translation>
     </message>
     <message>
         <source>Confirm torrent recheck:</source>
-        <translation type="unfinished" />
+        <translation>אישור בדיקה מחדש של טורנט:</translation>
     </message>
     <message>
         <source>Custom WebUI settings</source>
-        <translation type="unfinished" />
+        <translation>הגדרות WebUI מותאמות אישית</translation>
     </message>
     <message>
         <source>Following settings are WebUI only</source>
-        <translation type="unfinished" />
+        <translation>ההגדרות הבאות מיועדות ל-WebUI בלבד</translation>
     </message>
     <message>
         <source>Simple pread/pwrite</source>
-        <translation type="unfinished" />
+        <translation>pread/pwrite פשוט</translation>
     </message>
     <message>
         <source>Resolve relative Save Path against appropriate Category path instead of Default one</source>
@@ -2217,7 +2242,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Auto hide zero status filters</source>
-        <translation type="unfinished" />
+        <translation>הסתרה אוטומטית של מסנני סטטוס עם אפס פריטים</translation>
     </message>
     <message>
         <source>Interface</source>
@@ -2225,15 +2250,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Log Files</source>
-        <translation type="unfinished" />
+        <translation>קובצי יומן</translation>
     </message>
     <message>
         <source>Note: The password is saved unencrypted</source>
-        <translation type="unfinished" />
+        <translation>הערה: הסיסמה נשמרת ללא הצפנה</translation>
     </message>
     <message>
         <source>Internal hostname resolver cache expiry interval</source>
-        <translation type="unfinished" />
+        <translation>מרווח תפוגה של מטמון מפענח שמות המארחים הפנימי</translation>
     </message>
     <message>
         <source>sec</source>
@@ -2241,31 +2266,31 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Rotate API key</source>
-        <translation type="unfinished" />
+        <translation>החלפת מפתח API</translation>
     </message>
     <message>
         <source>Generate a key</source>
-        <translation type="unfinished" />
+        <translation>יצירת מפתח</translation>
     </message>
     <message>
         <source>When adding a duplicate torrent</source>
-        <translation type="unfinished" />
+        <translation>בעת הוספת טורנט כפול</translation>
     </message>
     <message>
         <source>Delete API key</source>
-        <translation type="unfinished" />
+        <translation>מחיקת מפתח API</translation>
     </message>
     <message>
         <source>%M: Comment</source>
-        <translation type="unfinished" />
+        <translation>%M: הערה</translation>
     </message>
     <message>
         <source>Generate API key</source>
-        <translation type="unfinished" />
+        <translation>יצירת מפתח API</translation>
     </message>
     <message>
         <source>Copied</source>
-        <translation type="unfinished" />
+        <translation>הועתק</translation>
     </message>
     <message>
         <source>User</source>
@@ -2273,131 +2298,139 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Reset filter selection</source>
-        <translation type="unfinished" />
+        <translation>איפוס בחירת המסנן</translation>
     </message>
     <message>
         <source>API Key</source>
-        <translation type="unfinished" />
+        <translation>מפתח API</translation>
     </message>
     <message>
         <source>Copy API key</source>
-        <translation type="unfinished" />
+        <translation>העתקת מפתח API</translation>
     </message>
     <message>
         <source>Differentiated Services Code Point (DSCP) for connections to peers</source>
-        <translation type="unfinished" />
+        <translation>Differentiated Services Code Point‏ (DSCP) לחיבורים אל peers</translation>
     </message>
     <message>
         <source>no encryption used when sending emails</source>
-        <translation type="unfinished" />
+        <translation>לא נעשה שימוש בהצפנה בעת שליחת הודעות דוא"ל</translation>
     </message>
     <message>
         <source>SMTPS</source>
-        <translation type="unfinished" />
+        <translation>SMTPS</translation>
     </message>
     <message>
         <source>(alternative choice if supported)</source>
-        <translation type="unfinished" />
+        <translation>(אפשרות חלופית אם נתמכת)</translation>
     </message>
     <message>
         <source>use SMTPS encryption when sending emails</source>
-        <translation type="unfinished" />
+        <translation>שימוש בהצפנת SMTPS בעת שליחת הודעות דוא"ל</translation>
     </message>
     <message>
         <source>Compact</source>
-        <translation type="unfinished" />
+        <translation>קומפקטי</translation>
     </message>
     <message>
         <source>Display density:</source>
-        <translation type="unfinished" />
+        <translation>צפיפות תצוגה:</translation>
     </message>
     <message>
         <source>SMTP encryption:</source>
-        <translation type="unfinished" />
+        <translation>הצפנת SMTP:</translation>
     </message>
     <message>
         <source>Default port</source>
-        <translation type="unfinished" />
+        <translation>פורט ברירת מחדל</translation>
     </message>
     <message>
         <source>STARTTLS</source>
-        <translation type="unfinished" />
+        <translation>STARTTLS</translation>
     </message>
     <message>
         <source>Enable optimized table rendering</source>
-        <translation type="unfinished" />
+        <translation>הפעלת רינדור טבלאות מותאם</translation>
     </message>
     <message>
         <source>Select the encryption type used when sending SMTP emails</source>
-        <translation type="unfinished" />
+        <translation>בחירת סוג ההצפנה המשמשת בעת שליחת הודעות דוא"ל דרך SMTP</translation>
     </message>
     <message>
         <source>It appends the text to the window title to help distinguish qBittorrent instances</source>
-        <translation type="unfinished" />
+        <translation>מוסיף את הטקסט לכותרת החלון כדי לסייע בהבחנה בין מופעים של qBittorrent</translation>
     </message>
     <message>
         <source>(last choice if no other option)</source>
-        <translation type="unfinished" />
+        <translation>(בחירה אחרונה אם אין אפשרות אחרת)</translation>
     </message>
     <message>
         <source>Date format:</source>
-        <translation type="unfinished" />
+        <translation>תבנית תאריך:</translation>
     </message>
     <message>
         <source>Browser default</source>
-        <translation type="unfinished" />
+        <translation>ברירת מחדל של הדפדפן</translation>
     </message>
     <message>
         <source>Resolve peer host names:</source>
-        <translation type="unfinished" />
+        <translation>פענוח שמות המארחים של peers:</translation>
     </message>
     <message>
         <source>Pread/pwrite</source>
-        <translation type="unfinished" />
+        <translation>Pread/pwrite</translation>
     </message>
     <message>
         <source>use STARTTLS encryption when sending emails</source>
-        <translation type="unfinished" />
+        <translation>שימוש בהצפנת STARTTLS בעת שליחת הודעות דוא"ל</translation>
     </message>
     <message>
         <source>The WebUI username must not contain a colon.</source>
-        <translation type="unfinished" />
+        <translation>שם המשתמש של ה-WebUI אינו יכול להכיל נקודתיים.</translation>
+    </message>
+    <message>
+        <source>Localization</source>
+        <translation type="vanished">לוקליזציה</translation>
     </message>
     <message>
         <source>(best choice if supported)</source>
-        <translation type="unfinished" />
+        <translation>(האפשרות הטובה ביותר אם נתמכת)</translation>
     </message>
     <message>
         <source>Provide the sending email address.</source>
-        <translation type="unfinished" />
+        <translation>יש לספק את כתובת הדוא"ל לשליחה.</translation>
     </message>
     <message>
         <source>Enable I2P Peer Exchange (I2P PeX) to find more peers (requires restart)</source>
-        <translation type="unfinished" />
+        <translation>הפעלת I2P Peer Exchange (I2P PeX) למציאת עוד peers (דורש הפעלה מחדש)</translation>
+    </message>
+    <message>
+        <source>Status bar</source>
+        <translation type="vanished">שורת מצב</translation>
     </message>
     <message>
         <source>Notification</source>
-        <translation type="unfinished" />
+        <translation>התראה</translation>
     </message>
     <message>
         <source>Could not contact qBittorrent.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן ליצור קשר עם qBittorrent.</translation>
     </message>
     <message>
         <source>Separate multiple emails with a semicolon.</source>
-        <translation type="unfinished" />
+        <translation> יש להפריד בין כתובות דוא"ל מרובות באמצעות נקודה-פסיק.</translation>
     </message>
     <message>
         <source>Allow multiple connections from the same Peer ID:</source>
-        <translation type="unfinished" />
+        <translation>אפשר חיבורים מרובים מאותו Peer ID:</translation>
     </message>
     <message>
         <source>Sessions count limit:</source>
-        <translation type="unfinished" />
+        <translation>מגבלת מספר הסשנים:</translation>
     </message>
     <message>
         <source>I2P outbound length variance:</source>
-        <translation type="unfinished" />
+        <translation>שונות של אורך I2P יוצא:</translation>
     </message>
     <message>
         <source>Transfer List</source>
@@ -2405,23 +2438,23 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Start BitTorrent session in paused state:</source>
-        <translation type="unfinished" />
+        <translation>התחלת סשן BitTorrent במצב מושהה:</translation>
     </message>
     <message>
         <source>Store backup in:</source>
-        <translation type="unfinished" />
+        <translation>שמירת הגיבוי ב:</translation>
     </message>
     <message>
         <source>Save search tabs</source>
-        <translation>שמור לשוניות חיפוש</translation>
+        <translation>שמירת לשוניות החיפוש</translation>
     </message>
     <message>
         <source>Store backup .torrent file</source>
-        <translation type="unfinished" />
+        <translation>שמירת גיבוי של קובץ הטורנט</translation>
     </message>
     <message>
         <source>Note: b@y.com &amp; c@z.com will both see each other's email addresses, whereas a@x.com will not see them nor be seen.</source>
-        <translation type="unfinished" />
+        <translation>הערה: b@y.com ו-c@z.com יראו זה את כתובת הדוא"ל של זה, ואילו a@x.com לא יראה אותן ואף לא יהיה גלוי להן.</translation>
     </message>
     <message>
         <source>Display torrent content and some options</source>
@@ -2429,19 +2462,23 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Separate multiple email addresses within each email with a comma.</source>
-        <translation type="unfinished" />
+        <translation>יש להפריד בין כתובות דוא"ל מרובות בתוך כל הודעת דוא"ל באמצעות פסיק.</translation>
     </message>
     <message>
         <source>Provide the recipient email address or addresses.</source>
-        <translation type="unfinished" />
+        <translation>יש לספק את כתובת הדוא"ל של הנמען או את כתובות הדוא"ל של הנמענים.</translation>
     </message>
     <message>
         <source>Search</source>
         <translation type="vanished">חיפוש</translation>
     </message>
     <message>
+        <source>Show external IP</source>
+        <translation type="vanished">הצגת כתובת IP חיצונית</translation>
+    </message>
+    <message>
         <source>BitTorrent session shutdown timeout [-1: unlimited]:</source>
-        <translation type="unfinished" />
+        <translation>זמן קצוב לכיבוי סשן BitTorrent [-1: ללא הגבלה]:</translation>
     </message>
     <message>
         <source>Example:</source>
@@ -2449,51 +2486,51 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Provide the SMTP server address for sending email notifications.</source>
-        <translation type="unfinished" />
+        <translation>יש לספק את כתובת שרת ה-SMTP לשליחת התראות בדוא"ל.</translation>
     </message>
     <message>
         <source>smtp.example.com:465 - connect to server smtp.example.com on port 465</source>
-        <translation type="unfinished" />
+        <translation>smtp.example.com:465 - התחברות לשרת smtp.example.com בפורט 465</translation>
     </message>
     <message>
         <source>Maximum outstanding block requests from a peer:</source>
-        <translation type="unfinished" />
+        <translation>מספר מרבי של בקשות בלוקים ממתינות מ-peer:</translation>
     </message>
     <message>
         <source>Also save search results</source>
-        <translation>שמור גם תוצאות חיפוש</translation>
+        <translation>שמירה גם של תוצאות החיפוש</translation>
     </message>
     <message>
         <source>I2P inbound length variance:</source>
-        <translation type="unfinished" />
+        <translation>שונות של אורך I2P נכנס:</translation>
     </message>
     <message>
         <source>To manually specify the server port, add a colon and then the port number to the end.</source>
-        <translation type="unfinished" />
+        <translation>כדי לציין ידנית את פורט השרת, יש להוסיף נקודתיים ואחריהן את מספר הפורט בסוף.</translation>
     </message>
     <message>
         <source>Remove backup when removing torrent</source>
-        <translation type="unfinished" />
+        <translation>הסרת הגיבוי בעת הסרת הטורנט</translation>
     </message>
     <message>
         <source>When torrent finished move backup to:</source>
-        <translation type="unfinished" />
+        <translation>כשהטורנט מסיים, העבר את הגיבוי אל:</translation>
     </message>
     <message>
         <source>STUN server for WebTorrent NAT traversal:</source>
-        <translation type="unfinished" />
+        <translation>שרת STUN למעבר NAT של WebTorrent:</translation>
     </message>
     <message>
         <source>The server address can be entered either as a DNS name or an IP address (DNS name recommended).</source>
-        <translation type="unfinished" />
+        <translation>אפשר להזין את כתובת השרת כשם DNS או ככתובת IP (מומלץ שם DNS).</translation>
     </message>
     <message>
         <source>Allow outgoing connections when seeding:</source>
-        <translation type="unfinished" />
+        <translation>אפשר חיבורים יוצאים בזמן זריעה:</translation>
     </message>
     <message>
         <source>a@x.com;b@y.com,c@z.com - send two emails: the first to just a@x.com, the second to both b@y.com and c@z.com</source>
-        <translation type="unfinished" />
+        <translation>a@x.com;b@y.com,c@z.com - שליחת שתי הודעות דוא"ל: הראשונה רק אל a@x.com, והשנייה אל b@y.com ואל c@z.com גם יחד</translation>
     </message>
     <message>
         <source>0 means users are logged out after the session timeout.</source>
@@ -2509,15 +2546,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Confirm removal of tracker from all torrents:</source>
-        <translation type="unfinished" />
+        <translation>אישור הסרת טראקר מכל הטורנטים:</translation>
     </message>
     <message>
         <source>Any of the above</source>
-        <translation type="unfinished" />
+        <translation>אחד מהתנאים שלעיל</translation>
     </message>
     <message>
         <source>All the above</source>
-        <translation type="unfinished" />
+        <translation>כל התנאים שלעיל</translation>
     </message>
     <message>
         <source>Also when addition is cancelled</source>
@@ -2645,11 +2682,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Confirm removal of all tags:</source>
-        <translation type="unfinished" />
+        <translation>אישור הסרת כל התגיות:</translation>
     </message>
     <message>
         <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
-        <translation type="unfinished" />
+        <translation>בוצע ניסיון לשליחת הודעת דוא"ל לבדיקה.\nיש לבדוק את תיבת הדואר הנכנס כדי לוודא שהשליחה הצליחה.\nיש לבדוק ביומן ההרצה אם יש שגיאות.</translation>
     </message>
     <message>
         <source>Search UI</source>
@@ -2772,7 +2809,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Peer ID Client</source>
-        <translation type="unfinished" />
+        <translation>לקוח לפי Peer ID</translation>
     </message>
     <message>
         <source>IP/Address</source>
@@ -2780,7 +2817,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Contribution</source>
-        <translation type="unfinished" />
+        <translation>תרומה</translation>
     </message>
 </context>
 <context>
@@ -3001,71 +3038,71 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Filename</source>
-        <translation type="unfinished" />
+        <translation>שם קובץ</translation>
     </message>
     <message>
         <source>Filename + Extension</source>
-        <translation type="unfinished" />
+        <translation>שם קובץ + סיומת</translation>
     </message>
     <message>
         <source>Enumerate Files</source>
-        <translation type="unfinished" />
+        <translation>מספור קבצים</translation>
     </message>
     <message>
         <source>Rename failed: file or folder already exists</source>
-        <translation type="unfinished" />
+        <translation>שינוי השם נכשל: הקובץ או התיקייה כבר קיימים</translation>
     </message>
     <message>
         <source>Toggle Selection</source>
-        <translation type="unfinished" />
+        <translation>החלפת מצב הבחירה</translation>
     </message>
     <message>
         <source>Replacement Input</source>
-        <translation type="unfinished" />
+        <translation>קלט להחלפה</translation>
     </message>
     <message>
         <source>Replace</source>
-        <translation type="unfinished" />
+        <translation>החלף</translation>
     </message>
     <message>
         <source>Extension</source>
-        <translation type="unfinished" />
+        <translation>סיומת</translation>
     </message>
     <message>
         <source>Replace All</source>
-        <translation type="unfinished" />
+        <translation>החלף הכול</translation>
     </message>
     <message>
         <source>Include files</source>
-        <translation type="unfinished" />
+        <translation>כלול קבצים</translation>
     </message>
     <message>
         <source>Include folders</source>
-        <translation type="unfinished" />
+        <translation>כלול תיקיות</translation>
     </message>
     <message>
         <source>Search Files</source>
-        <translation type="unfinished" />
+        <translation>חיפוש קבצים</translation>
     </message>
     <message>
         <source>Case sensitive</source>
-        <translation type="unfinished" />
+        <translation>תלוי רישיות</translation>
     </message>
     <message>
         <source>Match all occurrences</source>
-        <translation type="unfinished" />
+        <translation>התאמה לכל המופעים</translation>
     </message>
     <message>
         <source>Copy web seed URL</source>
-        <translation type="unfinished" />
+        <translation>העתקת כתובת URL של web seed</translation>
     </message>
     <message>
         <source>Replace option</source>
-        <translation type="unfinished" />
+        <translation>אפשרות החלפה</translation>
     </message>
     <message>
         <source>Edit web seed URL...</source>
-        <translation type="unfinished" />
+        <translation>עריכת כתובת URL של web seed...</translation>
     </message>
     <message>
         <source>Web seed URL:</source>
@@ -3077,7 +3114,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Ratio / Time Active (in months), indicates how popular the torrent is</source>
-        <translation type="unfinished" />
+        <translation>יחס / זמן פעילות (בחודשים), מציין עד כמה הטורנט פופולרי</translation>
     </message>
     <message>
         <source>Popularity:</source>
@@ -3085,7 +3122,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Apply to which filename part</source>
-        <translation type="unfinished" />
+        <translation>החלה על איזה חלק משם הקובץ</translation>
     </message>
     <message>
         <source>No</source>
@@ -3093,7 +3130,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Remove web seed</source>
-        <translation type="unfinished" />
+        <translation>הסרת web seed</translation>
     </message>
     <message>
         <source>Web seed editing</source>
@@ -3101,7 +3138,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Add web seeds...</source>
-        <translation type="unfinished" />
+        <translation>הוספת web seeds...</translation>
     </message>
     <message>
         <source>Private:</source>
@@ -3113,7 +3150,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Copy path</source>
-        <translation type="unfinished" />
+        <translation>העתק נתיב</translation>
     </message>
     <message>
         <source>Download</source>
@@ -3121,7 +3158,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Copy download URL</source>
-        <translation type="unfinished" />
+        <translation>העתקת כתובת URL של ההורדה</translation>
     </message>
 </context>
 <context>
@@ -3221,16 +3258,20 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>גודל בתור כולל:</translation>
     </message>
     <message>
+        <source>Tracker statistics</source>
+        <translation type="vanished">סטטיסטיקות טראקר</translation>
+    </message>
+    <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>הכרזות טראקר בתור:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation>השהיית בקשה:</translation>
+        <translation>Latency של בקשה:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>הזמן מקבלת בקשה מ-peer ועד שליחת התגובה בחזרה דרך ה-socket</translation>
     </message>
     <message>
         <source>Activity</source>
@@ -3529,7 +3570,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>הפעלה בכפייה של טורנטים</translation>
     </message>
 </context>
 <context>
@@ -3682,15 +3723,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Info Hash v2</source>
-        <translation type="unfinished" />
+        <translation>Info Hash v2</translation>
     </message>
     <message>
         <source>Info Hash v1</source>
-        <translation type="unfinished" />
+        <translation>Info Hash v1</translation>
     </message>
     <message>
         <source>Incomplete Save Path</source>
-        <translation type="unfinished" />
+        <translation>נתיב שמירה לקבצים לא שלמים</translation>
     </message>
     <message>
         <source>Popularity</source>
@@ -3698,19 +3739,19 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Status Icon</source>
-        <translation type="unfinished" />
+        <translation>סמל מצב</translation>
     </message>
     <message>
         <source>Session Uploaded</source>
-        <translation type="unfinished" />
+        <translation>הועלה בסשן הנוכחי</translation>
     </message>
     <message>
         <source>Session Downloaded</source>
-        <translation type="unfinished" />
+        <translation>הורד בסשן הנוכחי</translation>
     </message>
     <message>
         <source>Created On</source>
-        <translation type="unfinished" />
+        <translation>תאריך יצירה</translation>
     </message>
 </context>
 <context>
@@ -3817,7 +3858,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Renamed</source>
-        <translation type="unfinished" />
+        <translation>שונה שם</translation>
     </message>
     <message>
         <source>Original</source>
@@ -3825,7 +3866,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>URL/Announce Endpoint</source>
-        <translation type="unfinished" />
+        <translation>URL/נקודת קצה של הכרזה</translation>
     </message>
     <message>
         <source>BT Protocol</source>
@@ -3837,7 +3878,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Tier:</source>
-        <translation type="unfinished" />
+        <translation>שכבה:</translation>
     </message>
     <message>
         <source>Tracker error</source>
@@ -3845,15 +3886,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Unreachable</source>
-        <translation type="unfinished" />
+        <translation>לא נגיש</translation>
     </message>
     <message>
         <source>Force reannounce to selected tracker(s)</source>
-        <translation type="unfinished" />
+        <translation>אילוץ הכרזה מחדש לטראקר (או לטראקרים) שנבחרו</translation>
     </message>
     <message>
         <source>Min Announce</source>
-        <translation type="unfinished" />
+        <translation>הכרזה מינימלית</translation>
     </message>
     <message>
         <source>Force reannounce to all trackers</source>
@@ -3971,11 +4012,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Collapse/expand</source>
-        <translation type="unfinished" />
+        <translation>כיווץ/הרחבה</translation>
     </message>
     <message>
         <source>Collapse/expand category</source>
-        <translation type="unfinished" />
+        <translation>כיווץ/הרחבה של קטגוריה</translation>
     </message>
 </context>
 <context>
@@ -4136,7 +4177,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Rename Files...</source>
-        <translation type="unfinished" />
+        <translation>שינוי שם קבצים...</translation>
     </message>
     <message>
         <source>Renaming</source>
@@ -4144,15 +4185,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Comment</source>
-        <translation type="unfinished" />
+        <translation>הערה</translation>
     </message>
     <message>
         <source>Force Start</source>
-        <translation type="unfinished" />
+        <translation>הפעלה בכפייה</translation>
     </message>
     <message>
         <source>Location:</source>
-        <translation type="unfinished" />
+        <translation>מיקום:</translation>
     </message>
     <message>
         <source>Stop</source>
@@ -4164,7 +4205,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Start</source>
-        <translation type="unfinished" />
+        <translation>הפעל</translation>
     </message>
     <message>
         <source>New name:</source>
@@ -4172,11 +4213,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Add tags</source>
-        <translation type="unfinished" />
+        <translation>הוסף תגיות</translation>
     </message>
     <message>
         <source>Content Path</source>
-        <translation type="unfinished" />
+        <translation>נתיב התוכן</translation>
     </message>
     <message>
         <source>Remove all tags from selected torrents?</source>
@@ -4207,11 +4248,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>total minutes</source>
-        <translation type="unfinished" />
+        <translation>דקות בסך הכול</translation>
     </message>
     <message>
         <source>inactive minutes</source>
-        <translation type="unfinished" />
+        <translation>דקות לא פעילות</translation>
     </message>
     <message>
         <source>Default</source>
@@ -4223,7 +4264,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
+        <translation>הסרת הטורנט ותוכנו</translation>
     </message>
     <message>
         <source>Stop torrent</source>
@@ -4235,23 +4276,23 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Action when the limit is reached</source>
-        <translation type="unfinished" />
+        <translation>פעולה בעת הגעה למגבלה</translation>
     </message>
     <message>
         <source>Mode</source>
-        <translation type="unfinished" />
+        <translation>מצב</translation>
     </message>
     <message>
         <source>Default (Match any limit)</source>
-        <translation type="unfinished" />
+        <translation>ברירת מחדל (התאמה לאחת המגבלות)</translation>
     </message>
     <message>
         <source>Match all the limits</source>
-        <translation type="unfinished" />
+        <translation>התאמה לכל המגבלות</translation>
     </message>
     <message>
         <source>Match any limit</source>
-        <translation type="unfinished" />
+        <translation>התאמה לאחת המגבלות</translation>
     </message>
 </context>
 <context>
@@ -4460,24 +4501,32 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="vanished">מראה</translation>
     </message>
     <message>
+        <source>Click the "Search plugins..." button at the bottom right of the window to install some.</source>
+        <translation type="vanished">לחץ על הכפתור "תוספי חיפוש..." בפינה השמאלית התחתונה של החלון כדי להתקין כמה מהם.</translation>
+    </message>
+    <message>
         <source>There aren't any search plugins installed.</source>
-        <translation type="unfinished" />
+        <translation>אין תוספי חיפוש מותקנים.</translation>
     </message>
     <message>
         <source>Select category</source>
-        <translation type="unfinished" />
+        <translation>בחירת קטגוריה</translation>
     </message>
     <message>
         <source>Min size prefix</source>
-        <translation type="unfinished" />
+        <translation>יחידת גודל מינימלי</translation>
+    </message>
+    <message>
+        <source>Start a search above.</source>
+        <translation type="vanished">התחל חיפוש למעלה.</translation>
     </message>
     <message>
         <source>Max size prefix</source>
-        <translation type="unfinished" />
+        <translation>יחידת גודל מרבי</translation>
     </message>
     <message>
         <source>Select plugins</source>
-        <translation type="unfinished" />
+        <translation>בחירת תוספים</translation>
     </message>
     <message>
         <source>Category to search in</source>
@@ -4680,7 +4729,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>הפעלה בכפייה של טורנטים</translation>
     </message>
 </context>
 <context>
@@ -4749,10 +4798,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation>מתרגמים</translation>
     </message>
     <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">qBittorrent נבנה עם הסיפריות הבאות:</translation>
-    </message>
-    <message>
         <source>Nationality:</source>
         <translation>לאום:</translation>
     </message>
@@ -4806,7 +4851,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>qBittorrent is using the following libraries:</source>
-        <translation type="unfinished" />
+        <translation>qBittorrent עושה שימוש בספריות הבאות:</translation>
     </message>
     <message>
         <source>N/A</source>
@@ -4879,12 +4924,16 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
         <translation type="vanished">סגור את כל הלשוניות</translation>
     </message>
     <message>
+        <source>Refresh tab</source>
+        <translation type="vanished">רענן לשונית</translation>
+    </message>
+    <message>
         <source>Stop search</source>
-        <translation type="unfinished" />
+        <translation>עצור חיפוש</translation>
     </message>
     <message>
         <source>Use as search text</source>
-        <translation type="unfinished" />
+        <translation>שימוש כטקסט חיפוש</translation>
     </message>
     <message>
         <source>Open download window</source>
@@ -4892,23 +4941,23 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Blocked opening search result description page URL. Only http:// and https:// links can be opened.</source>
-        <translation type="unfinished" />
+        <translation>פתיחת כתובת ה-URL של דף התיאור של תוצאת החיפוש נחסמה. ניתן לפתוח רק קישורי http:// ו-https://.</translation>
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>הוספת טורנטים: %1</translation>
     </message>
     <message>
         <source>Search results are no longer available</source>
-        <translation type="unfinished" />
+        <translation>תוצאות החיפוש אינן זמינות עוד</translation>
     </message>
     <message>
         <source>Open separate download windows</source>
-        <translation type="unfinished" />
+        <translation>פתיחת חלונות הורדה נפרדים</translation>
     </message>
     <message>
         <source>Open shared download window</source>
-        <translation type="unfinished" />
+        <translation>פתיחת חלון הורדה משותף</translation>
     </message>
     <message>
         <source>%1 of %2 shown</source>
@@ -5070,19 +5119,19 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Unable to update URL</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן לעדכן את כתובת ה-URL</translation>
     </message>
     <message>
         <source>URL is unchanged</source>
-        <translation type="unfinished" />
+        <translation>ה-URL לא השתנה</translation>
     </message>
     <message>
         <source>URL cannot be empty</source>
-        <translation type="unfinished" />
+        <translation>ה-URL אינו יכול להיות ריק</translation>
     </message>
     <message>
         <source>Open link</source>
-        <translation type="unfinished" />
+        <translation>פתיחת קישור</translation>
     </message>
     <message>
         <source>Author: </source>
@@ -5090,7 +5139,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Blocked opening RSS article URL. Only http:// and https:// links can be opened.</source>
-        <translation type="unfinished" />
+        <translation>פתיחת כתובת ה-URL של מאמר ה-RSS נחסמה. ניתן לפתוח רק קישורי http:// ו-https://.</translation>
     </message>
     <message>
         <source>Details</source>
@@ -5098,15 +5147,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>הוספת טורנטים: %1</translation>
     </message>
     <message>
         <source>Open shared download window</source>
-        <translation type="unfinished" />
+        <translation>פתיחת חלון הורדה משותף</translation>
     </message>
     <message>
         <source>Open separate download windows</source>
-        <translation type="unfinished" />
+        <translation>פתיחת חלונות הורדה נפרדים</translation>
     </message>
 </context>
 <context>
@@ -5351,35 +5400,35 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Add Tags:</source>
-        <translation type="unfinished" />
+        <translation>הוספת תגיות:</translation>
     </message>
     <message>
         <source>Remove rule</source>
-        <translation type="unfinished" />
+        <translation>הסרת כלל</translation>
     </message>
     <message>
         <source>Add rule</source>
-        <translation type="unfinished" />
+        <translation>הוספת כלל</translation>
     </message>
     <message>
         <source>Add Stopped:</source>
-        <translation type="unfinished" />
+        <translation>הוספה במצב עצור:</translation>
     </message>
     <message>
         <source>Rule cloning</source>
-        <translation type="unfinished" />
+        <translation>שכפול כללים</translation>
     </message>
     <message>
         <source>Clear downloaded episodes confirmation</source>
-        <translation type="unfinished" />
+        <translation>אישור ניקוי הפרקים שהורדו</translation>
     </message>
     <message>
         <source>Clone rule...</source>
-        <translation type="unfinished" />
+        <translation>שכפול כלל...</translation>
     </message>
     <message>
         <source>Export</source>
-        <translation type="unfinished" />
+        <translation>ייצוא</translation>
     </message>
     <message>
         <source>Import</source>
@@ -5422,11 +5471,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Other error</source>
-        <translation type="unfinished" />
+        <translation>שגיאה אחרת</translation>
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>הפעלה בכפייה של טורנטים</translation>
     </message>
 </context>
 <context>
@@ -5448,7 +5497,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Blocked</source>
-        <translation type="unfinished" />
+        <translation>חסום</translation>
     </message>
     <message>
         <source>Unknown</source>
@@ -5472,11 +5521,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>ID</source>
-        <translation type="unfinished" />
+        <translation>ID</translation>
     </message>
     <message>
         <source>Log Type</source>
-        <translation type="unfinished" />
+        <translation>סוג היומן</translation>
     </message>
     <message>
         <source>Clear</source>
@@ -5496,7 +5545,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Filter logs</source>
-        <translation type="unfinished" />
+        <translation>סינון יומנים</translation>
     </message>
     <message>
         <source>Blocked IPs</source>
@@ -5512,11 +5561,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Timestamp</source>
-        <translation type="unfinished" />
+        <translation>חותמת זמן</translation>
     </message>
     <message>
         <source>Clear All</source>
-        <translation type="unfinished" />
+        <translation>ניקוי הכול</translation>
     </message>
     <message>
         <source>Message</source>
@@ -5524,15 +5573,15 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Log Levels:</source>
-        <translation type="unfinished" />
+        <translation>רמות היומן:</translation>
     </message>
     <message>
         <source>Reason</source>
-        <translation type="unfinished" />
+        <translation>סיבה</translation>
     </message>
     <message>
         <source>item</source>
-        <translation type="unfinished" />
+        <translation>פריט</translation>
     </message>
     <message>
         <source>IP</source>
@@ -5540,7 +5589,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Banned</source>
-        <translation type="unfinished" />
+        <translation>חסום</translation>
     </message>
     <message>
         <source>Normal Messages</source>
@@ -5548,7 +5597,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Critical</source>
-        <translation type="unfinished" />
+        <translation>קריטי</translation>
     </message>
     <message>
         <source>Critical Messages</source>
@@ -5560,7 +5609,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>items</source>
-        <translation type="unfinished" />
+        <translation>פריטים</translation>
     </message>
     <message>
         <source>Results</source>
@@ -5568,11 +5617,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Info</source>
-        <translation type="unfinished" />
+        <translation>מידע</translation>
     </message>
     <message>
         <source>Choose a log level...</source>
-        <translation type="unfinished" />
+        <translation>בחירת רמת יומן...</translation>
     </message>
     <message>
         <source>Export...</source>
@@ -5603,7 +5652,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>TrackersFilterWidget</name>
     <message>
         <source>Are you sure you want to remove tracker %1 from all torrents?</source>
-        <translation type="unfinished" />
+        <translation>האם להסיר את הטראקר %1 מכל הטורנטים?</translation>
     </message>
 </context>
 <context>
@@ -5622,7 +5671,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Unable to set category</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן להגדיר קטגוריה</translation>
     </message>
     <message>
         <source>Save path for incomplete torrents:</source>
@@ -5662,7 +5711,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Category does not exist</source>
-        <translation type="unfinished" />
+        <translation>הקטגוריה אינה קיימת</translation>
     </message>
     <message>
         <source>Torrent share limits</source>
@@ -5685,7 +5734,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Add Cookie</source>
-        <translation type="unfinished" />
+        <translation>הוספת עוגייה</translation>
     </message>
     <message>
         <source>Remove</source>
@@ -5741,7 +5790,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>Login</name>
     <message>
         <source>qBittorrent WebUI</source>
-        <translation type="unfinished" />
+        <translation>qBittorrent WebUI</translation>
     </message>
     <message>
         <source>Password</source>
@@ -5749,7 +5798,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>JavaScript Required! You must enable JavaScript for the WebUI to work properly</source>
-        <translation type="unfinished" />
+        <translation>נדרש JavaScript! יש להפעיל JavaScript כדי שה-WebUI יפעל כראוי</translation>
     </message>
     <message>
         <source>Login</source>
@@ -5757,11 +5806,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Server response:</source>
-        <translation type="unfinished" />
+        <translation>תגובת השרת:</translation>
     </message>
     <message>
         <source>Unable to log in, server is probably unreachable.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן להתחבר, כנראה שהשרת אינו נגיש.</translation>
     </message>
     <message>
         <source>Username</source>
@@ -5788,7 +5837,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Source</source>
-        <translation type="unfinished" />
+        <translation>מקור</translation>
     </message>
     <message>
         <source>Queued</source>
@@ -5796,15 +5845,15 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Unable to create torrent.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן ליצור טורנט.</translation>
     </message>
     <message>
         <source>Unable to export torrent file</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן לייצא את קובץ הטורנט</translation>
     </message>
     <message>
         <source>Create New Torrent</source>
-        <translation type="unfinished" />
+        <translation>יצירת טורנט חדש</translation>
     </message>
     <message>
         <source>Comments:</source>
@@ -5812,11 +5861,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Download Torrent</source>
-        <translation type="unfinished" />
+        <translation>הורדת טורנט</translation>
     </message>
     <message>
         <source>Status Icon</source>
-        <translation type="unfinished" />
+        <translation>סמל מצב</translation>
     </message>
     <message>
         <source>Web seed URLs:</source>
@@ -5824,15 +5873,15 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Failed</source>
-        <translation type="unfinished" />
+        <translation>נכשל</translation>
     </message>
     <message>
         <source>Comment</source>
-        <translation type="unfinished" />
+        <translation>הערה</translation>
     </message>
     <message>
         <source>Finished</source>
-        <translation type="unfinished" />
+        <translation>הושלם</translation>
     </message>
     <message>
         <source>Settings</source>
@@ -5840,7 +5889,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Error Message</source>
-        <translation type="unfinished" />
+        <translation>הודעת שגיאה</translation>
     </message>
     <message>
         <source>Status</source>
@@ -5848,11 +5897,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Select file/folder to share:</source>
-        <translation type="unfinished" />
+        <translation>בחירת קובץ/תיקייה לשיתוף:</translation>
     </message>
     <message>
         <source>Piece Size</source>
-        <translation type="unfinished" />
+        <translation>גודל החלק</translation>
     </message>
     <message>
         <source>Progress</source>
@@ -5868,7 +5917,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Unable to load torrent creation tasks</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן לטעון את משימות יצירת טורנט</translation>
     </message>
     <message>
         <source>N/A</source>
@@ -5880,7 +5929,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Are you sure you want to delete selected tasks?</source>
-        <translation type="unfinished" />
+        <translation>האם למחוק את המשימות שנבחרו?</translation>
     </message>
     <message>
         <source>Path:</source>
@@ -5896,15 +5945,15 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Started On</source>
-        <translation type="unfinished" />
+        <translation>תאריך התחלה</translation>
     </message>
     <message>
         <source>Web Seeds</source>
-        <translation type="unfinished" />
+        <translation>Web Seeds</translation>
     </message>
     <message>
         <source>Format</source>
-        <translation type="unfinished" />
+        <translation>פורמט</translation>
     </message>
     <message>
         <source>Torrent format:</source>
@@ -5912,7 +5961,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Source Path</source>
-        <translation type="unfinished" />
+        <translation>נתיב המקור</translation>
     </message>
     <message>
         <source>Added On</source>
@@ -5920,7 +5969,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Running</source>
-        <translation type="unfinished" />
+        <translation>פועל</translation>
     </message>
     <message>
         <source>Torrent Creator</source>
@@ -5944,11 +5993,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Remove Task</source>
-        <translation type="unfinished" />
+        <translation>הסרת משימה</translation>
     </message>
     <message>
         <source>Export Torrent</source>
-        <translation type="unfinished" />
+        <translation>ייצוא טורנט</translation>
     </message>
     <message>
         <source>Yes</source>
@@ -5956,7 +6005,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Ignore dotfiles</source>
-        <translation type="unfinished" />
+        <translation>התעלמות מקובצי נקודה</translation>
     </message>
     <message>
         <source>Align to piece boundary for files larger than:</source>
@@ -5968,7 +6017,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Ignore Dotfiles</source>
-        <translation type="unfinished" />
+        <translation>התעלמות מקובצי נקודה</translation>
     </message>
     <message>
         <source>Start seeding immediately</source>
@@ -5984,7 +6033,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>If checked, filenames starting with a period punctuation mark `.` will not be added to the created torrent.</source>
-        <translation type="unfinished" />
+        <translation>אם האפשרות מסומנת, שמות קבצים המתחילים בנקודה `.` לא יתווספו לטורנט שנוצר.</translation>
     </message>
 </context>
 <context>
@@ -6003,7 +6052,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>URLs</source>
-        <translation type="unfinished" />
+        <translation>URLs</translation>
     </message>
     <message>
         <source>Add Torrent Links</source>
@@ -6011,34 +6060,34 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>הוספת טורנטים: %1</translation>
     </message>
     <message>
         <source>Open separate dialog for each torrent</source>
-        <translation type="unfinished" />
+        <translation>פתיחת חלון נפרד לכל טורנט</translation>
     </message>
     <message>
         <source>Add Torrents</source>
-        <translation type="unfinished" />
+        <translation>הוספת טורנטים</translation>
     </message>
     <message>
         <source>Continue</source>
-        <translation type="unfinished" />
+        <translation>המשך</translation>
     </message>
     <message>
         <source>All torrents will use a single options dialog. Check below to configure each one separately.</source>
-        <translation type="unfinished" />
+        <translation>כל הטורנטים ישתמשו באותו חלון אפשרויות. סמן את התיבה שלמטה כדי להגדיר כל אחד בנפרד.</translation>
     </message>
 </context>
 <context>
     <name>SpeedLimit</name>
     <message>
         <source>Limit:</source>
-        <translation type="unfinished" />
+        <translation>מגבלה:</translation>
     </message>
     <message>
         <source>Speed limit</source>
-        <translation type="unfinished" />
+        <translation>מגבלת מהירות</translation>
     </message>
     <message>
         <source>Upload limit:</source>
@@ -6054,11 +6103,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Upload speed</source>
-        <translation type="unfinished" />
+        <translation>מהירות העלאה</translation>
     </message>
     <message>
         <source>Download speed</source>
-        <translation type="unfinished" />
+        <translation>מהירות הורדה</translation>
     </message>
     <message>
         <source>Speed limits</source>
@@ -6066,11 +6115,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Alternative download speed</source>
-        <translation type="unfinished" />
+        <translation>מהירות הורדה חלופית</translation>
     </message>
     <message>
         <source>Alternative upload speed</source>
-        <translation type="unfinished" />
+        <translation>מהירות העלאה חלופית</translation>
     </message>
     <message>
         <source>Apply</source>
@@ -6090,18 +6139,18 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Failed to set speed limits</source>
-        <translation type="unfinished" />
+        <translation>הגדרת מגבלות המהירות נכשלה</translation>
     </message>
 </context>
 <context>
     <name>ListWidget</name>
     <message>
         <source>Resize All</source>
-        <translation type="unfinished" />
+        <translation>שנה גודל עמודות</translation>
     </message>
     <message>
         <source>Resize</source>
-        <translation type="unfinished" />
+        <translation>שנה גודל</translation>
     </message>
     <message>
         <source>Reset Auto Width</source>
@@ -6112,46 +6161,46 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>confirmRotateAPIKeyDialog</name>
     <message>
         <source>Generate an API key? This key can be used to interact with qBittorrent's API.</source>
-        <translation type="unfinished" />
+        <translation>ליצור מפתח API? אפשר להשתמש במפתח זה כדי לקיים אינטראקציה עם ה-API של qBittorrent.</translation>
     </message>
     <message>
         <source>Delete this API key? The current key will immediately stop working.</source>
-        <translation type="unfinished" />
+        <translation>למחוק את מפתח ה-API הזה? המפתח הנוכחי יפסיק לעבוד מיד.</translation>
     </message>
     <message>
         <source>Rotate this API key? The current key will immediately stop working and a new key will be generated.</source>
-        <translation type="unfinished" />
+        <translation>להחליף את מפתח ה-API הזה? המפתח הנוכחי יפסיק לעבוד מיד ויווצר מפתח חדש.</translation>
     </message>
 </context>
 <context>
     <name>RSSCloneRule</name>
     <message>
         <source>Clone</source>
-        <translation type="unfinished" />
+        <translation>שכפול</translation>
     </message>
     <message>
         <source>Alert</source>
-        <translation type="unfinished" />
+        <translation>התראה</translation>
     </message>
     <message>
         <source>The cloned rule will be set as disabled and the downloaded episodes history will be cleared.</source>
-        <translation type="unfinished" />
+        <translation>הכלל המשוכפל יוגדר כמושבת, והיסטוריית הפרקים שהורדו תימחק.</translation>
     </message>
     <message>
         <source>The rule name is unchanged. You must type a new rule name for the clone.</source>
-        <translation type="unfinished" />
+        <translation>שם הכלל לא השתנה. יש להקליד שם כלל חדש עבור השכפול.</translation>
     </message>
     <message>
         <source>Please type the name for the clone of the download rule.</source>
-        <translation type="unfinished" />
+        <translation>אנא הקלד את השם עבור השכפול של כלל ההורדה.</translation>
     </message>
     <message>
         <source>The rule name cannot be empty.</source>
-        <translation type="unfinished" />
+        <translation>שם הכלל אינו יכול להיות ריק.</translation>
     </message>
     <message>
         <source>Unable to clone the selected rule.</source>
-        <translation type="unfinished" />
+        <translation>לא ניתן לשכפל את הכלל שנבחר.</translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -6174,11 +6223,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Inactive seeding time:</source>
-        <translation type="unfinished" />
+        <translation>זמן זריעה לא פעילה:</translation>
     </message>
     <message>
         <source>Match all the limits</source>
-        <translation type="unfinished" />
+        <translation>התאמה לכל המגבלות</translation>
     </message>
     <message>
         <source>Ratio:</source>
@@ -6186,43 +6235,43 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Match any limit</source>
-        <translation type="unfinished" />
+        <translation>התאמה לאחת המגבלות</translation>
     </message>
     <message>
         <source>Remove torrent and its content</source>
-        <translation type="unfinished" />
+        <translation>הסרת הטורנט ותוכנו</translation>
     </message>
     <message>
         <source>Share limit values cannot be empty or invalid.</source>
-        <translation type="unfinished" />
+        <translation>ערכי מגבלת השיתוף אינם יכולים להיות ריקים או לא תקינים.</translation>
     </message>
     <message>
         <source>Action when the limit is reached:</source>
-        <translation type="unfinished" />
+        <translation>פעולה בעת הגעה למגבלה:</translation>
     </message>
     <message>
         <source>From category (%1)</source>
-        <translation type="unfinished" />
+        <translation>מקטגוריה (%1)</translation>
     </message>
     <message>
         <source>Set to</source>
-        <translation type="unfinished" />
+        <translation>הגדר ל</translation>
     </message>
     <message>
         <source>From category</source>
-        <translation type="unfinished" />
+        <translation>מקטגוריה</translation>
     </message>
     <message>
         <source>Default (%1)</source>
-        <translation type="unfinished" />
+        <translation>ברירת מחדל (%1)</translation>
     </message>
     <message>
         <source>Seeding time:</source>
-        <translation type="unfinished" />
+        <translation>זמן זריעה:</translation>
     </message>
     <message>
         <source>Unlimited</source>
-        <translation type="unfinished" />
+        <translation>ללא הגבלה</translation>
     </message>
     <message>
         <source>Stop torrent</source>
@@ -6230,7 +6279,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Mode:</source>
-        <translation type="unfinished" />
+        <translation>מצב:</translation>
     </message>
     <message>
         <source>Remove torrent</source>
@@ -6241,11 +6290,11 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     <name>TorrentContent</name>
     <message>
         <source>Unavailable until all selected files are downloaded</source>
-        <translation type="unfinished" />
+        <translation>לא זמין עד שכל הקבצים שנבחרו יורדו</translation>
     </message>
     <message>
         <source>Not available for folders</source>
-        <translation type="unfinished" />
+        <translation>לא זמין עבור תיקיות</translation>
     </message>
 </context>
 <context>

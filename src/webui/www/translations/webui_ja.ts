@@ -4753,10 +4753,6 @@ DNSリバインディング攻撃を防ぐために、Web UIサーバーが使�
         <translation>翻訳</translation>
     </message>
     <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">qBittorrentを構成するライブラリ:</translation>
-    </message>
-    <message>
         <source>Nationality:</source>
         <translation>国籍:</translation>
     </message>
@@ -5666,7 +5662,7 @@ Supports the formats: S01E01, 1x1, 2017.12.31 and 31.12.2017 (Date formats also 
     </message>
     <message>
         <source>Category does not exist</source>
-        <translation type="unfinished" />
+        <translation>カテゴリーは存在しません</translation>
     </message>
     <message>
         <source>Torrent share limits</source>

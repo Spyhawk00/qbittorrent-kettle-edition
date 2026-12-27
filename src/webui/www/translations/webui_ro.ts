@@ -92,7 +92,7 @@
     </message>
     <message>
         <source>Add torrent</source>
-        <translation type="unfinished" />
+        <translation>Adaugă torrent</translation>
     </message>
     <message>
         <source>Not available</source>
@@ -140,7 +140,7 @@
     </message>
     <message>
         <source>Save as .torrent file</source>
-        <translation type="unfinished" />
+        <translation>Salvează ca fișier .torrent</translation>
     </message>
     <message>
         <source>All</source>
@@ -168,7 +168,7 @@
     </message>
     <message>
         <source>Unable to download torrent file</source>
-        <translation type="unfinished" />
+        <translation>Fișierul torrent nu a putut fi descărcat</translation>
     </message>
     <message>
         <source>Info hash v2:</source>
@@ -283,15 +283,15 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Start torrents</source>
-        <translation type="unfinished" />
+        <translation>Pornește torrent-uri</translation>
     </message>
     <message>
         <source>Stop torrents</source>
-        <translation type="unfinished" />
+        <translation>Oprește torrent-uri</translation>
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Pornește forțat torrent-uri</translation>
     </message>
 </context>
 <context>
@@ -493,7 +493,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>External IP: N/A</source>
-        <translation type="unfinished" />
+        <translation>IP extern: N/A</translation>
     </message>
     <message>
         <source>Reverse proxy setup examples</source>
@@ -509,7 +509,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Unable to delete torrents.</source>
-        <translation type="unfinished" />
+        <translation>Nu au putut fi șterse torrent-urile.</translation>
     </message>
     <message>
         <source>URL</source>
@@ -517,7 +517,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>External IP: %1%2</source>
-        <translation type="unfinished" />
+        <translation>IP extern: %1%2</translation>
     </message>
     <message>
         <source>Edit web seed</source>
@@ -533,19 +533,19 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Unable to stop torrents.</source>
-        <translation type="unfinished" />
+        <translation>Torrent-urile nu au putut fi oprite.</translation>
     </message>
     <message>
         <source>Unable to download file</source>
-        <translation type="unfinished" />
+        <translation>Fișierul nu a putut fi descărcat</translation>
     </message>
     <message>
         <source>External IPs: %1, %2</source>
-        <translation type="unfinished" />
+        <translation>IP-uri externe: %1, %2</translation>
     </message>
     <message>
         <source>Unable to recheck torrents.</source>
-        <translation type="unfinished" />
+        <translation>Torrent-urile nu au putut fi reverificate.</translation>
     </message>
     <message>
         <source>List of web seeds to add (one per line):</source>
@@ -553,7 +553,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Unable to start torrents.</source>
-        <translation type="unfinished" />
+        <translation>Torrent-urile nu au putut fi pornite.</translation>
     </message>
     <message>
         <source>Add web seeds</source>
@@ -605,7 +605,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Unable to add torrents.</source>
-        <translation type="unfinished" />
+        <translation>Torrent-urile nu au putut fi adăugate.</translation>
     </message>
     <message>
         <source>Unable to save preferences, qBittorrent is probably unreachable.</source>
@@ -613,7 +613,7 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Error:</source>
-        <translation type="unfinished" />
+        <translation>Eroare:</translation>
     </message>
     <message>
         <source>BitTorrent session shutdown timeout must be between -1 and 2147483647.</source>
@@ -888,11 +888,11 @@ The piece hash will be checked when it is requested for the first time by a peer
     </message>
     <message>
         <source>Start All</source>
-        <translation type="unfinished" />
+        <translation>Pornește toate</translation>
     </message>
     <message>
         <source>Stop All</source>
-        <translation type="unfinished" />
+        <translation>Oprește toate</translation>
     </message>
     <message>
         <source>Torrent Creator</source>
@@ -1969,7 +1969,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>(Auto detect if empty)</source>
-        <translation type="unfinished" />
+        <translation>(Detectează automat dacă e gol)</translation>
     </message>
     <message>
         <source>Keep unselected files in ".unwanted" folder</source>
@@ -2069,7 +2069,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Ignore SSL errors:</source>
-        <translation type="unfinished" />
+        <translation>Ignoră erori SSL:</translation>
     </message>
     <message>
         <source>Dark</source>
@@ -2153,7 +2153,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Stop torrent</source>
-        <translation type="unfinished" />
+        <translation>Oprește torrent</translation>
     </message>
     <message>
         <source>Use Category paths in Manual Mode</source>
@@ -2621,7 +2621,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Attempted to send test email.\nCheck your inbox to confirm success.\nCheck the Execution Log for errors.</source>
-        <translation type="unfinished" />
+        <translation>A fost încercată trimiterea unui email de test.\nVerifică inbox-ul pentru a confirma succesul.\nVerifică Log-ul de Execuție pentru erori.</translation>
     </message>
     <message>
         <source>Search UI</source>
@@ -3505,15 +3505,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Start torrents</source>
-        <translation type="unfinished" />
+        <translation>Pornește torrent-uri</translation>
     </message>
     <message>
         <source>Stop torrents</source>
-        <translation type="unfinished" />
+        <translation>Oprește torrent-uri</translation>
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Pornește forțat torrent-uri</translation>
     </message>
 </context>
 <context>
@@ -4211,7 +4211,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Stop torrent</source>
-        <translation type="unfinished" />
+        <translation>Oprește torrent</translation>
     </message>
     <message>
         <source>Enable super seeding for torrent</source>
@@ -4660,15 +4660,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Start torrents</source>
-        <translation type="unfinished" />
+        <translation>Pornește torrent-uri</translation>
     </message>
     <message>
         <source>Stop torrents</source>
-        <translation type="unfinished" />
+        <translation>Oprește torrent-uri</translation>
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Pornește forțat torrent-uri</translation>
     </message>
 </context>
 <context>
@@ -4735,10 +4735,6 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <message>
         <source>Translators</source>
         <translation>Traducători</translation>
-    </message>
-    <message>
-        <source>qBittorrent was built with the following libraries:</source>
-        <translation type="vanished">qBittorrent a fost construit folosind următoarele biblioteci:</translation>
     </message>
     <message>
         <source>Nationality:</source>
@@ -4884,7 +4880,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>Adaugă %1 torrent-uri</translation>
     </message>
     <message>
         <source>Search results are no longer available</source>
@@ -5086,7 +5082,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>Adaugă %1 torrent-uri</translation>
     </message>
     <message>
         <source>Open shared download window</source>
@@ -5363,7 +5359,7 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     </message>
     <message>
         <source>Clone rule...</source>
-        <translation type="unfinished" />
+        <translation>Clonează regula...</translation>
     </message>
     <message>
         <source>Export</source>
@@ -5390,7 +5386,7 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     </message>
     <message>
         <source>Start torrents</source>
-        <translation type="unfinished" />
+        <translation>Pornește torrent-uri</translation>
     </message>
     <message>
         <source>Remove tracker</source>
@@ -5398,7 +5394,7 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     </message>
     <message>
         <source>Stop torrents</source>
-        <translation type="unfinished" />
+        <translation>Oprește torrent-uri</translation>
     </message>
     <message>
         <source>Tracker error</source>
@@ -5410,11 +5406,11 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     </message>
     <message>
         <source>Other error</source>
-        <translation type="unfinished" />
+        <translation>Altă eroare</translation>
     </message>
     <message>
         <source>Force start torrents</source>
-        <translation type="unfinished" />
+        <translation>Pornește forțat torrent-uri</translation>
     </message>
 </context>
 <context>
@@ -5828,7 +5824,7 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     </message>
     <message>
         <source>Error Message</source>
-        <translation type="unfinished" />
+        <translation>Mesaj de Eroare</translation>
     </message>
     <message>
         <source>Status</source>
@@ -5991,7 +5987,7 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     </message>
     <message>
         <source>URLs</source>
-        <translation type="unfinished" />
+        <translation>URL-uri</translation>
     </message>
     <message>
         <source>Add Torrent Links</source>
@@ -5999,19 +5995,19 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     </message>
     <message>
         <source>Add %1 torrents</source>
-        <translation type="unfinished" />
+        <translation>Adaugă %1 torrent-uri</translation>
     </message>
     <message>
         <source>Open separate dialog for each torrent</source>
-        <translation type="unfinished" />
+        <translation>Deschide dialog separat pentru fiecare torrent</translation>
     </message>
     <message>
         <source>Add Torrents</source>
-        <translation type="unfinished" />
+        <translation>Adaugă torrent-uri</translation>
     </message>
     <message>
         <source>Continue</source>
-        <translation type="unfinished" />
+        <translation>Continuă</translation>
     </message>
     <message>
         <source>All torrents will use a single options dialog. Check below to configure each one separately.</source>
@@ -6022,11 +6018,11 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     <name>SpeedLimit</name>
     <message>
         <source>Limit:</source>
-        <translation type="unfinished" />
+        <translation>Limită:</translation>
     </message>
     <message>
         <source>Speed limit</source>
-        <translation type="unfinished" />
+        <translation>Limită de viteză</translation>
     </message>
     <message>
         <source>Upload limit:</source>
@@ -6042,11 +6038,11 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     </message>
     <message>
         <source>Upload speed</source>
-        <translation type="unfinished" />
+        <translation>Viteză de upload</translation>
     </message>
     <message>
         <source>Download speed</source>
-        <translation type="unfinished" />
+        <translation>Viteză de download</translation>
     </message>
     <message>
         <source>Speed limits</source>
@@ -6054,11 +6050,11 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     </message>
     <message>
         <source>Alternative download speed</source>
-        <translation type="unfinished" />
+        <translation>Viteză de download alternativă</translation>
     </message>
     <message>
         <source>Alternative upload speed</source>
-        <translation type="unfinished" />
+        <translation>Viteză de upload alternativă</translation>
     </message>
     <message>
         <source>Apply</source>
@@ -6078,18 +6074,18 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     </message>
     <message>
         <source>Failed to set speed limits</source>
-        <translation type="unfinished" />
+        <translation>Nu au putut fi setate limitele de viteză</translation>
     </message>
 </context>
 <context>
     <name>ListWidget</name>
     <message>
         <source>Resize All</source>
-        <translation type="unfinished" />
+        <translation>Redimensionează toate</translation>
     </message>
     <message>
         <source>Resize</source>
-        <translation type="unfinished" />
+        <translation>Redimensionează</translation>
     </message>
     <message>
         <source>Reset Auto Width</source>
@@ -6115,11 +6111,11 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     <name>RSSCloneRule</name>
     <message>
         <source>Clone</source>
-        <translation type="unfinished" />
+        <translation>Clonează</translation>
     </message>
     <message>
         <source>Alert</source>
-        <translation type="unfinished" />
+        <translation>Alertă</translation>
     </message>
     <message>
         <source>The cloned rule will be set as disabled and the downloaded episodes history will be cleared.</source>
@@ -6186,11 +6182,11 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     </message>
     <message>
         <source>Action when the limit is reached:</source>
-        <translation type="unfinished" />
+        <translation>Acțiune când limita este atinsă:</translation>
     </message>
     <message>
         <source>From category (%1)</source>
-        <translation type="unfinished" />
+        <translation>Din categoria (%1)</translation>
     </message>
     <message>
         <source>Set to</source>
@@ -6198,7 +6194,7 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     </message>
     <message>
         <source>From category</source>
-        <translation type="unfinished" />
+        <translation>Din categoria</translation>
     </message>
     <message>
         <source>Default (%1)</source>
@@ -6214,11 +6210,11 @@ Recunoaște formatele: S01E01, 1x1, 2017.12.31 si 31.12.2017 (Formatele pentru d
     </message>
     <message>
         <source>Stop torrent</source>
-        <translation type="unfinished" />
+        <translation>Oprește torrent</translation>
     </message>
     <message>
         <source>Mode:</source>
-        <translation type="unfinished" />
+        <translation>Mod:</translation>
     </message>
     <message>
         <source>Remove torrent</source>
